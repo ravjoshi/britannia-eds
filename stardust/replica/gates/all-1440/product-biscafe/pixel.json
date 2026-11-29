@@ -1,0 +1,233 @@
+{
+  "a": "stardust/replica/gates/all-1440/product-biscafe/origin.png",
+  "b": "stardust/replica/gates/all-1440/product-biscafe/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2841,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 238693,
+  "pct": 6.56,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/product-biscafe/diff.png",
+  "masks": [
+    {
+      "yA": 272,
+      "h": 316,
+      "yB": 272
+    }
+  ],
+  "maskedRows": 316,
+  "textPct": 16.1,
+  "textBoxes": 65,
+  "textPixels": 173832,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.6
+    },
+    {
+      "y0": 2500,
+      "y1": 2841,
+      "pct": 4.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.85,
+    "differingPixels": 31129,
+    "compared": {
+      "width": 1440,
+      "height": 2533,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 625,
+        "shift": -8,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 8,
+    "insertedRows": 0,
+    "deletedRows": 8,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.1,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 2500,
+        "y1": 2849,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/product-biscafe/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 28,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.36%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/biscafe",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/biscafe",
+      "source": "https://www.britannia.co.in/product/biscafe",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "8a9d0203c520c6bb",
+      "reference": "98817b41ef8c9eab",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d385da48e36ae8cf",
+      "instruments": "19645e9845285b49",
+      "page content": "260db5f0a0a13372",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb",
+      "block pdp-tales": "3448170119c2bd5d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 8,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 3,
+          "findings": 10,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 0,
+          "textNodes": 62,
+          "controls": 54,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 4,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 59,
+          "controls": 51,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 6,
+          "off": 5,
+          "hidden": 0,
+          "missing": 3,
+          "errors": 0,
+          "requiredOff": 8
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T18:04:00.163Z"
+  }
+}

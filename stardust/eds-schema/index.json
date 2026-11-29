@@ -1,0 +1,544 @@
+{
+ "source": "file:///workspace/ca56cd07/stardust/prototypes/index-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "home-hero",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "SUSTAINABLE"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We care for and we share"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "people, resources,"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "the planet"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Know More"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Wholesome"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Every recipe is designed to make your and"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "world tastier"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "healthier"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Know More"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Exciting"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "We craft experiences that and"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "excite, nourish,"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "inspire"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Know More"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "2"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "3"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.home-hero__slide",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 5
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "LI.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "brands",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "EXCITING GOODNESS IN EVERY BITE"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "OUR BRANDS"
+    },
+    {
+     "role": "eyebrow",
+     "order": 2,
+     "text": "Biscuits"
+    },
+    {
+     "role": "eyebrow",
+     "order": 3,
+     "text": "Dairy"
+    },
+    {
+     "role": "eyebrow",
+     "order": 4,
+     "text": "Snacking"
+    },
+    {
+     "role": "eyebrow",
+     "order": 5,
+     "text": "Cakes"
+    },
+    {
+     "role": "eyebrow",
+     "order": 6,
+     "text": "Rusk"
+    },
+    {
+     "role": "eyebrow",
+     "order": 7,
+     "text": "Breads"
+    },
+    {
+     "role": "eyebrow",
+     "order": 8,
+     "text": "NUTRITIOUS BARS"
+    },
+    {
+     "role": "eyebrow",
+     "order": 9,
+     "text": "Biscuits"
+    },
+    {
+     "role": "eyebrow",
+     "order": 10,
+     "text": "Dairy"
+    },
+    {
+     "role": "eyebrow",
+     "order": 11,
+     "text": "Snacking"
+    },
+    {
+     "role": "eyebrow",
+     "order": 12,
+     "text": "Cakes"
+    },
+    {
+     "role": "eyebrow",
+     "order": 13,
+     "text": "Rusk"
+    },
+    {
+     "role": "eyebrow",
+     "order": 14,
+     "text": "Breads"
+    },
+    {
+     "role": "eyebrow",
+     "order": 15,
+     "text": "NUTRITIOUS BARS"
+    }
+   ],
+   "imgCount": 13,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.carousel__slide",
+     "count": 13,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "initiatives",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "INITIATIVES"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "BourbonIT Season 2"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "It’s baking time! Jump into Season 2 of BourbonIT with Chef Pooja Dhingra’s AI twist! Bake, create, and make your mark!"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "WiseBite"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Not all delightful things are bad for you! Smart snacking can help you achieve your wellness goal!"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Britannia A-Eye"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "This helps users to scan their surroundings and packs through their smartphone cameras and the AI led solution provides voice-based responses to guide shoppers."
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Har Pocket Ab Dustbin"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Get your hands dirty for the cleanest of causes. Because tackling plastic pollution and keeping our streets tidy, takes little investment. Just one little pocket."
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Herstore"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "A first for women in India, with pride from the House of Britannia. Dive in to find out how you can support some of India’s finest women entrepreneurs."
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "NutriPlus"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Get fit and get rewarded for it. Only with the NutriPlus app by Britannia NutriChoice. Put a score to your health and earn your way to a stellar fitness retreat."
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "NutriChoice's Diet Planning Chatbot"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Get a free, personalised diet plan from celebrity nutritionist Ryan Fernando, and make the right choice for you with Britannia NutriChoice."
+    },
+    {
+     "role": "heading",
+     "order": 15,
+     "text": "Britannia Snackinc"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Party-starter alert! We love helping you snack and now we’d love for you to go further. Find the most delicious recipes, to satisfy cravings of any size."
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "Cheese It Up!"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "It’s not easy being really cheesy. But we tried, just for you! Discover everything cheese from recipes to myth-busting information and more."
+    }
+   ],
+   "imgCount": 18,
+   "editableTexts": 19,
+   "repeats": [
+    {
+     "unitSelector": "DIV.carousel__slide",
+     "count": 9,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "pillars",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "OUR EXCITING LIFE AT BRITANNIA"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "WE MAKE T )NGS HAPPEN"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "i"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "If there were a soundtrack for life, whenever something cool happens, the background would go TING! Life at Britannia is about chasing the TINGs. Our vision is to be a Responsible Total Foods Company, serving products that brim with exciting goodness, through the day. We do that by working together as a creative, energetic and passionate team."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "INVI"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "TING"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "IGNI"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "TING"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "CREA"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "TING"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "RESPEC"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "TING"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "A.pillar",
+     "count": 4,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "news",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "BRITANNIA IN THE NEWS"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Two Indulgences. One Delicious Bite: Britannia Treat Croissant and Havmor Blockbuster Come together for a Deliciously Trending Croissant and Ice Cream Pairing"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "The limited-period collaboration brings the Croissant Blockbuster ice cream sandwich to consumers across Havmor parlours, alongside a digital film showcasing the new pairing"
+    },
+    {
+     "role": "eyebrow",
+     "order": 3,
+     "text": "27-Sep-2026"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Britannia Treat Croissant & Havmor Blockbuster team up for ice cream sandwich"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "The collaboration builds on the trending croissant-and-ice-cream pairing, with a digital film showcasing the combination and its three flavour options."
+    },
+    {
+     "role": "eyebrow",
+     "order": 6,
+     "text": "25-Sep-2026"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "From The Planner To The Foodie, 7 Road Trip Personalities & Their Snack Matches!"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Every friend group has its own road-trip personalities, from the planner to the entertainer — and there’s a snack that perfectly matches each one."
+    },
+    {
+     "role": "eyebrow",
+     "order": 9,
+     "text": "22-Sep-2026"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Ganeshotsav 2026: Chocolate lovers can indulge in this unique version of the classic modak"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "During this indulgence, we relished the soft, fudgy interior that had the distinct flavour of Bourbon biscuits with every mouthful"
+    },
+    {
+     "role": "eyebrow",
+     "order": 12,
+     "text": "22-Sep-2026"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Britannia Treat Croissant and Havmor Blockbuster come together"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "The limited-period collaboration brings the Croissant Blockbuster ice cream sandwich to consumers across Havmor parlours, alongside a digital film showcasing the new pairing"
+    },
+    {
+     "role": "eyebrow",
+     "order": 15,
+     "text": "21-Sep-2026"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Britannia Bourbon & Bombay Sweet Shop bring back Bourbon Chocolate Modak"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "After winning over chocolate and mithai lovers last Ganesh Chaturthi, Britannia Bourbon and Bombay Sweet Shop are back with the much-loved Britannia Bourbon Chocolate Modak."
+    },
+    {
+     "role": "eyebrow",
+     "order": 18,
+     "text": "14-Sep-2026"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "View All News & Media",
+     "href": "/news-and-media"
+    }
+   ],
+   "imgCount": 13,
+   "editableTexts": 19,
+   "repeats": [
+    {
+     "unitSelector": "DIV.carousel__slide",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

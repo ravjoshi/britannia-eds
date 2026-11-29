@@ -1,0 +1,327 @@
+{
+  "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+  "type": "blog-post",
+  "renderBranch": "A'",
+  "template": "blogs-is-cheese-gluten-free",
+  "modules": [
+    "blog-progress",
+    "blog-post-hero",
+    "blog-more"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "blog-progress",
+    "blog-hero",
+    "blog-body",
+    "blog-more"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Does Britannia Bread Contain Egg?",
+    "description": "No, Britannia Bread does not contain egg. It is made using everyday ingredients like flour, yeast, and edible vegetable oil for softness and fresh daily taste.",
+    "canonical": "https://www.britannia.co.in/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Does Britannia Bread Contain Egg?",
+    "description": "No, Britannia Bread does not contain egg. It is made using everyday ingredients like flour, yeast, and edible vegetable oil for softness and fresh daily taste.",
+    "url": "https://www.britannia.co.in/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know"
+  },
+  "migratedAt": "2026-11-27T14:12:08Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "613a16526b59",
+  "sourceProposedSha": "53fa4ba82694",
+  "fidelityTier": "sibling",
+  "archetypeSource": "blogs-is-cheese-gluten-free",
+  "archetypeSha": "172b30839fd3",
+  "variants": [
+    "section.blog-body.arial.intro"
+  ],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count",
+    "content-fidelity",
+    "delivery-lint",
+    "media-reconcile",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know)",
+    "content-count": "blog.mjs check vs capture: texts 38/38, links 8/8, imgs 9/9; gate content-presence MISSING 0/HIDDEN 0 at 1440+360",
+    "content-fidelity": "verbatim CMS record (__NEXT_DATA__ blog entry): h1/date/deck, every content section, picks (chip alt = live CMS alt), related posts, CTAs; texts 38/38, links 8/8, imgs 9/9; inline spans → section style, deviations recorded",
+    "media-reconcile": "8 hosted (media-reconcile --file content/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know.html, ledger stardust/deploy/media-ledger.json)",
+    "variance-probe": "stardust/.work/rollout/blog-post/variance.json (template probe, cluster blog-post-1; step 1 reused for cluster blog-post-2): CMS-shape deltas → variants [\"section.blog-body.arial.intro\"]"
+  },
+  "contentDeviations": [
+    {
+      "kind": "styling",
+      "source": "CMS inline <span style=font-family/color…>, <p style=…>, link colour #1155cc, grey 'Disclaimer:' label",
+      "target": "plain DA text; the post's dominant CMS face painted by section style (blog-body, arial, intro)",
+      "reason": "DA drops inline styles; mixed per-span faces collapse to the dominant one (residual in gate text %)"
+    }
+  ],
+  "assetsBundled": 71,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know/_meta.json",
+  "driverVersion": "1"
+}

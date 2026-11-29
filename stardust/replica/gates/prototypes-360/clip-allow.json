@@ -1,0 +1,18 @@
+{
+ "index": {
+  "max": 1,
+  "reason": "designed truncation mirrored from live: NewsCard copy is height 3.9375rem + overflow:hidden (no line-clamp) on www.britannia.co.in — the 4th+ lines of the longer news summaries are hidden on live exactly the same way (lifted CSS, same text)"
+ },
+ "news-and-media": {
+  "max": 8,
+  "reason": "designed truncation mirrored from live: NewsCard copy is height 3.9375rem + overflow:hidden (no line-clamp) on www.britannia.co.in/news-and-media — the 4th+ lines of the longer media-coverage summaries are hidden on live exactly the same way (live spec: copy box 63px holding 3–5 lines; lifted CSS, same text)"
+ },
+ "about-us": {
+  "max": 2,
+  "reason": "glyph/designed clipping mirrored from live: INITIATIVES h2 (TankerComplete, line-height = font-size, ascent-override 95% → glyph box 0.1em above the line box) sits at the top of Pillars_pillars which is overflow:hidden on live (cut 3px@360 / 6px@1440, same lifted CSS); JointVenture_venture-text is height:65px + overflow:hidden on live, the Bel SA copy's 3rd line is cut the same way at 360"
+ },
+ "impact": {
+  "max": 5,
+  "reason": "glyph clipping mirrored from live: '4 pillars of Responsible Goodness' h2 (TankerComplete, line-height = font-size, ascent-override 95% → glyph box above the line box) sits at the top of Pillars_pillars, overflow:hidden on live (cut 6px@1440 / 3px@360, same lifted CSS, as about-us); collapsed mobile impact sub-nav mirrored from live: Navigation_navigaiton-mobile ul is height 50px + overflow:hidden, so GOVERNANCE/PEOPLE/RESOURCES/GROWTH (4 links) stay hidden until the arrow opens it (Navigation_show) — same on live"
+ }
+}

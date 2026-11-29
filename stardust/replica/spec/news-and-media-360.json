@@ -1,0 +1,234 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:13:34.168Z",
+  "url": "https://www.britannia.co.in/news-and-media",
+  "width": 360,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/news-and-media",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 4561,
+  "scrollWidth": 360,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 16
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 9
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 TankerComplete uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 8,
+    "roles": {
+     "h3": 8
+    },
+    "sample": "Two Indulgences. One Delicious Bite: Britannia Treat Croissant and Havmor Block…"
+   },
+   {
+    "key": "14/21 400 WorkSans-Regular",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "p": 8
+    },
+    "sample": "The limited-period collaboration brings the Croissant Blockbuster ice cream san…"
+   },
+   {
+    "key": "9/13.5 600 WorkSans-Regular uppercase",
+    "fontSize": 9,
+    "lineHeight": 13.5,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 8,
+    "roles": {
+     "p": 8
+    },
+    "sample": "27-Sep-2026"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "field": 2
+    },
+    "sample": "Media coverage"
+   },
+   {
+    "key": "32/48 400 TankerComplete uppercase",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "News And Media"
+   },
+   {
+    "key": "16/24 700 WorkSans-Medium uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Load More Items.."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 24
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 3
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 18,
+   "right": 18,
+   "content": 324,
+   "leftCommon": {
+    "x": 45,
+    "n": 16
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":103,"h":48,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"h1.font-TankerComplete.uppercase","firstText":"News And Media"},
+  {"i":1,"region":"main","y":171,"h":59,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.page-banner","firstText":""},
+  {"i":2,"region":"main","y":262,"h":3113,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Tabs_tabs__aWtYp.mt-8","firstText":"Media coverage"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"News And Media","x":18,"y":103,"w":324,"h":48,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":48,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":18,"y":171,"w":324,"h":51,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1600,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271600%27%20height=%27250%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"news banner","x":18,"y":171,"w":324,"h":51,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,384],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fweb_Banner_03_1_51244232ff.jpg&w=1920&q=75"},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"Media coverage","x":18,"y":262,"w":324,"h":50,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":360,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,12],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2712%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Search","x":30,"y":360,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[15,15],"src":"https://www.britannia.co.in/svg/search.svg"},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"Search Items","x":19,"y":343,"w":322,"h":50,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":424,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,202],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2F1790248595088_05d816c1cf.jpg&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Two Indulgences. One Delicious Bite: Britannia Treat Croissant and Havmor Block…","x":45,"y":585,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"The limited-period collaboration brings the Croissant Blockbuster ice cream san…","x":45,"y":641,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":720,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.ahmedabadmirror.com/two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing/81922544.html"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Two Indulgences. One Delicious Bite: Britannia Treat Croissant …","x":52,"y":720,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[13,11],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.ahmedabadmirror.com/two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing/81922544.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"27-Sep-2026","x":228,"y":718,"w":57,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":718,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":718,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[31,20],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":785,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,202],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fbritannia_2026_09_25_17_50_08_d03322d4e0.webp&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Treat Croissant & Havmor Blockbuster team up for ice cream sandwich","x":45,"y":945,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"The collaboration builds on the trending croissant-and-ice-cream pairing, with …","x":45,"y":1001,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":1080,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.afaqs.com/news/mktg/britannia-treat-croissant-havmor-blockbuster-team-up-for-ice-cream-sandwich-12575446"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Treat Croissant & Havmor Blockbuster team up for ice …","x":52,"y":1080,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[13,11],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.afaqs.com/news/mktg/britannia-treat-croissant-havmor-blockbuster-team-up-for-ice-cream-sandwich-12575446"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"25-Sep-2026","x":228,"y":1079,"w":57,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":1078,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":1078,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[31,20],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":1145,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,202],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBourbon_Modak_1790006698933_d_56c8dcbacf.webp&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ganeshotsav 2026: Chocolate lovers can indulge in this unique version of the cl…","x":45,"y":1306,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"During this indulgence, we relished the soft, fudgy interior that had the disti…","x":45,"y":1362,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":4},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":1441,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.mid-day.com/mumbai-guide/things-to-do/article/ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak-at-bombay-sweet-shop-23651167"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Ganeshotsav 2026: Chocolate lovers can indulge in this unique v…","x":52,"y":1441,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.mid-day.com/mumbai-guide/things-to-do/article/ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak-at-bombay-sweet-shop-23651167"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"22-Sep-2026","x":228,"y":1440,"w":57,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":1439,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":1439,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[16,10],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":1506,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,202],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_Article_800x450_3e62257dfd.webp&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"From The Planner To The Foodie, 7 Road Trip Personalities & Their Snack Matches!","x":45,"y":1667,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Every friend group has its own road-trip personalities, from the planner to the…","x":45,"y":1723,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":4},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":1802,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://curlytales.com/india/food/from-the-planner-to-the-foodie-road-trip-personalities-their-snack-matches/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about From The Planner To The Foodie, 7 Road Trip Personalities & The…","x":52,"y":1802,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://curlytales.com/india/food/from-the-planner-to-the-foodie-road-trip-personalities-their-snack-matches/"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"22-Sep-2026","x":228,"y":1800,"w":57,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":1800,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":1800,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[16,10],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":1867,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,191],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FScreenshot_2026_10_02_000145_6888d34905.png&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Treat Croissant and Havmor Blockbuster come together","x":45,"y":2028,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"The limited-period collaboration brings the Croissant Blockbuster ice cream san…","x":45,"y":2084,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":2163,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.exchange4media.com/industry-briefing-news/britannia-treat-croissant-and-havmor-blockbuster-come-together-158437.html"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Treat Croissant and Havmor Blockbuster come together","x":52,"y":2163,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.exchange4media.com/industry-briefing-news/britannia-treat-croissant-and-havmor-blockbuster-come-together-158437.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"21-Sep-2026","x":229,"y":2161,"w":56,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":2161,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":2161,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[16,10],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":2228,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,202],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fdf0abfdf5f6b0a166b558e9f8917d1e8_7d9d173230.jpeg&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Bourbon & Bombay Sweet Shop bring back Bourbon Chocolate Modak","x":45,"y":2389,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"After winning over chocolate and mithai lovers last Ganesh Chaturthi, Britannia…","x":45,"y":2445,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":2524,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.adgully.com/post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Bourbon & Bombay Sweet Shop bring back Bourbon Chocol…","x":52,"y":2524,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.adgully.com/post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"14-Sep-2026","x":229,"y":2522,"w":56,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":2522,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":2522,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[16,10],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":2589,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,202],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fbritannia_2026_09_09_15_47_16_2707be8e02.webp&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Milk Bikis explores Tamil Nadu’s ‘Poo Potta’ biscuit ritual","x":45,"y":2750,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"The ritual has led consumers to call it ‘Poo Potta Border Biscuit’. Talented’s …","x":45,"y":2806,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":2885,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.afaqs.com/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Milk Bikis explores Tamil Nadu’s ‘Poo Potta’ biscuit …","x":52,"y":2885,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.afaqs.com/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"09-Sep-2026","x":227,"y":2883,"w":58,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":2883,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":2883,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[16,10],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":30,"y":2950,"w":300,"h":152,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,201],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FScreenshot_2026_10_02_000630_90f5fc23cb.png&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Milk Bikis and Talented set out to solve Tamil Nadu’s biggest biscuit…","x":45,"y":3111,"w":270,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"For decades, Tamil Nadu has had a very particular way of eating Milk Bikis Clas…","x":45,"y":3167,"w":270,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":9},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":52,"y":3246,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://campaignbriefasia.com/2026/09/09/britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Milk Bikis and Talented set out to solve Tamil Nadu’s…","x":52,"y":3246,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://campaignbriefasia.com/2026/09/09/britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery/"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"09-Sep-2026","x":227,"y":3244,"w":58,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":297,"y":3244,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[18,14],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2714%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"media coverage","x":297,"y":3244,"w":18,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[16,10],"src":"https://www.britannia.co.in/svg/tabicons/press-releases.svg"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Load More Items..","x":69,"y":3327,"w":222,"h":48,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"/news-and-media#"}
+ ]
+}

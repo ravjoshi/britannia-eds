@@ -1,0 +1,21 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "probedAt": "2026-11-27",
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "defaultContentWrapper": "div.default-content-wrapper",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonDecorator": "scripts.js decorateButtons(): p a[href] alone in its <p>, wrapped in <strong> (primary), <em> (secondary) or both (accent); emphasis tag replaced by the classed anchor",
+  "wrapTextNodes": "aem.js decorateBlock(): cells whose first child is not P/PRE/UL/OL/PICTURE/TABLE/BLOCKQUOTE/H1-H6 are folded into one <p>",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "fragmentDecoration": "loadFragment() runs decorateMain() (icons, auto-blocks, sections, blocks, buttons) + loadSections()",
+  "chrome": "loadHeader/loadFooter build header/footer blocks; /nav and /footer overridable by nav/footer metadata",
+  "fonts": "loadFonts() loads styles/fonts.css eagerly at >= 900px or with the fonts-loaded session flag, always in loadLazy",
+  "icons": "decorateIcons(): span.icon.icon-<name> -> img[src=/icons/<name>.svg][data-icon-name], alt ''",
+  "martech": "scripts.js loadEager imports ./martech.js (loadConsent); loadDelayed imports ./consent-check.js",
+  "emptySectionCollapse": true,
+  "sectionMetadata": "style -> classes on the section (server-side, rendering v2), other keys -> data-*",
+  "desktopThreshold": "chrome: (width >= 1024px) — the source's lg breakpoint"
+}

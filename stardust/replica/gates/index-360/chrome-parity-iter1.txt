@@ -1,0 +1,17 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.britannia.co.in/ (live side from cache stardust/replica/gates/index-360/chrome-live.json, probed 2026-11-27T07:49:23.634Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: 3 delta(s) — 0 paired of 0/0 texts, 6/3 icons
+  region live:  div.Header_header__1mdCC — auto-detected (no usable <header> landmark), box 0,0 360×91; selector #__next > div:nth-of-type(1)
+  region build: header.site-header — outermost <header>, box 0,0 360×91; selector body > header
+  ICONS        6 live vs 3 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+  ICON         icon #1: Δw +114px (36→150); Δh +47px (36→83); signature "humburger.svg" → "logo.svg"
+  ICON         icon #2: Δw -128px (150→22); Δh -47px (83→36); signature "%3e" → "search.svg"
+
+■ footer: ✓ parity — 5 paired of 5/5 texts, 0/0 icons
+  region live:  div.Footer_copyright__nZB6a — auto-detected (no usable <footer> landmark), box 0,5595 360×138; selector #__next > div:nth-of-type(4)
+  region build: div.site-copyright — auto-detected (no usable <footer> landmark), box 0,5587 360×138; selector body > div:nth-of-type(2)
+  advisory     REGION OFFSET: page Δy -8px (5595→5587) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✗ 3 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

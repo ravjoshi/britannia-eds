@@ -1,0 +1,2453 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-27T07:25:26.649Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_crawl-log.json",
+      "stardust/state.json",
+      "stardust/.work/tmp/layouts.md",
+      "stardust/current/pages/about-us.json",
+      "stardust/current/pages/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai.json",
+      "stardust/current/pages/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.json",
+      "stardust/current/pages/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment.json",
+      "stardust/current/pages/blogs-5-smart-indian-lunch-box-ideas-for-school-kids.json",
+      "stardust/current/pages/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular.json",
+      "stardust/current/pages/blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth.json",
+      "stardust/current/pages/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet.json",
+      "stardust/current/pages/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know.json",
+      "stardust/current/pages/blogs-cheese-vs-paneer-what-s-the-difference.json",
+      "stardust/current/pages/blogs-cookies-vs-biscuits-what-s-the-real-difference.json",
+      "stardust/current/pages/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know.json",
+      "stardust/current/pages/blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know.json",
+      "stardust/current/pages/blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide.json",
+      "stardust/current/pages/blogs-does-cheese-have-lactose-what-you-should-know.json",
+      "stardust/current/pages/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese.json",
+      "stardust/current/pages/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack.json",
+      "stardust/current/pages/blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says.json",
+      "stardust/current/pages/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite.json",
+      "stardust/current/pages/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian.json",
+      "stardust/current/pages/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts.json",
+      "stardust/current/pages/blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range.json",
+      "stardust/current/pages/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving.json",
+      "stardust/current/pages/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals.json",
+      "stardust/current/pages/blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look.json",
+      "stardust/current/pages/blogs-is-britannia-rusk-better-than-bread-here-s-the-truth.json",
+      "stardust/current/pages/blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know.json",
+      "stardust/current/pages/blogs-is-cheese-gluten-free.json",
+      "stardust/current/pages/blogs-is-cheese-good-for-kids-a-quick-guide-for-parents.json",
+      "stardust/current/pages/blogs-is-cheese-protein-or-fat-understanding-its-duality.json",
+      "stardust/current/pages/blogs-is-cottage-cheese-the-same-as-paneer.json",
+      "stardust/current/pages/blogs-is-good-day-biscuit-vegetarian.json",
+      "stardust/current/pages/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it.json",
+      "stardust/current/pages/blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients.json",
+      "stardust/current/pages/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed.json",
+      "stardust/current/pages/blogs-is-nutri-choice-made-without-all-purpose-flour.json",
+      "stardust/current/pages/blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite.json",
+      "stardust/current/pages/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly.json",
+      "stardust/current/pages/blogs-tasty-little-bites-simple-kids-tiffin-ideas.json",
+      "stardust/current/pages/blogs-what-are-smart-snacks-and-why-your-choice-matters.json",
+      "stardust/current/pages/blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese.json",
+      "stardust/current/pages/blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas.json",
+      "stardust/current/pages/blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite.json",
+      "stardust/current/pages/blogs.json",
+      "stardust/current/pages/campaign-bourbon-it-season-2.json",
+      "stardust/current/pages/campaign-britannia-a-eye.json",
+      "stardust/current/pages/campaign-britannia-snackinc.json",
+      "stardust/current/pages/campaign-cheese-it-up.json",
+      "stardust/current/pages/campaign-har-pocket-ab-dustbin.json",
+      "stardust/current/pages/campaign-her-store.json",
+      "stardust/current/pages/campaign-nutri-plus.json",
+      "stardust/current/pages/campaign-personalized-diet-charts-by-nutri-choice.json",
+      "stardust/current/pages/campaign-wise-bite.json",
+      "stardust/current/pages/careers.json",
+      "stardust/current/pages/contact.json",
+      "stardust/current/pages/disclaimer.json",
+      "stardust/current/pages/distributor.json",
+      "stardust/current/pages/do-not-litter.json",
+      "stardust/current/pages/impact.json",
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/india-love-snacking.json",
+      "stardust/current/pages/news-and-media.json",
+      "stardust/current/pages/privacy-policy.json",
+      "stardust/current/pages/product-50-50.json",
+      "stardust/current/pages/product-biscafe.json",
+      "stardust/current/pages/product-bourbon.json",
+      "stardust/current/pages/product-cakes-fudge-it.json",
+      "stardust/current/pages/product-cakes-layerz.json",
+      "stardust/current/pages/product-dahi.json",
+      "stardust/current/pages/product-dairy-cheese.json",
+      "stardust/current/pages/product-dairy-whitener.json",
+      "stardust/current/pages/product-gobbles.json",
+      "stardust/current/pages/product-good-day.json",
+      "stardust/current/pages/product-gourmet-breads.json",
+      "stardust/current/pages/product-jim-jam.json",
+      "stardust/current/pages/product-little-hearts.json",
+      "stardust/current/pages/product-marie.json",
+      "stardust/current/pages/product-milk-bikis.json",
+      "stardust/current/pages/product-muffils.json",
+      "stardust/current/pages/product-nice-time.json",
+      "stardust/current/pages/product-nutrichoice.json",
+      "stardust/current/pages/product-nuts-and-raisin.json",
+      "stardust/current/pages/product-paneer.json",
+      "stardust/current/pages/product-pure-magic.json",
+      "stardust/current/pages/product-roll-yo.json",
+      "stardust/current/pages/product-tiffin-fun.json",
+      "stardust/current/pages/product-tiger.json",
+      "stardust/current/pages/product-toastearusk.json",
+      "stardust/current/pages/product-treat-creme-wafers.json",
+      "stardust/current/pages/product-treat-croissant.json",
+      "stardust/current/pages/product-treat.json",
+      "stardust/current/pages/product-veg-cake.json",
+      "stardust/current/pages/product-wheat-flour-breads.json",
+      "stardust/current/pages/product-white-bread.json",
+      "stardust/current/pages/product-winkin-cow.json",
+      "stardust/current/pages/suppliers.json",
+      "stardust/current/pages/terms-of-use.json",
+      "stardust/current/pages/the-snack-trap.json",
+      "stardust/current/pages/what-is-it.json",
+      "stardust/current/pages/wisebite.json",
+      "stardust/current/pages/index.html",
+      "stardust/current/pages/blogs.html",
+      "stardust/current/pages/distributor.html",
+      "https://media.britannia.co.in/Britannia_Logo_fcce3225c0.png"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.46.9",
+    "mode": "offline (captured data only)",
+    "notes": [
+      "palette capped at 8 by occurrence weight (_computed-styles.json#aggregate.colors); dropped: #00000033 (270, border), #e5e7eb (273, button-border/background/border), #ccc7b7 (262, border), #00000080 (172, text), #81bc3f (140, background/border), #ef4444 (88, text), #d5f2b7 (78, background), #1155cc (76, text), #d5d5d5 (66, border), #9e9e9e (58, text), #919191 (44, text), #2b2b2bb2 (20, text), #2b2b2bcc (20, text), #3c3c3c (18, link/text), #e7e4e4b3 (16, background), #a00e15 (13, text), #0000ff (8, text/link), #fff5bf (8, background), #fff8e5 (8, background), #0e8550 (6, text/heading), #70707033 (5, border), #4d4de6 (4, text), #93b54a (4, background), #ffffffe6 (4, text), #117a42 (2, text), #137333 (2, text), #172b4d (2, text), #315f95 (2, text), #0000001a (1, background)",
+      "#81bc3f (green, 140, background on WiseBite/snack-trap/blog badges; also in the logo) is the 12th colour by weight and falls outside the 8-cap — it is carried in DESIGN.md colors as a family accent with its census citation.",
+      "background #fcf5d5 is the census cluster representative; the body ground itself computes to rgb(248, 241, 201) = #f8f1c9 (index.html body; Tailwind class bg-[#F8F1C9] ×39) — same ΔE<5 cluster.",
+      "type: heading family by census count is WorkSans-Medium, but the visually dominant display face on non-blog pages is TankerComplete (uppercase, red #e1141e section titles) — recorded as type.displayFamily. Per-level weighted scores: h1 48px/600 WorkSans-Regular; h2 24px/600 WorkSans-SemiBold; h3 16px/500 WorkSans-Medium; h4 28.27px/400 TankerComplete.",
+      "motifs: home radius mode is 25px (×21 on index, cards) — cross-page mode is 30px (×429, cards/images on about/product/blog) with 150px pill buttons (×340) second; prefer cross-page.",
+      "systemComponents: impact carries its own Navigation_ sub-nav (PHILOSOPHY / GOVERNANCE / PEOPLE / RESOURCES / GROWTH) on 1 page only — below the ≥3-page threshold, kept as module candidate \"Navigation\".",
+      "systemComponents detection used CSS-module class presence + rendered-HTML fingerprints; page records carry no landmarks[] array, so the heading-sequence landmark fingerprint was replaced by these direct DOM signals."
+    ]
+  },
+  "site": {
+    "name": "Britannia",
+    "tagline": "Britannia has been trusted in India for over a century, offering biscuits, dairy, and snacks across 80+ countries with a commitment to quality and taste.",
+    "title": "Britannia Biscuits and Dairy Trusted in India for 100+ Years",
+    "originUrl": "https://www.britannia.co.in",
+    "platformEvidence": "Next.js (pages router, __NEXT_DATA__, /_next/static) + Tailwind utility classes + CSS modules; content from a Strapi-style CMS at media.britannia.co.in"
+  },
+  "origins": [
+    {
+      "origin": "https://www.britannia.co.in",
+      "role": "primary",
+      "pagesCaptured": 100,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": "div.Header_header__1mdCC li.Header_logo__NotON img[alt=\"britannia\"]",
+    "url": "https://media.britannia.co.in/Britannia_Logo_fcce3225c0.png",
+    "renderedSrc": "/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_Logo_fcce3225c0.png&w=2048&q=100",
+    "localPath": "stardust/current/assets/logo.png",
+    "format": "png",
+    "intrinsicWidth": 1000,
+    "intrinsicHeight": 333,
+    "synthesized": false,
+    "synthesizedBasis": null,
+    "description": "red arched shield with white BRITANNIA wordmark over a yellow and green swoosh",
+    "variantsCaptured": [
+      "png 1000×333 (original upload)"
+    ],
+    "variantsNotCaptured": [
+      "svg",
+      "monochrome",
+      "inverted"
+    ],
+    "censusNote": "_computed-styles.json#aggregate.logo returned source \"none\" (the next/image img renders inside a zero-size span wrapper); resolved from pages/index.json media.imgs[0] (alt \"britannia\") and __NEXT_DATA__ Navbar.links[0].image"
+  },
+  "favicon": {
+    "url": "https://www.britannia.co.in/images/brit-fav.ico",
+    "localPath": "stardust/current/assets/favicon.ico",
+    "format": "ico"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#fcf5d5",
+      "occurrences": 314,
+      "members": [
+        "rgb(252, 245, 213)",
+        "rgb(248, 241, 201)",
+        "rgb(255, 247, 216)",
+        "rgb(255, 248, 217)"
+      ],
+      "censusRoles": [
+        "background"
+      ],
+      "byContext": {
+        "text": 22,
+        "background": 288,
+        "border": 2,
+        "heading": 2
+      },
+      "bgArea": 694848367,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "/do-not-litter :: #container2 > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > span (text)",
+        "/ :: body (background)",
+        "/about-us :: body (background)"
+      ],
+      "sources": [
+        "do-not-litter",
+        "index",
+        "about-us"
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#ffffff",
+      "occurrences": 4917,
+      "members": [
+        "rgb(255, 255, 255)",
+        "rgb(255, 253, 247)"
+      ],
+      "censusRoles": [
+        "surface",
+        "secondary"
+      ],
+      "byContext": {
+        "text": 2113,
+        "background": 1363,
+        "button-text": 212,
+        "link": 1045,
+        "border": 124,
+        "button-background": 14,
+        "heading": 46
+      },
+      "bgArea": 321635875,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "/about-us :: div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(3) > li:nth-of-type(3) > div > a > span:nth-of-type(1) (text)",
+        "/impact :: div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(3) > li:nth-of-type(3) > div > a > span:nth-of-type(1) (text)",
+        "/about-us :: #our-history > a (text)"
+      ],
+      "sources": [
+        "about-us",
+        "impact",
+        "index"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#000000",
+      "occurrences": 12704,
+      "members": [
+        "rgb(0, 0, 0)"
+      ],
+      "censusRoles": [
+        "text",
+        "heading"
+      ],
+      "byContext": {
+        "text": 10251,
+        "link": 683,
+        "border": 94,
+        "background": 209,
+        "button-text": 14,
+        "heading": 1453
+      },
+      "bgArea": 12917639,
+      "usedAs": [
+        "text",
+        "border",
+        "background"
+      ],
+      "sourceSelectors": [
+        "/terms-of-use :: body > div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(1) > button (text)",
+        "/terms-of-use :: body > div > div:nth-of-type(2) > div > h1 (text)",
+        "/privacy-policy :: body > div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(1) > button (text)"
+      ],
+      "sources": [
+        "terms-of-use",
+        "privacy-policy",
+        "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#2b2b2b",
+      "occurrences": 1288,
+      "members": [
+        "rgb(43, 43, 43)",
+        "rgb(51, 51, 51)"
+      ],
+      "censusRoles": [
+        "accent"
+      ],
+      "byContext": {
+        "text": 569,
+        "background": 228,
+        "border": 28,
+        "link": 400,
+        "button-text": 1,
+        "heading": 62
+      },
+      "bgArea": 14295711,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "/impact :: body > div > div:nth-of-type(2) > div:nth-of-type(5) > div > div > div:nth-of-type(1) > h2 (text)",
+        "/news-and-media :: #panel > div:nth-of-type(1) > div:nth-of-type(1) > div > h3 (text)",
+        "/careers :: #our-values > div:nth-of-type(1) > h2 > label (text)"
+      ],
+      "sources": [
+        "impact",
+        "news-and-media",
+        "careers"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#e1141e",
+      "occurrences": 938,
+      "members": [
+        "rgb(225, 20, 30)"
+      ],
+      "censusRoles": [
+        "primary"
+      ],
+      "byContext": {
+        "text": 152,
+        "background": 448,
+        "border": 9,
+        "button-background": 212,
+        "button-border": 7,
+        "link": 4,
+        "button-text": 3,
+        "heading": 103
+      },
+      "bgArea": 8070424,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "/ :: div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(2) > h2 (text)",
+        "/contact :: #panel > div > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > div:nth-of-type(1) (text)",
+        "/about-us :: body > div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(3) > li:nth-of-type(3) > div (background)"
+      ],
+      "sources": [
+        "index",
+        "contact",
+        "about-us"
+      ]
+    },
+    {
+      "role": "accent-1",
+      "value": "#fdd700",
+      "occurrences": 402,
+      "members": [
+        "rgb(253, 215, 0)",
+        "rgb(255, 217, 0)"
+      ],
+      "censusRoles": [],
+      "byContext": {
+        "background": 242,
+        "button-background": 2,
+        "link": 1,
+        "text": 79,
+        "heading": 78
+      },
+      "bgArea": 101228934,
+      "usedAs": [
+        "background",
+        "text"
+      ],
+      "sourceSelectors": [
+        "/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai :: div:nth-of-type(2) > div:nth-of-type(3) > div > div > ul > li:nth-of-type(1) > a > span (background)",
+        "/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable :: div:nth-of-type(2) > div:nth-of-type(3) > div > div > ul > li:nth-of-type(1) > a > span (background)",
+        "/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment :: div:nth-of-type(2) > div:nth-of-type(3) > div > div > ul > li:nth-of-type(1) > a > span (background)"
+      ],
+      "sources": [
+        "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+        "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment"
+      ]
+    },
+    {
+      "role": "accent-2",
+      "value": "#e12726",
+      "occurrences": 392,
+      "members": [
+        "rgb(225, 39, 38)"
+      ],
+      "censusRoles": [],
+      "byContext": {
+        "text": 158,
+        "background": 84,
+        "link": 148,
+        "heading": 2
+      },
+      "bgArea": 44814387,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "sourceSelectors": [
+        "/the-snack-trap :: div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > p:nth-of-type(1) (text)",
+        "/india-love-snacking :: body > div > div:nth-of-type(3) > div > div:nth-of-type(1) (background)",
+        "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a (link)"
+      ],
+      "sources": [
+        "the-snack-trap",
+        "india-love-snacking",
+        "blogs-5-smart-indian-lunch-box-ideas-for-school-kids"
+      ]
+    },
+    {
+      "role": "text-muted",
+      "value": "#6b6b6b",
+      "occurrences": 388,
+      "members": [
+        "rgb(107, 107, 107)"
+      ],
+      "censusRoles": [],
+      "byContext": {
+        "text": 388
+      },
+      "bgArea": null,
+      "usedAs": [
+        "text"
+      ],
+      "sourceSelectors": [
+        "/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals :: div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span (text)",
+        "/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients :: div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span (text)",
+        "/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed :: div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span (text)"
+      ],
+      "sources": [
+        "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+        "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+        "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "WorkSans-Medium",
+      "stack": "\"WorkSans-Medium\"",
+      "basis": "census aggregate.type.headingFamily — the Work Sans weight-named faces carry the most heading elements (WorkSans-Medium 794 + SemiBold 180 + Regular 148 vs TankerComplete 618); blog-post family (39 pages) is all Work Sans",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "sizes": [
+        "16px",
+        "32px",
+        "24px",
+        "20px",
+        "48px"
+      ],
+      "lineHeights": [
+        "24px",
+        "48px",
+        "36px",
+        "26.4px",
+        "55.2px",
+        "24px"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > h3 (h3 16px/500, ×195)",
+        "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > section:nth-of-type(2) > div > article:nth-of-type(1) > h2 (h2 32px/600, ×128)",
+        "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > h2 (h2 24px/600, ×78)"
+      ]
+    },
+    "displayFamily": {
+      "name": "TankerComplete",
+      "stack": "\"TankerComplete\"",
+      "basis": "uppercase display face for section titles, product/brand names and campaign/legal/form h1s on every non-blog page (618 heading elements)",
+      "weights": [
+        400
+      ],
+      "textTransform": "uppercase",
+      "sizes": [
+        "30.3398px",
+        "51.301px",
+        "37.5146px",
+        "35.3398px",
+        "28.2718px",
+        "21.5146px",
+        "27.0291px",
+        "40.8932px"
+      ],
+      "lineHeights": [
+        "33.7864px",
+        "51.301px",
+        "40px",
+        "53.0097px",
+        "42.4078px",
+        "32.2718px",
+        "40.5437px",
+        "44.8932px"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "/product/50-50 :: div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > div > h3 (h3 30.3398px, ×88)",
+        "/about-us :: #our-history > h2 (h2 51.301px, ×58)",
+        "/product/50-50 :: body > div > div:nth-of-type(2) > div:nth-of-type(2) > h2 (h2 37.5146px, ×54)",
+        "/product/50-50 :: body > div > div:nth-of-type(2) > div:nth-of-type(3) > h3 (h3 35.3398px, ×43)"
+      ]
+    },
+    "bodyFamily": {
+      "name": "WorkSans-Regular",
+      "stack": "\"WorkSans-Regular\"",
+      "weights": [
+        400,
+        600
+      ],
+      "sizes": [
+        "16px",
+        "20px",
+        "13.6893px",
+        "18.7573px",
+        "15.068px"
+      ],
+      "lineHeights": [
+        "22px",
+        "32px",
+        "20.534px",
+        "28.1359px",
+        "22.6019px"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai :: body > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(1) > p (p 16px, ×493)",
+        "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > section:nth-of-type(1) > div:nth-of-type(2) > p (p 20px, ×90)",
+        "/about-us :: body > div > div:nth-of-type(4) > div > p (p 13.6893px, ×77)"
+      ]
+    },
+    "monoFamily": null,
+    "otherFamilies": [
+      {
+        "family": "Gotham-Bold",
+        "elements": 14,
+        "pages": 2,
+        "examplePages": [
+          "the-snack-trap",
+          "what-is-it"
+        ]
+      },
+      {
+        "family": "Gotham-Book",
+        "elements": 10,
+        "pages": 1,
+        "examplePages": [
+          "the-snack-trap"
+        ]
+      },
+      {
+        "family": "Raleway",
+        "elements": 4,
+        "pages": 1,
+        "examplePages": [
+          "do-not-litter"
+        ]
+      },
+      {
+        "family": "Chaloops",
+        "elements": 2,
+        "pages": 1,
+        "examplePages": [
+          "do-not-litter"
+        ]
+      },
+      {
+        "family": "Gotham-XLight",
+        "elements": 2,
+        "pages": 1,
+        "examplePages": [
+          "what-is-it"
+        ]
+      }
+    ],
+    "families": [
+      {
+        "family": "WorkSans-Regular",
+        "count": 1643,
+        "headings": 148,
+        "text": 1435,
+        "buttons": 60,
+        "pages": 100,
+        "examplePages": [
+          "about-us",
+          "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+          "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable"
+        ]
+      },
+      {
+        "family": "WorkSans-Medium",
+        "count": 848,
+        "headings": 794,
+        "text": 42,
+        "buttons": 12,
+        "pages": 40,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth"
+        ]
+      },
+      {
+        "family": "TankerComplete",
+        "count": 618,
+        "headings": 618,
+        "text": 0,
+        "buttons": 0,
+        "pages": 55,
+        "examplePages": [
+          "about-us",
+          "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+          "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable"
+        ]
+      },
+      {
+        "family": "WorkSans-SemiBold",
+        "count": 342,
+        "headings": 180,
+        "text": 4,
+        "buttons": 158,
+        "pages": 41,
+        "examplePages": [
+          "about-us",
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+        ]
+      },
+      {
+        "family": "WorkSans-Bold",
+        "count": 20,
+        "headings": 0,
+        "text": 20,
+        "buttons": 0,
+        "pages": 7,
+        "examplePages": [
+          "impact",
+          "product-nutrichoice",
+          "product-toastearusk"
+        ]
+      },
+      {
+        "family": "Gotham-Bold",
+        "count": 14,
+        "headings": 2,
+        "text": 12,
+        "buttons": 0,
+        "pages": 2,
+        "examplePages": [
+          "the-snack-trap",
+          "what-is-it"
+        ]
+      },
+      {
+        "family": "Gotham-Book",
+        "count": 10,
+        "headings": 2,
+        "text": 8,
+        "buttons": 0,
+        "pages": 1,
+        "examplePages": [
+          "the-snack-trap"
+        ]
+      },
+      {
+        "family": "Raleway",
+        "count": 4,
+        "headings": 2,
+        "text": 2,
+        "buttons": 0,
+        "pages": 1,
+        "examplePages": [
+          "do-not-litter"
+        ]
+      },
+      {
+        "family": "Chaloops",
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0,
+        "pages": 1,
+        "examplePages": [
+          "do-not-litter"
+        ]
+      },
+      {
+        "family": "Gotham-XLight",
+        "count": 2,
+        "headings": 0,
+        "text": 2,
+        "buttons": 0,
+        "pages": 1,
+        "examplePages": [
+          "what-is-it"
+        ]
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": "48px",
+        "fontWeight": 600,
+        "family": "WorkSans-Regular",
+        "lineHeight": "55.2px",
+        "textTransform": "none",
+        "count": 40,
+        "score": 455.37,
+        "source": "_computed-styles.json#aggregate.type.levels.h1",
+        "sources": [
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1",
+          "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular :: body > div > div:nth-of-type(3) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1",
+          "/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth :: body > div > div:nth-of-type(3) > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1"
+        ],
+        "at1440Best": {
+          "fontSize": "48px",
+          "fontWeight": 600,
+          "family": "WorkSans-Regular",
+          "count": 40,
+          "score": 455.37
+        }
+      },
+      "h2": {
+        "fontSize": "24px",
+        "fontWeight": 600,
+        "family": "WorkSans-SemiBold",
+        "lineHeight": "36px",
+        "textTransform": "none",
+        "count": 284,
+        "score": 606.68,
+        "source": "_computed-styles.json#aggregate.type.levels.h2",
+        "sources": [
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > h2",
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > h2",
+          "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular :: div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > h2"
+        ],
+        "at1440Best": {
+          "fontSize": "32px",
+          "fontWeight": 600,
+          "family": "WorkSans-Medium",
+          "count": 128,
+          "score": 543.06
+        }
+      },
+      "h3": {
+        "fontSize": "16px",
+        "fontWeight": 500,
+        "family": "WorkSans-Medium",
+        "lineHeight": "24px",
+        "textTransform": "none",
+        "count": 464,
+        "score": 430.81,
+        "source": "_computed-styles.json#aggregate.type.levels.h3",
+        "sources": [
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > h3",
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > h3",
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > h3"
+        ],
+        "at1440Best": {
+          "fontSize": "30.3398px",
+          "fontWeight": 400,
+          "family": "TankerComplete",
+          "count": 88,
+          "score": 284.61
+        }
+      },
+      "h4": {
+        "fontSize": "28.27px",
+        "fontWeight": 400,
+        "family": "TankerComplete",
+        "lineHeight": "28.2718px",
+        "textTransform": "uppercase",
+        "count": 4,
+        "score": 56.54,
+        "source": "_computed-styles.json#aggregate.type.levels.h4",
+        "sources": [
+          "/careers :: #panel-inviting > h4",
+          "/careers :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(1) > div:nth-of-type(1) > h4",
+          "/careers :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > h4"
+        ],
+        "at1440Best": {
+          "fontSize": "28.2718px",
+          "fontWeight": 400,
+          "family": "TankerComplete",
+          "count": 4,
+          "score": 56.54
+        }
+      }
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "sizes": [
+        "48px",
+        "28.27px",
+        "24px",
+        "16px"
+      ],
+      "ratios": [
+        1.698,
+        1.178,
+        1.5
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": null,
+    "declaredFaces": [
+      {
+        "family": "TankerComplete",
+        "status": "loaded"
+      },
+      {
+        "family": "WorkSans-Regular",
+        "status": "loaded"
+      },
+      {
+        "family": "WorkSans-Light",
+        "status": "unloaded"
+      },
+      {
+        "family": "WorkSans-Medium",
+        "status": "loaded"
+      },
+      {
+        "family": "WorkSans-Black",
+        "status": "unloaded"
+      },
+      {
+        "family": "WorkSans-BlackItalic",
+        "status": "unloaded"
+      },
+      {
+        "family": "WorkSans-Bold",
+        "status": "loaded"
+      },
+      {
+        "family": "WorkSans-SemiBold",
+        "status": "loaded"
+      },
+      {
+        "family": "WorkSans-BoldItalic",
+        "status": "unloaded"
+      },
+      {
+        "family": "WorkSans-Italic",
+        "status": "unloaded"
+      },
+      {
+        "family": "Chaloops",
+        "status": "unloaded"
+      },
+      {
+        "family": "Raleway",
+        "status": "unloaded"
+      },
+      {
+        "family": "Raleway-Bold",
+        "status": "unloaded"
+      },
+      {
+        "family": "BigCaslon",
+        "status": "unloaded"
+      },
+      {
+        "family": "Elza",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-Black",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-Bold",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-Book",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-Light",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-Medium",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-Thin",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-Ultra",
+        "status": "unloaded"
+      },
+      {
+        "family": "Gotham-XLight",
+        "status": "unloaded"
+      },
+      {
+        "family": "slick",
+        "status": "loaded"
+      }
+    ],
+    "declaredFacesSource": "_computed-styles.json#pages[\"https://www.britannia.co.in/\"][\"1440\"].fonts (document.fonts)",
+    "files": [],
+    "filesGap": "No font binaries or @font-face source captured: the rendered HTML carries no inline @font-face (fonts are declared in linked /_next/static/css/*.css, not saved offline). document.fonts lists the faces above; files[] stays empty until the CSS is fetched."
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "baseUnitProvenance": "inferred",
+    "basis": "Tailwind numeric spacing utilities dominate the rendered class lists (default step 0.25rem = 4px; tailwind.config not captured, so the step is the framework default, not measured)",
+    "classEvidence": {
+      "gap-1": 325,
+      "mb-4": 303,
+      "gap-4": 245,
+      "gap-2": 244,
+      "mt-2": 236,
+      "pt-1": 195,
+      "gap-8": 142,
+      "pt-6": 142,
+      "px-5": 118,
+      "gap-3": 113,
+      "pt-0.5": 100,
+      "mt-10": 100
+    },
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      40
+    ],
+    "scaleBasis": "px equivalents of the most frequent utilities (gap-1/2/3/4/6/8, mt-10) at the Tailwind default step",
+    "sectionPadding": null,
+    "containerMaxWidth": null,
+    "containerMaxWidthNote": "measured later by cap-probe (#124); max-w-[850px] ×39 (blog article column) is the only repeated arbitrary max-width class",
+    "gridGap": "16px",
+    "gridGapBasis": "gap-4 (×245) at the Tailwind default step"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "30px",
+      "secondary": "150px",
+      "pill": "50%",
+      "areaMode": "30px",
+      "pillNote": "150px (×340) and 9999px (×234) are the fully-rounded pill buttons/chips; 50% (×303) is circular icon buttons (carousel arrows, social icons)",
+      "primarySources": [
+        "about-us"
+      ],
+      "occurrences": {
+        "30px": 429,
+        "150px": 340,
+        "50%": 303,
+        "13px": 264,
+        "9999px": 234,
+        "16px": 225,
+        "10px": 165,
+        "19px": 148,
+        "5px": 134,
+        "109px": 100,
+        "150px 0px 0px 150px": 100,
+        "4px": 92,
+        "25px": 88,
+        "20px": 76,
+        "15px": 65,
+        "25px 25px 0px 0px": 40,
+        "12px": 39,
+        "0px 16px 0px 0px": 36,
+        "16px 0px 0px": 36,
+        "15px 15px 0px 0px": 22,
+        "0px 0px 25px 25px": 20,
+        "24px": 19,
+        "30px 30px 0px 0px": 8,
+        "8px": 8,
+        "100%": 6,
+        "10px 10px 0px 0px": 4,
+        "35px": 4,
+        "25.3398px": 3,
+        "26.8932px": 3,
+        "16px 16px 0px 0px": 2,
+        "2px": 2,
+        "6px": 2,
+        "0px 9999px 9999px 0px": 1
+      },
+      "sources": {
+        "30px": [
+          "/about-us :: body > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2)",
+          "/about-us :: body > div > div:nth-of-type(2) > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1)"
+        ],
+        "150px": [
+          "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > select",
+          "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(4) > a"
+        ],
+        "50%": [
+          "/ :: body > div > div:nth-of-type(2) > section > div > button:nth-of-type(1)",
+          "/ :: body > div > div:nth-of-type(2) > section > div > button:nth-of-type(2)"
+        ],
+        "13px": [
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > section:nth-of-type(2) > div > article:nth-of-type(1) > div > div > figure > img",
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > section:nth-of-type(2) > div > article:nth-of-type(2) > div > div > figure > img"
+        ],
+        "9999px": [
+          "/ :: div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div:nth-of-type(2)",
+          "/ :: body > div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(3) > li:nth-of-type(1)"
+        ],
+        "16px": [
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1)",
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > img"
+        ],
+        "10px": [
+          "/about-us :: #panel > div > div > div > div > div:nth-of-type(1) > div > div",
+          "/about-us :: div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span > img"
+        ],
+        "19px": [
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1)",
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > img"
+        ]
+      }
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.08) 0px 2px 10px 0px",
+        "count": 100,
+        "uses": "site header bar (every page)",
+        "sources": [
+          "/ :: body > div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "/about-us :: body > div > div:nth-of-type(1) > div:nth-of-type(1)"
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.1) 0px 5px 7px 0px",
+        "count": 48,
+        "uses": "circular arrow/CTA chips on home cards",
+        "sources": [
+          "/ :: div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(1) > a > span",
+          "/ :: div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2) > a > span"
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.16) 0px 0px 50px 0px",
+        "count": 30,
+        "uses": "product \"Tales\"/range cards",
+        "sources": [
+          "/product/biscafe :: div:nth-of-type(3) > div > div > div > div > div:nth-of-type(1) > div > div",
+          "/product/biscafe :: div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > div > div"
+        ]
+      }
+    ],
+    "hoverShadows": [
+      {
+        "value": "rgba(225, 20, 30, 0.25) 0px 4px 12px 0px",
+        "count": 78,
+        "uses": "button hover lift",
+        "sources": [
+          "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > a"
+        ]
+      },
+      {
+        "value": "rgb(252, 124, 154) 0px 8px 8px -6.4px",
+        "count": 28,
+        "uses": "button hover lift",
+        "sources": [
+          "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(4) > a"
+        ]
+      }
+    ],
+    "gradients": [],
+    "patterns": [
+      {
+        "name": "hero-carousel",
+        "evidence": "index: 3-slide slick carousel of 1440×768 banners (SUSTAINABLE / Wholesome / Exciting) with white rounded-right TankerComplete title tab + \"Know More\" white pill (.slick-slide img.object-cover)"
+      },
+      {
+        "name": "pill-filter-chips",
+        "evidence": "index #Biscuits/#Dairy…: 150px-radius chips, red fill when active, white with 1px #e1141e border otherwise"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "blogs: 3-column blog cards; news-and-media: 3-column news cards; contact: office-address grid (layouts.md)"
+      },
+      {
+        "name": "feature-4up",
+        "evidence": "index INITIATIVES 4 cards and \"We Make Tings Happen\" 4 photo cards; careers reuses the latter (layouts.md)"
+      },
+      {
+        "name": "product-range-carousel",
+        "evidence": "product-* (32 pages): \"Explore the Range\" carousel on cream + pack gallery + \"More Goodness for You\" 3 related brands (Tab_/RelatedBrand_ modules)"
+      },
+      {
+        "name": "wave-footer-illustration",
+        "evidence": "every page: yellow (#fdd700) wave footer with heart-biscuit illustration (Footer_background-shape / Footer_footer-illus-image) over a #333 copyright bar"
+      },
+      {
+        "name": "coloured-text-band",
+        "evidence": "WiseBite family: red #e12726 / green #81bc3f / yellow full-width text bands (india-love-snacking, the-snack-trap, what-is-it, wisebite)"
+      },
+      {
+        "name": "image-text-hero",
+        "evidence": "do-not-litter, india-love-snacking, the-snack-trap, what-is-it, wisebite: hero title baked into the image (visionCheck notes)"
+      },
+      {
+        "name": "red-title-band",
+        "evidence": "article-* (3) and blog-post heroes: full-width red band carrying h1 + dek (layouts.md)"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#e1141e",
+        "color": "#ffffff",
+        "borderRadius": "150px",
+        "padding": "13px 60px",
+        "fontFamily": "WorkSans-SemiBold",
+        "fontSize": "18px",
+        "fontWeight": 600,
+        "textTransform": "uppercase",
+        "shadow": null,
+        "hover": {
+          "background": "rgb(200, 17, 26)",
+          "shadow": "rgba(225, 20, 30, 0.25) 0px 4px 12px 0px"
+        },
+        "hoverDelta": "darken (#e1141e → #c8111a) + red glow",
+        "occurrences": 78,
+        "pages": 39,
+        "source": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > a (\"View Related Products\")"
+      },
+      "primaryCompact": {
+        "background": "#e1141e",
+        "color": "#ffffff",
+        "borderRadius": "150px",
+        "padding": "11.2px",
+        "fontFamily": "WorkSans-Regular",
+        "fontSize": "16px",
+        "textTransform": "uppercase",
+        "hover": {
+          "shadow": "rgb(252, 124, 154) 0px 8px 8px -6.4px"
+        },
+        "hoverDelta": "pink drop-shadow lift, no colour change",
+        "occurrences": 9,
+        "pages": 9,
+        "source": "/campaign/bourbon-it-season-2 :: body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > a (\"Know more\"); also about-us \"Read More\", index \"VIEW ALL NEWS & MEDIA\""
+      },
+      "secondary": {
+        "background": "#ffffff",
+        "color": "#e1141e",
+        "borderRadius": "150px",
+        "padding": "16px",
+        "fontFamily": "WorkSans-SemiBold",
+        "fontSize": "20px",
+        "textTransform": "uppercase",
+        "hover": {
+          "shadow": "rgb(252, 124, 154) 0px 10px 10px -8px"
+        },
+        "source": "/about-us :: …div:nth-of-type(2) > div > a (\"START\")"
+      },
+      "chip": {
+        "background": "#ffffff",
+        "color": "#2b2b2b",
+        "border": "1px solid #e1141e",
+        "borderRadius": "150px",
+        "padding": "13.5px 27px",
+        "fontSize": "16px",
+        "textTransform": "uppercase",
+        "active": {
+          "background": "#e1141e",
+          "color": "#ffffff"
+        },
+        "hover": {
+          "shadow": "rgb(252, 124, 154) 0px 8px 8px -6.4px"
+        },
+        "source": "/ :: #Biscuits (inactive), #Dairy (active)"
+      },
+      "ghost": {
+        "background": "#ffffff",
+        "color": "#000000",
+        "borderRadius": "24px",
+        "padding": "9px 20px",
+        "fontSize": "16px",
+        "textTransform": "none",
+        "occurrences": 10,
+        "pages": 10,
+        "source": "/blogs/* :: section:nth-of-type(1) … > button (\"Share\")"
+      },
+      "headerShopNow": {
+        "background": "#e1141e",
+        "color": "#ffffff",
+        "borderRadius": "150px 0px 0px 150px",
+        "source": "/ :: body > div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(3) > li:nth-of-type(3) > div (Header_shop-now) — tab flush to the right edge"
+      },
+      "submit": {
+        "background": "#e1141e",
+        "color": "#ffffff",
+        "borderRadius": "35px",
+        "padding": "10px 40px",
+        "fontFamily": "WorkSans-Medium",
+        "fontSize": "15.38px",
+        "textTransform": "uppercase",
+        "source": "/distributor :: form > div:nth-of-type(11) > input"
+      }
+    },
+    "dualCTAPattern": null,
+    "dualCTANote": "blog posts close with two stacked red pills (\"View Related Products\" + \"View All Blogs\"), same style — not a primary/secondary pair",
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "30px",
+      "padding": null,
+      "shadow": "rgba(0, 0, 0, 0.16) 0px 0px 50px 0px (product cards only)",
+      "border": null,
+      "source": "radius mode 30px: /about-us :: body > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2); home cards use 25px (index radii)"
+    },
+    "inputs": {
+      "borderRadius": "4px",
+      "padding": null,
+      "border": "1px solid #d5d5d5",
+      "focusRing": null,
+      "source": "/distributor :: #company_name, #annual_turn_over, #state (16 fields)"
+    },
+    "links": {
+      "hover": [
+        {
+          "from": "#3c3c3c",
+          "to": "#e12726",
+          "source": "/blogs pagination"
+        },
+        {
+          "from": "#000000",
+          "to": "#ffffff",
+          "source": "/impact sub-nav"
+        }
+      ],
+      "subNavHover": "hover:text-red-500 (class evidence, wisebite/blog sub-nav)"
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 100,
+      "headingSequence": [
+        "About",
+        "Products",
+        "Impact",
+        "Investor Relations",
+        "WiseBite",
+        "Careers",
+        "News & Media",
+        "Contact"
+      ],
+      "ctaLabels": [
+        "Shop Now"
+      ],
+      "navItems": [
+        "About",
+        "Products",
+        "Impact",
+        "Investor Relations",
+        "WiseBite",
+        "Careers",
+        "News & Media",
+        "Contact"
+      ],
+      "utilities": [
+        "search (img alt=\"Search\", /svg/search-white.svg, black circle)",
+        "globe (img alt=\"Global Icon\" → https://britannia-international.com)",
+        "Shop Now (red tab, radius 150px 0 0 150px)"
+      ],
+      "logo": "img alt=\"britannia\" (Britannia_Logo_fcce3225c0.png) at left",
+      "shadow": "rgba(0, 0, 0, 0.08) 0px 2px 10px 0px",
+      "exampleSlug": "index",
+      "exampleSelector": "div.Header_header__1mdCC",
+      "examplePages": [
+        "about-us",
+        "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+        "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+        "blogs-5-smart-indian-lunch-box-ideas-for-school-kids"
+      ],
+      "cssModule": "Header_* (header, nav-wrap, nav, logo, navitem-active, search, shop-now, mobile-menu)",
+      "breakpointEvidence": "Header_nav-wrap: \"hidden lg:flex\"; Header_mobile-menu: \"flex lg:hidden\" — desktop nav from lg, burger below",
+      "exampleBlockBytes": 12168,
+      "exampleBlock": "<div class=\"Header_header__1mdCC\"><div class=\"Header_nav-wrap___hXp8 hidden lg:flex justify-between items-center w-full\"><ul class=\"h-3 w-40 ml-7 mt-2 flex justify-center items-center\"><li class=\"britannia / Header_logo__NotON Header_navitem-active__LMb6A \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271000%27%20height=%27333%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"britannia\" src=\"/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_Logo_fcce3225c0.png&amp;w=2048&amp;q=100\" decoding=\"async\" data-nimg=\"intrinsic\" srcset=\"/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_Logo_fcce3225c0.png&amp;w=1080&amp;q=100 1x, /_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_Logo_fcce3225c0.png&amp;w=2048&amp;q=100 2x\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"></span></button></li></ul><ul class=\"Header_nav__w1xkI flex flex-row mx-auto items-center uppercase\"><li class=\"About /about-us   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->About</button></li><li class=\"Products /#   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Products</button></li><li class=\"Impact /impact   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Impact</button></li><li class=\"Investor Relations /investors/financial-performance/financial-results   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Investor Relations</button></li><li class=\"WiseBite /wisebite   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->WiseBite</button></li><li class=\"Careers /careers   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Careers</button></li><li class=\"News &amp; Media /news-and-media   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->News &amp; Media</button></li><li class=\"Contact /contact   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Contact</button></li></ul><ul class=\"flex items-center justify-center gap-[11px]\"><li class=\"Header_search__hsqer h-8 w-8 flex items-center justify-center cursor-pointer bg-black rounded-full\"><span class=\"h-full w-full flex items-center justify-center\"><span style=\"box-sizing:border-box;display:inline-block;overflow:hidden;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;position:relative;max-width:100%\"><span style=\"box-sizing:border-box;display:block;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;max-width:100%\"><img style=\"display:block;max-width:100%;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0\" alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2715%27%20height=%2714%27/%3e\"></span><img alt=\"Search\" src=\"/svg/search-white.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" srcset=\"/svg/search-white.svg 1x, /svg/search-white.svg 2x\"><noscript><img alt=\"Search\" srcSet=\"/svg/search-white.svg 1x, /svg/search-white.svg 2x\" src=\"/svg/search-white.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" loading=\"lazy\"/></noscript></span></span></li><li class=\"h-8 w-8 cursor-pointer\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://britannia-international.com\"><span style=\"box-sizing:border-box;display:inline-block;overflow:hidden;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;position:relative;max-width:100%\"><span style=\"box-sizing:border-box;display:block;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;max-width:100%\"><img style=\"display:block;max-width:100%;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0\" alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2736%27%20height=%2736%27/%3e\"></span><img alt=\"Global Icon\" src=\"/images/GlobalIcon.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" srcset=\"/images/GlobalIcon.svg 1x, /images/GlobalIcon.svg 2x\"><noscript><img alt=\"Global Icon\" srcSet=\"/images/GlobalIcon.svg 1x, /images/GlobalIcon.svg 2x\" src=\"/images/GlobalIcon.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" loading=\"lazy\"/></noscript></span></a></li><li><div class=\"Header_shop-now__5162x\"><a title=\"Shop Now Opens in New Tab\" class=\"h-full w-full flex items-center justify-center\" href=\"/#\"><span class=\"mr-2 pt-0.5\">Shop Now</span><span style=\"box-sizing:border-box;display:inline-block;overflow:hidden;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;position:relative;max-width:100%\"><span style=\"box-sizing:border-box;display:block;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;max-width:100%\"><img style=\"display:block;max-width:100%;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0\" alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2713%27%20height=%2713%27/%3e\"></span><img alt=\"\" src=\"/images/linkto.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" srcset=\"/images/linkto.svg 1x, /images/linkto.svg 2x\"><noscript><img alt=\"\" srcSet=\"/images/linkto.svg 1x, /images/linkto.svg 2x\" src=\"/images/linkto.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" loading=\"lazy\"/></noscript></span></a></div></li></ul></div><div class=\"Header_mobile-menu__uwbfW flex lg:hidden\"><ul class=\"flex items-center justify-between w-full root-menu\"><li class=\"Britannia menu undefined   Header_menu-icon___91gQ\" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2736%27%20height=%2736%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"Britannia menu\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li><li class=\"Britannia /  Header_navitem-active__LMb6A mr-auto logo\" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%2783%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"Britannia\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li><li class=\"Search #   mr-1 Header_search-icon__BdlCS\" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2718%27%20height=%2718%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"Search\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li></ul></div></div>"
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 100,
+      "headingSequence": [
+        "Products",
+        "Explore",
+        "Contact",
+        "Connect with us"
+      ],
+      "ctaLabels": [
+        "back toTop",
+        "Biscuits",
+        "Dairy",
+        "Breads",
+        "Rusk",
+        "Cakes",
+        "Snacking",
+        "About",
+        "Impact",
+        "Careers",
+        "Investor Center",
+        "News & Media",
+        "Consumer Feedback",
+        "Link to Smart ODR",
+        "Link to Scores 2.0",
+        "Complaints Policy",
+        "Suppliers",
+        "Distributors",
+        "Our Offices",
+        "1-800-4254449",
+        "1-800-30004530",
+        "feedback@britindia.com",
+        "Disclaimers",
+        "Privacy Policy",
+        "Terms of use",
+        "Cookie Policy"
+      ],
+      "columns": {
+        "Products": [
+          "Biscuits",
+          "Dairy",
+          "Breads",
+          "Rusk",
+          "Cakes",
+          "Snacking"
+        ],
+        "Explore": [
+          "About",
+          "Impact",
+          "Careers",
+          "Investor Center",
+          "News & Media"
+        ],
+        "Contact": [
+          "Consumer Feedback",
+          "Link to Smart ODR",
+          "Link to Scores 2.0",
+          "Complaints Policy",
+          "Suppliers",
+          "Distributors",
+          "Our Offices"
+        ]
+      },
+      "contact": [
+        "1-800-4254449",
+        "1-800-30004530",
+        "feedback@britindia.com"
+      ],
+      "copyright": "©Copyright 2026 Britannia Industries, All rights reserved.",
+      "legalLinks": [
+        "Disclaimers",
+        "Privacy Policy",
+        "Terms of use",
+        "Cookie Policy"
+      ],
+      "columnsSource": "index.html __NEXT_DATA__ globalData.attributes.Footer[].text + rendered footer text",
+      "background": "#fdd700 wave (index :: body > div > div:nth-of-type(3) > div:nth-of-type(3)) + #333333 copyright bar (body > div > div:nth-of-type(4)); class bg-color-footerbg",
+      "exampleSlug": "index",
+      "exampleSelector": "div.Footer_footer-wrapper__vPZ0E[data-section=\"footer\"]",
+      "examplePages": [
+        "about-us",
+        "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+        "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+        "blogs-5-smart-indian-lunch-box-ideas-for-school-kids"
+      ],
+      "cssModule": "Footer_* (footer-wrapper, footer, background-shape, footer-illus-image, back-to-top, footer-links-set, contact-links, social, copyright)",
+      "exampleBlockBytes": 14964,
+      "exampleBlock": "<div class=\"Footer_footer-wrapper__vPZ0E\" data-section=\"footer\"><div class=\"Footer_footer-illus-image__HgGKq\"><span style=\"box-sizing:border-box;display:inline-block;overflow:hidden;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;position:relative;max-width:100%\"><span style=\"box-sizing:border-box;display:block;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;max-width:100%\"><img style=\"display:block;max-width:100%;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0\" alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27260%27%20height=%27205%27/%3e\"></span><img alt=\"\" src=\"/_next/image?url=%2Fimages%2FLittle_heart_Duo.png&amp;w=640&amp;q=75\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" srcset=\"/_next/image?url=%2Fimages%2FLittle_heart_Duo.png&amp;w=384&amp;q=75 1x, /_next/image?url=%2Fimages%2FLittle_heart_Duo.png&amp;w=640&amp;q=75 2x\"><noscript><img alt=\"\" srcSet=\"/_next/image?url=%2Fimages%2FLittle_heart_Duo.png&amp;w=384&amp;q=75 1x, /_next/image?url=%2Fimages%2FLittle_heart_Duo.png&amp;w=640&amp;q=75 2x\" src=\"/_next/image?url=%2Fimages%2FLittle_heart_Duo.png&amp;w=640&amp;q=75\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" loading=\"lazy\"/></noscript></span></div><div class=\"Footer_background-shape__Mlnxs\"><button class=\"Footer_back-to-top__xOTsX\"><span style=\"box-sizing:border-box;display:inline-block;overflow:hidden;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;position:relative;max-width:100%\"><span style=\"box-sizing:border-box;display:block;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;max-width:100%\"><img style=\"display:block;max-width:100%;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0\" alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2774%27%20height=%2770%27/%3e\"></span><img alt=\"Back to top\" src=\"/images/back-to-top-bg.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" srcset=\"/images/back-to-top-bg.svg 1x, /images/back-to-top-bg.svg 2x\"><noscript><img alt=\"Back to top\" srcSet=\"/images/back-to-top-bg.svg 1x, /images/back-to-top-bg.svg 2x\" src=\"/images/back-to-top-bg.svg\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%\" loading=\"lazy\"/></noscript></span><p class=\"Footer_back-to-top-text__vjHgX\">back to</p><span class=\"font-TankerComplete uppercase Footer_back-to-top-title__89Ogb\">Top</span></button></div><div class=\"Footer_footer__lD_N4 flex w-full justify-center items-center bg-color-footerbg relative\"><div class=\"text-center sm:text-left sm:flex sm:flex-row sm:flex-wrap sm:justify-between sm:w-5/6 lg:w-3/4 2xl:w-2/4 Footer_footer-links-wrapper___ZvdU\"><div class=\"mb-4 mr-0 sm:mr-2.5 Footer_column-only__tf9vT \"><div><p class=\"font-WorkSansSemiBold uppercase\">Products</p><ul><li class=\"Biscuits /#Biscuits   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Biscuits</button></li><li class=\"Dairy /#Dairy   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Dairy</button></li><li class=\"Breads /#Breads   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Breads</button></li><li class=\"Rusk #Rusk   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Rusk</button></li><li class=\"Cakes /#Cakes   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Cakes</button></li><li class=\"Snacking /#Snacking   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Snacking</button></li></ul></div></div><div class=\"mb-4 mr-0 sm:mr-2.5 Footer_column-only__tf9vT \"><div><p class=\"font-WorkSansSemiBold uppercase\">Explore</p><ul><li class=\"About /about-us   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->About</button></li><li class=\"Impact /impact   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Impact</button></li><li class=\"Careers /careers   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Careers</button></li><li class=\"Investor Center https://www.britannia.co.in/investors/financial-performance/financial-results   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Investor Center</button></li><li class=\"News &amp; Media /news-and-media   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->News &amp; Media</button></li></ul></div></div><div class=\"mb-4 mr-0 sm:mr-2.5 Footer_footer-links-set__v12z3 Footer_contact-links__FK___\"><div><p class=\"font-WorkSansSemiBold uppercase\">Contact</p><ul><li class=\"Consumer Feedback /contact    \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Consumer Feedback</button></li><li class=\"Link to Smart ODR https://smartodr.in/login   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Link to Smart ODR</button></li><li class=\"Link to Scores 2.0 https://scores.sebi.gov.in/   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Link to Scores 2.0</button></li><li class=\"Complaints Policy https://media.britannia.co.in/Consumer_complaint_policy_7267113f57.pdf   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Complaints Policy</button></li><li class=\"Suppliers /suppliers   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Suppliers</button></li><li class=\"Distributors /distributor   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Distributors</button></li><li class=\"Our Offices /contact#our_offices   \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><!-- -->Our Offices</button></li></ul></div></div><div><a class=\"font-WorkSansBold md:text-2xl !text-base Footer_phone__FhKp_\" href=\"tel:1-800-4254449\">1-800-4254449</a><a class=\"font-WorkSansBold md:text-2xl !text-base Footer_phone__FhKp_\" href=\"tel:1-800-30004530\">1-800-30004530</a><a class=\"font-WorkSansRegular text-xl underline\" target=\"_blank\" href=\"mailto:feedback@britindia.com\">feedback@britindia.com</a><div class=\"mt-10\"><p class=\"uppercase font-bold\">Connect with us</p><ul class=\"flex flex-row Footer_social__JFbEV\"><li class=\"LinkedIn https://www.linkedin.com/company/britannia-industries-limited/ Header_logo__NotON  \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"LinkedIn\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li><li class=\"Facebook https://www.facebook.com/BritanniaIndustriesLimited/ Header_logo__NotON  \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"Facebook\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li><li class=\"Twitter https://twitter.com/britanniaindltd Header_logo__NotON  \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"Twitter\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li><li class=\"Instagram https://www.instagram.com/britanniasnackinc/ Header_logo__NotON  \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2741%27%20height=%2740%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"Instagram\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li><li class=\"Youtube https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ Header_logo__NotON  \" aria-expanded=\"false\" aria-controls=\"MenuDropdown\"><button class=\"text-left Header_headerNavSubLinks__EpmyB \"><span style=\"box-sizing: border-box; display: inline-block; overflow: hidden; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; position: relative; max-width: 100%;\"><span style=\"box-sizing: border-box; display: block; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px; max-width: 100%;\"><img alt=\"\" aria-hidden=\"true\" src=\"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e\" style=\"display: block; max-width: 100%; width: initial; height: initial; background: none; opacity: 1; border: 0px; margin: 0px; padding: 0px;\"></span><img alt=\"Youtube\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" decoding=\"async\" data-nimg=\"intrinsic\" style=\"position: absolute; inset: 0px; box-sizing: border-box; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: auto; display: block; width: 0px; height: 0px; min-width: 100%; max-width: 100%; min-height: 100%; max-height: 100%;\"><noscript></noscript></span></button></li></ul></div></div></div></div></div>"
+    },
+    {
+      "name": "wisebite-blog-subnav",
+      "kind": "nav-secondary",
+      "occurrences": 44,
+      "headingSequence": [
+        "About",
+        "Blogs",
+        "India Loves Snacking",
+        "The Snack Trap",
+        "The Wisebite Program"
+      ],
+      "ctaLabels": [],
+      "note": "One component serves both the blog family (blogs + 39 blogs-* posts) and the WiseBite microsite (india-love-snacking, the-snack-trap, what-is-it, wisebite); \"The Snack Trap\" and \"The Wisebite Program\" carry dropdown arrows (/images/snack-ride/dropDown-arrow.webp); active item gets !text-red-500. Grey #EDEDED bar, 60px tall, bold uppercase, gap-20; \"hidden md:flex\" (desktop from md).",
+      "pageTypes": [
+        "blog-post",
+        "blog-listing",
+        "wisebite"
+      ],
+      "exampleSlug": "blogs",
+      "exampleSelector": "div.h-\\[60px\\].bg-\\[\\#EDEDED\\] (no CSS-module class)",
+      "examplePages": [
+        "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+        "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+        "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+        "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+        "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know"
+      ],
+      "exampleBlockBytes": 895,
+      "exampleBlock": "<div class=\"hidden top-[100px] h-[60px] bg-[#EDEDED] md:flex justify-center items-center gap-20 font-bold relative uppercase \"><div><span class=\"hover:text-red-500 duration-300 cursor-pointer \">About</span></div><div><span class=\"hover:text-red-500 duration-300 cursor-pointer !text-red-500\">Blogs</span></div><div><span class=\"hover:text-red-500 duration-300 cursor-pointer \">India Loves Snacking</span></div><div class=\"z-[1] flex flex-row gap-11 relative\"><span class=\"hover:text-red-500 duration-300 cursor-pointer \">The Snack Trap</span><img src=\"/images/snack-ride/dropDown-arrow.webp\" class=\"h-2 mt-2 cursor-pointer drop-down\" alt=\"\"></div><div class=\"z-[1] flex flex-row gap-4 relative\"><span class=\"hover:text-red-500 duration-300 cursor-pointer \">The Wisebite Program</span><img src=\"/images/snack-ride/dropDown-arrow.webp\" class=\"h-2 mt-2 cursor-pointer drop-down\" alt=\"\"></div></div>"
+    },
+    {
+      "name": "background-motif:bg_texture.svg",
+      "kind": "background-motif",
+      "occurrences": 40,
+      "url": "https://www.britannia.co.in/images/wisebite/bg_texture.svg",
+      "examplePages": [
+        "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+        "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+        "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+        "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+        "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know"
+      ],
+      "pageTypes": [
+        "blog-post",
+        "blog-listing"
+      ],
+      "exampleBlock": {
+        "domPath": null,
+        "note": "pages/<slug>.json#media.cssBackgrounds records the URL only (no domPath/rect captured)"
+      }
+    },
+    {
+      "name": "background-motif:Creamy_Blended_Greek_Yogurt_BG.svg",
+      "kind": "background-motif",
+      "occurrences": 11,
+      "url": "https://www.britannia.co.in/svg/Creamy_Blended_Greek_Yogurt_BG.svg",
+      "examplePages": [
+        "product-biscafe",
+        "product-bourbon",
+        "product-good-day",
+        "product-jim-jam",
+        "product-little-hearts"
+      ],
+      "pageTypes": [
+        "product"
+      ],
+      "exampleBlock": {
+        "domPath": null,
+        "note": "pages/<slug>.json#media.cssBackgrounds records the URL only (no domPath/rect captured)"
+      }
+    }
+  ],
+  "iconFont": null,
+  "iconFontNote": "census aggregate.iconFont null — icons are <img> SVGs (/svg/search-white.svg, /images/GlobalIcon.svg, social SVGs from media.britannia.co.in)",
+  "hover": [
+    {
+      "kind": "button",
+      "from": {
+        "backgroundColor": "rgb(225, 20, 30)",
+        "boxShadow": "none"
+      },
+      "to": {
+        "backgroundColor": "rgb(200, 17, 26)",
+        "boxShadow": "rgba(225, 20, 30, 0.25) 0px 4px 12px 0px"
+      },
+      "count": 78,
+      "source": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > a"
+    },
+    {
+      "kind": "button",
+      "from": {
+        "boxShadow": "none"
+      },
+      "to": {
+        "boxShadow": "rgb(252, 124, 154) 0px 8px 8px -6.4px"
+      },
+      "count": 28,
+      "source": "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(4) > a"
+    },
+    {
+      "kind": "button",
+      "from": {
+        "backgroundColor": "rgb(225, 20, 30)"
+      },
+      "to": {
+        "backgroundColor": "rgb(201, 15, 25)"
+      },
+      "count": 2,
+      "source": "/blogs :: body > div > div:nth-of-type(3) > section:nth-of-type(2) > div:nth-of-type(1) > div > button"
+    },
+    {
+      "kind": "button",
+      "from": {
+        "boxShadow": "none"
+      },
+      "to": {
+        "boxShadow": "rgb(252, 124, 154) 0px 10px 10px -8px"
+      },
+      "count": 2,
+      "source": "/about-us :: div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+    },
+    {
+      "kind": "button",
+      "from": {
+        "boxShadow": "none"
+      },
+      "to": {
+        "boxShadow": "rgb(252, 124, 154) 0px 9px 9px -7.2px"
+      },
+      "count": 2,
+      "source": "/careers :: body > div > div:nth-of-type(2) > div:nth-of-type(1) > a"
+    },
+    {
+      "kind": "button",
+      "from": {
+        "boxShadow": "none"
+      },
+      "to": {
+        "boxShadow": "rgb(252, 124, 154) 0px 6px 6px -4.8px"
+      },
+      "count": 1,
+      "source": "/about-us :: #our-history > a"
+    },
+    {
+      "kind": "button",
+      "from": {
+        "boxShadow": "none"
+      },
+      "to": {
+        "boxShadow": "rgb(252, 124, 154) 0px 7.37864px 7.37864px -5.90291px"
+      },
+      "count": 1,
+      "source": "/about-us :: #our-history > a"
+    },
+    {
+      "kind": "button",
+      "from": {
+        "boxShadow": "none"
+      },
+      "to": {
+        "boxShadow": "rgb(252, 124, 154) 0px 8.68932px 8.68932px -6.95146px"
+      },
+      "count": 1,
+      "source": "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(4) > a"
+    },
+    {
+      "kind": "link",
+      "from": {
+        "color": "rgb(60, 60, 60)"
+      },
+      "to": {
+        "color": "rgb(225, 39, 38)"
+      },
+      "count": 1,
+      "source": "/blogs :: body > div > div:nth-of-type(3) > section:nth-of-type(2) > div:nth-of-type(3) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "kind": "link",
+      "from": {
+        "color": "rgb(0, 0, 0)"
+      },
+      "to": {
+        "color": "rgb(255, 255, 255)"
+      },
+      "count": 1,
+      "source": "/impact :: body > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(2) > a"
+    }
+  ],
+  "voice": {
+    "heroHeadline": "Wholesome",
+    "heroHeadlineBasis": "index hero is a 3-slide slick carousel (slide titles \"SUSTAINABLE\", \"Wholesome\", \"Exciting\" — rendered DOM .slick-slide h2.font-TankerComplete); the capture screenshot and visionCheck (\"hero \\\"Wholesome\\\" matches h2\") show \"Wholesome\". pages/index.json headings[0] records \"Exciting\" (another slide).",
+    "heroSubcopy": "Every recipe is designed to make your world tastier and healthier",
+    "heroSlides": [
+      {
+        "title": "SUSTAINABLE",
+        "copy": "We care for people, resources, and the planet we share",
+        "cta": "Know More",
+        "image": "https://media.britannia.co.in/Banner_1_1440_x_768_px_34b5c16b6a.webp"
+      },
+      {
+        "title": "Wholesome",
+        "copy": "Every recipe is designed to make your world tastier and healthier",
+        "cta": "Know More",
+        "image": "https://media.britannia.co.in/Banner_2_1440_x_768_px_07deb839f1.webp"
+      },
+      {
+        "title": "Exciting",
+        "copy": "We craft experiences that excite, nourish, and inspire",
+        "cta": "Know More",
+        "image": "https://media.britannia.co.in/Banner_3_1440_x_768_px_eb2824f90c.webp"
+      }
+    ],
+    "heroImage": {
+      "url": "https://media.britannia.co.in/Banner_2_1440_x_768_px_07deb839f1.webp",
+      "alt": "Wholesome",
+      "source": "img",
+      "domPath": "div.slick-slide[data-index=\"1\"] img.object-cover",
+      "localPath": null,
+      "intrinsic": {
+        "width": 1440,
+        "height": 768
+      },
+      "rect": null,
+      "basis": "pages/index.json media.imgs[5] (1440×768, aspect 1.875) — largest first-viewport image; three slides tie on area, the slide visible at capture wins. rect not captured in the record; image file not downloaded offline."
+    },
+    "heroMedium": null,
+    "heroMediumNote": "no <video>/<iframe>/canvas in pages/index.json media; the hero motion is a slick slide carousel (autoplay not verified offline) — not a § heroMedium kind",
+    "primaryCTALabel": "Know More",
+    "ctaSamples": [
+      "SHOP NOW",
+      "View Related Products",
+      "View All Blogs",
+      "Blinkit",
+      "Big Basket"
+    ],
+    "navItems": [
+      "About",
+      "Products",
+      "Impact",
+      "Investor Relations",
+      "WiseBite",
+      "Careers",
+      "News & Media",
+      "Contact"
+    ],
+    "footerHeadings": [
+      "Products",
+      "Explore",
+      "Contact",
+      "Connect with us"
+    ],
+    "firstParagraph": "Get your hands dirty for the cleanest of causes. Because tackling plastic pollution and keeping our streets tidy, takes little investment. Just one little pocket.",
+    "firstParagraphSource": "pages/index.json body[] — first non-chrome string ≥60 chars",
+    "homeSectionTitles": [
+      "EXCITING GOODNESS IN EVERY BITE",
+      "OUR BRANDS",
+      "INITIATIVES",
+      "WE MAKE Ti)NGS HAPPEN",
+      "BRITANNIA IN THE NEWS"
+    ],
+    "tone": {
+      "guess": "playful-bright",
+      "evidence": "uppercase TankerComplete shouts (\"EXCITING GOODNESS IN EVERY BITE\", \"WE MAKE Ti)NGS HAPPEN\"), short benefit lines (\"Snack smart\"), first-person plural brand voice (\"We care for people…\"), Hinglish campaign names (\"Har Pocket Ab Dustbin\"); blog posts switch to a calm explanatory register"
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "SHOP NOW",
+        "total": 71,
+        "pageCount": 39,
+        "pages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+          "blogs-cheese-vs-paneer-what-s-the-difference"
+        ]
+      },
+      {
+        "label": "View Related Products",
+        "total": 39,
+        "pageCount": 39,
+        "pages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+          "blogs-cheese-vs-paneer-what-s-the-difference"
+        ]
+      },
+      {
+        "label": "View All Blogs",
+        "total": 39,
+        "pageCount": 39,
+        "pages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+          "blogs-cheese-vs-paneer-what-s-the-difference"
+        ]
+      },
+      {
+        "label": "Blinkit",
+        "total": 22,
+        "pageCount": 22,
+        "pages": [
+          "product-50-50",
+          "product-biscafe",
+          "product-bourbon",
+          "product-cakes-fudge-it",
+          "product-dairy-cheese",
+          "product-gobbles"
+        ]
+      },
+      {
+        "label": "Big Basket",
+        "total": 17,
+        "pageCount": 17,
+        "pages": [
+          "product-cakes-layerz",
+          "product-little-hearts",
+          "product-marie",
+          "product-milk-bikis",
+          "product-muffils",
+          "product-nice-time"
+        ]
+      },
+      {
+        "label": "Bigbasket",
+        "total": 11,
+        "pageCount": 11,
+        "pages": [
+          "product-50-50",
+          "product-biscafe",
+          "product-bourbon",
+          "product-cakes-fudge-it",
+          "product-dahi",
+          "product-dairy-whitener"
+        ]
+      },
+      {
+        "label": "Read More",
+        "total": 11,
+        "pageCount": 3,
+        "pages": [
+          "about-us",
+          "blogs",
+          "impact"
+        ]
+      },
+      {
+        "label": "Share",
+        "total": 9,
+        "pageCount": 9,
+        "pages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+          "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+          "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+          "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving"
+        ]
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "Britannia Picks",
+        "total": 39,
+        "pageCount": 39,
+        "level": 2,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet"
+        ]
+      },
+      {
+        "text": "More to Munch On",
+        "total": 39,
+        "pageCount": 39,
+        "level": 2,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet"
+        ]
+      },
+      {
+        "text": "More Goodness for You",
+        "total": 32,
+        "pageCount": 32,
+        "level": 3,
+        "examplePages": [
+          "product-50-50",
+          "product-biscafe",
+          "product-bourbon",
+          "product-cakes-fudge-it"
+        ]
+      },
+      {
+        "text": "EXPLORE THE RANGE",
+        "total": 22,
+        "pageCount": 22,
+        "level": 2,
+        "examplePages": [
+          "product-50-50",
+          "product-cakes-layerz",
+          "product-dairy-cheese",
+          "product-gobbles"
+        ]
+      },
+      {
+        "text": "Are 50-50 Biscuits a Good Snack? Here’s What Makes Them So Popular",
+        "total": 17,
+        "pageCount": 17,
+        "level": 3,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+          "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+          "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know"
+        ]
+      },
+      {
+        "text": "Does Good Day Biscuit Contain Salt? A Closer Look at What’s Inside Your Favourite Snack",
+        "total": 15,
+        "pageCount": 15,
+        "level": 3,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know"
+        ]
+      },
+      {
+        "text": "Do Biscuits Contain Eggs? Here is What You Should Know",
+        "total": 13,
+        "pageCount": 13,
+        "level": 3,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know"
+        ]
+      },
+      {
+        "text": "Feeling the Love: Are Little Hearts Biscuits Vegetarian?",
+        "total": 12,
+        "pageCount": 12,
+        "level": 3,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-cheese-vs-paneer-what-s-the-difference",
+          "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know"
+        ]
+      },
+      {
+        "text": "5 Smart Indian Lunch Box Ideas for School Kids",
+        "total": 12,
+        "pageCount": 12,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-cheese-vs-paneer-what-s-the-difference",
+          "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+          "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack"
+        ]
+      },
+      {
+        "text": "Which Cheese is Best for a Sandwich? Your Guide to the Perfect Bite",
+        "total": 12,
+        "pageCount": 12,
+        "level": 3,
+        "examplePages": [
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-cheese-vs-paneer-what-s-the-difference",
+          "blogs-does-cheese-have-lactose-what-you-should-know",
+          "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese"
+        ]
+      },
+      {
+        "text": "Cheese vs Paneer: What’s the Difference?",
+        "total": 11,
+        "pageCount": 11,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-does-cheese-have-lactose-what-you-should-know",
+          "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+          "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts"
+        ]
+      },
+      {
+        "text": "Does Cheese Have Protein? The Truth About How Protein Works in Cheese",
+        "total": 10,
+        "pageCount": 10,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-does-cheese-have-lactose-what-you-should-know",
+          "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+          "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range"
+        ]
+      },
+      {
+        "text": "Can Britannia NutriChoice Oat Biscuits Be Included in a Diet?",
+        "total": 10,
+        "pageCount": 10,
+        "level": 3,
+        "examplePages": [
+          "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+          "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+          "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+          "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth"
+        ]
+      },
+      {
+        "text": "Is Jim Jam Biscuit Veg or Non-Veg? Let’s Get to the Jam of It",
+        "total": 8,
+        "pageCount": 8,
+        "level": 3,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+          "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know"
+        ]
+      },
+      {
+        "text": "Cheese Block",
+        "total": 8,
+        "pageCount": 8,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+          "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+          "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range"
+        ]
+      },
+      {
+        "text": "Smart Kids Lunch Ideas for School: Bright, Balanced & Lunch-Box Friendly",
+        "total": 7,
+        "pageCount": 7,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+          "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed"
+        ]
+      },
+      {
+        "text": "Cheese Cubes",
+        "total": 7,
+        "pageCount": 7,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-does-cheese-have-lactose-what-you-should-know",
+          "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+          "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know"
+        ]
+      },
+      {
+        "text": "What Are Smart Snacks? And Why Your Choice Matters",
+        "total": 7,
+        "pageCount": 7,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+          "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+          "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+          "blogs-is-cheese-protein-or-fat-understanding-its-duality"
+        ]
+      },
+      {
+        "text": "Does Cheese Have Lactose? What You Should Know",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+          "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+          "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know"
+        ]
+      },
+      {
+        "text": "Marie Gold",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3,
+        "examplePages": [
+          "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+          "product-dairy-whitener",
+          "product-good-day",
+          "product-nice-time"
+        ]
+      },
+      {
+        "text": "How to Make Easy Snacks with Bread: Simple Ideas for Every Craving",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+          "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+          "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+          "blogs-is-nutri-choice-made-without-all-purpose-flour"
+        ]
+      },
+      {
+        "text": "Cheese Slices",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-cheese-have-lactose-what-you-should-know",
+          "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+          "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+          "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents"
+        ]
+      },
+      {
+        "text": "Nutrichoice",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3,
+        "examplePages": [
+          "product-50-50",
+          "product-dairy-whitener",
+          "product-good-day",
+          "product-marie"
+        ]
+      },
+      {
+        "text": "Fudge It",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3,
+        "examplePages": [
+          "product-cakes-layerz",
+          "product-gobbles",
+          "product-muffils",
+          "product-nuts-and-raisin"
+        ]
+      },
+      {
+        "text": "Dairy Whitener",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3,
+        "examplePages": [
+          "product-dahi",
+          "product-dairy-cheese",
+          "product-nutrichoice",
+          "product-paneer"
+        ]
+      },
+      {
+        "text": "Is Good Day Biscuit Vegetarian?",
+        "total": 5,
+        "pageCount": 5,
+        "level": 3,
+        "examplePages": [
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+          "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+          "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+          "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese"
+        ]
+      },
+      {
+        "text": "Tasty Little Bites: Simple Kids Tiffin Ideas",
+        "total": 5,
+        "pageCount": 5,
+        "level": 3,
+        "examplePages": [
+          "blogs-cheese-vs-paneer-what-s-the-difference",
+          "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+          "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+          "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese"
+        ]
+      },
+      {
+        "text": "Layerz",
+        "total": 5,
+        "pageCount": 5,
+        "level": 3,
+        "examplePages": [
+          "product-cakes-fudge-it",
+          "product-muffils",
+          "product-nuts-and-raisin",
+          "product-roll-yo"
+        ]
+      },
+      {
+        "text": "Gobbles",
+        "total": 5,
+        "pageCount": 5,
+        "level": 3,
+        "examplePages": [
+          "product-cakes-fudge-it",
+          "product-muffils",
+          "product-nuts-and-raisin",
+          "product-roll-yo"
+        ]
+      },
+      {
+        "text": "Zero Maida Whole Wheat Bread",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+          "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+          "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite"
+        ]
+      },
+      {
+        "text": "Is Britannia The Laughing Cow Cheese Vegetarian? Here’s What You Should Know",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+          "blogs-is-cheese-gluten-free",
+          "blogs-is-cottage-cheese-the-same-as-paneer"
+        ]
+      },
+      {
+        "text": "NutriChoice Essentials Ragi Cookies",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+          "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+          "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+          "blogs-is-nutri-choice-made-without-all-purpose-flour"
+        ]
+      },
+      {
+        "text": "Is Cheese Protein Or Fat? Understanding Its Duality",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-cheese-have-lactose-what-you-should-know",
+          "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+          "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+          "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese"
+        ]
+      },
+      {
+        "text": "Cookies vs Biscuits: What’s the Real Difference?",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+          "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+          "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+          "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients"
+        ]
+      },
+      {
+        "text": "Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese? Let’s Slice Into the Truth",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+          "blogs-is-cheese-gluten-free",
+          "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+          "blogs-is-cottage-cheese-the-same-as-paneer"
+        ]
+      },
+      {
+        "text": "Good Day",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "product-50-50",
+          "product-marie",
+          "product-nice-time",
+          "product-tiger"
+        ]
+      },
+      {
+        "text": "Britannia Bourbon",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "product-50-50",
+          "product-jim-jam",
+          "product-milk-bikis",
+          "product-treat"
+        ]
+      },
+      {
+        "text": "Milk Bikis",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "product-bourbon",
+          "product-good-day",
+          "product-jim-jam",
+          "product-nice-time"
+        ]
+      },
+      {
+        "text": "Veg Cake",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "product-gobbles",
+          "product-tiffin-fun",
+          "product-treat-creme-wafers",
+          "product-treat-croissant"
+        ]
+      },
+      {
+        "text": "Cheese",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "product-gourmet-breads",
+          "product-wheat-flour-breads",
+          "product-white-bread",
+          "product-winkin-cow"
+        ]
+      },
+      {
+        "text": "Treat",
+        "total": 4,
+        "pageCount": 4,
+        "level": 3,
+        "examplePages": [
+          "product-pure-magic",
+          "product-tiger",
+          "product-treat-creme-wafers",
+          "product-treat-croissant"
+        ]
+      },
+      {
+        "text": "Share this page",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2,
+        "examplePages": [
+          "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+          "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment"
+        ]
+      },
+      {
+        "text": "Come Alive Paneer",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-cheese-vs-paneer-what-s-the-difference",
+          "blogs-is-cottage-cheese-the-same-as-paneer"
+        ]
+      },
+      {
+        "text": "How Much Protein Is in Cheese? A Look at Britannia The Laughing Cow Cheese Range",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+          "blogs-is-cottage-cheese-the-same-as-paneer"
+        ]
+      },
+      {
+        "text": "Does NutriChoice Contain Salt? Here’s What You Should Know Before Your Next Bite",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+          "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+          "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite"
+        ]
+      },
+      {
+        "text": "Is NutriChoice Made Without All-Purpose Flour (Maida)?",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+          "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+          "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite"
+        ]
+      },
+      {
+        "text": "What Kind of Cheese Is Britannia The Laughing Cow Cheese?",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "blogs-does-cheese-have-lactose-what-you-should-know",
+          "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+          "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know"
+        ]
+      },
+      {
+        "text": "NutriChoice Millets",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+          "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+          "blogs-what-are-smart-snacks-and-why-your-choice-matters"
+        ]
+      },
+      {
+        "text": "50-50",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "product-biscafe",
+          "product-little-hearts",
+          "product-marie"
+        ]
+      },
+      {
+        "text": "Jim Jam",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "product-bourbon",
+          "product-pure-magic",
+          "product-treat"
+        ]
+      },
+      {
+        "text": "Pure Magic",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "product-bourbon",
+          "product-jim-jam",
+          "product-treat"
+        ]
+      },
+      {
+        "text": "Winkin' Cow",
+        "total": 3,
+        "pageCount": 3,
+        "level": 3,
+        "examplePages": [
+          "product-dahi",
+          "product-dairy-cheese",
+          "product-paneer"
+        ]
+      }
+    ],
+    "toneMetrics": {
+      "renderedUppercasePercent": 37,
+      "renderedUppercaseSource": "_computed-styles.json pages[*][\"1440\"].headings textTransform (340/909)",
+      "headingsTotal": 909,
+      "headingsUppercasePercent": 7,
+      "headingsUppercaseNote": "counts source text that is uppercase in the DOM; TankerComplete headings are additionally text-transform: uppercase at render (census), rendered uppercase share is renderedUppercasePercent",
+      "distinctHeadings": 428,
+      "distinctCtaLabels": 225,
+      "scope": "non-chrome CTAs (header/footer CTAs excluded; recorded under systemComponents)"
+    }
+  },
+  "crossPromo": {
+    "detected": true,
+    "anchorHeading": "Britannia Picks",
+    "cluster": [
+      {
+        "text": "Britannia Picks",
+        "total": 39,
+        "pageCount": 39,
+        "overlap": 39
+      },
+      {
+        "text": "More to Munch On",
+        "total": 39,
+        "pageCount": 39,
+        "overlap": 39
+      }
+    ],
+    "pages": [
+      "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "blogs-cheese-vs-paneer-what-s-the-difference",
+      "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "blogs-does-cheese-have-lactose-what-you-should-know",
+      "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "blogs-is-cheese-gluten-free",
+      "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+      "blogs-is-cottage-cheese-the-same-as-paneer",
+      "blogs-is-good-day-biscuit-vegetarian",
+      "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "blogs-is-nutri-choice-made-without-all-purpose-flour",
+      "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite"
+    ],
+    "pageCount": 39,
+    "totalPages": 100,
+    "pageTypes": [
+      "blog-post"
+    ]
+  },
+  "embedDominated": [],
+  "embedNote": "no page record carries embedDominance; pages/*.json media.iframes empty on all pages checked",
+  "register": "brand",
+  "registerBasis": "marketing/corporate FMCG site: hero carousel, brand catalogue, campaigns, blog; no auth, no data tables"
+}

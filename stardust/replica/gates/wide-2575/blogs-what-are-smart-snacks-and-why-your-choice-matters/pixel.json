@@ -1,0 +1,259 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-what-are-smart-snacks-and-why-your-choice-matters/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-what-are-smart-snacks-and-why-your-choice-matters/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 5126,
+    "mode": "overlap"
+  },
+  "heightDelta": 120,
+  "differingPixels": 1446517,
+  "pct": 10.96,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/blogs-what-are-smart-snacks-and-why-your-choice-matters/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 24.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 19.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 26.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5126,
+      "pct": 48
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.96,
+    "differingPixels": 400497,
+    "compared": {
+      "width": 2575,
+      "height": 5247,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1574,
+        "shift": -14,
+        "cumulative": -14
+      },
+      {
+        "y": 1975,
+        "shift": -1,
+        "cumulative": -15
+      },
+      {
+        "y": 2389,
+        "shift": -57,
+        "cumulative": -72
+      },
+      {
+        "y": 2919,
+        "shift": -41,
+        "cumulative": -113
+      },
+      {
+        "y": 3361,
+        "shift": -8,
+        "cumulative": -121
+      },
+      {
+        "y": 3970,
+        "shift": 1,
+        "cumulative": -120
+      }
+    ],
+    "maxOffset": 121,
+    "totalShift": 122,
+    "insertedRows": 1,
+    "deletedRows": 121,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 12,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 9.2,
+        "unaligned": 24.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2,
+        "unaligned": 19.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.4,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.2,
+        "unaligned": 26.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5246,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-what-are-smart-snacks-and-why-your-choice-matters/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 52,
+    "totalShift": 122,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 122px total — −14px at y=1574, −1px at y=1975, −57px at y=2389, −41px at y=2919, −8px at y=3361, +1px at y=3970 (bound 52px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "source": "https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "b1d2ee445f456a47",
+      "reference": "b0610717d0192dd8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "68321a43e2038cc6",
+      "instruments": "19645e9845285b49",
+      "page content": "dae588c6ee515ae8",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 102,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 25,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T19:27:20.648Z"
+  }
+}

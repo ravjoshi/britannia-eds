@@ -1,0 +1,303 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4711,
+    "mode": "overlap"
+  },
+  "heightDelta": 136,
+  "differingPixels": 1164562,
+  "pct": 17.17,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 25.59,
+  "textBoxes": 117,
+  "textPixels": 572476,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 26.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 28.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 26.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 37.1
+    },
+    {
+      "y0": 4500,
+      "y1": 4711,
+      "pct": 30.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.6,
+    "differingPixels": 251517,
+    "compared": {
+      "width": 1440,
+      "height": 4848,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 866,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1108,
+        "shift": -2,
+        "cumulative": -1
+      },
+      {
+        "y": 1524,
+        "shift": -22,
+        "cumulative": -23
+      },
+      {
+        "y": 1653,
+        "shift": -2,
+        "cumulative": -25
+      },
+      {
+        "y": 2068,
+        "shift": -22,
+        "cumulative": -47
+      },
+      {
+        "y": 2216,
+        "shift": -1,
+        "cumulative": -48
+      },
+      {
+        "y": 2650,
+        "shift": -22,
+        "cumulative": -70
+      },
+      {
+        "y": 2852,
+        "shift": -1,
+        "cumulative": -71
+      },
+      {
+        "y": 3303,
+        "shift": -22,
+        "cumulative": -93
+      },
+      {
+        "y": 3442,
+        "shift": -43,
+        "cumulative": -136
+      }
+    ],
+    "maxOffset": 136,
+    "totalShift": 138,
+    "insertedRows": 1,
+    "deletedRows": 137,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.8,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.5,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.6,
+        "unaligned": 26.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.6,
+        "unaligned": 28.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 13.2,
+        "unaligned": 26.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.8,
+        "unaligned": 37.1
+      },
+      {
+        "y0": 4500,
+        "y1": 4847,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 138,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 138px total — +1px at y=866, −2px at y=1108, −22px at y=1524, −2px at y=1653, −22px at y=2068, −1px at y=2216, … 4 more (bound 48px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "source": "https://www.britannia.co.in/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "8a9d0203c520c6bb",
+      "reference": "b3c47361a5f68e22",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "caf8cef84add2f90",
+      "instruments": "19645e9845285b49",
+      "page content": "d59a7acd4d349095",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 8,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 93,
+          "controls": 59,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 94,
+          "controls": 47,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 6,
+          "within": 19,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:54:27.488Z"
+  }
+}

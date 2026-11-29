@@ -1,0 +1,528 @@
+/* pdp-range — live Tab ("Explore the range"); values lifted by the gated prototype
+   stardust/prototypes/product-good-day.css, rewritten mobile-first */
+/* stylelint-disable number-max-precision */
+
+/* section: the authored title is default content above the block */
+main .section.pdp-range-container {
+  overflow: hidden;
+}
+
+main .section.pdp-range-container .default-content-wrapper :is(h2, h3) {
+  margin: 0 0 2.5rem;
+  padding-top: clamp(24px, calc(34px + ((1vw - 3.75px) * -0.6472491909)), 34px);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 0.5177993528)), 40px);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ---------- carousel (slick geometry, as on live) ---------- */
+.pdp-range .carousel {
+  display: block;
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.pdp-range .carousel-list {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.pdp-range .carousel-track {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+  column-gap: 0;
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.pdp-range .carousel-slide {
+  display: flex;
+  flex: 0 0 20%;
+  justify-content: center;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+.pdp-range .carousel-arrow {
+  display: block;
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.pdp-range .carousel-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.pdp-range .carousel-arrow:hover::before,
+.pdp-range .carousel-arrow:focus::before {
+  opacity: 1;
+}
+
+.pdp-range .carousel-arrow.is-disabled::before {
+  opacity: 0.25;
+}
+
+.pdp-range .carousel-prev {
+  left: -10px;
+}
+
+.pdp-range .carousel-next {
+  right: -10px;
+}
+
+.pdp-range .carousel-prev::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 512' fill='%23fff'%3E%3Cpath d='M192 448c-8.188 0-16.38-3.125-22.62-9.375l-160-160c-12.5-12.5-12.5-32.75 0-45.25l160-160c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25L77.25 256l137.4 137.4c12.5 12.5 12.5 32.75 0 45.25C208.4 444.9 200.2 448 192 448z'/%3E%3C/svg%3E");
+}
+
+.pdp-range .carousel-next::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 512' fill='%23fff'%3E%3Cpath d='M64 448c-8.188 0-16.38-3.125-22.62-9.375c-12.5-12.5-12.5-32.75 0-45.25L178.8 256L41.38 118.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0l160 160c12.5 12.5 12.5 32.75 0 45.25l-160 160C80.38 444.9 72.19 448 64 448z'/%3E%3C/svg%3E");
+}
+
+/* ---------- tab header ---------- */
+.pdp-range .pdp-range-header {
+  padding: 0 1.25rem;
+  border-bottom: 1px solid #ccc7b7;
+}
+
+.pdp-range .pdp-range-carousel {
+  display: none;
+}
+
+.pdp-range .pdp-tab {
+  display: inline-flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: clamp(200px, calc(200px + ((1vw - 3.75px) * 1.2944983819)), 220px);
+  height: clamp(160px, calc(160px + ((1vw - 3.75px) * 3.8834951456)), 220px);
+  padding: clamp(5px, calc(5px + ((1vw - 3.75px) * 0.3236245955)), 10px);
+  border: 1px solid #ccc7b7;
+  border-radius: 0.9375rem;
+  background-color: #fff;
+  font-size: clamp(13px, calc(13px + ((1vw - 3.75px) * 0.1941747573)), 16px);
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+
+.pdp-range .pdp-tab.is-active {
+  bottom: -1px;
+  z-index: 4;
+  height: clamp(170px, calc(170px + ((1vw - 3.75px) * 3.8834951456)), 230px);
+  margin-bottom: 0;
+  border-bottom: 1px solid #fff;
+  border-radius: 0.9375rem 0.9375rem 0 0;
+  font-family: var(--f-bold);
+}
+
+.pdp-range .pdp-tab-img {
+  margin-bottom: 0.3125rem;
+}
+
+.pdp-range .pdp-tab-brand,
+.pdp-range .pdp-tab-name {
+  text-transform: capitalize;
+}
+
+/* next/image "intrinsic" boxes: inline-block on the text baseline, as on live */
+.pdp-range .pdp-tab-img picture,
+.pdp-range .pdp-range-select-img picture,
+.pdp-range .pdp-pane-img,
+.pdp-range .pdp-nutrient-icon picture {
+  display: inline-block;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  vertical-align: baseline;
+}
+
+.pdp-range .pdp-tab-img img {
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+}
+
+/* ---------- mobile variant select ---------- */
+.pdp-range .pdp-range-select {
+  display: block;
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.pdp-range .pdp-range-select-img {
+  position: absolute;
+  top: 50%;
+  left: 0.625rem;
+  height: 1.25rem;
+  transform: translateY(-50%);
+}
+
+.pdp-range .pdp-range-select-img img {
+  display: block;
+  width: 40px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.pdp-range .pdp-select {
+  width: 100%;
+  height: 3.125rem;
+  padding: 0 3.4375rem 0 3.75rem;
+  border: 1px solid var(--c-ink);
+  border-radius: 0.25rem;
+  background-color: #fff;
+  background-image: url("select-icon.svg");
+  background-position: 100%;
+  background-repeat: no-repeat;
+  background-size: 3.125rem;
+  color: var(--c-ink);
+  font-family: var(--f-bold);
+  appearance: none;
+  cursor: pointer;
+}
+
+/* ---------- detail panes ---------- */
+.pdp-range .pdp-range-content {
+  padding: clamp(20px, calc(20px + ((1vw - 3.75px) * 1.9417475728)), 50px) 5% clamp(30px, calc(30px + ((1vw - 3.75px) * 1.9417475728)), 60px);
+  border-bottom: 1px solid #ccc7b7;
+  background-color: #fff;
+}
+
+.pdp-range .pdp-pane {
+  display: none;
+  flex-direction: column;
+  margin: auto;
+  text-align: center;
+}
+
+.pdp-range .pdp-pane.is-active {
+  display: flex;
+}
+
+.pdp-range .pdp-pane-left {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100%;
+  margin-bottom: 1.875rem;
+}
+
+.pdp-range .pdp-pane-thumbs {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.pdp-range .pdp-thumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 116px;
+  margin: 0 1.25rem 0 0;
+  border: 0.1875rem solid #ccc7b7;
+  border-radius: 0.625rem;
+  cursor: pointer;
+}
+
+.pdp-range .pdp-thumb:last-child {
+  margin-right: 0;
+}
+
+.pdp-range .pdp-thumb.is-active {
+  border-color: #000;
+}
+
+.pdp-range .pdp-thumb-img {
+  display: inline-block;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.pdp-range .pdp-thumb-img img {
+  display: block;
+  width: 110px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 0.3125rem;
+  object-fit: contain;
+}
+
+.pdp-range .pdp-pane-active {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-height: 699px;
+  aspect-ratio: 1 / 1;
+  border-radius: 1.875rem;
+}
+
+.pdp-range .pdp-pane-img:not(.is-active) {
+  display: none;
+}
+
+.pdp-range .pdp-pane-img img {
+  display: block;
+  width: 699px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 1.875rem;
+  object-fit: contain;
+}
+
+.pdp-range .pdp-pane-right {
+  width: 100%;
+  padding: 0;
+}
+
+.pdp-range .pdp-pane-title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: clamp(10px, calc(10px + ((1vw - 3.75px) * 1.0355987055)), 26px);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 0.5177993528)), 40px);
+  line-height: 2.5rem;
+  text-transform: uppercase;
+}
+
+.pdp-range .pdp-pane-title :is(h2, h3, h4) {
+  margin: 0;
+  font: inherit;
+}
+
+.pdp-range .pdp-pane-desc {
+  margin-bottom: clamp(26px, calc(36px + ((1vw - 3.75px) * -0.6472491909)), 36px);
+}
+
+.pdp-range .pdp-nutrients {
+  margin-bottom: clamp(8px, calc(8px + ((1vw - 3.75px) * 1.5533980583)), 32px);
+}
+
+.pdp-range .pdp-nutrients-title {
+  display: block;
+  margin-bottom: clamp(22px, calc(22px + ((1vw - 3.75px) * 1.2944983819)), 42px);
+  font-family: var(--f-medium);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.1294498382)), 18px);
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+}
+
+.pdp-range .pdp-nutrients-wrap {
+  width: 325px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.pdp-range .pdp-nutrients-wrap ul {
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+  gap: 1.25rem 0;
+}
+
+.pdp-range .pdp-nutrients-wrap li {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  font-weight: 700;
+  letter-spacing: 0.0875rem;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.pdp-range .pdp-nutrient-icon {
+  margin-right: 0.3125rem;
+}
+
+.pdp-range .pdp-nutrient-icon img {
+  display: block;
+  width: 60px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.pdp-range .pdp-shop-title {
+  display: block;
+  margin-bottom: 1.25rem;
+  font-family: var(--f-medium);
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+}
+
+/* retailer pills: the authored list flows inline, as the live anchors do */
+.pdp-range .pdp-shop-links :is(li, p) {
+  display: contents;
+}
+
+.pdp-range .pdp-shop-links a:any-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0.625rem 0.625rem 0;
+  padding: 0.75rem;
+  border-radius: 9.375rem;
+  background-color: var(--c-red);
+  color: #fff;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+
+.pdp-range .pdp-shop-links a:any-link:hover {
+  box-shadow: 0 0.5em 0.5em -0.4em #fc7c9a;
+  transform: translateY(-0.25em);
+}
+
+.pdp-range .pdp-shop-links li:last-child a:any-link {
+  margin: 0;
+}
+
+.pdp-range .pdp-shop-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 0.3125rem;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.pdp-range .pdp-shop-icon picture {
+  display: block;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.pdp-range .pdp-shop-icon img {
+  display: block;
+  width: 40px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+@media (width >= 640px) {
+  .pdp-range .pdp-nutrients-wrap {
+    width: auto;
+  }
+
+  .pdp-range .pdp-nutrients-wrap ul {
+    flex-direction: row;
+    gap: 0 0.5rem;
+  }
+
+  .pdp-range .pdp-nutrients-wrap li {
+    width: auto;
+  }
+}
+
+@media (width >= 768px) {
+  .pdp-range .pdp-range-carousel {
+    display: block;
+  }
+
+  .pdp-range .pdp-range-select {
+    display: none;
+  }
+
+  .pdp-range .pdp-pane {
+    text-align: left;
+  }
+
+  .pdp-range .pdp-pane-left {
+    flex-direction: row;
+  }
+
+  .pdp-range .pdp-pane-thumbs {
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 20%;
+    margin-top: 20%;
+    margin-right: 2rem;
+  }
+
+  .pdp-range .pdp-thumb {
+    margin: 0 0 1.25rem;
+  }
+
+  .pdp-range .pdp-thumb:last-child {
+    margin-bottom: 0;
+  }
+
+  .pdp-range .pdp-pane-active {
+    width: 80%;
+    margin: 0;
+  }
+
+  .pdp-range .pdp-pane-title {
+    justify-content: flex-start;
+  }
+}
+
+@media (width >= 1024px) {
+  .pdp-range .pdp-pane {
+    flex-direction: row;
+  }
+
+  .pdp-range .pdp-pane-left {
+    width: 55%;
+    margin-bottom: 0;
+  }
+
+  .pdp-range .pdp-pane-right {
+    width: 43%;
+    margin-left: 2%;
+  }
+}
+
+/* all slides in view (slick: slideCount <= slidesToShow): no arrows, the track centres */
+.pdp-range .carousel.is-static .carousel-arrow {
+  display: none;
+}
+
+.pdp-range .carousel.is-static .carousel-track {
+  justify-content: center;
+}
+
+/* one variant: live renders the pane alone (no tab rail, no select) */
+.pdp-range.pdp-range-single .pdp-range-header {
+  display: none;
+}

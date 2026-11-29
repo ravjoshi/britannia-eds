@@ -1,0 +1,170 @@
+
+Content diff @ 360px (profile "generic", roots: .main-wrapper, header, footer)
+root ".main-wrapper"
+  source: 54 text nodes — 9 headings, 4 eyebrows, 5 CTAs, 36 body; 82 img
+  build: 54 text nodes — 9 headings, 4 eyebrows, 5 CTAs, 36 body; 41 img
+  editable texts (outermost h*/p/ul/ol): source 39 / build 36
+  attributes (placeholder/aria-label/title): source 14 / build 12; icons: source 41 / build 16
+  accepted (invisible, nothing lost): 7 SAME IMAGE — "data:image/svg+xml… ↔ Tropical_Coconut_Cookie_Delight_5b28052688-w48.webp", "data:image/svg+xml… ↔ veg_sign_5a154f1991-w64.webp", "data:image/svg+xml… ↔ M_Britannia_No_Trans_Fat_3_78fa54514f-w64.webp", "data:image/svg+xml… ↔ blinkit_ab4d562826-w48.webp" …
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 106 text nodes — 0 headings, 2 eyebrows, 88 CTAs, 16 body; 81 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 4; icons: source 0 / build 6
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 150 (13 structural 🔴)
+Tiers: looks-same 🔴 13 · nothing-lost 🟡 2 · accepted 🟢 10 (owner 3, auto 7) · advisory 135
+  🔴 MISSING ICON [.main-wrapper]: source image Facebook_New_ba9fbd07f0.svg (61×61) at "button#1" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image Youtube_New_44d43d789b.svg (61×61) at "button#2" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image Insta_New_44793a4289.svg (61×61) at "button#3" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image Twitter_New_d1b847ef4d.svg (61×61) at "button#4" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day chunkies coconut" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day fruit & nut" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day cashew" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day butter jeera" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day chocochip" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day pista badam" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day butter" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day chunkies" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (1×1) at "good day cashew almond" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Products" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Submit" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟡 EDITABLE COUNT [.main-wrapper]: build has 36 outermost editable element(s) vs 39 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING ARIA-LABEL [.main-wrapper]: source <button> aria-label="Previous Slide" has no build <button> with that aria-label (build <button> aria-labels: "Previous Slide", "Next Slide", "Previous Slide"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.main-wrapper]: source <button> aria-label="Next Slide" has no build <button> with that aria-label (build <button> aria-labels: "Previous Slide", "Next Slide", "Previous Slide"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (61×61) at "button#1" is at "/britanniagoodday" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (61×61) at "button#2" is at "/c/britanniagoodday" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (61×61) at "button#3" is at "/britanniagoodday_/" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (61×61) at "button#4" is at "/gooddaycookies" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [.main-wrapper]: source image image (40×20) at "chunkies coconut good day fruit & nut go" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.main-wrapper]: source image image (60×60) at "vegetarian" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.main-wrapper]: source image image (60×60) at "zero trans fat" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.main-wrapper]: source image image (60×60) at "good day chocochip cookies | hindi" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew cookies | hindi". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/gif… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew cookies | hindi". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (60×60) at "good day cashew cookies | hindi" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.main-wrapper]: source image data:image/gif… (60×60) at "good day cashew cookies | hindi" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew cookies | tamil". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [.main-wrapper]: source image data:image/gif… (60×60) at "good day cashew cookies | tamil" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew cookies | telugu". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [.main-wrapper]: source image data:image/gif… (60×60) at "good day cashew cookies | telugu" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew almond | hindi". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [.main-wrapper]: source image data:image/gif… (60×60) at "good day cashew almond | hindi" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Products" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "< Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="britannia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="SEARCH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image humburger.svg (36×36) at "button#1" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image search.svg (22×36) at "button#2" has no source source. Build-only icon — confirm it is intended.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image renders a transparent data:image/svg+xml sizer <img> beside every real image; the sizer pairs with the build's real glyph (SAME IMAGE, accepted) and leaves the live real <img> unpaired — the build carries the real glyph once at the same anchor (40x40 in the white circle), nothing lost.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image renders a transparent data:image/svg+xml sizer <img> beside every real image; the sizer pairs with the build's real glyph (SAME IMAGE, accepted) and leaves the live real <img> unpaired — the build carries the real glyph once at the same anchor (40x40 in the white circle), nothing lost.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image renders a transparent data:image/svg+xml sizer <img> beside every real image; the sizer pairs with the build's real glyph (SAME IMAGE, accepted) and leaves the live real <img> unpaired — the build carries the real glyph once at the same anchor (40x40 in the white circle), nothing lost.

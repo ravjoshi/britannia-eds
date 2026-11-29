@@ -1,0 +1,19 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/impact
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  7 sections: capped 1640 ×3, 948 ×1, 885 ×1 · full-bleed ×2
+  contentMaxWidth 1640px (module) · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/impact-proposed.html
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div.site-footer > div.ftr-illus
+  modules  7 sections: capped 1640 ×3, 948 ×1, 885 ×1 · full-bleed ×2
+  contentMaxWidth 1640px (module) · shellMaxWidth fluid · root body > div.main-wrapper
+rows
+  ✓ content cap: live 1640px = build 1640px (±20, shared module cap)
+  ✓ module 1/7: full-bleed on both
+  ✓ module 2/7: full-bleed on both
+  ✓ module 3/7: 885px = 885px
+  ✓ module 4/7: 1640px = 1640px
+  ✓ module 5/7: 1640px = 1640px
+  ✓ module 6/7: 1640px = 1640px
+  ✓ module 7/7: 948px = 948px
+cap-probe: PASS at 2575 — 0 of 8 rows failed (evidence stardust/replica/gates/impact-2575/cap-iter.json)

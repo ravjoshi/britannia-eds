@@ -1,0 +1,296 @@
+{
+  "slug": "product-50-50",
+  "type": "product",
+  "renderBranch": "A'",
+  "template": "product-good-day",
+  "modules": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Britannia 50-50 Biscuits Sweet and Salty Delight",
+    "description": "Enjoy the balance of sweet and salty flavors in Britannia 50-50 biscuits. A delicious and budget-friendly snacking choice for all ages.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Britannia 50-50 Biscuits Sweet and Salty Delight",
+    "description": "Enjoy the balance of sweet and salty flavors in Britannia 50-50 biscuits. A delicious and budget-friendly snacking choice for all ages.",
+    "url": "https://www.britannia.co.in/product/50-50"
+  },
+  "migratedAt": "2026-11-27T13:29:51Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "3a0df3c0fcfb",
+  "sourceProposedSha": "ca06c2d5423d",
+  "fidelityTier": "sibling",
+  "archetypeSource": "product-good-day",
+  "archetypeSha": "982dc2aef608",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 1 P0 · 1 P1 · 1 P2 (delivery-lint --path /product/50-50)",
+    "content-fidelity": "published gate PASS 1440 0.7% Δh0 (r2, CMS variant order) / 360 2.35% Δh-10; MISSING 0"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 86,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "product/50-50/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "product/50-50/_meta.json",
+  "driverVersion": "1"
+}

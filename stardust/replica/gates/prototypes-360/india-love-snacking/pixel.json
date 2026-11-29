@@ -1,0 +1,166 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/india-love-snacking/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/india-love-snacking/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2361,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 84,
+  "pct": 0.01,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/india-love-snacking/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2361,
+      "pct": 0.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.01,
+    "differingPixels": 84,
+    "compared": {
+      "width": 360,
+      "height": 2361,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2361,
+        "pct": 0.1,
+        "unaligned": 0.1
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.01,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/india-love-snacking-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/india-love-snacking-proposed.html",
+      "source": "https://www.britannia.co.in/india-love-snacking",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "2ee70926245c32fd",
+      "options": "f8db89973f508ac3",
+      "reference": "e51ba20c896ff338",
+      "archetype": "7aa9d3dbdb134ad7",
+      "captures": "0564a216c87b8010",
+      "instruments": "19645e9845285b49",
+      "prototype": "e9acf489ef1923d1",
+      "page content": "608c08860fca14a0"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 43,
+          "controls": 36,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 0,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 1,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": [
+          ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card — no visible unit on the origin side (3 / 3 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T10:02:53.519Z"
+  }
+}

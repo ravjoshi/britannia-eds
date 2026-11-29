@@ -1,0 +1,2954 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T18:03:48.693Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/distributor",
+  "at": "2026-11-27T18:03:48.359Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3125,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.ComapnyForm_submit-feedback__xu_1Y > h1.font-TankerComplete.uppercase",
+    "x": 20,
+    "y": 103,
+    "w": 320,
+    "h": 76,
+    "level": 1,
+    "text": "distributors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.ComapnyForm_submit-feedback__xu_1Y > p.text-right",
+    "x": 20,
+    "y": 179,
+    "w": 320,
+    "h": 21,
+    "text": "* Denotes mandatory fields"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.ComapnyForm_submit-feedback__xu_1Y > div.ComapnyForm_form-sub-heading__hGVml",
+    "x": 20,
+    "y": 200,
+    "w": 320,
+    "h": 30,
+    "text": "COMPANY INFORMATION"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 246,
+    "w": 314,
+    "h": 21,
+    "text": "Company Name*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 332,
+    "w": 314,
+    "h": 42,
+    "text": "Annual Turnover In Rs. Crores For Last Financial Year"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 439,
+    "w": 314,
+    "h": 21,
+    "text": "State*"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > select#state",
+    "x": 20,
+    "y": 465,
+    "w": 314,
+    "h": 44,
+    "label": "state*",
+    "value": "select state",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 525,
+    "w": 314,
+    "h": 63,
+    "text": "Collaboration, Joint Venture, Licensing Etc. Distributer Name, Location And Othe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_submit-feedback__xu_1Y > form > div.ComapnyForm_form-sub-heading__hGVml",
+    "x": 20,
+    "y": 717,
+    "w": 320,
+    "h": 30,
+    "text": "EMPLOYEE DETAILS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 763,
+    "w": 314,
+    "h": 21,
+    "text": "Management*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 849,
+    "w": 314,
+    "h": 21,
+    "text": "Operational*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 935,
+    "w": 314,
+    "h": 21,
+    "text": "Companies worked with before*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1021,
+    "w": 314,
+    "h": 42,
+    "text": "Have you ever worked with Britannia before If Yes, Kindly provide us the details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_submit-feedback__xu_1Y > form > div.ComapnyForm_form-sub-heading__hGVml",
+    "x": 20,
+    "y": 1128,
+    "w": 320,
+    "h": 30,
+    "text": "GENERAL INFORMATION"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1174,
+    "w": 314,
+    "h": 21,
+    "text": "Contact Person*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1260,
+    "w": 314,
+    "h": 21,
+    "text": "Phone*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1346,
+    "w": 314,
+    "h": 21,
+    "text": "Fax"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1432,
+    "w": 314,
+    "h": 21,
+    "text": "Mobile*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1518,
+    "w": 314,
+    "h": 21,
+    "text": "Email*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1604,
+    "w": 314,
+    "h": 21,
+    "text": "Website"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1690,
+    "w": 314,
+    "h": 21,
+    "text": "Business Type*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f > label",
+    "x": 20,
+    "y": 1776,
+    "w": 314,
+    "h": 21,
+    "text": "Year of start of business*"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.flex.flex-col > input.ComapnyForm_submit-btn__JupZI",
+    "x": 113,
+    "y": 1862,
+    "w": 133,
+    "h": 41,
+    "text": "submit"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 1954,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 1954,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 1954,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 2099,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2147,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2195,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2243,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2291,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2339,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2387,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 2099,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2147,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2195,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2243,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2291,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2339,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 2447,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2495,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 2495,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2567,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 2567,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2615,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 2615,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2663,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 2703,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 2743,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 2786,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 2851,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 2899,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 2899,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 2899,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 3007,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 3068,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 3068,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 3068,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 3068,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 53,
+    "controls": 36,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/distributor",
+  "at": "2026-11-27T18:03:48.616Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3125,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form.block > div.partner-form-heading > h1#distributors",
+    "x": 20,
+    "y": 109,
+    "w": 320,
+    "h": 63,
+    "level": 1,
+    "text": "distributors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form.block > div.partner-form-note > p",
+    "x": 20,
+    "y": 179,
+    "w": 320,
+    "h": 21,
+    "text": "* Denotes mandatory fields"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form.block > div.partner-form-subheading > p",
+    "x": 20,
+    "y": 200,
+    "w": 320,
+    "h": 30,
+    "text": "COMPANY INFORMATION"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#company_name-label > p",
+    "x": 20,
+    "y": 246,
+    "w": 314,
+    "h": 21,
+    "text": "Company Name*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#annual_turn_over-label > p",
+    "x": 20,
+    "y": 332,
+    "w": 314,
+    "h": 42,
+    "text": "Annual Turnover In Rs. Crores For Last Financial Year"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#state-label > p",
+    "x": 20,
+    "y": 439,
+    "w": 314,
+    "h": 21,
+    "text": "State*"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-group > div.partner-form-field > select#state",
+    "x": 20,
+    "y": 465,
+    "w": 314,
+    "h": 44,
+    "label": "state*",
+    "value": "select state",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#details-label > p",
+    "x": 20,
+    "y": 525,
+    "w": 314,
+    "h": 63,
+    "text": "Collaboration, Joint Venture, Licensing Etc. Distributer Name, Location And Othe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.partner-form-subheading > p",
+    "x": 20,
+    "y": 717,
+    "w": 320,
+    "h": 30,
+    "text": "EMPLOYEE DETAILS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#management-label > p",
+    "x": 20,
+    "y": 763,
+    "w": 314,
+    "h": 21,
+    "text": "Management*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#operational-label > p",
+    "x": 20,
+    "y": 849,
+    "w": 314,
+    "h": 21,
+    "text": "Operational*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#previous_company-label > p",
+    "x": 20,
+    "y": 935,
+    "w": 314,
+    "h": 21,
+    "text": "Companies worked with before*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#previous_britannia_exp-label > p",
+    "x": 20,
+    "y": 1021,
+    "w": 314,
+    "h": 42,
+    "text": "Have you ever worked with Britannia before If Yes, Kindly provide us the details"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.partner-form-subheading > p",
+    "x": 20,
+    "y": 1128,
+    "w": 320,
+    "h": 30,
+    "text": "GENERAL INFORMATION"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#contact_person-label > p",
+    "x": 20,
+    "y": 1174,
+    "w": 314,
+    "h": 21,
+    "text": "Contact Person*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#phone-label > p",
+    "x": 20,
+    "y": 1260,
+    "w": 314,
+    "h": 21,
+    "text": "Phone*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#fax-label > p",
+    "x": 20,
+    "y": 1346,
+    "w": 314,
+    "h": 21,
+    "text": "Fax"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#mobile-label > p",
+    "x": 20,
+    "y": 1432,
+    "w": 314,
+    "h": 21,
+    "text": "Mobile*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#email-label > p",
+    "x": 20,
+    "y": 1518,
+    "w": 314,
+    "h": 21,
+    "text": "Email*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#url-label > p",
+    "x": 20,
+    "y": 1604,
+    "w": 314,
+    "h": 21,
+    "text": "Website"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#business_type-label > p",
+    "x": 20,
+    "y": 1690,
+    "w": 314,
+    "h": 21,
+    "text": "Business Type*"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.partner-form-field > div#start_busniess_year-label > p",
+    "x": 20,
+    "y": 1776,
+    "w": 314,
+    "h": 21,
+    "text": "Year of start of business*"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.partner-form-actions > input.partner-form-submit",
+    "x": 113,
+    "y": 1862,
+    "w": 133,
+    "h": 41,
+    "text": "submit"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 1954,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 1954,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 2099,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2147,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2195,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2243,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2291,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2339,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2387,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 2099,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2147,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2195,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2243,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2291,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2339,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 2447,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2495,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 2495,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2567,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 2567,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2615,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 2615,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2663,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 2703,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 2743,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 2786,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 2851,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 2899,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 2899,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 3007,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 3068,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 3068,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 3068,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 3068,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 53,
+    "controls": 36,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "distributors",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 20,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 20,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 79,
+    "y": 115,
+    "w": 202,
+    "h": 51
+   },
+   {
+    "x": 151,
+    "y": 182,
+    "w": 189,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 204,
+    "w": 241,
+    "h": 21
+   },
+   {
+    "x": 20,
+    "y": 249,
+    "w": 116,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 335,
+    "w": 264,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 356,
+    "w": 94,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 442,
+    "w": 44,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 528,
+    "w": 295,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 549,
+    "w": 311,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 570,
+    "w": 12,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 721,
+    "w": 194,
+    "h": 21
+   },
+   {
+    "x": 20,
+    "y": 766,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 852,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 938,
+    "w": 222,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1024,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1045,
+    "w": 226,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1132,
+    "w": 238,
+    "h": 21
+   },
+   {
+    "x": 20,
+    "y": 1177,
+    "w": 113,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1263,
+    "w": 50,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1349,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1435,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1521,
+    "w": 46,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1607,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1693,
+    "w": 104,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1779,
+    "w": 174,
+    "h": 15
+   },
+   {
+    "x": 159,
+    "y": 1962,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 1975,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 2102,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2150,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2198,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2246,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2294,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2342,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2390,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2102,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2150,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2198,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2246,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2294,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2342,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2450,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2498,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2522,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2498,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2522,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2570,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2570,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2618,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2618,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2666,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2706,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2746,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2786,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 2854,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3009,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 3028,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 3068,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3068,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3087,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3068,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3087,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3068,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3087,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 79,
+    "y": 115,
+    "w": 202,
+    "h": 51
+   },
+   {
+    "x": 151,
+    "y": 182,
+    "w": 189,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 204,
+    "w": 241,
+    "h": 21
+   },
+   {
+    "x": 20,
+    "y": 249,
+    "w": 116,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 335,
+    "w": 264,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 356,
+    "w": 94,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 442,
+    "w": 44,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 528,
+    "w": 295,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 549,
+    "w": 311,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 570,
+    "w": 12,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 721,
+    "w": 194,
+    "h": 21
+   },
+   {
+    "x": 20,
+    "y": 766,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 852,
+    "w": 87,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 938,
+    "w": 222,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1024,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1045,
+    "w": 226,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1132,
+    "w": 238,
+    "h": 21
+   },
+   {
+    "x": 20,
+    "y": 1177,
+    "w": 113,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1263,
+    "w": 50,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1349,
+    "w": 23,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1435,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1521,
+    "w": 46,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1607,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1693,
+    "w": 104,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 1779,
+    "w": 174,
+    "h": 15
+   },
+   {
+    "x": 159,
+    "y": 1962,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 1975,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 2102,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2150,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2198,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2246,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2294,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2342,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2390,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2102,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2150,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2198,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2246,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2294,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2342,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2450,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2498,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2522,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2498,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2522,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2570,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2570,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2618,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2618,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2666,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2706,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2746,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2786,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 2854,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3009,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 3028,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 3068,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3068,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3087,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3068,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3087,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3068,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3087,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

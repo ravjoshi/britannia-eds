@@ -1,0 +1,893 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/",
+ "at": "2026-11-27T19:41:37.990Z",
+ "width": 2575,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 5435,
+ "pageW": 2575,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 2,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 2,
+  "collapsed": 3,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 38,
+  "textNodes": 122,
+  "controls": 97,
+  "total": 2
+ },
+ "findings": [
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.home-hero-carousel > ul.home-hero-dots > li.is-active > button",
+   "text": "1",
+   "clipper": "div.home-hero.block",
+   "rect": {
+    "l": 1260,
+    "t": 936,
+    "r": 1272,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 100,
+    "r": 2575,
+    "b": 900,
+    "w": 2575,
+    "h": 800
+   }
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+   "text": "2",
+   "clipper": "div.home-hero.block",
+   "rect": {
+    "l": 1282,
+    "t": 936,
+    "r": 1294,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 100,
+    "r": 2575,
+    "b": 900,
+    "w": 2575,
+    "h": 800
+   }
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+   "text": "3",
+   "clipper": "div.home-hero.block",
+   "rect": {
+    "l": 1304,
+    "t": 936,
+    "r": 1316,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 100,
+    "r": 2575,
+    "b": 900,
+    "w": 2575,
+    "h": 800
+   }
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.news-card > div.news-card-content > div.news-card-title > h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+   "text": "from the planner to the foodie, 7 road trip personalities & ",
+   "clipper": "div.news-card-title",
+   "rect": {
+    "l": 257,
+    "t": 4268,
+    "r": 598,
+    "b": 4297,
+    "w": 341,
+    "h": 29
+   },
+   "clip": {
+    "l": 257,
+    "t": 4265,
+    "r": 602,
+    "b": 4340,
+    "w": 345,
+    "h": 75
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+   "text": "every friend group has its own road-trip personalities, from",
+   "clipper": "div.news-card-copy",
+   "rect": {
+    "l": 257,
+    "t": 4353,
+    "r": 532,
+    "b": 4368,
+    "w": 275,
+    "h": 15
+   },
+   "clip": {
+    "l": 257,
+    "t": 4350,
+    "r": 602,
+    "b": 4413,
+    "w": 345,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.news-card > div.news-card-content > div.news-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+   "clipper": "div.news-card-title",
+   "rect": {
+    "l": 1115,
+    "t": 4268,
+    "r": 1440,
+    "b": 4297,
+    "w": 325,
+    "h": 29
+   },
+   "clip": {
+    "l": 1115,
+    "t": 4265,
+    "r": 1460,
+    "b": 4340,
+    "w": 345,
+    "h": 75
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "clipper": "div.news-card-copy",
+   "rect": {
+    "l": 1973,
+    "t": 4353,
+    "r": 2270,
+    "b": 4368,
+    "w": 296,
+    "h": 15
+   },
+   "clip": {
+    "l": 1973,
+    "t": 4350,
+    "r": 2318,
+    "b": 4413,
+    "w": 345,
+    "h": 63
+   },
+   "lines": 4
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 875,
+   "y": 42,
+   "w": 51,
+   "h": 15
+  },
+  {
+   "x": 944,
+   "y": 42,
+   "w": 81,
+   "h": 15
+  },
+  {
+   "x": 1043,
+   "y": 42,
+   "w": 56,
+   "h": 15
+  },
+  {
+   "x": 1117,
+   "y": 42,
+   "w": 164,
+   "h": 15
+  },
+  {
+   "x": 1299,
+   "y": 42,
+   "w": 72,
+   "h": 15
+  },
+  {
+   "x": 1389,
+   "y": 42,
+   "w": 69,
+   "h": 15
+  },
+  {
+   "x": 1477,
+   "y": 42,
+   "w": 113,
+   "h": 15
+  },
+  {
+   "x": 1607,
+   "y": 42,
+   "w": 70,
+   "h": 15
+  },
+  {
+   "x": 2484,
+   "y": 42,
+   "w": 60,
+   "h": 13
+  },
+  {
+   "x": 155,
+   "y": 308,
+   "w": 192,
+   "h": 52
+  },
+  {
+   "x": 155,
+   "y": 410,
+   "w": 153,
+   "h": 27
+  },
+  {
+   "x": 307,
+   "y": 410,
+   "w": 229,
+   "h": 27
+  },
+  {
+   "x": 536,
+   "y": 410,
+   "w": 64,
+   "h": 27
+  },
+  {
+   "x": 600,
+   "y": 410,
+   "w": 129,
+   "h": 27
+  },
+  {
+   "x": 730,
+   "y": 410,
+   "w": 121,
+   "h": 27
+  },
+  {
+   "x": 179,
+   "y": 502,
+   "w": 98,
+   "h": 19
+  },
+  {
+   "x": 1091,
+   "y": 1005,
+   "w": 393,
+   "h": 23
+  },
+  {
+   "x": 1159,
+   "y": 1060,
+   "w": 258,
+   "h": 72
+  },
+  {
+   "x": 804,
+   "y": 1180,
+   "w": 72,
+   "h": 17
+  },
+  {
+   "x": 952,
+   "y": 1180,
+   "w": 46,
+   "h": 17
+  },
+  {
+   "x": 1073,
+   "y": 1180,
+   "w": 82,
+   "h": 17
+  },
+  {
+   "x": 1231,
+   "y": 1180,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 1360,
+   "y": 1180,
+   "w": 43,
+   "h": 17
+  },
+  {
+   "x": 1478,
+   "y": 1180,
+   "w": 64,
+   "h": 17
+  },
+  {
+   "x": 1618,
+   "y": 1180,
+   "w": 143,
+   "h": 17
+  },
+  {
+   "x": 1175,
+   "y": 1707,
+   "w": 226,
+   "h": 72
+  },
+  {
+   "x": 42,
+   "y": 2094,
+   "w": 89,
+   "h": 29
+  },
+  {
+   "x": 42,
+   "y": 2128,
+   "w": 485,
+   "h": 17
+  },
+  {
+   "x": 42,
+   "y": 2147,
+   "w": 550,
+   "h": 17
+  },
+  {
+   "x": 42,
+   "y": 2166,
+   "w": 185,
+   "h": 17
+  },
+  {
+   "x": 686,
+   "y": 2094,
+   "w": 322,
+   "h": 29
+  },
+  {
+   "x": 686,
+   "y": 2128,
+   "w": 512,
+   "h": 17
+  },
+  {
+   "x": 686,
+   "y": 2147,
+   "w": 462,
+   "h": 17
+  },
+  {
+   "x": 686,
+   "y": 2166,
+   "w": 96,
+   "h": 17
+  },
+  {
+   "x": 1330,
+   "y": 2094,
+   "w": 172,
+   "h": 29
+  },
+  {
+   "x": 1330,
+   "y": 2128,
+   "w": 535,
+   "h": 17
+  },
+  {
+   "x": 1330,
+   "y": 2147,
+   "w": 559,
+   "h": 17
+  },
+  {
+   "x": 1330,
+   "y": 2166,
+   "w": 67,
+   "h": 17
+  },
+  {
+   "x": 1973,
+   "y": 2094,
+   "w": 110,
+   "h": 29
+  },
+  {
+   "x": 1973,
+   "y": 2128,
+   "w": 528,
+   "h": 17
+  },
+  {
+   "x": 1973,
+   "y": 2147,
+   "w": 559,
+   "h": 17
+  },
+  {
+   "x": 1105,
+   "y": 2751,
+   "w": 365,
+   "h": 23
+  },
+  {
+   "x": 1036,
+   "y": 2806,
+   "w": 219,
+   "h": 72
+  },
+  {
+   "x": 1255,
+   "y": 2813,
+   "w": 17,
+   "h": 63
+  },
+  {
+   "x": 1272,
+   "y": 2806,
+   "w": 266,
+   "h": 72
+  },
+  {
+   "x": 722,
+   "y": 2914,
+   "w": 1130,
+   "h": 25
+  },
+  {
+   "x": 726,
+   "y": 2950,
+   "w": 1123,
+   "h": 25
+  },
+  {
+   "x": 694,
+   "y": 2986,
+   "w": 1187,
+   "h": 25
+  },
+  {
+   "x": 968,
+   "y": 3022,
+   "w": 638,
+   "h": 25
+  },
+  {
+   "x": 464,
+   "y": 3559,
+   "w": 44,
+   "h": 38
+  },
+  {
+   "x": 507,
+   "y": 3559,
+   "w": 49,
+   "h": 38
+  },
+  {
+   "x": 904,
+   "y": 3559,
+   "w": 44,
+   "h": 38
+  },
+  {
+   "x": 948,
+   "y": 3559,
+   "w": 49,
+   "h": 38
+  },
+  {
+   "x": 1344,
+   "y": 3559,
+   "w": 54,
+   "h": 38
+  },
+  {
+   "x": 1398,
+   "y": 3559,
+   "w": 49,
+   "h": 38
+  },
+  {
+   "x": 1784,
+   "y": 3559,
+   "w": 82,
+   "h": 38
+  },
+  {
+   "x": 1865,
+   "y": 3559,
+   "w": 49,
+   "h": 38
+  },
+  {
+   "x": 1047,
+   "y": 3936,
+   "w": 480,
+   "h": 72
+  },
+  {
+   "x": 257,
+   "y": 4268,
+   "w": 341,
+   "h": 29
+  },
+  {
+   "x": 257,
+   "y": 4304,
+   "w": 286,
+   "h": 29
+  },
+  {
+   "x": 257,
+   "y": 4353,
+   "w": 275,
+   "h": 15
+  },
+  {
+   "x": 257,
+   "y": 4374,
+   "w": 339,
+   "h": 15
+  },
+  {
+   "x": 257,
+   "y": 4395,
+   "w": 313,
+   "h": 15
+  },
+  {
+   "x": 513,
+   "y": 4430,
+   "w": 76,
+   "h": 13
+  },
+  {
+   "x": 1115,
+   "y": 4268,
+   "w": 325,
+   "h": 29
+  },
+  {
+   "x": 1115,
+   "y": 4304,
+   "w": 328,
+   "h": 29
+  },
+  {
+   "x": 1115,
+   "y": 4353,
+   "w": 344,
+   "h": 15
+  },
+  {
+   "x": 1115,
+   "y": 4374,
+   "w": 328,
+   "h": 15
+  },
+  {
+   "x": 1115,
+   "y": 4395,
+   "w": 196,
+   "h": 15
+  },
+  {
+   "x": 1372,
+   "y": 4430,
+   "w": 76,
+   "h": 13
+  },
+  {
+   "x": 1973,
+   "y": 4268,
+   "w": 341,
+   "h": 29
+  },
+  {
+   "x": 1973,
+   "y": 4304,
+   "w": 248,
+   "h": 29
+  },
+  {
+   "x": 1973,
+   "y": 4353,
+   "w": 296,
+   "h": 15
+  },
+  {
+   "x": 1973,
+   "y": 4374,
+   "w": 311,
+   "h": 15
+  },
+  {
+   "x": 1973,
+   "y": 4395,
+   "w": 328,
+   "h": 15
+  },
+  {
+   "x": 2232,
+   "y": 4430,
+   "w": 74,
+   "h": 13
+  },
+  {
+   "x": 1175,
+   "y": 4601,
+   "w": 224,
+   "h": 19
+  },
+  {
+   "x": 2259,
+   "y": 4856,
+   "w": 43,
+   "h": 10
+  },
+  {
+   "x": 2260,
+   "y": 4869,
+   "w": 41,
+   "h": 38
+  },
+  {
+   "x": 644,
+   "y": 4961,
+   "w": 87,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 5009,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 5057,
+   "w": 40,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 5105,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 5153,
+   "w": 38,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 5201,
+   "w": 46,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 5249,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 4961,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 5009,
+   "w": 47,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 5057,
+   "w": 55,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 5105,
+   "w": 59,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 5153,
+   "w": 121,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 5201,
+   "w": 109,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 4961,
+   "w": 75,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 5009,
+   "w": 159,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 5057,
+   "w": 146,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 5105,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 5153,
+   "w": 140,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 5201,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 5249,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 5297,
+   "w": 89,
+   "h": 17
+  },
+  {
+   "x": 1673,
+   "y": 4961,
+   "w": 145,
+   "h": 17
+  },
+  {
+   "x": 1673,
+   "y": 5001,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 1673,
+   "y": 5041,
+   "w": 237,
+   "h": 21
+  },
+  {
+   "x": 1673,
+   "y": 5109,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 608,
+   "y": 5397,
+   "w": 390,
+   "h": 15
+  },
+  {
+   "x": 1546,
+   "y": 5397,
+   "w": 79,
+   "h": 15
+  },
+  {
+   "x": 1649,
+   "y": 5397,
+   "w": 92,
+   "h": 15
+  },
+  {
+   "x": 1765,
+   "y": 5397,
+   "w": 88,
+   "h": 15
+  },
+  {
+   "x": 1877,
+   "y": 5397,
+   "w": 91,
+   "h": 15
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 2,
+   "clipper": "div.news-card-copy",
+   "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+   "text": "every friend group has its own road-trip personalities, from",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.home-hero.block",
+   "path": "div.home-hero-carousel > ul.home-hero-dots > li.is-active > button",
+   "text": "1",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.news-card-title",
+   "path": "article.news-card > div.news-card-content > div.news-card-title > h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+   "text": "from the planner to the foodie, 7 road trip personalities & ",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.news-card-title",
+   "path": "article.news-card > div.news-card-content > div.news-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "tier": "chrome"
+}

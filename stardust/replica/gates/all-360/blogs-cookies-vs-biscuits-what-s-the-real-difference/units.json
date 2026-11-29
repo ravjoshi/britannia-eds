@@ -1,0 +1,1191 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T17:47:01.925Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+  "at": "2026-11-27T17:46:39.273Z",
+  "docH": 6242
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+  "at": "2026-11-27T17:47:01.772Z",
+  "docH": 6253
+ },
+ "results": [
+  {
+   "sel": "div.bg-white:has(a[class*=\"shopNowLink\"])=.blog-picks__list > .pick-card:has(.pick-card__shop), .bm-picks-list > .pick-card:has(.pc-shop a)",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:britannia marie gold biscuit alt new",
+       "role": "image",
+       "text": "britannia marie gold biscuit alt new",
+       "edsText": "britannia marie gold biscuit alt new",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:marie gold",
+       "role": "heading",
+       "text": "marie gold",
+       "edsText": "marie gold",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22,
+        "sel": "h3#marie-gold",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/500",
+        "eds": "16/22/500"
+       }
+      },
+      {
+       "key": "image:veg.png",
+       "role": "image",
+       "text": "veg.png",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -122,
+       "dy": -27,
+       "dw": 96,
+       "dh": 96,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:m_britannia_notransfat (3).png",
+       "role": "image",
+       "text": "m_britannia_notransfat (3).png",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 54,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -19,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "text:10 vitamins & minerals",
+       "role": "text",
+       "text": "10 vitamins & minerals",
+       "edsText": "10 vitamins & minerals",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 72,
+        "w": 122,
+        "h": 15
+       },
+       "eds": {
+        "x": 148,
+        "y": 72,
+        "w": 122,
+        "h": 15,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/500",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 96,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 96,
+        "w": 182,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/500",
+        "eds": "14/22/500"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.font-WorkSansMedium.text-[11px]",
+       "text": "vegetarian",
+       "boxed": false,
+       "x": 148,
+       "y": 34,
+       "w": 68,
+       "h": 15,
+       "absY": 4164,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "text:vegetarian"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.font-WorkSansMedium.text-[11px]",
+       "text": "zero transfat",
+       "boxed": false,
+       "x": 148,
+       "y": 53,
+       "w": 89,
+       "h": 15,
+       "absY": 4183,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "text:zero transfat"
+      }
+     ],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "vegetarian",
+       "boxed": false,
+       "x": 130,
+       "y": 35,
+       "w": 14,
+       "h": 14,
+       "absY": 4176,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:vegetarian"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 54,
+       "w": 14,
+       "h": 14,
+       "absY": 4195,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "zero transfat",
+       "boxed": false,
+       "x": 130,
+       "y": 54,
+       "w": 14,
+       "h": 14,
+       "absY": 4195,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:zero transfat"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4130,
+       "w": 320,
+       "h": 126
+      },
+      "eds": {
+       "x": 20,
+       "y": 4141,
+       "w": 320,
+       "h": 126
+      },
+      "dx": 0,
+      "dy": 11,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 4,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 3,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:britannia pure magic choco lush 100% veg",
+       "role": "image",
+       "text": "britannia pure magic choco lush 100% vegetarian",
+       "edsText": "britannia pure magic choco lush 100% vegetarian",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:pure magic choco lush",
+       "role": "heading",
+       "text": "pure magic choco lush",
+       "edsText": "pure magic choco lush",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 44
+       },
+       "eds": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 44,
+        "sel": "h3#pure-magic-choco-lush",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/500",
+        "eds": "16/22/500"
+       }
+      },
+      {
+       "key": "image:veg.png",
+       "role": "image",
+       "text": "veg.png",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 57,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -122,
+       "dy": -49,
+       "dw": 96,
+       "dh": 96,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:m_britannia_chocolate.png",
+       "role": "image",
+       "text": "m_britannia_chocolate.png",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 76,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 57,
+        "w": 14,
+        "h": 14,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -19,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 98,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 98,
+        "w": 182,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/500",
+        "eds": "14/22/500"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.font-WorkSansMedium.text-[11px]",
+       "text": "vegetarian",
+       "boxed": false,
+       "x": 148,
+       "y": 56,
+       "w": 68,
+       "h": 15,
+       "absY": 4328,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "text:vegetarian"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.font-WorkSansMedium.text-[11px]",
+       "text": "rich molten choco",
+       "boxed": false,
+       "x": 148,
+       "y": 75,
+       "w": 118,
+       "h": 15,
+       "absY": 4347,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "text:rich molten choco"
+      }
+     ],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "vegetarian",
+       "boxed": false,
+       "x": 130,
+       "y": 57,
+       "w": 14,
+       "h": 14,
+       "absY": 4340,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:vegetarian"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 76,
+       "w": 14,
+       "h": 14,
+       "absY": 4359,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "rich molten choco",
+       "boxed": false,
+       "x": 130,
+       "y": 76,
+       "w": 14,
+       "h": 14,
+       "absY": 4359,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:rich molten choco"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4272,
+       "w": 320,
+       "h": 128
+      },
+      "eds": {
+       "x": 20,
+       "y": 4283,
+       "w": 320,
+       "h": 128
+      },
+      "dx": 0,
+      "dy": 11,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 3,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 3,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div:has(> h3[class*=\"blogLink\"])=.blog-munch__list > .munch-item, .bm-munch-list > .munch-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:is good day biscuit vegetarian?",
+       "role": "heading",
+       "text": "is good day biscuit vegetarian?",
+       "edsText": "is good day biscuit vegetarian?",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 24
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 24,
+        "sel": "h3#is-good-day-biscuit-vegetarian",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:01",
+       "role": "text",
+       "text": "01",
+       "edsText": "01",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4586,
+       "w": 320,
+       "h": 26
+      },
+      "eds": {
+       "x": 20,
+       "y": 4597,
+       "w": 320,
+       "h": 26
+      },
+      "dx": 0,
+      "dy": 11,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:are 50-50 biscuits a good snack? here’s ",
+       "role": "heading",
+       "text": "are 50-50 biscuits a good snack? here’s what makes them so p",
+       "edsText": "are 50-50 biscuits a good snack? here’s what makes them so p",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#are-50-50-biscuits-a-good-snack-heres-what-makes-them-so-popular",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:02",
+       "role": "text",
+       "text": "02",
+       "edsText": "02",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4636,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 4647,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": 11,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:is jim jam biscuit veg or non-veg? let’s",
+       "role": "heading",
+       "text": "is jim jam biscuit veg or non-veg? let’s get to the jam of i",
+       "edsText": "is jim jam biscuit veg or non-veg? let’s get to the jam of i",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48,
+        "sel": "h3#is-jim-jam-biscuit-veg-or-non-veg-lets-get-to-the-jam-of-it",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:03",
+       "role": "text",
+       "text": "03",
+       "edsText": "03",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4732,
+       "w": 320,
+       "h": 48
+      },
+      "eds": {
+       "x": 20,
+       "y": 4743,
+       "w": 320,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": 11,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:can britannia nutrichoice oat biscuits b",
+       "role": "heading",
+       "text": "can britannia nutrichoice oat biscuits be included in a diet",
+       "edsText": "can britannia nutrichoice oat biscuits be included in a diet",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48,
+        "sel": "h3#can-britannia-nutrichoice-oat-biscuits-be-included-in-a-diet",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:04",
+       "role": "text",
+       "text": "04",
+       "edsText": "04",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4804,
+       "w": 320,
+       "h": 48
+      },
+      "eds": {
+       "x": 20,
+       "y": 4815,
+       "w": 320,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": 11,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:does good day biscuit contain salt? a cl",
+       "role": "heading",
+       "text": "does good day biscuit contain salt? a closer look at what’s ",
+       "edsText": "does good day biscuit contain salt? a closer look at what’s ",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#does-good-day-biscuit-contain-salt-a-closer-look-at-whats-inside-your-favourite-snack",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:05",
+       "role": "text",
+       "text": "05",
+       "edsText": "05",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 4876,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 4887,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": 11,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 7,
+  "within": 17,
+  "off": 4,
+  "hidden": 0,
+  "missing": 4,
+  "errors": 0,
+  "requiredOff": 8
+ }
+}

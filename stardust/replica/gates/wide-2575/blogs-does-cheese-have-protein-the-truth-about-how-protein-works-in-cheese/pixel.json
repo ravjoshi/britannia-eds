@@ -1,0 +1,158 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 4294,
+    "mode": "overlap"
+  },
+  "heightDelta": -7,
+  "differingPixels": 194058,
+  "pct": 1.76,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4294,
+      "pct": 3.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.55,
+    "differingPixels": 61229,
+    "compared": {
+      "width": 2575,
+      "height": 4302,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 875,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2720,
+        "shift": 8,
+        "cumulative": 7
+      }
+    ],
+    "maxOffset": 7,
+    "totalShift": 9,
+    "insertedRows": 8,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.4,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4294,
+        "pct": 0.2,
+        "unaligned": 3.7
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 43,
+    "totalShift": 9,
+    "pass": true
+  },
+  "reason": null
+}

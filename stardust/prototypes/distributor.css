@@ -1,0 +1,20 @@
+/* partner-form archetype (distributor; also suppliers) — values lifted from the live ComapnyForm CSS module
+   (205d8d847c107397.css) + Tailwind utilities (bfeb409a8a3eaec7.css: text-right, mt-2, flex/gap-4/mb-4).
+   Imports canon/canon.css. regulated-pii: submission disabled (distributor.js). */
+.partner-form{background:#f8f1c9;padding:20px;font-size:clamp(14px,calc(14px + ((1vw - 3.75px) * .1294498382)),16px);margin:0 auto;width:100%}
+@media (min-width:1024px){.partner-form{width:960px}}
+.partner-form__heading{font-family:TankerComplete;text-transform:uppercase;font-size:clamp(42px,42px + (1vw - 3.75px)*1.9047619048,60px);text-align:center;padding:2% 0}
+.partner-form__note{text-align:right}
+.partner-form__subheading{font-size:20px;color:#e1141e;text-transform:uppercase;font-family:WorkSans-Medium;margin-bottom:1rem}
+.partner-form__group{display:flex;flex-wrap:wrap;width:100%;justify-content:space-between}
+.partner-form__field{display:flex;flex-direction:column;width:48%;margin-bottom:1rem;justify-content:flex-start}
+@media (max-width:767.5px){.partner-form__field{width:98%}}
+.partner-form label{margin-bottom:5px}
+.partner-form input[type=number],.partner-form input[type=text],.partner-form select,.partner-form textarea{background:#fff 0 0 no-repeat padding-box;border:1px solid #d5d5d5;border-radius:4px;height:44px;padding:10px;width:100%}
+@media (min-width:768px){.partner-form select{width:75%}}
+.partner-form textarea{height:100px;resize:vertical;margin-top:.5rem}
+.partner-form input::placeholder,.partner-form textarea::placeholder{opacity:1;color:#9ca3af}
+.partner-form__actions{display:flex;flex-direction:column;width:100%;gap:1rem;margin-bottom:1rem;align-items:center;justify-content:center}
+.partner-form__submit{-webkit-appearance:button;background:#e1141e 0 0 no-repeat padding-box;background-image:none;box-shadow:0 20px 30px rgba(127,189,63,.11);padding:10px 40px;text-transform:uppercase;border-radius:35px;color:#fff;font-family:WorkSans-Medium;cursor:pointer}
+.partner-form__status:empty{display:none}
+.partner-form__status{color:#e1141e;text-align:center}

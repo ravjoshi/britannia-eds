@@ -1,0 +1,264 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 5061,
+    "mode": "overlap"
+  },
+  "heightDelta": 136,
+  "differingPixels": 1395633,
+  "pct": 10.71,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 19.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 11.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 26.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5061,
+      "pct": 98.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.32,
+    "differingPixels": 444365,
+    "compared": {
+      "width": 2575,
+      "height": 5198,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1184,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1425,
+        "shift": -2,
+        "cumulative": -1
+      },
+      {
+        "y": 1918,
+        "shift": -24,
+        "cumulative": -25
+      },
+      {
+        "y": 2386,
+        "shift": -23,
+        "cumulative": -48
+      },
+      {
+        "y": 2966,
+        "shift": -23,
+        "cumulative": -71
+      },
+      {
+        "y": 3631,
+        "shift": -22,
+        "cumulative": -93
+      },
+      {
+        "y": 3744,
+        "shift": -43,
+        "cumulative": -136
+      }
+    ],
+    "maxOffset": 136,
+    "totalShift": 138,
+    "insertedRows": 1,
+    "deletedRows": 137,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.6,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.1,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.7,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 16.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 13.2,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.8,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.1,
+        "unaligned": 26.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5197,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 52,
+    "totalShift": 138,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 138px total — +1px at y=1184, −2px at y=1425, −24px at y=1918, −23px at y=2386, −23px at y=2966, −22px at y=3631, … 1 more (bound 52px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "source": "https://www.britannia.co.in/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "b1d2ee445f456a47",
+      "reference": "7d77f70848fa016e",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0f764e288dee1c97",
+      "instruments": "19645e9845285b49",
+      "page content": "731d43ea97275881",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 93,
+          "controls": 59,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 6,
+          "within": 19,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T19:20:06.065Z"
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "pages": 15,
+ "vendors": [
+  {
+   "host": "www.britannia.co.in",
+   "pages": 15,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": true
+  },
+  {
+   "host": "www.youtube.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": "video: YouTube",
+   "class": "V",
+   "inCsp": true
+  }
+ ],
+ "inline": {
+  "dataLayer": 15
+ },
+ "cspHosts": [
+  "www.google.com",
+  "snackercrackercontest.com",
+  "fonts.googleapis.com",
+  "fonts.gstatic.com",
+  "www.gstatic.com",
+  "fonts.googleapis.com",
+  "snackercrackercontest.com",
+  "media.britannia.co.in",
+  "media.britannia.co.in",
+  "media-britannia.letschbang.com",
+  "w3.org",
+  "snackercrackercontest.com",
+  "www.google.co.in",
+  "media.britannia.co.in",
+  "media.britannia.co.in",
+  "media-britannia.letschbang.com",
+  "www.britannia.co.in",
+  "www.britannia.co.in",
+  "analytics.google.com",
+  "www.googletagmanager.com",
+  "www.gstatic.com",
+  "code.jquery.com",
+  "cdnjs.cloudflare.com",
+  "snackercrackercontest.com",
+  "cdn.jsdelivr.net",
+  "www.google.com",
+  "static.hotjar.com",
+  "www.youtube.com",
+  "www.google.com"
+ ]
+}

@@ -1,0 +1,35 @@
+origin: cached product-good-day-360-units (2026-11-27T08:51:53.557Z)
+unit-geometry @ 360px, tol 4px — https://www.britannia.co.in/product/good-day vs http://localhost:8791/product-good-day-proposed.html
+.Tab_tab-header-button__vggnC=.pdp-tab: no visible unit on the origin side (9 / 9 DOM matches)
+unit 1 of product-tale-card (required) .BrandCampaigns_card-item__7cXVj=.pdp-tale: origin 42,2234 276×260 vs served 42,2234 276×260 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 108,56 60×60 | 20,20 236×140 | -88 | -36 | +176 | +80 | ✗ |
+| image "play" | 108,56 60×60 | 108,56 60×60 | 0 | 0 | 0 | 0 | ✓ |
+| text "good day chocochip cookies | hindi" | 20,180 236×60 | 20,180 236×60 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#3" | 20,20 236×177 | — | | | | | ✗ missing |
+| image "image:img#4" | 20,20 236×140 | — | | | | | ✗ missing |
+unit 2 of product-tale-card (required) .BrandCampaigns_card-item__7cXVj=.pdp-tale: origin 338,2234 276×260 vs served 338,2234 276×260 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 108,56 60×60 | 108,56 60×60 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "play" | 108,56 60×60 | 20,20 236×140 | -88 | -36 | +176 | +80 | ✗ |
+| text "good day cashew cookies | hindi" | 20,180 236×60 | 20,180 236×60 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:img#3" | 20,20 236×129 | — | | | | | ✗ missing |
+| image "screenshot 2022-08-11 at 12.07.23 am" | 20,20 236×140 | — | | | | | ✗ missing |
+unit 1 of product-related-brand (required) .RelatedBrand_brand-item__FIBmH=.pdp-brand: origin 55,2727 250×172 vs served 55,2727 250×172 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.RelatedBrand_brand-link__ohN7" | 2,2 246×168 | 2,2 246×168 | 0 | 0 | 0 | 0 | ✓ |
+| heading "milk bikis" | 89,18 73×16 | 89,18 73×16 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | 50,46 150×100 | 50,46 150×100 | 0 | 0 | 0 | 0 | ✓ |
+| image "britannia milk bikis biscuits" | 50,46 150×100 | — | | | | | ✗ missing |
+unit 2 of product-related-brand (required) .RelatedBrand_brand-item__FIBmH=.pdp-brand: origin 355,2727 250×172 vs served 355,2727 250×172 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.RelatedBrand_brand-link__ohN7" | 2,2 246×168 | 2,2 246×168 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| heading "heading:h3.font-TankerComplete.upper" | 85,18 80×16 | 85,18 80×16 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "image:img#1" | 50,46 150×100 | 50,46 150×100 | 0 | 0 | 0 | 0 | ✓ clipped on both sides |
+| image "britannia marie gold biscuit alt new" | 50,46 150×100 | — | | | | | ✗ missing |
+Units: 4 compared; elements within 10, off 2, hidden 0, missing 6; 1 selector error(s) → FAIL
+json → stardust/replica/gates/product-good-day-360/units-iter2.json

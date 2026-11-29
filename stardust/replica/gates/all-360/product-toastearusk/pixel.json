@@ -1,0 +1,274 @@
+{
+  "a": "stardust/replica/gates/all-360/product-toastearusk/origin.png",
+  "b": "stardust/replica/gates/all-360/product-toastearusk/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4126,
+    "mode": "overlap"
+  },
+  "heightDelta": 56,
+  "differingPixels": 316883,
+  "pct": 21.33,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/product-toastearusk/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 25.39,
+  "textBoxes": 72,
+  "textPixels": 180183,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 12.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 22.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 55.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 35.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4126,
+      "pct": 36.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.93,
+    "differingPixels": 29112,
+    "compared": {
+      "width": 360,
+      "height": 4182,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 337,
+        "shift": -8,
+        "cumulative": -8
+      },
+      {
+        "y": 1722,
+        "shift": -48,
+        "cumulative": -56
+      }
+    ],
+    "maxOffset": 56,
+    "totalShift": 56,
+    "insertedRows": 0,
+    "deletedRows": 56,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.7,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 22.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 9.6,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.7,
+        "unaligned": 55.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 35.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4182,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/product-toastearusk/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 42,
+    "totalShift": 56,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 56px total — −8px at y=337, −48px at y=1722 (bound 42px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/toastearusk",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/toastearusk",
+      "source": "https://www.britannia.co.in/product/toastearusk",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "bf5047b0a5c65691",
+      "reference": "ff7fbb687cb3a1b7",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d1b6ee5c7272d727",
+      "instruments": "19645e9845285b49",
+      "page content": "f06979b0f20b3628",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb",
+      "block pdp-tales": "3448170119c2bd5d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 8,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 4,
+          "findings": 13,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 3,
+          "textNodes": 56,
+          "controls": 50,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 4,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 20
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+            "text": "dairy whitener",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 3,
+          "textNodes": 53,
+          "controls": 49,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 8,
+          "off": 2,
+          "hidden": 0,
+          "missing": 3,
+          "errors": 0,
+          "requiredOff": 5
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T18:16:25.690Z"
+  }
+}

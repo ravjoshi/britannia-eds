@@ -1,0 +1,5384 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T17:59:35.600Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+  "at": "2026-11-27T17:59:35.424Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6252,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.top-[88px].h-[60px] > div.bg-[#fff].z-[4] > span.hover:text-red-500.duration-300",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.absolute.top-[-35px]",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb_logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.h-auto.w-full",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "smart snacks ideas",
+    "file": "image_18_converted_3ad23756d4"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > span.font-semibold.text-[14px]",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "21 APR 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h1.font-semibold.text-[36px]",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 132,
+    "level": 1,
+    "text": "what are smart snacks? and why your choice matters"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.w-full.lg:w-1/2 > p.font-normal.text-[16px]",
+    "x": 20,
+    "y": 724,
+    "w": 320,
+    "h": 110,
+    "text": "Snacks are small portions of food eaten between main meals. They can contribute "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 922,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "what makes a snack smart?"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 994,
+    "w": 320,
+    "h": 320,
+    "text": "quick snack idea with protein and fibre",
+    "file": "Frame_2147225848_converted_adcf948653"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1338,
+    "w": 284,
+    "h": 109,
+    "text": "This is quite subjective to the consumer. Thus, a smart snack doesn't necessaril"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1469,
+    "w": 318,
+    "h": 40,
+    "text": "A good snack usually includes at least one of these:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 1531,
+    "w": 255,
+    "h": 17,
+    "text": "Protein – Keeps you fuller for longer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 1558,
+    "w": 278,
+    "h": 40,
+    "text": "Fibre – Supports digestion and controls hunger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1620,
+    "w": 311,
+    "h": 17,
+    "text": "Fats – Provide sustained energy and satiety"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 1681,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "everyday smart snack options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1755,
+    "w": 311,
+    "h": 86,
+    "text": "Snack choices don’t have to be complicated or time-consuming. Simple, accessible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1863,
+    "w": 301,
+    "h": 40,
+    "text": "Here are some of the practical options you could include in your routine:"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 1923,
+    "w": 320,
+    "h": 320,
+    "text": "britannia nutrichoice digestive cookies",
+    "file": "Frame_2147225845_converted_afdad9318a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 2192,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 301,
+    "y": 2222,
+    "w": 24,
+    "h": 9,
+    "text": "Biscuit"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2293,
+    "w": 280,
+    "h": 17,
+    "text": "britannia nutrichoice digestive cookies",
+    "href": "/product/nutrichoice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 2316,
+    "w": 284,
+    "h": 40,
+    "text": "(wheat flour & wheat bran) with tea for a quick tea-time break"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2366,
+    "w": 259,
+    "h": 17,
+    "text": "britannia nutrichoice digestive zero",
+    "href": "/product/nut"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 2389,
+    "w": 270,
+    "h": 63,
+    "text": "biscuits paired with a cup of tea or coffee, offering a sugarfree option that ca"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 2472,
+    "w": 320,
+    "h": 320,
+    "text": "britannia nutrichoice digestive zero",
+    "file": "Frame_2147225846_converted_51b90ddeec"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 2741,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 301,
+    "y": 2771,
+    "w": 24,
+    "h": 9,
+    "text": "biscuit"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 2824,
+    "w": 320,
+    "h": 320,
+    "text": "britannia cheese slices",
+    "file": "image_29_converted_6fb1ae6972"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 3162,
+    "w": 165,
+    "h": 17,
+    "text": "britannia brown bread",
+    "href": "/product/wheat-flour-breads"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 3162,
+    "w": 286,
+    "h": 63,
+    "text": "toast topped with peanut butter, paneer, or fresh veggies for addesd protein & d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 3235,
+    "w": 100,
+    "h": 17,
+    "text": "cheese slices",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 3235,
+    "w": 234,
+    "h": 63,
+    "text": "in a whole-wheat sandwich for a satisfying culinary experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 3308,
+    "w": 263,
+    "h": 40,
+    "text": "Multigrain toast with curd or egg for a combination of fibre and protein."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 3358,
+    "w": 278,
+    "h": 86,
+    "text": "Britannia NutriChoice 100% Millets Apple Cinnamon flavoured cookies can be paire"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3466,
+    "w": 318,
+    "h": 63,
+    "text": "The key is pairing wisely. A single item, when thoughtfully combined, becomes a "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3551,
+    "w": 80,
+    "h": 17,
+    "text": "Also read :"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > a",
+    "x": 20,
+    "y": 3551,
+    "w": 267,
+    "h": 40,
+    "text": "are 50-50 biscuits a good snack?",
+    "href": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 3635,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "why your choice matters"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3673,
+    "w": 310,
+    "h": 109,
+    "text": "The snacks you choose affect your energy, focus, and long-term eating habits. Sm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3804,
+    "w": 300,
+    "h": 86,
+    "text": "Smart snacking isn’t about restriction. It’s about choosing better, enjoying in "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-8 > div.BlogContentSection_sectionContent__gTO_z.flex-1 > p",
+    "x": 20,
+    "y": 3910,
+    "w": 320,
+    "h": 44,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.w-full.h-auto > h2.w-full.text-center",
+    "x": 20,
+    "y": 4050,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.w-[110px].h-[110px] > img.w-full.h-full",
+    "x": 28,
+    "y": 4110,
+    "w": 110,
+    "h": 110,
+    "text": "nutrichoice millets",
+    "file": "Untitled_design_57_e2ee71476b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+    "x": 150,
+    "y": 4110,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "nutrichoice millets"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4136,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4155,
+    "w": 71,
+    "h": 15,
+    "text": "NO PALM OIL"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4174,
+    "w": 55,
+    "h": 15,
+    "text": "NO MAIDA"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4193,
+    "w": 106,
+    "h": 15,
+    "text": "NO ADDED SUGARS"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.flex.flex-col > a.BlogContentSection_shopNowLink__QlSqH.font-WorkSansMedium",
+    "x": 150,
+    "y": 4216,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/40347857/britannia-nutrichoice-100-millets-apple-cinnamon-jowar-cookies-100-g/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.w-[110px].h-[110px] > img.w-full.h-full",
+    "x": 28,
+    "y": 4270,
+    "w": 110,
+    "h": 110,
+    "text": "brown bread",
+    "file": "Brown_Bread_400g_T_and_T_3_D_FOP_0936c30"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+    "x": 150,
+    "y": 4270,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "brown bread"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4296,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4315,
+    "w": 144,
+    "h": 15,
+    "text": "ENRICHED WITH VITAMINS"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.flex.flex-col > a.BlogContentSection_shopNowLink__QlSqH.font-WorkSansMedium",
+    "x": 150,
+    "y": 4358,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/40092241/britannia-brown-bread-with-goodness-of-wheat-enriched-with-vitamins-400-g/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 4404,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h2.w-full.text-center",
+    "x": 20,
+    "y": 4522,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4574,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "5 smart indian lunch box ideas for school kids"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4646,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are 50-50 biscuits a good snack? here’s what makes them so popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4742,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "do biscuits contain eggs? here is what you should know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4814,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4910,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "feeling the love: are little hearts biscuits vegetarian?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 4974,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 5081,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 5081,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 5081,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5226,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5274,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5322,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5370,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5418,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5466,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5514,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 5226,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5274,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5322,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5370,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5418,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5466,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5574,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5622,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5622,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5694,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5694,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5742,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5742,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5790,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5830,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5870,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 5913,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 5978,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 6026,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 6026,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 6026,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 6026,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 6026,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 6026,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 6026,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 6026,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 6134,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6195,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6195,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6195,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6195,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 89,
+    "controls": 43,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+  "at": "2026-11-27T17:59:34.840Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6165,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "label": "current",
+    "value": "blogs",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "text": "blog sections"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "label": "blog sections",
+    "value": "blog sections",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-post-hero.block > div.bph-media > img.bph-badge",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb-logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-media > picture > img",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "smart snacks ideas",
+    "file": "media_10739d4cd2f04a35039c74c08f3ac64396"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-date > p",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "21 APR 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-title > h1#what-are-smart-snacks-and-why-your-choice-matters",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 132,
+    "level": 1,
+    "text": "what are smart snacks? and why your choice matters"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-text > div.bph-deck > p",
+    "x": 20,
+    "y": 724,
+    "w": 320,
+    "h": 110,
+    "text": "Snacks are small portions of food eaten between main meals. They can contribute "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#what-makes-a-snack-smart",
+    "x": 20,
+    "y": 922,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "what makes a snack smart?"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 994,
+    "w": 320,
+    "h": 320,
+    "text": "quick snack idea with protein and fibre",
+    "file": "media_18188b8ab6ff17fce3283d84f6207c0891"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1321,
+    "w": 320,
+    "h": 115,
+    "text": "This is quite subjective to the consumer. Thus, a smart snack doesn't necessaril"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1452,
+    "w": 320,
+    "h": 46,
+    "text": "A good snack usually includes at least one of these:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 1514,
+    "w": 288,
+    "h": 23,
+    "text": "Protein – Keeps you fuller for longer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 1541,
+    "w": 288,
+    "h": 46,
+    "text": "Fibre – Supports digestion and controls hunger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1603,
+    "w": 320,
+    "h": 23,
+    "text": "Fats – Provide sustained energy and satiety"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#everyday-smart-snack-options",
+    "x": 20,
+    "y": 1642,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "everyday smart snack options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1738,
+    "w": 320,
+    "h": 92,
+    "text": "Snack choices don’t have to be complicated or time-consuming. Simple, accessible"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1846,
+    "w": 320,
+    "h": 46,
+    "text": "Here are some of the practical options you could include in your routine:"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 1908,
+    "w": 320,
+    "h": 320,
+    "text": "britannia nutrichoice digestive cookies",
+    "file": "media_16757cd68c851037b244057bd66e521582"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 2177,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 2235,
+    "w": 288,
+    "h": 69,
+    "text": "(wheat flour & wheat bran) with tea for a quick tea-time break"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2238,
+    "w": 280,
+    "h": 17,
+    "text": "britannia nutrichoice digestive cookies",
+    "href": "/product/nutrichoice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 2308,
+    "w": 288,
+    "h": 92,
+    "text": "biscuits paired with a cup of tea or coffee, offering a sugarfree option that ca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 2311,
+    "w": 259,
+    "h": 17,
+    "text": "britannia nutrichoice digestive zero",
+    "href": "/product/nut"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 2416,
+    "w": 320,
+    "h": 320,
+    "text": "britannia nutrichoice digestive zero",
+    "file": "media_16593c9445c93aa5ee7ee765edf5d1c947"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 2685,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 2743,
+    "w": 320,
+    "h": 320,
+    "text": "britannia cheese slices",
+    "file": "media_17016e21a5a1c00f01acbe686d95cf4248"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 3070,
+    "w": 288,
+    "h": 69,
+    "text": "toast topped with peanut butter, paneer, or fresh veggies for addesd protein & d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 3073,
+    "w": 160,
+    "h": 17,
+    "text": "britannia brown bread",
+    "href": "/product/wheat-flour-breads"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 3143,
+    "w": 288,
+    "h": 69,
+    "text": "in a whole-wheat sandwich for a satisfying culinary experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 52,
+    "y": 3146,
+    "w": 100,
+    "h": 17,
+    "text": "cheese slices",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 3216,
+    "w": 288,
+    "h": 46,
+    "text": "Multigrain toast with curd or egg for a combination of fibre and protein."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 3266,
+    "w": 288,
+    "h": 92,
+    "text": "Britannia NutriChoice 100% Millets Apple Cinnamon flavoured cookies can be paire"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3374,
+    "w": 320,
+    "h": 69,
+    "text": "The key is pairing wisely. A single item, when thoughtfully combined, becomes a "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3459,
+    "w": 320,
+    "h": 46,
+    "text": "Also read :"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 20,
+    "y": 3462,
+    "w": 267,
+    "h": 40,
+    "text": "are 50-50 biscuits a good snack?",
+    "href": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#why-your-choice-matters",
+    "x": 20,
+    "y": 3521,
+    "w": 320,
+    "h": 60,
+    "level": 2,
+    "text": "why your choice matters"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3581,
+    "w": 320,
+    "h": 115,
+    "text": "The snacks you choose affect your energy, focus, and long-term eating habits. Sm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3712,
+    "w": 320,
+    "h": 92,
+    "text": "Smart snacking isn’t about restriction. It’s about choosing better, enjoying in "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3820,
+    "w": 320,
+    "h": 47,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-picks-top > div.bm-title > h2#britannia-picks",
+    "x": 20,
+    "y": 3963,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-media > picture > img",
+    "x": 28,
+    "y": 4023,
+    "w": 110,
+    "h": 110,
+    "text": "nutrichoice millets",
+    "file": "media_1a25ab07fa403665c9d0941832d847e84b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-info > div.pc-name > h3#nutrichoice-millets",
+    "x": 150,
+    "y": 4023,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "nutrichoice millets"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4049,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4068,
+    "w": 71,
+    "h": 15,
+    "text": "NO PALM OIL"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4087,
+    "w": 55,
+    "h": 15,
+    "text": "NO MAIDA"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4106,
+    "w": 106,
+    "h": 15,
+    "text": "NO ADDED SUGARS"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-shop > p > a",
+    "x": 150,
+    "y": 4129,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/40347857/britannia-nutrichoice-100-millets-apple-cinnamon-jowar-cookies-100-g/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-media > picture > img",
+    "x": 28,
+    "y": 4183,
+    "w": 110,
+    "h": 110,
+    "text": "brown bread",
+    "file": "media_1b22fbfe18f3146b33a80908179a517778"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-info > div.pc-name > h3#brown-bread",
+    "x": 150,
+    "y": 4183,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "brown bread"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4209,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4228,
+    "w": 144,
+    "h": 15,
+    "text": "ENRICHED WITH VITAMINS"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-shop > p > a",
+    "x": 150,
+    "y": 4271,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/40092241/britannia-brown-bread-with-goodness-of-wheat-enriched-with-vitamins-400-g/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 4317,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-title > h2#more-to-munch-on",
+    "x": 20,
+    "y": 4435,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4487,
+    "w": 320,
+    "h": 48,
+    "text": "01 5 smart indian lunch box ideas for school kids",
+    "href": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#smart-indian-lunch-box-ideas-for-school-kids",
+    "x": 58,
+    "y": 4487,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "5 smart indian lunch box ideas for school kids"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4559,
+    "w": 320,
+    "h": 72,
+    "text": "02 are 50-50 biscuits a good snack? here’s what makes them so popular",
+    "href": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#are-50-50-biscuits-a-good-snack-heres-what-makes-them-so-popular",
+    "x": 58,
+    "y": 4559,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are 50-50 biscuits a good snack? here’s what makes them so popular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4655,
+    "w": 320,
+    "h": 48,
+    "text": "03 do biscuits contain eggs? here is what you should know",
+    "href": "/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#do-biscuits-contain-eggs-here-is-what-you-should-know",
+    "x": 58,
+    "y": 4655,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "do biscuits contain eggs? here is what you should know"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4727,
+    "w": 320,
+    "h": 72,
+    "text": "04 does good day biscuit contain salt? a closer look at what’s inside your favou",
+    "href": "/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#does-good-day-biscuit-contain-salt-a-closer-look-at-whats-inside-your-favourite-snack",
+    "x": 58,
+    "y": 4727,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4823,
+    "w": 320,
+    "h": 48,
+    "text": "05 feeling the love: are little hearts biscuits vegetarian?",
+    "href": "/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#feeling-the-love-are-little-hearts-biscuits-vegetarian",
+    "x": 58,
+    "y": 4823,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "feeling the love: are little hearts biscuits vegetarian?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 4887,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 4994,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 4994,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 5139,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5187,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5235,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5283,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5331,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/blogs/what-are-smart-snacks-and-why-your-choice-matters"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5379,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5427,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 5139,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5187,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5235,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5283,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5331,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5379,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 5487,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5535,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5535,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5607,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5607,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5655,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5655,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5703,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5743,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5783,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5826,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 5891,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 5939,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 5939,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 5939,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 5939,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 5939,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 5939,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 5939,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 5939,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 5939,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 5939,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 6047,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6108,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6108,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6108,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6108,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 89,
+    "controls": 49,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "what are smart snacks? and why your choice matters",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "what makes a snack smart?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "everyday smart snack options",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 0,
+    "text": 12,
+    "image": 5
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "why your choice matters",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "britannia picks",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "nutrichoice millets",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "brown bread",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "more to munch on",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "5 smart indian lunch box ideas for school kids",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 10,
+   "heading": "are 50-50 biscuits a good snack? here’s what makes them so popular",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 11,
+   "heading": "do biscuits contain eggs? here is what you should know",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 12,
+   "heading": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "feeling the love: are little hearts biscuits vegetarian?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"blog sections\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "blog sections"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"01 5 smart indian lunch box ideas for school kids\" served in band \"5 smart indian lunch box ideas for school kids\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "01 5 smart indian lunch box ideas for school kids"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"02 are 50-50 biscuits a good snack? here’s what makes them so popular\" served in band \"are 50-50 biscuits a good snack? here’s what makes them so popular\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "02 are 50-50 biscuits a good snack? here’s what makes them so popular"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"03 do biscuits contain eggs? here is what you should know\" served in band \"do biscuits contain eggs? here is what you should know\", no origin link or button",
+   "band": 11,
+   "n": 1,
+   "text": "03 do biscuits contain eggs? here is what you should know"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"04 does good day biscuit contain salt? a closer look at what’s inside your favou\" served in band \"does good day biscuit contain salt? a closer look at what’s inside your favourite snack\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "04 does good day biscuit contain salt? a closer look at what’s inside your favou"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"05 feeling the love: are little hearts biscuits vegetarian?\" served in band \"feeling the love: are little hearts biscuits vegetarian?\", no origin link or button",
+   "band": 13,
+   "n": 1,
+   "text": "05 feeling the love: are little hearts biscuits vegetarian?"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 6,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 260,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 287,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 639,
+    "w": 191,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 672,
+    "w": 122,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 726,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 748,
+    "w": 242,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 770,
+    "w": 315,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 792,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 814,
+    "w": 234,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 927,
+    "w": 244,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 963,
+    "w": 85,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1338,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1361,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1384,
+    "w": 249,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1407,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1430,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1469,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1492,
+    "w": 44,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 1531,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 1558,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 1581,
+    "w": 50,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1620,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1686,
+    "w": 262,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1722,
+    "w": 91,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1755,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1778,
+    "w": 273,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1801,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1824,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1863,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1886,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 2223,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 52,
+    "y": 2293,
+    "w": 280,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2316,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2339,
+    "w": 144,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2366,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2389,
+    "w": 242,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2412,
+    "w": 270,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2435,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 2772,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 52,
+    "y": 3162,
+    "w": 165,
+    "h": 17
+   },
+   {
+    "x": 217,
+    "y": 3162,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3185,
+    "w": 274,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3208,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3235,
+    "w": 100,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 3235,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3258,
+    "w": 234,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3281,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3308,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3331,
+    "w": 229,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3358,
+    "w": 246,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3381,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3404,
+    "w": 254,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3427,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3466,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3489,
+    "w": 277,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3512,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3551,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 100,
+    "y": 3551,
+    "w": 187,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3574,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3640,
+    "w": 292,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3673,
+    "w": 304,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3696,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3719,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3742,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3765,
+    "w": 225,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3804,
+    "w": 291,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3827,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3850,
+    "w": 300,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3873,
+    "w": 186,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3912,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 108,
+    "y": 3912,
+    "w": 215,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3934,
+    "w": 173,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 4055,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4112,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4138,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4157,
+    "w": 71,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4176,
+    "w": 55,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4195,
+    "w": 106,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4219,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4272,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4298,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4317,
+    "w": 144,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4361,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4420,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4446,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4527,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4576,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4577,
+    "w": 276,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4601,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4648,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4649,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4673,
+    "w": 223,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4697,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4744,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4745,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4769,
+    "w": 182,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4816,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4817,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4841,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4865,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4912,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4913,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4937,
+    "w": 158,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 4990,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 5089,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5102,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5229,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5277,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5325,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5373,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5421,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5469,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5517,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5229,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5277,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5325,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5373,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5421,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5469,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5577,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5625,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5649,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5625,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5649,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5697,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5697,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5745,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5745,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5793,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5833,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5873,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5913,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 5981,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6136,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6156,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6195,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6195,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6215,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6195,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6215,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6195,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6215,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 260,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 287,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 639,
+    "w": 191,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 672,
+    "w": 122,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 726,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 748,
+    "w": 242,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 770,
+    "w": 315,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 792,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 814,
+    "w": 234,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 927,
+    "w": 244,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 963,
+    "w": 85,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1324,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1347,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1370,
+    "w": 249,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1393,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1416,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1455,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1478,
+    "w": 44,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 1517,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 1544,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 1567,
+    "w": 50,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1606,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1671,
+    "w": 262,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1707,
+    "w": 91,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1741,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1764,
+    "w": 273,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1787,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1810,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1849,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1872,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 2208,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 52,
+    "y": 2238,
+    "w": 280,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2261,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2284,
+    "w": 144,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2311,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2334,
+    "w": 242,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2357,
+    "w": 270,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 2380,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 2716,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 52,
+    "y": 3073,
+    "w": 160,
+    "h": 17
+   },
+   {
+    "x": 212,
+    "y": 3073,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3096,
+    "w": 274,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3119,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3146,
+    "w": 100,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 3146,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3169,
+    "w": 234,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3192,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3219,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3242,
+    "w": 229,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3269,
+    "w": 246,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3292,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3315,
+    "w": 254,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3338,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3377,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3400,
+    "w": 277,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3423,
+    "w": 284,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3462,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 100,
+    "y": 3462,
+    "w": 187,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3485,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3550,
+    "w": 292,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3584,
+    "w": 304,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3607,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3630,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3653,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3676,
+    "w": 225,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3715,
+    "w": 291,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3738,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3761,
+    "w": 300,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3784,
+    "w": 186,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3824,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 108,
+    "y": 3823,
+    "w": 228,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3847,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 3968,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4025,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4051,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4070,
+    "w": 71,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4089,
+    "w": 55,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4108,
+    "w": 106,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4132,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4185,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4211,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4230,
+    "w": 144,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4274,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4333,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4359,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4440,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4489,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4490,
+    "w": 276,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4514,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4561,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4562,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4586,
+    "w": 223,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4610,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4657,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4658,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4682,
+    "w": 182,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4729,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4730,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4754,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4778,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4825,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4826,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4850,
+    "w": 158,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 4903,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 5002,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5015,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5142,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5190,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5238,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5286,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5334,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5382,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5430,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5142,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5190,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5238,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5286,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5334,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5382,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5490,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5538,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5562,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5538,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5562,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5610,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5610,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5658,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5658,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5706,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5746,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5786,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5826,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 5894,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6049,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6069,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6108,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6108,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6128,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6108,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6128,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6108,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6128,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

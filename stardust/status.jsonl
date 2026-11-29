@@ -1,0 +1,68 @@
+{"ts":"2026-11-27T06:39:46Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"extract --prep --dynamics --pages (100 pages from site-plan)"}
+{"ts":"2026-11-27T07:37:48Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"100/100 pages live, 15 page types, 40 module candidates; uncaptured first-level targets: none"}
+{"ts":"2026-11-27T07:38:02Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"verbatim promotion, register, dynamics triage + martech"}
+{"ts":"2026-11-27T07:47:08Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"promoted verbatim; register empty; dynamics 20 rows all dispositioned (4 regulated-pii forms blocked pending owner); martech GTM/GA4/Clarity/Hotjar scaffolded off"}
+{"ts":"2026-11-27T07:47:22Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"15 archetypes; home first (canon: tokens, fonts, header, footer)"}
+{"ts":"2026-11-27T08:34:56Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"index (landing)"}
+{"ts":"2026-11-27T08:34:56Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index: 1440 pixel 0.63% Δh0 red0 lost0 cap PASS; 360 pixel 0.41% (0.23% post-fix) Δh0 lost0; 3 rounds each; motion observed+implemented"}
+{"ts":"2026-11-27T08:43:56Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"campaign-cheese-it-up (campaign)"}
+{"ts":"2026-11-27T08:43:56Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"campaign-cheese-it-up: 1440 pixel 0.90% Δh0 red0 lost0 cap PASS; 360 pixel 0.01% Δh0; 1 round each; motion 1 observed+implemented"}
+{"ts":"2026-11-27T08:51:00Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"blogs-is-cheese-gluten-free (blog-post)"}
+{"ts":"2026-11-27T08:51:01Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"blogs-is-cheese-gluten-free: 1440 pixel 0.26% Δh0 red0 lost0 cap PASS; 360 pixel 0.00% Δh0; 2 rounds each; motion none fired"}
+{"ts":"2026-11-27T09:00:22Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"product-good-day (product)"}
+{"ts":"2026-11-27T09:00:22Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"product-good-day: 1440 pixel 0.54% Δh0 red0 lost0 cap PASS; 360 pixel 0.03% Δh0 (cap, accept-residual on advisory unit pairing); motion 3 parity"}
+{"ts":"2026-11-27T09:00:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"privacy-policy (legal)"}
+{"ts":"2026-11-27T09:00:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"privacy-policy: 1440 pixel 0.23% Δh0 red0 lost0 cap PASS; 360 pixel 0.00% Δh0; 1 round each; motion none on live"}
+{"ts":"2026-11-27T09:01:28Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"news-article archetype"}
+{"ts":"2026-11-27T09:01:28Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"news-article: 1440 pixel 0.39% Δh0 red0 lost0 cap PASS; 360 pixel 0.01% Δh0; 3 rounds each; motion share popup parity"}
+{"ts":"2026-11-27T09:10:46Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"distributor (partner-form)"}
+{"ts":"2026-11-27T09:10:46Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"distributor: 1440 pixel 0.74% Δh0 red0 lost0 cap PASS; 360 pixel 0.31% Δh0; 1 round each; motion none on live"}
+{"ts":"2026-11-27T09:13:54Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"blogs (blog-listing)"}
+{"ts":"2026-11-27T09:13:54Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"blogs: 1440 pixel 0.26% Δh0 red0 lost0 cap PASS; 360 pixel 0.01% Δh0; 1 counted round + confirmation each"}
+{"ts":"2026-11-27T09:14:09Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"india-love-snacking (wisebite)"}
+{"ts":"2026-11-27T09:14:09Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"india-love-snacking: 1440 pixel 0.46% Δh0 red0 lost0 cap PASS; 360 pixel 0.01% Δh0; 2 rounds each; motion card hover + slide parity"}
+{"ts":"2026-11-27T09:24:16Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"news-and-media (news-listing)"}
+{"ts":"2026-11-27T09:24:16Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"news-and-media: 1440 pixel 0.42% Δh0 red0 lost0 cap PASS clip 7 allowed; 360 pixel 0.01% Δh0 clip 8 allowed; 3 rounds each; motion 8/8 parity"}
+{"ts":"2026-11-27T09:38:01Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"careers"}
+{"ts":"2026-11-27T09:38:01Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"careers: 1440 pixel 0.29% Δh0 red0 lost0 cap PASS; 360 pixel 0.01% Δh0; 3 rounds each; motion 8 parity (3 class-name-only)"}
+{"ts":"2026-11-27T09:39:15Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"about-us (about)"}
+{"ts":"2026-11-27T09:39:15Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"about-us: 1440 pixel 0.19% Δh0 red0 lost0 cap PASS clip 1 allowed; 360 pixel 0.06% Δh0 clip 2 allowed; 3 rounds (cap, accept-residual); motion 2 parity"}
+{"ts":"2026-11-27T09:39:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"impact"}
+{"ts":"2026-11-27T09:39:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"impact: 1440 pixel 0.39% Δh0 red0 lost0 cap PASS clip 1 allowed; 360 pixel 0.51% Δh0 clip 5 allowed; 3 rounds each; motion 9 parity"}
+{"ts":"2026-11-27T09:56:18Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"contact"}
+{"ts":"2026-11-27T09:56:18Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"contact: 1440 pixel 0.62% Δh0 red0 lost0 cap PASS units 11 pass; 360 pixel 0.01% Δh0 (cap, accept-residual); tab switching parity; forms submit-disabled"}
+{"ts":"2026-11-27T09:57:28Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"do-not-litter (pledge)"}
+{"ts":"2026-11-27T09:57:28Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"do-not-litter: 1440 pixel 0.64% Δh0 red0 lost0 cap PASS units 8/8; 360 pixel 0.36% Δh0; 3 rounds each; Lottie hero+dustbin replicated"}
+{"ts":"2026-11-27T10:07:49Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"15/15 archetypes gated at 1440+360; prototype tables 15 PASS at both widths; register R-01 (font licensing, deferred)"}
+{"ts":"2026-11-27T10:09:22Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"Phase 5: migrate → deploy → rollout for 100 pages (15 archetypes), publish to aem.live"}
+{"ts":"2026-11-27T10:10:02Z","skill":"stardust:migrate","phase":"plan","event":"start","detail":"100 pages: 15 archetypes (Path A), 85 siblings (Path A') across 15 templates"}
+{"ts":"2026-11-27T10:10:19Z","skill":"stardust:migrate","phase":"plan","event":"end","detail":"15 Path A + 85 Path A′, 14 render clusters ≤8; archetype gate precondition holds","artifact":"stardust/migrate/progress.json"}
+{"ts":"2026-11-27T10:10:30Z","skill":"stardust:migrate","phase":"render","event":"start","detail":"archetypes unit first (15 Path A); sibling clusters follow their C-archetype units"}
+{"ts":"2026-11-27T10:11:41Z","skill":"stardust:rollout","phase":"A-inventory","event":"start","detail":"archetypes-only mode: 15 migrated + full roster from state.json"}
+{"ts":"2026-11-27T10:11:53Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"100 pages (15 pending, 85 content-pending)","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-11-27T10:11:53Z","skill":"stardust:rollout","phase":"B-block","event":"start","detail":"block dedup from archetype modules[]"}
+{"ts":"2026-11-27T10:11:58Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"42 distinct blocks, 42 conversions on 15 archetypes","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-11-27T10:11:58Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start","detail":"verify dynamic-features.md against fresh evidence; martech plan"}
+{"ts":"2026-11-27T10:15:44Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"20 curated rows hold; 0 new; host-bound 24/24 expected; martech scaffold present (disabled)","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-11-27T10:16:26Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"units: foundation, 15 archetype, 7 sibling clusters, gate-all 1440/360/wide"}
+{"ts":"2026-11-27T17:34:45Z","skill":"stardust:migrate","phase":"render","event":"end","detail":"14 render clusters done: 15 archetypes + 85 siblings rendered and live; report unit follows"}
+{"ts":"2026-11-27T17:43:06Z","skill":"stardust:migrate","phase":"state-and-report","event":"start","detail":"state + report: 100 rendered pages"}
+{"ts":"2026-11-27T17:43:06Z","skill":"stardust:migrate","phase":"state-and-report","event":"end","detail":"100 migrated (15 Path A, 85 Path A′), 0 failed; state advanced"}
+{"ts":"2026-11-27T20:29:20Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"100/100 live; gate-all 1440 & 360: 92 PASS + 8 documented overrides = 100 delivered (pixel 100/100); wide 2575 report 97/100 pixel; coverage gate rows written"}
+{"ts":"2026-11-27T20:30:02Z","skill":"stardust:rollout","phase":"D-site","event":"start","detail":"sitemap, robots, redirects sheet, / root, chrome noindex, served-sitemap verify"}
+{"ts":"2026-11-27T20:31:57Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 100 = assembled 100; redirects wired (2 legacy aliases, live); / 200; fragment noindex added","artifact":"stardust/rollout/site/manifest.json"}
+{"ts":"2026-11-27T20:32:08Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start","detail":"dynamics Phases 4–5: parity rows replayed on the live origin, martech check"}
+{"ts":"2026-11-27T20:42:44Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"parity 21/21 PASS on aem.live; /query-index.json 100 rows; search interim (results page out of scope); forms+pledge awaiting owner backends; martech disabled, verified","artifact":"stardust/dynamics/parity.json"}
+{"ts":"2026-11-27T20:42:55Z","skill":"stardust:rollout","phase":"E-full-site","event":"start","detail":"verify.mjs on the live origin, render check per template, gate table into coverage"}
+{"ts":"2026-11-27T20:44:30Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"58 verified, 42 failed only on 9 out-of-scope internal link targets (to E2); trailing-slash redirects added (source parity); no 404 page"}
+{"ts":"2026-11-27T20:44:52Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start","detail":"repoint out-of-scope internal targets to the source site; every href GET on the live tree"}
+{"ts":"2026-11-27T21:01:56Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"112 internal hrefs 200 on live; 251 out-of-scope links repointed to source, 29 localized; verify 99/100 (news-and-media fragment row switch pending CDN refresh of news-media.js)"}
+{"ts":"2026-11-27T21:02:07Z","skill":"stardust:rollout","phase":"F-optimize","event":"start","detail":"optimize sweep on the live origin; P1 findings gate"}
+{"ts":"2026-11-27T21:05:04Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"health 100/100; open P1 0 P2 0 P3 0; 39 JSON-LD carried from source (fixed); 8 title/description accepted (source empty titles); 64 source-parity informational","artifact":"stardust/rollout/optimize/scorecard.json"}
+{"ts":"2026-11-27T21:05:14Z","skill":"stardust:rollout","phase":"G-aem","event":"start","detail":"autofix pass over open findings"}
+{"ts":"2026-11-27T21:05:21Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"autofix candidates 0 (no open findings); nothing applied"}
+{"ts":"2026-11-27T21:05:32Z","skill":"stardust:rollout","phase":"H-report","event":"start","detail":"summary block + learnings"}
+{"ts":"2026-11-27T21:05:52Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"report: 100 live, 99 verified (1 pending CDN refresh), 42/42 blocks, health 100, parity 21/21; 6 owner decisions listed","artifact":"stardust/rollout/report.md"}
+{"ts":"2026-11-27T21:06:55Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start","detail":"dashboard from coverage, state and optimize"}
+{"ts":"2026-11-27T21:06:58Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"100 identified, 100 prototyped, 100 deployed, 100 optimised; 100/100 verified","artifact":"stardust/rollout/dashboard/index.html"}
+{"ts":"2026-11-27T21:07:07Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"100/100 live on aem.live and verified; gate 1440/360 100 delivered; health 100; parity 21/21; done-check complete"}

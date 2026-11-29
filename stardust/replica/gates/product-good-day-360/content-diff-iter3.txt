@@ -1,0 +1,164 @@
+[live-session] waiting to pace live navigations to www.britannia.co.in (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 766 ms
+
+Content diff @ 360px (profile "generic", roots: .main-wrapper, header, footer)
+root ".main-wrapper"
+  source: 54 text nodes — 9 headings, 4 eyebrows, 5 CTAs, 36 body; 82 img
+  build: 54 text nodes — 9 headings, 4 eyebrows, 5 CTAs, 36 body; 41 img
+  editable texts (outermost h*/p/ul/ol): source 39 / build 36
+  attributes (placeholder/aria-label/title): source 14 / build 14; icons: source 41 / build 16
+  accepted (invisible, nothing lost): 12 SAME IMAGE — "data:image/svg+xml… ↔ Facebook_New_ba9fbd07f0.svg", "data:image/svg+xml… ↔ Youtube_New_44d43d789b.svg", "data:image/svg+xml… ↔ Insta_New_44793a4289.svg", "data:image/svg+xml… ↔ Twitter_New_d1b847ef4d.svg" …
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 106 text nodes — 0 headings, 2 eyebrows, 88 CTAs, 16 body; 81 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 4; icons: source 0 / build 6
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 123 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 35 (owner 23, auto 12) · advisory 123
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Products" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Submit" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟡 EDITABLE COUNT [.main-wrapper]: build has 36 outermost editable element(s) vs 39 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (40×20) vs build image data:image/gif… (40×20) at "chunkies coconut good day fruit & nut go". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [.main-wrapper]: source image image (60×60) at "vegetarian" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.main-wrapper]: source image image (60×60) at "zero trans fat" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew cookies | tamil". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew cookies | telugu". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (60×60) vs build image playicon-w64.webp (60×60) at "good day cashew almond | hindi". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Products" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "< Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="britannia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="SEARCH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image humburger.svg (36×36) at "button#1" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image search.svg (22×36) at "button#2" has no source source. Build-only icon — confirm it is intended.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image sizer <img> (transparent data:image/svg+xml) precedes each banner social glyph inside its <button>; the sizer pairs with the build's real glyph (accepted SAME IMAGE) leaving the live real svg unpaired — build carries Facebook/Youtube/Instagram/Twitter svgs once, same 61x61 box at 360 / 78x78 at 1440.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image sizer <img> (transparent data:image/svg+xml) precedes each banner social glyph inside its <button>; the sizer pairs with the build's real glyph (accepted SAME IMAGE) leaving the live real svg unpaired — build carries Facebook/Youtube/Instagram/Twitter svgs once, same 61x61 box at 360 / 78x78 at 1440.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image sizer <img> (transparent data:image/svg+xml) precedes each banner social glyph inside its <button>; the sizer pairs with the build's real glyph (accepted SAME IMAGE) leaving the live real svg unpaired — build carries Facebook/Youtube/Instagram/Twitter svgs once, same 61x61 box at 360 / 78x78 at 1440.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image sizer <img> (transparent data:image/svg+xml) precedes each banner social glyph inside its <button>; the sizer pairs with the build's real glyph (accepted SAME IMAGE) leaving the live real svg unpaired — build carries Facebook/Youtube/Instagram/Twitter svgs once, same 61x61 box at 360 / 78x78 at 1440.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image renders a transparent data:image/svg+xml sizer <img> beside every real image; the sizer pairs with the build's real glyph (SAME IMAGE, accepted) and leaves the live real <img> unpaired — the build carries the real glyph once at the same anchor (40x40 in the white circle), nothing lost.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image renders a transparent data:image/svg+xml sizer <img> beside every real image; the sizer pairs with the build's real glyph (SAME IMAGE, accepted) and leaves the live real <img> unpaired — the build carries the real glyph once at the same anchor (40x40 in the white circle), nothing lost.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live next/image renders a transparent data:image/svg+xml sizer <img> beside every real image; the sizer pairs with the build's real glyph (SAME IMAGE, accepted) and leaves the live real <img> unpaired — the build carries the real glyph once at the same anchor (40x40 in the white circle), nothing lost.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): product-good-day: live mobile variant <select> carries a next/image lazy 1x1 data:image/gif placeholder (never swapped at capture) plus its sizer; the build mirrors the placeholder (capture-state policy) once — the extra live sizer <img> paints nothing. restoreAtDelivery: selected-variant thumbnail.

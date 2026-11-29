@@ -1,0 +1,323 @@
+{
+  "a": "stardust/replica/gates/all-1440/about-us/origin.png",
+  "b": "stardust/replica/gates/all-1440/about-us/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6363,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 176234,
+  "pct": 2.04,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/about-us/diff.png",
+  "masks": [
+    {
+      "yA": 92,
+      "h": 376,
+      "yB": 92
+    }
+  ],
+  "maskedRows": 376,
+  "textPct": 0.69,
+  "textBoxes": 126,
+  "textPixels": 655854,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 22
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6363,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.04,
+    "differingPixels": 176234,
+    "compared": {
+      "width": 1440,
+      "height": 6363,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 22,
+        "unaligned": 22
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6363,
+        "pct": 0.4,
+        "unaligned": 0.4
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 2.04,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 4.92%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/about-us",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/about-us",
+      "source": "https://www.britannia.co.in/about-us",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "05018a5ca79710c8",
+      "override": "74234e98afe7498f",
+      "units": "867d981d11a64b06",
+      "options": "8a9d0203c520c6bb",
+      "reference": "2e5df9f2876f02b5",
+      "archetype": "9c0352ef84d7f776",
+      "captures": "f825cddb8d0f3234",
+      "instruments": "19645e9845285b49",
+      "page content": "75719c67bab515ba",
+      "shared code": "e320954b41e01340",
+      "block about-hero": "d38b2863605821b6",
+      "block about-pillars": "c7321dc2d718328a",
+      "block about-whoweare": "73a02c68b480c301",
+      "block awards": "edce9b9cc0d00235",
+      "block joint-venture": "bd342307e279fe09",
+      "block leadership": "e1b02806580aa9d2",
+      "block milestones": "38b1e4371f80abd3",
+      "block wadia-group": "ef22326b031fa7e0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 1,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 2,
+          "textNodes": 101,
+          "controls": 57,
+          "total": 1
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLIPPED",
+            "advisory": false,
+            "n": 1,
+            "clipper": "div.about-pillars.block",
+            "path": "div.pl-container > div.pl-heading > div.pl-title > h2#initiatives",
+            "text": "initiatives",
+            "cutMin": 6,
+            "cutMax": 6
+          },
+          {
+            "kind": "TEXT COLLAPSED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.jv-venture-text",
+            "path": "div.jv-row > div.jv-joint-venture-box > div.jv-venture-text > p",
+            "text": "britannia enters jv with bel sa to manufacture and sell chee",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 1,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 2,
+          "textNodes": 101,
+          "controls": 56,
+          "total": 1
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 15,
+          "within": 56,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:38:31.881Z"
+  }
+}

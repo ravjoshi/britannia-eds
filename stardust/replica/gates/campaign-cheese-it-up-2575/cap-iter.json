@@ -1,0 +1,155 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T08:42:37.137Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/campaign/cheese-it-up",
+      "http://localhost:8791/campaign-cheese-it-up-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/campaign/cheese-it-up",
+    "http://localhost:8791/campaign-cheese-it-up-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 4,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div > div.main-wrapper > div.flex.flex-col-reverse > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div > div.main-wrapper > div.flex.flex-col-reverse > div",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 260,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 34
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > main.main-wrapper",
+      "isBody": false,
+      "leaves": 4,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main.main-wrapper > div.campaign-banner > div.campaign-banner__content",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > main.main-wrapper > div.campaign-banner > div.campaign-banner__media",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 260,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 30
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "fluid on both sides — no wrapper, no shared module cap",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/campaign-cheese-it-up-2575/cap-iter.json"
+}

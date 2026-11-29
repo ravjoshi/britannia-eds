@@ -1,0 +1,49 @@
+origin: cached product-good-day-1440-units (2026-11-27T08:55:22.645Z)
+unit-geometry @ 1440px, tol 4px — https://www.britannia.co.in/product/good-day vs http://localhost:8791/product-good-day-proposed.html
+unit 1 of product-tale-card (advisory) .BrandCampaigns_card-item__7cXVj=.pdp-tale: origin 42,1711 439×320 vs served 42,1711 439×320 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 190,101 60×60 | 20,20 399×230 | -170 | -81 | +339 | +170 | ✗ |
+| image "play" | 190,101 60×60 | 189,101 60×60 | -1 | 0 | 0 | 0 | ✓ |
+| text "good day chocochip cookies | hindi" | 20,270 399×30 | 20,270 399×30 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#3" | 20,20 399×299 | — | | | | | ✗ missing |
+| image "image:img#4" | 20,20 399×230 | — | | | | | ✗ missing |
+unit 2 of product-tale-card (advisory) .BrandCampaigns_card-item__7cXVj=.pdp-tale: origin 501,1711 439×320 vs served 501,1711 439×320 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 190,101 60×60 | 189,101 60×60 | -1 | 0 | 0 | 0 | ✓ |
+| image "play" | 190,101 60×60 | 20,20 399×230 | -170 | -81 | +339 | +170 | ✗ |
+| text "good day cashew cookies | hindi" | 20,270 399×30 | 20,270 399×30 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#3" | 20,20 399×218 | — | | | | | ✗ missing |
+| image "screenshot 2022-08-11 at 12.07.23 am" | 20,20 399×230 | — | | | | | ✗ missing |
+unit 3 of product-tale-card (advisory) .BrandCampaigns_card-item__7cXVj=.pdp-tale: origin 960,1711 439×320 vs served 959,1711 439×320 → Δx -1 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 190,101 60×60 | 189,101 60×60 | -1 | 0 | 0 | 0 | ✓ |
+| image "play" | 190,101 60×60 | 20,20 399×230 | -170 | -81 | +339 | +170 | ✗ |
+| text "good day cashew cookies | hindi" | 20,270 399×30 | 20,270 399×30 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#3" | 20,20 399×215 | — | | | | | ✗ missing |
+| image "screenshot 2022-08-11 at 12.09.00 am" | 20,20 399×230 | — | | | | | ✗ missing |
+unit 1 of product-related-brand (advisory) .RelatedBrand_brand-item__FIBmH=.pdp-brand: origin 135,2287 250×198 vs served 135,2287 250×198 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.RelatedBrand_brand-link__ohN7" | 2,2 246×194 | 2,2 246×194 | 0 | 0 | 0 | 0 | ✓ |
+| heading "milk bikis" | 70,18 110×42 | 70,18 110×42 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | 50,72 150×100 | 50,72 150×100 | 0 | 0 | 0 | 0 | ✓ |
+| image "britannia milk bikis biscuits" | 50,72 150×100 | — | | | | | ✗ missing |
+unit 2 of product-related-brand (advisory) .RelatedBrand_brand-item__FIBmH=.pdp-brand: origin 595,2287 250×198 vs served 595,2287 250×198 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.RelatedBrand_brand-link__ohN7" | 2,2 246×194 | 2,2 246×194 | 0 | 0 | 0 | 0 | ✓ |
+| heading "marie gold" | 64,18 122×42 | 64,18 122×42 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | 50,72 150×100 | 50,72 150×100 | 0 | 0 | 0 | 0 | ✓ |
+| image "britannia marie gold biscuit alt new" | 50,72 150×100 | — | | | | | ✗ missing |
+unit 3 of product-related-brand (advisory) .RelatedBrand_brand-item__FIBmH=.pdp-brand: origin 1055,2287 250×198 vs served 1055,2287 250×198 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 3 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.RelatedBrand_brand-link__ohN7" | 2,2 246×194 | 2,2 246×194 | 0 | 0 | 0 | 0 | ✓ |
+| heading "nutrichoice" | 57,18 135×42 | 57,18 135×42 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img#1" | 50,72 150×100 | 50,72 150×100 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-contain#1" | 50,72 150×100 | — | | | | | ✗ missing |
+Units: 6 compared; elements within 15, off 3, hidden 0, missing 9 → PASS (advisory deltas)
+json → stardust/replica/gates/product-good-day-1440/units-iter3.json

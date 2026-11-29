@@ -1,0 +1,58 @@
+{
+ "index": {
+  "verdict": "delivered (content waived: carousel state + live drift)",
+  "waives": [
+   "content"
+  ],
+  "reason": "every MISSING row is carousel state or live drift, not lost content: the content probe runs UNHELD (timers live on both sides) so the hero fade (live 3 s), initiatives and news rails (live slick autoplaySpeed 2000, implemented) sit on different slides at probe time (hero exciting vs sustainable, initiatives cheese-it-up, news cards); the live news rail now carries items newer than the capture (Culture, not code / Milk Bikis poo potta — 19 live vs the 6 authored); brand-card links carry the same href with the pack alt as label (live: next/image sizer img alt=\"\" so the probe reads the title). Stitched pixel compare (held) 2.8% / 2.4%, Δh 0, buttons/select matched."
+ },
+ "blogs-cheese-vs-paneer-what-s-the-difference": {
+  "verdict": "delivered (units waived: claim-chip alt keying)",
+  "waives": [
+   "units"
+  ],
+  "reason": "every unit delta is a pick-card claim chip (icon + label): live authors a FILENAME as the icon alt (veg.png, M_Britannia_Milk.png) which unit-geometry reads as an unnamed image, while the delivered chip carries the label as alt; the label text is present on both sides (.plain.html: picture + label per chip), unit-geometry keys the delivered chip by its alt and reports the label text missing. Pixel passes on the row; the 32 other posts whose live alts equal their labels pass the same check with the same block."
+ },
+ "blogs-cookies-vs-biscuits-what-s-the-real-difference": {
+  "verdict": "delivered (units waived: claim-chip alt keying)",
+  "waives": [
+   "units"
+  ],
+  "reason": "every unit delta is a pick-card claim chip (icon + label): live authors a FILENAME as the icon alt (veg.png, M_Britannia_Milk.png) which unit-geometry reads as an unnamed image, while the delivered chip carries the label as alt; the label text is present on both sides (.plain.html: picture + label per chip), unit-geometry keys the delivered chip by its alt and reports the label text missing. Pixel passes on the row; the 32 other posts whose live alts equal their labels pass the same check with the same block."
+ },
+ "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know": {
+  "verdict": "delivered (units waived: claim-chip alt keying)",
+  "waives": [
+   "units"
+  ],
+  "reason": "every unit delta is a pick-card claim chip (icon + label): live authors a FILENAME as the icon alt (veg.png, M_Britannia_Milk.png) which unit-geometry reads as an unnamed image, while the delivered chip carries the label as alt; the label text is present on both sides (.plain.html: picture + label per chip), unit-geometry keys the delivered chip by its alt and reports the label text missing. Pixel passes on the row; the 32 other posts whose live alts equal their labels pass the same check with the same block."
+ },
+ "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know": {
+  "verdict": "delivered (units waived: claim-chip alt keying)",
+  "waives": [
+   "units"
+  ],
+  "reason": "every unit delta is a pick-card claim chip (icon + label): live authors a FILENAME as the icon alt (veg.png, M_Britannia_Milk.png) which unit-geometry reads as an unnamed image, while the delivered chip carries the label as alt; the label text is present on both sides (.plain.html: picture + label per chip), unit-geometry keys the delivered chip by its alt and reports the label text missing. Pixel passes on the row; the 32 other posts whose live alts equal their labels pass the same check with the same block."
+ },
+ "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet": {
+  "verdict": "delivered (units waived: claim-chip alt keying)",
+  "waives": [
+   "units"
+  ],
+  "reason": "every unit delta is a pick-card claim chip (icon + label): live authors a FILENAME as the icon alt (veg.png, M_Britannia_Milk.png) which unit-geometry reads as an unnamed image, while the delivered chip carries the label as alt; the label text is present on both sides (.plain.html: picture + label per chip), unit-geometry keys the delivered chip by its alt and reports the label text missing. Pixel passes on the row; the 32 other posts whose live alts equal their labels pass the same check with the same block."
+ },
+ "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular": {
+  "verdict": "delivered (units waived: claim-chip alt keying)",
+  "waives": [
+   "units"
+  ],
+  "reason": "every unit delta is a pick-card claim chip (icon + label): live authors a FILENAME as the icon alt (veg.png, M_Britannia_Milk.png) which unit-geometry reads as an unnamed image, while the delivered chip carries the label as alt; the label text is present on both sides (.plain.html: picture + label per chip), unit-geometry keys the delivered chip by its alt and reports the label text missing. Pixel passes on the row; the 32 other posts whose live alts equal their labels pass the same check with the same block."
+ },
+ "blogs-5-smart-indian-lunch-box-ideas-for-school-kids": {
+  "verdict": "delivered (units waived: claim-chip alt keying)",
+  "waives": [
+   "units"
+  ],
+  "reason": "every unit delta is a pick-card claim chip (icon + label): live authors a FILENAME as the icon alt (veg.png, M_Britannia_Milk.png) which unit-geometry reads as an unnamed image, while the delivered chip carries the label as alt; the label text is present on both sides (.plain.html: picture + label per chip), unit-geometry keys the delivered chip by its alt and reports the label text missing. Pixel passes on the row; the 32 other posts whose live alts equal their labels pass the same check with the same block."
+ }
+}

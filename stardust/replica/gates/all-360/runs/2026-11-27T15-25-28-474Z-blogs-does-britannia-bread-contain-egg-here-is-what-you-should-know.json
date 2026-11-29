@@ -1,0 +1,1040 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-27T15:25:28.474Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.britannia.co.in",
+    "eds": "https://main--ca56cd07--aemcoder.aem.page",
+    "edsHostOverride": "https://main--ca56cd07--aemcoder.aem.page",
+    "only": [
+      "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "blogs-does-cheese-have-lactose-what-you-should-know",
+      "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "blogs-is-cheese-gluten-free"
+    ]
+  },
+  "totals": {
+    "pages": 9,
+    "pass": 7,
+    "pixelOnlyPass": 9,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 2,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 3,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 7
+  },
+  "rows": [
+    {
+      "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "path": "/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.92,
+      "textPct": 17.71,
+      "heightDelta": -8,
+      "originH": 4934,
+      "edsH": 4942,
+      "alignedPct": 1.39,
+      "alignedUsed": true,
+      "totalShift": 12,
+      "steps": [
+        {
+          "y": 1171,
+          "shift": 5,
+          "cumulative": 5
+        },
+        {
+          "y": 1370,
+          "shift": -1,
+          "cumulative": 4
+        },
+        {
+          "y": 1769,
+          "shift": 2,
+          "cumulative": 6
+        },
+        {
+          "y": 1935,
+          "shift": 1,
+          "cumulative": 7
+        },
+        {
+          "y": 2290,
+          "shift": -1,
+          "cumulative": 6
+        },
+        {
+          "y": 2726,
+          "shift": 2,
+          "cumulative": 8
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 246,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:18.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "path": "/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.28,
+      "textPct": 0.08,
+      "heightDelta": 0,
+      "originH": 4972,
+      "edsH": 4972,
+      "alignedPct": 0.28,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 4,
+      "clipPass": false,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "clip"
+      ],
+      "unwaived": [
+        "clip"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "clipped 4 (text 3, controls 1)"
+      ],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 3,
+          "clipper": "p",
+          "path": "main > div.blog-body.pimg > div.default-content-wrapper > p",
+          "text": "the",
+          "cutMin": 17,
+          "cutMax": 17
+        },
+        {
+          "kind": "CONTROL HIDDEN",
+          "advisory": false,
+          "n": 1,
+          "clipper": "p",
+          "path": "div.blog-body.pimg > div.default-content-wrapper > p > a",
+          "text": "britannia wheat flour bread",
+          "cutMin": 17,
+          "cutMax": 17
+        }
+      ],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "blogs-does-cheese-have-lactose-what-you-should-know",
+      "path": "/blogs/does-cheese-have-lactose-what-you-should-know",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.13,
+      "textPct": 20.41,
+      "heightDelta": 33,
+      "originH": 5955,
+      "edsH": 5922,
+      "alignedPct": 2,
+      "alignedUsed": true,
+      "totalShift": 45,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1290,
+          "shift": -21,
+          "cumulative": -20
+        },
+        {
+          "y": 1637,
+          "shift": 1,
+          "cumulative": -19
+        },
+        {
+          "y": 1939,
+          "shift": -1,
+          "cumulative": -20
+        },
+        {
+          "y": 2297,
+          "shift": 1,
+          "cumulative": -19
+        },
+        {
+          "y": 2607,
+          "shift": 2,
+          "cumulative": -17
+        },
+        {
+          "y": 3009,
+          "shift": -16,
+          "cumulative": -33
+        },
+        {
+          "y": 3353,
+          "shift": 1,
+          "cumulative": -32
+        },
+        {
+          "y": 3777,
+          "shift": -1,
+          "cumulative": -33
+        }
+      ],
+      "offsetBound": 60,
+      "offsetTolerance": 297,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 22,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-does-cheese-have-lactose-what-you-should-know",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:24.4%",
+        "1500-2000:31.4%",
+        "2000-2500:28.5%",
+        "2500-3000:16.1%",
+        "3000-3500:42%",
+        "3500-4000:20.3%",
+        "4000-4500:21.9%",
+        "4500-5000:21.5%",
+        "5500-5922:18.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "path": "/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.8,
+      "textPct": 9.63,
+      "heightDelta": -8,
+      "originH": 5468,
+      "edsH": 5476,
+      "alignedPct": 0.42,
+      "alignedUsed": true,
+      "totalShift": 8,
+      "steps": [
+        {
+          "y": 2856,
+          "shift": 8,
+          "cumulative": 8
+        }
+      ],
+      "offsetBound": 55,
+      "offsetTolerance": 273,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 2,
+      "clipPass": false,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "clip"
+      ],
+      "unwaived": [
+        "clip"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "clipped 2 (text 2, controls 0)"
+      ],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 1,
+          "clipper": "p",
+          "path": "div.blog-body.pimg > div.default-content-wrapper > p > strong",
+          "text": "convenient dairy option:",
+          "cutMin": 17,
+          "cutMax": 17
+        },
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 1,
+          "clipper": "p",
+          "path": "main > div.blog-body.pimg > div.default-content-wrapper > p",
+          "text": "cheese is a ready-to-eat dairy product that can be incorpora",
+          "cutMin": 17,
+          "cutMax": 17
+        }
+      ],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 22,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "path": "/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.2,
+      "textPct": 20.68,
+      "heightDelta": 21,
+      "originH": 5579,
+      "edsH": 5558,
+      "alignedPct": 2.02,
+      "alignedUsed": true,
+      "totalShift": 73,
+      "steps": [
+        {
+          "y": 946,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1050,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 1508,
+          "shift": -22,
+          "cumulative": -22
+        },
+        {
+          "y": 2358,
+          "shift": -23,
+          "cumulative": -45
+        },
+        {
+          "y": 2903,
+          "shift": 24,
+          "cumulative": -21
+        },
+        {
+          "y": 3075,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 3425,
+          "shift": -1,
+          "cumulative": -21
+        }
+      ],
+      "offsetBound": 56,
+      "offsetTolerance": 278,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 73px total, largest step 24px (strict bound 56px, tolerance 278px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:16%",
+        "2000-2500:28%",
+        "2500-3000:29.4%",
+        "3500-4000:21.6%",
+        "4000-4500:19%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "path": "/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.68,
+      "textPct": 12.17,
+      "heightDelta": -1,
+      "originH": 6506,
+      "edsH": 6507,
+      "alignedPct": 1.47,
+      "alignedUsed": true,
+      "totalShift": 45,
+      "steps": [
+        {
+          "y": 2724,
+          "shift": 23,
+          "cumulative": 23
+        },
+        {
+          "y": 4186,
+          "shift": -22,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 325,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 26,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:22.4%",
+        "3500-4000:19.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "path": "/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.76,
+      "textPct": 16.13,
+      "heightDelta": 11,
+      "originH": 6173,
+      "edsH": 6162,
+      "alignedPct": 1.54,
+      "alignedUsed": true,
+      "totalShift": 23,
+      "steps": [
+        {
+          "y": 1034,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2429,
+          "shift": -17,
+          "cumulative": -16
+        },
+        {
+          "y": 3535,
+          "shift": 2,
+          "cumulative": -14
+        },
+        {
+          "y": 3619,
+          "shift": 1,
+          "cumulative": -13
+        },
+        {
+          "y": 4070,
+          "shift": 2,
+          "cumulative": -11
+        }
+      ],
+      "offsetBound": 62,
+      "offsetTolerance": 308,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 17,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:34.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "path": "/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.57,
+      "textPct": 23.17,
+      "heightDelta": 102,
+      "originH": 5716,
+      "edsH": 5614,
+      "alignedPct": 2.07,
+      "alignedUsed": true,
+      "totalShift": 102,
+      "steps": [
+        {
+          "y": 1326,
+          "shift": -14,
+          "cumulative": -14
+        },
+        {
+          "y": 1663,
+          "shift": -1,
+          "cumulative": -15
+        },
+        {
+          "y": 2072,
+          "shift": -22,
+          "cumulative": -37
+        },
+        {
+          "y": 2396,
+          "shift": -1,
+          "cumulative": -38
+        },
+        {
+          "y": 2815,
+          "shift": -22,
+          "cumulative": -60
+        },
+        {
+          "y": 3395,
+          "shift": -42,
+          "cumulative": -102
+        }
+      ],
+      "offsetBound": 57,
+      "offsetTolerance": 285,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 102px total, largest step 42px (strict bound 57px, tolerance 285px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 23,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:34.1%",
+        "2000-2500:26.8%",
+        "2500-3000:42.7%",
+        "3500-4000:36.9%",
+        "4000-4500:24.6%",
+        "4500-5000:20%",
+        "5500-5614:65.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-is-cheese-gluten-free",
+      "path": "/blogs/is-cheese-gluten-free",
+      "template": "blogs-is-cheese-gluten-free",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.99,
+      "textPct": 16.17,
+      "heightDelta": 18,
+      "originH": 6399,
+      "edsH": 6381,
+      "alignedPct": 1.9,
+      "alignedUsed": true,
+      "totalShift": 30,
+      "steps": [
+        {
+          "y": 860,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1226,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2542,
+          "shift": -23,
+          "cumulative": -23
+        },
+        {
+          "y": 3499,
+          "shift": 2,
+          "cumulative": -21
+        },
+        {
+          "y": 3715,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 4096,
+          "shift": 2,
+          "cumulative": -18
+        }
+      ],
+      "offsetBound": 64,
+      "offsetTolerance": 319,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 22,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/blogs-is-cheese-gluten-free-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:18.2%",
+        "4500-5000:15.6%"
+      ],
+      "error": null
+    }
+  ]
+}

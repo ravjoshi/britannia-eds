@@ -1,0 +1,1020 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 1,
+    "concurrency": 1
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.britannia.co.in/images/brit-fav.ico",
+    "file": "assets/favicon.ico"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 1,
+    "pagesWithSameSiteData": 1,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 1,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/impact.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/impact.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/about-us.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/about-us.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/investors/financial-performance/financial-results.json",
+        "query": [
+          "subtabs",
+          "tabs"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/investors/financial-performance/financial-results.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/wisebite.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/wisebite.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/article/research-and-development.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/article/research-and-development.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/1472cf1e39b658d4.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/1472cf1e39b658d4.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/598d950960b0cee3.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/598d950960b0cee3.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/d7fe4a0a8a050b16.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/d7fe4a0a8a050b16.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/acc6f3b3dd421d71.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/acc6f3b3dd421d71.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/33573c0a16970f26.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/33573c0a16970f26.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "ec_mode",
+          "ecid",
+          "em",
+          "emd",
+          "en",
+          "frm",
+          "gaf",
+          "gcd",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/7d85f33f984648ce.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/7d85f33f984648ce.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/37db20e5f52db6ec.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/37db20e5f52db6ec.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/586f99a262047c78.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/586f99a262047c78.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/f8aee2f66a30e49b.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/f8aee2f66a30e49b.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/b9ab44298ae36e2e.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/b9ab44298ae36e2e.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/ffebff501ac7ef0c.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/ffebff501ac7ef0c.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/dca45701ea0efd6e.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/dca45701ea0efd6e.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/index.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/index.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/careers.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/careers.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/contact.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/contact.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/news-and-media.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/news-and-media.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/static/css/dafcb0092afdae69.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/static/css/dafcb0092afdae69.css",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/her-store.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/her-store.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/har-pocket-ab-dustbin.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/har-pocket-ab-dustbin.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/britannia-a-eye.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/britannia-a-eye.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/nutri-plus.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/nutri-plus.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.britannia.co.in",
+        "path": "/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/personalized-diet-charts-by-nutri-choice.json",
+        "query": [
+          "slug"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.britannia.co.in/_next/data/xU2XlRW55dZm0J9H47R4f/campaign/personalized-diet-charts-by-nutri-choice.json",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "host": "static.hotjar.com",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "next",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "__NEXT_DATA__",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "name": "dataLayer",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      }
+    ],
+    "formTargets": []
+  },
+  "visionCheck": [
+    {
+      "slug": "about-us",
+      "verdict": "ok",
+      "notes": "Hero photo collage, h1 matches; leadership grid, initiatives, Wadia group, awards, JVs all render."
+    },
+    {
+      "slug": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "verdict": "ok",
+      "notes": "Press article template rendered; logo ok; red title band matches h1; inline photos, share rail."
+    },
+    {
+      "slug": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "verdict": "ok",
+      "notes": "Press article template rendered; logo ok; red title band matches h1; inline photos, share rail."
+    },
+    {
+      "slug": "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "verdict": "ok",
+      "notes": "Press article template rendered; logo ok; red title band matches h1; inline photos, share rail."
+    },
+    {
+      "slug": "blogs",
+      "verdict": "ok",
+      "notes": "Featured-blog hero (h1 = featured post title) matches; card grid + pagination render."
+    },
+    {
+      "slug": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-does-cheese-have-lactose-what-you-should-know",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-cheese-gluten-free",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-cottage-cheese-the-same-as-paneer",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-good-day-biscuit-vegetarian",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-nutri-choice-made-without-all-purpose-flour",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "verdict": "ok",
+      "notes": "Blog post template rendered; logo ok; red hero with WiseBite badge, title matches h1; inline images, Britannia Picks + More to Munch On, footer."
+    },
+    {
+      "slug": "campaign-bourbon-it-season-2",
+      "verdict": "ok",
+      "notes": "Campaign template rendered; logo ok; heading matches; hero image present."
+    },
+    {
+      "slug": "campaign-britannia-a-eye",
+      "verdict": "ok",
+      "notes": "Campaign template rendered; logo ok; heading matches; hero image present."
+    },
+    {
+      "slug": "campaign-britannia-snackinc",
+      "verdict": "ok",
+      "notes": "Campaign template rendered; logo ok; heading matches; hero image present."
+    },
+    {
+      "slug": "campaign-cheese-it-up",
+      "verdict": "ok",
+      "notes": "Campaign template rendered; logo ok; heading matches; hero image present."
+    },
+    {
+      "slug": "campaign-har-pocket-ab-dustbin",
+      "verdict": "ok",
+      "notes": "Rendered, heading matches. No hero media at right (unlike siblings) - record imgs agree, source-side."
+    },
+    {
+      "slug": "campaign-her-store",
+      "verdict": "ok",
+      "notes": "Campaign template rendered; logo ok; heading matches; hero image present."
+    },
+    {
+      "slug": "campaign-nutri-plus",
+      "verdict": "ok",
+      "notes": "Rendered, heading matches. No hero media at right (unlike siblings) - record imgs agree, source-side."
+    },
+    {
+      "slug": "campaign-personalized-diet-charts-by-nutri-choice",
+      "verdict": "ok",
+      "notes": "Campaign template rendered; logo ok; heading matches; hero image present."
+    },
+    {
+      "slug": "campaign-wise-bite",
+      "verdict": "ok",
+      "notes": "Campaign template rendered; logo ok; heading matches; hero image present."
+    },
+    {
+      "slug": "careers",
+      "verdict": "ok",
+      "notes": "Photo hero, h1 matches; culture cards, philosophy cards render."
+    },
+    {
+      "slug": "contact",
+      "verdict": "ok",
+      "notes": "h1 matches; tabbed office-address cards render."
+    },
+    {
+      "slug": "disclaimer",
+      "verdict": "ok",
+      "notes": "h1 matches; short legal text."
+    },
+    {
+      "slug": "distributor",
+      "verdict": "ok",
+      "notes": "h1 matches; long form renders, no imagery expected."
+    },
+    {
+      "slug": "do-not-litter",
+      "verdict": "suspect",
+      "notes": "Rendered, logo ok. Hero title \"Har Pocket Ab Dustbin\" is image-only text; record h1 \"TODAY I TAKE A PLEDGE\" is the 2nd section. Large empty cream band (~1/3 page) below pledge section - likely unrendered animated content."
+    },
+    {
+      "slug": "impact",
+      "verdict": "suspect",
+      "notes": "Rendered, logo ok, hero \"We look after things that look after us\" matches. Page is 1545px wide (horizontal overflow from decorative leaf); footer stops short leaving a cream strip at right."
+    },
+    {
+      "slug": "index",
+      "verdict": "suspect",
+      "notes": "Rendered; logo + nav ok; hero \"Wholesome\" matches h2. OUR BRANDS carousel shows 5 empty white cards (lazy product images not loaded at capture). Initiatives, We Make Tings Happen, In the News render. — recaptured with --wait slow; the Our Brands cards still render empty on the live page at capture time (lazy carousel); recreation reads the live page"
+    },
+    {
+      "slug": "india-love-snacking",
+      "verdict": "suspect",
+      "notes": "Rendered, logo ok. Record has 0 headings; visible hero title \"India Loves Snacking\" is baked into hero image. Imagery present (hero photo, 3 nav cards)."
+    },
+    {
+      "slug": "news-and-media",
+      "verdict": "ok",
+      "notes": "h1 matches; newspaper banner, tabs, 3-col media cards render."
+    },
+    {
+      "slug": "privacy-policy",
+      "verdict": "ok",
+      "notes": "h1 matches; long legal text."
+    },
+    {
+      "slug": "product-50-50",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-biscafe",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-bourbon",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-cakes-fudge-it",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-cakes-layerz",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-dahi",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-dairy-cheese",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-dairy-whitener",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-gobbles",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-good-day",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-gourmet-breads",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-jim-jam",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-little-hearts",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-marie",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-milk-bikis",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-muffils",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-nice-time",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-nutrichoice",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-nuts-and-raisin",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-paneer",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-pure-magic",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-roll-yo",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-tiffin-fun",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-tiger",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-toastearusk",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-treat",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-treat-creme-wafers",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-treat-croissant",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-veg-cake",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-wheat-flour-breads",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-white-bread",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "product-winkin-cow",
+      "verdict": "ok",
+      "notes": "Product template rendered; logo ok; hero title matches record h2; lifestyle hero image, range carousel, pack shot, related brands visible."
+    },
+    {
+      "slug": "suppliers",
+      "verdict": "ok",
+      "notes": "h1 matches; form identical to distributor."
+    },
+    {
+      "slug": "terms-of-use",
+      "verdict": "ok",
+      "notes": "h1 matches; long legal text."
+    },
+    {
+      "slug": "the-snack-trap",
+      "verdict": "suspect",
+      "notes": "Rendered, logo ok. Record h1 is the intro paragraph (\"Snacking is a way of life...\"); visible title \"The Snack Trap / What is it?\" is image text."
+    },
+    {
+      "slug": "what-is-it",
+      "verdict": "suspect",
+      "notes": "Rendered, logo ok. Record h1 \"Purpose\" is a small label; visible title \"The Wise Bite program / What is it?\" is image text."
+    },
+    {
+      "slug": "wisebite",
+      "verdict": "suspect",
+      "notes": "Rendered, logo ok. Record has 0 headings; hero \"Snacking can be Good for you / WiseBite\" is a single illustrated image."
+    }
+  ]
+}

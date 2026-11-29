@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T17:39:33.829Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+  "at": "2026-11-27T10:02:09.428Z",
+  "docH": 3097
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+  "at": "2026-11-27T17:39:33.681Z",
+  "docH": 3073
+ },
+ "results": [
+  {
+   "sel": ".Article_social-share-icons____KZC .SocialShare_share-icon__m9Ckp=.article-share__icons .share-icon",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (6 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

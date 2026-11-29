@@ -1,0 +1,577 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T20:21:45.378Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2575,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/product/treat-croissant",
+  "at": "2026-11-27T20:21:27.238Z",
+  "docH": 3185
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/product/treat-croissant",
+  "at": "2026-11-27T20:21:45.308Z",
+  "docH": 3298
+ },
+ "results": [
+  {
+   "sel": ".BrandCampaigns_card-item__7cXVj=.pdp-tale",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".RelatedBrand_brand-item__FIBmH=.pdp-brand",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:treat",
+       "role": "heading",
+       "text": "treat",
+       "edsText": "treat",
+       "byPosition": false,
+       "origin": {
+        "x": 90,
+        "y": 18,
+        "w": 70,
+        "h": 54
+       },
+       "eds": {
+        "x": 90,
+        "y": 18,
+        "w": 70,
+        "h": 40,
+        "sel": "h3#treat",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -14,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "35/40/400",
+        "eds": "35/40/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:britannia treat burst cookies",
+       "role": "image",
+       "text": "britannia treat burst cookies",
+       "edsText": "britannia treat burst cookies",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2208,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "treat",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2321,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:treat"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 444,
+       "y": 2206,
+       "w": 250,
+       "h": 210
+      },
+      "eds": {
+       "x": 324,
+       "y": 2319,
+       "w": 250,
+       "h": 210
+      },
+      "dx": -120,
+      "dy": 113,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:treat creme wafers",
+       "role": "heading",
+       "text": "treat creme wafers",
+       "edsText": "treat creme wafers",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 18,
+        "w": 214,
+        "h": 54
+       },
+       "eds": {
+        "x": 18,
+        "y": 18,
+        "w": 214,
+        "h": 80,
+        "sel": "h3#treat-creme-wafers",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 26,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "35/40/400",
+        "eds": "35/40/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:britannia treat crispy and light choco c",
+       "role": "image",
+       "text": "britannia treat crispy and light choco creme wafers",
+       "edsText": "britannia treat crispy and light choco creme wafers",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2208,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "treat creme wafers",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2321,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:treat creme wafers"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1163,
+       "y": 2206,
+       "w": 250,
+       "h": 210
+      },
+      "eds": {
+       "x": 1162,
+       "y": 2319,
+       "w": 250,
+       "h": 210
+      },
+      "dx": -1,
+      "dy": 113,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:veg cake",
+       "role": "heading",
+       "text": "veg cake",
+       "edsText": "veg cake",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 18,
+        "w": 111,
+        "h": 54
+       },
+       "eds": {
+        "x": 70,
+        "y": 18,
+        "w": 111,
+        "h": 40,
+        "sel": "h3#veg-cake",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -14,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "35/40/400",
+        "eds": "35/40/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:veg fruity fun cake thumnail",
+       "role": "image",
+       "text": "veg fruity fun cake thumnail",
+       "edsText": "veg fruity fun cake thumnail",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2208,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "veg cake",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2321,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:veg cake"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1882,
+       "y": 2206,
+       "w": 250,
+       "h": 210
+      },
+      "eds": {
+       "x": 2001,
+       "y": 2319,
+       "w": 250,
+       "h": 210
+      },
+      "dx": 119,
+      "dy": 113,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 6,
+  "off": 3,
+  "hidden": 0,
+  "missing": 3,
+  "errors": 1,
+  "requiredOff": 6
+ }
+}

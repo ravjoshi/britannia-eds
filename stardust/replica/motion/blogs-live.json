@@ -1,0 +1,404 @@
+{
+  "url": "https://www.britannia.co.in/blogs",
+  "width": 1440,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [
+    {
+      "sel": "li:nth-child(3) > a",
+      "frames": [
+        {
+          "t": 23595.39999999851,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 23799.20000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 24002.89999999851,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 24206.39999999851,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": "a[aria-label^=\"Read \"]",
+      "error": "not found"
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [
+      {
+        "name": "pulse",
+        "el": "section.w-full.bg-white.px-[20px] > div.w-full.pt-6 > div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.h-[220px].w-full.bg-gray-200",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.hidden.lg:block.h-[13px]",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-3/4.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-2/3.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.w-full.items-center > div.h-10.w-10.rounded-full",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "section.w-full.bg-white.px-[20px] > div.w-full.pt-6 > div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.h-[220px].w-full.bg-gray-200",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.hidden.lg:block.h-[13px]",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-3/4.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-2/3.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.w-full.items-center > div.h-10.w-10.rounded-full",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "section.w-full.bg-white.px-[20px] > div.w-full.pt-6 > div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.h-[220px].w-full.bg-gray-200",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.hidden.lg:block.h-[13px]",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-3/4.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-2/3.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.w-full.items-center > div.h-10.w-10.rounded-full",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "section.w-full.bg-white.px-[20px] > div.w-full.pt-6 > div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.h-[220px].w-full.bg-gray-200",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.hidden.lg:block.h-[13px]",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-3/4.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-2/3.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.w-full.items-center > div.h-10.w-10.rounded-full",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "section.w-full.bg-white.px-[20px] > div.w-full.pt-6 > div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.h-[220px].w-full.bg-gray-200",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.hidden.lg:block.h-[13px]",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-3/4.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-2/3.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.w-full.items-center > div.h-10.w-10.rounded-full",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "section.w-full.bg-white.px-[20px] > div.w-full.pt-6 > div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.h-[220px].w-full.bg-gray-200",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.hidden.lg:block.h-[13px]",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-1.flex.flex-col > div.h-[22px].w-3/4.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-full.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.flex-col.gap-1 > div.mt-2.flex.flex-col > div.h-[16px].w-2/3.rounded",
+        "txt": "",
+        "y": 1717
+      },
+      {
+        "name": "pulse",
+        "el": "div.grid.grid-cols-1.gap-6 > div.flex.w-full.flex-col > div.flex.h-auto.lg:min-h-[289px] > div.flex.w-full.items-center > div.h-10.w-10.rounded-full",
+        "txt": "",
+        "y": 1717
+      }
+    ],
+    "transitions": [],
+    "classMutations": []
+  }
+}

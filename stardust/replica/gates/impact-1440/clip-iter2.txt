@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/impact-proposed.html @ 1440px — docH 4571, 108 text nodes, 52 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×1     in div.imp-pillars  div.imp-pillars > div.imp-pillars__container > div.imp-pillars__heading > h2.imp-pillars__title  "4 pillars of responsible goodness"  cut 6px
+Clipped: 1 (text clipped 1, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/impact-1440/clip-iter2.json

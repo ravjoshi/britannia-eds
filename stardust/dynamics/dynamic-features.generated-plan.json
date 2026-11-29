@@ -1,0 +1,1702 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-11-27T07:44:27.573Z",
+  "input": "stardust/current/_dynamics.json",
+  "target": null,
+  "migrated": null,
+  "knowledge": null,
+  "chrome": "stardust/chrome/header-contract.json"
+ },
+ "rows": [
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-wisebi",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/wisebite.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/wisebite.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-about-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/about-us.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/about-us.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-career",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/careers.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/careers.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-index-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/index.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/index.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-invest",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/investors/financial-performance/financial-results.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/investors/financial-performance/financial-results.json?subtabs,tabs → 200",
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/investors/financial-performance/financial-results.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-news-a",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/news-and-media.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/news-and-media.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-impact",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-contac",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/contact.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/contact.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-distri",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/distributor.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 70,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/distributor.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-discla",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/disclaimer.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 56,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/disclaimer.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-terms-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/terms-of-use.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 58,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/terms-of-use.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-privac",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/privacy-policy.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 58,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/privacy-policy.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-suppli",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/suppliers.json",
+   "pages": 15,
+   "probed": 15,
+   "reach": {
+    "pages": 74,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/suppliers.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "pages": 15,
+   "probed": 15,
+   "reach": null,
+   "evidence": [],
+   "pattern": "read-settings",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "— (keys name endpoints, ids, vendors)"
+  },
+  {
+   "id": "a-cms-app-settings-object-next-data",
+   "class": "A",
+   "feature": "CMS / app settings object __NEXT_DATA__",
+   "pages": 15,
+   "probed": 15,
+   "reach": null,
+   "evidence": [],
+   "pattern": "read-settings",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "— (keys name endpoints, ids, vendors)"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs.json",
+   "pages": 3,
+   "probed": 15,
+   "reach": {
+    "pages": 44,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-india-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/india-love-snacking.json",
+   "pages": 3,
+   "probed": 15,
+   "reach": {
+    "pages": 44,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/india-love-snacking.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-the-sn",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/the-snack-trap.json",
+   "pages": 3,
+   "probed": 15,
+   "reach": {
+    "pages": 44,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/the-snack-trap.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-what-i",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/what-is-it.json",
+   "pages": 3,
+   "probed": 15,
+   "reach": {
+    "pages": 44,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/what-is-it.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/milk-bikis.json",
+   "pages": 2,
+   "probed": 15,
+   "reach": {
+    "pages": 5,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/milk-bikis.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/nutrichoice.json",
+   "pages": 2,
+   "probed": 15,
+   "reach": {
+    "pages": 9,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/nutrichoice.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/cheese-it-up.json",
+   "pages": 2,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/cheese-it-up.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/50-50.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 4,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/50-50.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/har-pocket-ab-dustbin.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 2,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/har-pocket-ab-dustbin.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/tiger.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 2,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/tiger.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/her-store.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 2,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/her-store.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/jim-jam.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 4,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/jim-jam.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/nutri-plus.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 2,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/nutri-plus.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/personalized-diet-charts-by-nutri-choice.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 2,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/personalized-diet-charts-by-nutri-choice.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-campai",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/britannia-snackinc.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/campaign/britannia-snackinc.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/bourbon.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 5,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/bourbon.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/good-day.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 6,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/good-day.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/marie.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 7,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/marie.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-cheese-gluten-free.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-cheese-gluten-free.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-cottage-cheese-the-same-as-paneer.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 3,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-cottage-cheese-the-same-as-paneer.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 5,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 11,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-produc",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/dairy-cheese.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 22,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/product/dairy-cheese.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-cheese-have-lactose-what-you-should-know.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 7,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-cheese-have-lactose-what-you-should-know.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 5,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-articl",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/how-biscuits-fit-into-snacking-habits.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/how-biscuits-fit-into-snacking-habits.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/are-britannia-biscuits-vegetarian-let-s-get-a-closer-look-at-your-snack.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/are-britannia-biscuits-vegetarian-let-s-get-a-closer-look-at-your-snack.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/popular-biscuit-choices-in-india-our-top-picks.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/popular-biscuit-choices-in-india-our-top-picks.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/5-smart-indian-lunch-box-ideas-for-school-kids.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 14,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/5-smart-indian-lunch-box-ideas-for-school-kids.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/can-you-add-cheese-to-your-diet-everyday-ways-to-enjoy-cheese.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/can-you-add-cheese-to-your-diet-everyday-ways-to-enjoy-cheese.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/how-to-add-cheese-to-your-diet.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/how-to-add-cheese-to-your-diet.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/consuming-cheese-while-eating-smarter-what-you-need-to-know.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/consuming-cheese-while-eating-smarter-what-you-need-to-know.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/oats-based-cookies-and-regular-biscuits-what-you-should-know.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/oats-based-cookies-and-regular-biscuits-what-you-should-know.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/picking-the-right-packaged-bread-for-sandwiches-a-quick-guide.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/picking-the-right-packaged-bread-for-sandwiches-a-quick-guide.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-multigrain-bread-nutritious-what-you-should-know.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-multigrain-bread-nutritious-what-you-should-know.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/understanding-processed-cheese-smooth-melty-and-made-to-last.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/understanding-processed-cheese-smooth-melty-and-made-to-last.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-brown-bread-contain-maida-understanding-what-your-bread-is-made-of.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-brown-bread-contain-maida-understanding-what-your-bread-is-made-of.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-cheese-good-fat-what-you-should-know.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/is-cheese-good-fat-what-you-should-know.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/what-does-cheese-contain-proteins-fats-and-more.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/what-does-cheese-contain-proteins-fats-and-more.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-blogs-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-bread-contain-eggs-here-s-what-you-should-know.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/blogs/does-bread-contain-eggs-here-s-what-you-should-know.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-admin-api-articles",
+   "class": "A",
+   "feature": "first-party API GET /admin/api//articles",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /admin/api//articles?filters[tags],filters[type],pagination[pageSize],pagination[page],populate[content][populate],populate[image][populate],populate[related_articles][populate],sort[0] → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-about-",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/about-us/milestones.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/about-us/milestones.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-articl",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/article/britannia-nutrition-foundation.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/article/britannia-nutrition-foundation.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-impact",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/resources.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/resources.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-impact",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/governance.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/governance.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-impact",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/people.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/people.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-impact",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/growth.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/impact/growth.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-unknown-third-party-host-jnn-pa-googleapis-com",
+   "class": "A",
+   "feature": "unknown third-party host jnn-pa.googleapis.com",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "jnn-pa.googleapis.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-get-admin-api-saveearth",
+   "class": "A",
+   "feature": "first-party API GET /admin/api//saveearth",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /admin/api//saveearth?populate → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-do-not",
+   "class": "A",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/do-not-litter.json",
+   "pages": 1,
+   "probed": 15,
+   "reach": {
+    "pages": 2,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/do-not-litter.json → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "cr-client-framework-next",
+   "class": "CR",
+   "feature": "client framework next",
+   "pages": 15,
+   "probed": 15,
+   "reach": null,
+   "evidence": [],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "f-form-text-company-name-text-annual-turn-over-no-action-js-",
+   "class": "F",
+   "feature": "form \"text:company_name+text:annual_turn_over\" → no action (JS-wired) (16 fields)",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "text:company_name,text:annual_turn_over,select:state,textarea:details,text:management,text:operational,text:previous_company,text:previous_britannia_exp,text:contact_person,number:phone,text:fax,number:mobile"
+   ],
+   "pattern": "client-compute",
+   "disposition": "client-only",
+   "target": "widget",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "client tools",
+   "decision": "none"
+  },
+  {
+   "id": "f-form-protection-captcha-antibot",
+   "class": "F",
+   "feature": "form protection: captcha / antibot",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "www.google.com",
+    "www.gstatic.com"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production backend (vendor form id + field mapping)"
+  },
+  {
+   "id": "i18n-locale-variants-pn",
+   "class": "I18N",
+   "feature": "locale variants pn",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "https://www.zeptonow.com/pn/britannia-good-day-chunkies-coconut-cookies/pvid/386a7111-bfd7-4aa3-a779-fd6fd8a760ae"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "i18n-locale-variants-pn-pn",
+   "class": "I18N",
+   "feature": "locale variants pn,pn",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "https://www.zeptonow.com/pn/boat-stone-1010-14w-bluetooth-speaker-with-8-hours-playback-bluetooth-v50-ipx5-navy-blue/pvid/90aaf877-560e-4b74-a3d0-376c4356269b",
+    "https://www.zeptonow.com/pn/britannia-cheese-cubes/pvid/08933994-11dd-4bcb-b40b-526dbf3b9b14"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "m-modal-trigger-newscard-link-overlay-lkmof-target-outside-d",
+   "class": "M",
+   "feature": "modal trigger NewsCard_link-overlay__LKmOf → target outside DOM at capture",
+   "pages": 2,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "https://www.ahmedabadmirror.com/two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing/81922544.html",
+    "https://www.afaqs.com/news/mktg/britannia-treat-croissant-havmor-blockbuster-team-up-for-ice-cream-sandwich-12575446",
+    "https://curlytales.com/india/food/from-the-planner-to-the-foodie-road-trip-personalities-their-snack-matches/",
+    "https://www.mid-day.com/mumbai-guide/things-to-do/article/ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak-at-bombay-sweet-shop-23651167"
+   ],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none"
+  },
+  {
+   "id": "m-modal-trigger-wadiagroup-link-overlay-psvq5-target-outside",
+   "class": "M",
+   "feature": "modal trigger WadiaGroup_link-overlay__psVq5 → target outside DOM at capture",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "https://wadiagroup.com/"
+   ],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none"
+  },
+  {
+   "id": "s-first-party-api-get-next-data-xu2xlrw55dzm0j9h47r4f-articl",
+   "class": "S",
+   "feature": "first-party API GET /_next/data/xU2XlRW55dZm0J9H47R4f/article/research-and-development.json",
+   "pages": 2,
+   "probed": 15,
+   "reach": {
+    "pages": 1,
+    "of": 100
+   },
+   "evidence": [
+    "GET /_next/data/xU2XlRW55dZm0J9H47R4f/article/research-and-development.json?slug → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "datasource ownership / same-origin routing on production"
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "pages": 15,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-analytics-session-replay",
+   "class": "T",
+   "feature": "analytics: session replay",
+   "pages": 15,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "static.hotjar.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "pages": 14,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "analytics.google.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "static.doubleclick.net",
+    "googleads.g.doubleclick.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-yt3-ggpht-com",
+   "class": "T",
+   "feature": "unknown third-party host yt3.ggpht.com",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "yt3.ggpht.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "v-video-youtube",
+   "class": "V",
+   "feature": "video: YouTube",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "www.youtube.com",
+    "rr3---sn-a5meknd6.googlevideo.com",
+    "i.ytimg.com",
+    "https://www.youtube.com/embed/FigGTM3U_d4?rel=0&autoplay=1"
+   ],
+   "pattern": "media-as-url",
+   "disposition": "embed-passthrough",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "media",
+   "decision": "none (player ids are public)"
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "pages": 1,
+   "probed": 15,
+   "reach": null,
+   "evidence": [
+    "0×0"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "resolve the runtime src from a rendered capture"
+  },
+  {
+   "id": "chrome-menu",
+   "source": "header-contract",
+   "class": "M",
+   "feature": "header menu: menu, About (chrome only)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "360 click/key",
+    "1440 click/key"
+   ],
+   "pattern": "chrome-interaction",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none (the header contract is the spec)"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5614,
+    "mode": "overlap"
+  },
+  "heightDelta": 102,
+  "differingPixels": 415667,
+  "pct": 20.57,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.17,
+  "textBoxes": 134,
+  "textPixels": 409320,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 34.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 26.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 42.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 11.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 36.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 24.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 20
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 11.7
+    },
+    {
+      "y0": 5500,
+      "y1": 5614,
+      "pct": 65.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.07,
+    "differingPixels": 42628,
+    "compared": {
+      "width": 360,
+      "height": 5716,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1326,
+        "shift": -14,
+        "cumulative": -14
+      },
+      {
+        "y": 1663,
+        "shift": -1,
+        "cumulative": -15
+      },
+      {
+        "y": 2072,
+        "shift": -22,
+        "cumulative": -37
+      },
+      {
+        "y": 2396,
+        "shift": -1,
+        "cumulative": -38
+      },
+      {
+        "y": 2815,
+        "shift": -22,
+        "cumulative": -60
+      },
+      {
+        "y": 3395,
+        "shift": -42,
+        "cumulative": -102
+      }
+    ],
+    "maxOffset": 102,
+    "totalShift": 102,
+    "insertedRows": 0,
+    "deletedRows": 102,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 34.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.6,
+        "unaligned": 26.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.5,
+        "unaligned": 42.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 9.5,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 36.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 24.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 20
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 5500,
+        "y1": 5716,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 57,
+    "totalShift": 102,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 102px total — −14px at y=1326, −1px at y=1663, −22px at y=2072, −1px at y=2396, −22px at y=2815, −42px at y=3395 (bound 57px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "source": "https://www.britannia.co.in/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "masks": "74234e98afe7498f",
+      "presence": "710791edabfb28cc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "bf5047b0a5c65691",
+      "reference": "5e0206df455d60f9",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "33e906dbf21ea707",
+      "instruments": "19645e9845285b49",
+      "page content": "25a491c1caff1004",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 80,
+          "controls": 45,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 80,
+          "controls": 39,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 23,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:50:27.393Z"
+  }
+}

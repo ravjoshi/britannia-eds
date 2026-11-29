@@ -1,0 +1,267 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T09:11:18.909Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/blogs",
+      "http://localhost:8791/blogs-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/blogs",
+    "http://localhost:8791/blogs-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 54,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 650,
+        "via": "max-width",
+        "selector": "div.hero-bg.relative > div.relative.flex > div.pl-6.pr-8 > div.mt-2",
+        "tier": 5,
+        "share": 0.04,
+        "section": 0,
+        "w1": 650,
+        "maxWidth": "650px"
+      },
+      {
+        "kind": "module",
+        "px": 596,
+        "via": "fixed",
+        "selector": "div.pl-6.pr-8 > div.mt-2 > div.flex.items-start > h1.font-semibold.text-white",
+        "tier": 7,
+        "share": 0.02,
+        "section": 0,
+        "w1": 596,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 327,
+        "via": "fixed",
+        "selector": "div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto > h2.font-WorkSansSemiBold.font-semibold",
+        "tier": 3,
+        "share": 0.02,
+        "section": 1,
+        "w1": 327,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 567,
+        "via": "max-width",
+        "selector": "div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto > div.flex.w-full",
+        "tier": 3,
+        "share": 0.02,
+        "section": 1,
+        "w1": 567,
+        "maxWidth": "567px"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > div > div.main-wrapper > section.relative.w-full",
+        "px": 650,
+        "capSelector": "div.hero-bg.relative > div.relative.flex > div.pl-6.pr-8 > div.mt-2"
+      },
+      {
+        "index": 1,
+        "selector": "body > div > div.main-wrapper > section.w-full.bg-white",
+        "px": 567,
+        "capSelector": "div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto > div.flex.w-full"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 650,
+    "contentFrom": "module",
+    "maxCap": 650,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 160
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 100,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 650,
+        "via": "max-width",
+        "selector": "div.bl-hero__bg > div.bl-hero__row > div.bl-hero__text > div.bl-hero__wrap",
+        "tier": 6,
+        "share": 0.02,
+        "section": 2,
+        "w1": 650,
+        "maxWidth": "650px"
+      },
+      {
+        "kind": "module",
+        "px": 596,
+        "via": "fixed",
+        "selector": "div.bl-hero__text > div.bl-hero__wrap > div.bl-hero__head > h1.bl-hero__title",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 596,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 327,
+        "via": "fixed",
+        "selector": "div.main-wrapper > section.bl-list > div.bl-list__head > h2.bl-list__title",
+        "tier": 4,
+        "share": 0.01,
+        "section": 2,
+        "w1": 327,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 567,
+        "via": "max-width",
+        "selector": "div.main-wrapper > section.bl-list > div.bl-list__head > div.bl-search",
+        "tier": 4,
+        "share": 0.01,
+        "section": 2,
+        "w1": 567,
+        "maxWidth": "567px"
+      },
+      {
+        "kind": "module",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 2,
+        "share": 0,
+        "section": 3,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 4,
+        "share": 0.04,
+        "section": 3,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > header.site-header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div.blog-subnav",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body > div.main-wrapper",
+        "px": 650,
+        "capSelector": "div.bl-hero__bg > div.bl-hero__row > div.bl-hero__text > div.bl-hero__wrap"
+      },
+      {
+        "index": 3,
+        "selector": "body > div.site-footer",
+        "px": 260,
+        "capSelector": "body > div.site-footer > div.ftr-illus"
+      },
+      {
+        "index": 4,
+        "selector": "body > div.site-copyright",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 650,
+    "contentFrom": "module",
+    "maxCap": 650,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 156
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 650px = build 650px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 2 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "live 650px (div.hero-bg.relative > div.relative.flex > div.pl-6.pr-8 > div.mt-2) → build full-bleed (body > header.site-header)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "live 567px (div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto > div.flex.w-full) → build full-bleed (body > div.blog-subnav)",
+        "advisory": true
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/blogs-2575/cap-iter.json"
+}

@@ -1,0 +1,864 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T09:55:35.865Z",
+  "tol": 4,
+  "n": 8,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/do-not-litter",
+  "at": "2026-11-27T09:48:18.839Z",
+  "docH": 3121
+ },
+ "eds": {
+  "url": "http://localhost:8791/do-not-litter-proposed.html",
+  "at": "2026-11-27T09:55:35.792Z",
+  "docH": 3121
+ },
+ "results": [
+  {
+   "sel": ".EarthDay_right__8R3qL div.relative=.pledge__counter .pledge__digit",
+   "family": "pledge-counter-digit",
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:0",
+       "role": "text",
+       "text": "0",
+       "edsText": "0",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 915,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 915,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:0",
+       "role": "text",
+       "text": "0",
+       "edsText": "0",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 959,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 959,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:0",
+       "role": "text",
+       "text": "0",
+       "edsText": "0",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1003,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 1003,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1047,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 1047,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:4",
+       "role": "text",
+       "text": "4",
+       "edsText": "4",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1091,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 1091,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:2",
+       "role": "text",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1135,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 1135,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:3",
+       "role": "text",
+       "text": "3",
+       "edsText": "3",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1179,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 1179,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div > div.z-[4].absolute > div.relative.w-[36px]"
+     },
+     "eds": {
+      "path": "div > div.pledge__counter > div.pledge__digit"
+     },
+     "rows": [
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:7",
+       "role": "text",
+       "text": "7",
+       "edsText": "7",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 69,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "36/54/700",
+        "eds": "36/54/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1223,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "eds": {
+       "x": 1223,
+       "y": 1033,
+       "w": 36,
+       "h": 69
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 16,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

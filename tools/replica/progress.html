@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-4:checked ~ table .bp-page-4 { display: table-row-group; }
+  #bp-4:checked ~ .pager .bp-range-4 { display: inline; }
+  #bp-4:checked ~ .pager label[for="bp-4"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-5:checked ~ table .bp-page-5 { display: table-row-group; }
+  #bp-5:checked ~ .pager .bp-range-5 { display: inline; }
+  #bp-5:checked ~ .pager label[for="bp-5"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-6:checked ~ table .bp-page-6 { display: table-row-group; }
+  #bp-6:checked ~ .pager .bp-range-6 { display: inline; }
+  #bp-6:checked ~ .pager label[for="bp-6"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-7:checked ~ table .bp-page-7 { display: table-row-group; }
+  #bp-7:checked ~ .pager .bp-range-7 { display: inline; }
+  #bp-7:checked ~ .pager label[for="bp-7"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-8:checked ~ table .bp-page-8 { display: table-row-group; }
+  #bp-8:checked ~ .pager .bp-range-8 { display: inline; }
+  #bp-8:checked ~ .pager label[for="bp-8"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-9:checked ~ table .bp-page-9 { display: table-row-group; }
+  #bp-9:checked ~ .pager .bp-range-9 { display: inline; }
+  #bp-9:checked ~ .pager label[for="bp-9"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://www.britannia.co.in/" target="_blank" rel="noopener">https://www.britannia.co.in/</a><br>Preview site: <a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--ca56cd07--aemcoder.aem.page/</a><br>Finished: 2026-11-27 21:09 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>Your site move is complete. All one hundred pages are live on the new platform, match your current site on desktop and mobile, and have passed the final link and quality checks.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>What remains is yours to decide: where form submissions and the pledge counter should go, whether to switch on your analytics tags, and whether to add a search results page.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+        <li><strong>Switch on analytics and tags</strong> when you are ready: see <em>Before you switch them on</em> under Analytics and tags.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 100 pages. 100 of 100 are published on the preview site; 100 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>100 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://www.britannia.co.in/" target="_blank" rel="noopener">https://www.britannia.co.in/</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">Britannia Biscuits and Dairy Trusted in India for 100+ Years</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs" target="_blank" rel="noopener">https://www.britannia.co.in/blogs</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs" target="_blank" rel="noopener">Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/impact" target="_blank" rel="noopener">https://www.britannia.co.in/impact</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/impact" target="_blank" rel="noopener">Britannia Impact: About Britannia People, Growth and Expansion</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/about-us" target="_blank" rel="noopener">https://www.britannia.co.in/about-us</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/careers" target="_blank" rel="noopener">https://www.britannia.co.in/careers</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/careers" target="_blank" rel="noopener">Explore Britannia Careers: Exciting Job Opportunities Await !</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/contact" target="_blank" rel="noopener">https://www.britannia.co.in/contact</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/contact" target="_blank" rel="noopener">Contact Britannia Customer Support For Any Query You have</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/do-not-litter" target="_blank" rel="noopener">https://www.britannia.co.in/do-not-litter</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/do-not-litter" target="_blank" rel="noopener">Earth Day</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/india-love-snacking" target="_blank" rel="noopener">https://www.britannia.co.in/india-love-snacking</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/india-love-snacking" target="_blank" rel="noopener">Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/news-and-media" target="_blank" rel="noopener">https://www.britannia.co.in/news-and-media</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/news-and-media" target="_blank" rel="noopener">Britannia Latest Updates: About Blog, News and Media</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/terms-of-use" target="_blank" rel="noopener">https://www.britannia.co.in/terms-of-use</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/terms-of-use" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia - page</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/the-snack-trap" target="_blank" rel="noopener">https://www.britannia.co.in/the-snack-trap</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/the-snack-trap" target="_blank" rel="noopener">the-snack-trap</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/what-is-it" target="_blank" rel="noopener">https://www.britannia.co.in/what-is-it</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/what-is-it" target="_blank" rel="noopener">what-is-it</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/wisebite" target="_blank" rel="noopener">https://www.britannia.co.in/wisebite</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/wisebite" target="_blank" rel="noopener">wisebite</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/privacy-policy" target="_blank" rel="noopener">https://www.britannia.co.in/privacy-policy</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/privacy-policy" target="_blank" rel="noopener">Your Information Privacy, Is our Safety Policy | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/disclaimer" target="_blank" rel="noopener">https://www.britannia.co.in/disclaimer</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/disclaimer" target="_blank" rel="noopener">Britannia Disclaimer: Know About Britannia Industries</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/distributor" target="_blank" rel="noopener">https://www.britannia.co.in/distributor</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/distributor" target="_blank" rel="noopener">Join Britannia as a Distributor | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/suppliers" target="_blank" rel="noopener">https://www.britannia.co.in/suppliers</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/suppliers" target="_blank" rel="noopener">Suppliers | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/50-50" target="_blank" rel="noopener">https://www.britannia.co.in/product/50-50</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/50-50" target="_blank" rel="noopener">Britannia 50-50 Biscuits Sweet and Salty Delight</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/biscafe" target="_blank" rel="noopener">https://www.britannia.co.in/product/biscafe</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/biscafe" target="_blank" rel="noopener">Buy Britannia Biscafe Biscuits for a Coffee Treat</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/bourbon" target="_blank" rel="noopener">https://www.britannia.co.in/product/bourbon</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/bourbon" target="_blank" rel="noopener">Buy Britannia Snacks and Products Online for Every Occasion</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/cakes-fudge-it" target="_blank" rel="noopener">https://www.britannia.co.in/product/cakes-fudge-it</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-fudge-it" target="_blank" rel="noopener">Chocolate Loaded Fudge Cake by Britannia Products</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/cakes-layerz" target="_blank" rel="noopener">https://www.britannia.co.in/product/cakes-layerz</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-layerz" target="_blank" rel="noopener">Try Delicous Britannia Layerz Cake Britannia Online</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/dahi" target="_blank" rel="noopener">https://www.britannia.co.in/product/dahi</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/dahi" target="_blank" rel="noopener">Enjoy Dahlicious ComeAlive Curd from Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/dairy-cheese" target="_blank" rel="noopener">https://www.britannia.co.in/product/dairy-cheese</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-cheese" target="_blank" rel="noopener">Cheese Cubes &amp; Cheese Blocks by Britannia Dairy Products</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/dairy-whitener" target="_blank" rel="noopener">https://www.britannia.co.in/product/dairy-whitener</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-whitener" target="_blank" rel="noopener">Try Sweetening Britannia Dairy Whitener from Britannia Online</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/gobbles" target="_blank" rel="noopener">https://www.britannia.co.in/product/gobbles</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/gobbles" target="_blank" rel="noopener">Britannia Cake Gobbles Choco Chill Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/good-day" target="_blank" rel="noopener">https://www.britannia.co.in/product/good-day</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/good-day" target="_blank" rel="noopener">Order Crunchy Britannia Good Day Biscuits Online Now</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/gourmet-breads" target="_blank" rel="noopener">https://www.britannia.co.in/product/gourmet-breads</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/gourmet-breads" target="_blank" rel="noopener">Britannia Crustworthy Gourmet Breads Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/jim-jam" target="_blank" rel="noopener">https://www.britannia.co.in/product/jim-jam</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/jim-jam" target="_blank" rel="noopener">Get Britannia Jim Jam Biscuits at Affordable Prices</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/little-hearts" target="_blank" rel="noopener">https://www.britannia.co.in/product/little-hearts</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/little-hearts" target="_blank" rel="noopener">Order Britannia’s Iconic Heart-Shaped Treats</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/marie" target="_blank" rel="noopener">https://www.britannia.co.in/product/marie</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/marie" target="_blank" rel="noopener">Buy Britannia&#39;s Most Trusted Marie Gold Biscuits at Best Prices</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/milk-bikis" target="_blank" rel="noopener">https://www.britannia.co.in/product/milk-bikis</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/milk-bikis" target="_blank" rel="noopener">Enjoy Britannia Milk Bikis for a Nutritious Snack Time</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/muffils" target="_blank" rel="noopener">https://www.britannia.co.in/product/muffils</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/muffils" target="_blank" rel="noopener">Tiny and Sweet Britannia Muffillis Cakes | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/nice-time" target="_blank" rel="noopener">https://www.britannia.co.in/product/nice-time</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/nice-time" target="_blank" rel="noopener">Order Britannia Nice Time Biscuits Online Now</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/nutrichoice" target="_blank" rel="noopener">https://www.britannia.co.in/product/nutrichoice</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/nutrichoice" target="_blank" rel="noopener">Britannia Presents Nutri Choice Digestive Biscuits for Tea</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/nuts-and-raisin" target="_blank" rel="noopener">https://www.britannia.co.in/product/nuts-and-raisin</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/nuts-and-raisin" target="_blank" rel="noopener">Britannia Nuts and Raisin Cake Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/paneer" target="_blank" rel="noopener">https://www.britannia.co.in/product/paneer</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/paneer" target="_blank" rel="noopener">Protein Rich Britannia Paneer / Cottage Cheese | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/pure-magic" target="_blank" rel="noopener">https://www.britannia.co.in/product/pure-magic</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/pure-magic" target="_blank" rel="noopener">Britannia Pure Magic Biscuit Online | Britannia Store</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/roll-yo" target="_blank" rel="noopener">https://www.britannia.co.in/product/roll-yo</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/roll-yo" target="_blank" rel="noopener">Britannia Cake Roll Yo Chocolate Flavoured | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/tiffin-fun" target="_blank" rel="noopener">https://www.britannia.co.in/product/tiffin-fun</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiffin-fun" target="_blank" rel="noopener">Try Our Britannia Cake Tiffin Fun from Britannia Online</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/tiger" target="_blank" rel="noopener">https://www.britannia.co.in/product/tiger</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiger" target="_blank" rel="noopener">Britannia Tiger Chocolate Biscuit Online For Great Deals</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/toastearusk" target="_blank" rel="noopener">https://www.britannia.co.in/product/toastearusk</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/toastearusk" target="_blank" rel="noopener">Britannia Toastea Rusk Perfect for Tea-Time</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/treat" target="_blank" rel="noopener">https://www.britannia.co.in/product/treat</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat" target="_blank" rel="noopener">Enjoy Britannia Treat Biscuits for a Crunchy Snack</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/treat-creme-wafers" target="_blank" rel="noopener">https://www.britannia.co.in/product/treat-creme-wafers</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-creme-wafers" target="_blank" rel="noopener">Britannia Treat Creme Wafers Choco Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/treat-croissant" target="_blank" rel="noopener">https://www.britannia.co.in/product/treat-croissant</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-croissant" target="_blank" rel="noopener">Trick or Treat? Find Happy Treats with Britannia Treat Croissant</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/veg-cake" target="_blank" rel="noopener">https://www.britannia.co.in/product/veg-cake</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/veg-cake" target="_blank" rel="noopener">Order Britannia Veg Fruity Cake for a Tasty Treat</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/wheat-flour-breads" target="_blank" rel="noopener">https://www.britannia.co.in/product/wheat-flour-breads</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/wheat-flour-breads" target="_blank" rel="noopener">Britannia Wheat Flour Bread for a Nutritious Meal</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/white-bread" target="_blank" rel="noopener">https://www.britannia.co.in/product/white-bread</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/white-bread" target="_blank" rel="noopener">Buy Britannia White Bread for Soft and Fresh Slices</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/product/winkin-cow" target="_blank" rel="noopener">https://www.britannia.co.in/product/winkin-cow</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow" target="_blank" rel="noopener">Try Britannia Winkin Cow Milk for Pure Goodness</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/5-smart-indian-lunch-box-ideas-for-school-kids" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/5-smart-indian-lunch-box-ideas-for-school-kids</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/5-smart-indian-lunch-box-ideas-for-school-kids" target="_blank" rel="noopener">Healthy Indian Lunch Box Ideas for School</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular" target="_blank" rel="noopener">Are Britannia 50-50 Biscuits a Good Snack?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth" target="_blank" rel="noopener">Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet" target="_blank" rel="noopener">Can Britannia NutriChoice Oat Biscuits Fit Your Diet</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know" target="_blank" rel="noopener">Can Good Day Biscuits Be Consumed on a Diet?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/cheese-vs-paneer-what-s-the-difference" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/cheese-vs-paneer-what-s-the-difference</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cheese-vs-paneer-what-s-the-difference" target="_blank" rel="noopener">Cheese vs Paneer: What’s the Difference?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/cookies-vs-biscuits-what-s-the-real-difference" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/cookies-vs-biscuits-what-s-the-real-difference</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference" target="_blank" rel="noopener">Cookies vs Biscuits: What’s the Real Difference?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know" target="_blank" rel="noopener">Do Biscuits Contain Egg?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know" target="_blank" rel="noopener">Does Britannia Bread Contain Egg?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide" target="_blank" rel="noopener">Does Britannia Bread Contain Maida?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/does-cheese-have-lactose-what-you-should-know" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/does-cheese-have-lactose-what-you-should-know</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-lactose-what-you-should-know" target="_blank" rel="noopener">Does Cheese Have Lactose?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese" target="_blank" rel="noopener">Does Cheese Have Protein?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack" target="_blank" rel="noopener">Does Good Day Biscuit Contain Salt</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says" target="_blank" rel="noopener">Does Good Day Biscuits Contain Egg?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Iodised salt vs regular salt: The difference</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian" target="_blank" rel="noopener">Are Britannia Little Hearts Biscuits Veg?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts" target="_blank" rel="noopener">Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range" target="_blank" rel="noopener">How Much Protein Is in Cheese?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving" target="_blank" rel="noopener">Easy Bread Snack Ideas for Every Craving at Home</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals" target="_blank" rel="noopener">How to Use Britannia The Laughing Cow Spread in Everyday Meals</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look" target="_blank" rel="noopener">Is Britannia Bread Vegetarian?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth" target="_blank" rel="noopener">Is Britannia Rusk Better Than Bread?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know" target="_blank" rel="noopener">Is Britannia The Laughing Cow Cheese Vegetarian?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-cheese-gluten-free" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-cheese-gluten-free</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-gluten-free" target="_blank" rel="noopener">Is Cheese Gluten-Free?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents" target="_blank" rel="noopener">Is Cheese Good for Kids?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-cheese-protein-or-fat-understanding-its-duality" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-cheese-protein-or-fat-understanding-its-duality</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-protein-or-fat-understanding-its-duality" target="_blank" rel="noopener">Is Cheese Protein Or Fat?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-cottage-cheese-the-same-as-paneer" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-cottage-cheese-the-same-as-paneer</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cottage-cheese-the-same-as-paneer" target="_blank" rel="noopener">Is Cottage Cheese the Same as Paneer?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-good-day-biscuit-vegetarian" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-good-day-biscuit-vegetarian</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-good-day-biscuit-vegetarian" target="_blank" rel="noopener">Is Britannia Good Day Biscuit Vegetarian or Not</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it" target="_blank" rel="noopener">Is Britannia Jim Jam Veg or Non-Veg?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients" target="_blank" rel="noopener">Is NutriChoice Biscuit Made of Maida?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed" target="_blank" rel="noopener">Is Britannia NutriChoice High in Sugar Content</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-nutri-choice-made-without-all-purpose-flour" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-nutri-choice-made-without-all-purpose-flour</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-made-without-all-purpose-flour" target="_blank" rel="noopener">Is Britannia NutriChoice Made Without Maida Flour</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Is Britannia NutriChoice Sugar Free or Not?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly" target="_blank" rel="noopener">Easy Kids Lunch Ideas They’ll Love |</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/tasty-little-bites-simple-kids-tiffin-ideas" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/tasty-little-bites-simple-kids-tiffin-ideas</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/tasty-little-bites-simple-kids-tiffin-ideas" target="_blank" rel="noopener">Tasty Little Bites: Simple Kids Tiffin Ideas</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese" target="_blank" rel="noopener">What Kind of Cheese Is Britannia The Laughing Cow Cheese?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas" target="_blank" rel="noopener">What to Eat for Evening Snacks?</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite" target="_blank" rel="noopener">https://www.britannia.co.in/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite" target="_blank" rel="noopener">Best Cheese for Sandwich: Guide to the Perfect Bite</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/bourbon-it-season-2" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/bourbon-it-season-2</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/bourbon-it-season-2" target="_blank" rel="noopener">BourbonIT Season 2</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/britannia-a-eye" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/britannia-a-eye</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/britannia-a-eye" target="_blank" rel="noopener">campaign-britannia-a-eye</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/britannia-snackinc" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/britannia-snackinc</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/britannia-snackinc" target="_blank" rel="noopener">Britannia Snackinc | Discover Delicious Snacking Innovations</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/cheese-it-up" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/cheese-it-up</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/cheese-it-up" target="_blank" rel="noopener">Britannia&#39;s Cheese It Up! Your Hub for Cheesy Recipes and Tips</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/har-pocket-ab-dustbin" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/har-pocket-ab-dustbin</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/har-pocket-ab-dustbin" target="_blank" rel="noopener">Har Pocket Ab Dustbin | Britannia’s Sustainability Campaign</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/her-store" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/her-store</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/her-store" target="_blank" rel="noopener">Her Store | Empowering Women Entrepreneurs with Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/nutri-plus" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/nutri-plus</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/nutri-plus" target="_blank" rel="noopener">Nutri Plus | Health &amp; Wellness by Britannia NutriChoice</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/personalized-diet-charts-by-nutri-choice" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/personalized-diet-charts-by-nutri-choice</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/personalized-diet-charts-by-nutri-choice" target="_blank" rel="noopener">Personalized Diet Charts | NutriChoice’s Nutrition Plans</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/campaign/wise-bite" target="_blank" rel="noopener">https://www.britannia.co.in/campaign/wise-bite</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/wise-bite" target="_blank" rel="noopener">campaign-wise-bite</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai" target="_blank" rel="noopener">https://www.britannia.co.in/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable" target="_blank" rel="noopener">https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.britannia.co.in/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment" target="_blank" rel="noopener">https://www.britannia.co.in/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment</a></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>About us</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Blog index</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Blog articles</td><td>39</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Campaign pages</td><td>9</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Careers</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Contact</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Impact</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Home page</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Legal pages</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>News articles</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>News and media index</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Distributor and supplier forms</td><td>2</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Do Not Litter pledge</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Product pages</td><td>32</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>WiseBite programme pages</td><td>4</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>43 blocks in 58 variants across 97 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-4" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-5" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-6" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-7" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-8" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-9" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block">blog-progress<span class="block-pages">40 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-0-0">View 40 pages</button></td></tr>
+          <tr class="group"><td class="block">blog-more<span class="block-pages">39 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 39 pages</button></td></tr>
+          <tr class="group"><td class="block">blog-post-hero<span class="block-pages">39 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 39 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">pdp-banner<span class="block-pages">32 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-3-0">View 30 pages</button></td></tr>
+          <tr><td><span class="variant">framed</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/product/biscafe" target="_blank" rel="noopener">Buy Britannia Biscafe Biscuits for a Coffee Treat</a>, <a href="https://main--ca56cd07--aemcoder.aem.page/product/wheat-flour-breads" target="_blank" rel="noopener">Britannia Wheat Flour Bread for a Nutritious Meal</a></td></tr>
+          <tr class="group"><td class="block">pdp-range<span class="block-pages">32 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-4-0">View 32 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block">pdp-related<span class="block-pages">32 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-5-0">View 32 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="4">table<span class="block-pages">17 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-6-0">View 10 pages</button></td></tr>
+          <tr><td><span class="variant">plain</span></td><td><button class="more" popovertarget="blocks-pages-6-1">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">docs</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular" target="_blank" rel="noopener">Are Britannia 50-50 Biscuits a Good Snack?</a>, <a href="https://main--ca56cd07--aemcoder.aem.page/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite" target="_blank" rel="noopener">Best Cheese for Sandwich: Guide to the Perfect Bite</a></td></tr>
+          <tr><td><span class="variant">centered</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas" target="_blank" rel="noopener">What to Eat for Evening Snacks?</a> <span class="blocks-count">×3</span></td></tr>
+          <tr class="group"><td class="block">pdp-tales<span class="block-pages">11 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-7-0">View 11 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="3">campaign-banner<span class="block-pages">9 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-8-0">View 7 pages</button></td></tr>
+          <tr><td><span class="variant">aptos</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/cheese-it-up" target="_blank" rel="noopener">Britannia&#39;s Cheese It Up! Your Hub for Cheesy Recipes and Tips</a></td></tr>
+          <tr><td><span class="variant">arial</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/her-store" target="_blank" rel="noopener">Her Store | Empowering Women Entrepreneurs with Britannia</a></td></tr>
+          <tr class="group"><td class="block">columns<span class="block-pages">4 pages</span></td><td><span class="variant">fun-fact</span></td><td><button class="more" popovertarget="blocks-pages-9-0">View 4 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block" rowspan="5">wisebite-banner<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/india-love-snacking" target="_blank" rel="noopener">Britannia</a></td></tr>
+          <tr><td><span class="variant">panel</span><span class="variant">green</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/the-snack-trap" target="_blank" rel="noopener">the-snack-trap</a></td></tr>
+          <tr><td><span class="variant">panel</span><span class="variant">yellow</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/what-is-it" target="_blank" rel="noopener">what-is-it</a></td></tr>
+          <tr><td><span class="variant">photo</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/what-is-it" target="_blank" rel="noopener">what-is-it</a></td></tr>
+          <tr><td><span class="variant">yellow</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/wisebite" target="_blank" rel="noopener">wisebite</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">wisebite-cards<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/india-love-snacking" target="_blank" rel="noopener">Britannia</a></td></tr>
+          <tr><td><span class="variant">bottom-gap</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/the-snack-trap" target="_blank" rel="noopener">the-snack-trap</a></td></tr>
+          <tr><td><span class="variant">framed</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/what-is-it" target="_blank" rel="noopener">what-is-it</a></td></tr>
+          <tr><td><span class="variant">tall</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/wisebite" target="_blank" rel="noopener">wisebite</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">news-article<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a>, <a href="https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></td></tr>
+          <tr><td><span class="variant">small-images</span><span class="variant">spaced</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></td></tr>
+          <tr class="group"><td class="block">partner-form<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/distributor" target="_blank" rel="noopener">Join Britannia as a Distributor | Britannia</a>, <a href="https://main--ca56cd07--aemcoder.aem.page/suppliers" target="_blank" rel="noopener">Suppliers | Britannia</a></td></tr>
+          <tr class="group"><td class="block">about-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-4">
+          <tr class="group"><td class="block">about-pillars<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+          <tr class="group"><td class="block">about-whoweare<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+          <tr class="group"><td class="block">awards<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+          <tr class="group"><td class="block">blog-list<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs" target="_blank" rel="noopener">Britannia</a></td></tr>
+          <tr class="group"><td class="block">blog-listing-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/blogs" target="_blank" rel="noopener">Britannia</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-5">
+          <tr class="group"><td class="block">brands<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">Britannia Biscuits and Dairy Trusted in India for 100+ Years</a></td></tr>
+          <tr class="group"><td class="block">careers-culture<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/careers" target="_blank" rel="noopener">Explore Britannia Careers: Exciting Job Opportunities Await !</a></td></tr>
+          <tr class="group"><td class="block">careers-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/careers" target="_blank" rel="noopener">Explore Britannia Careers: Exciting Job Opportunities Await !</a></td></tr>
+          <tr class="group"><td class="block">careers-policies<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/careers" target="_blank" rel="noopener">Explore Britannia Careers: Exciting Job Opportunities Await !</a></td></tr>
+          <tr class="group"><td class="block">careers-values<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/careers" target="_blank" rel="noopener">Explore Britannia Careers: Exciting Job Opportunities Await !</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-6">
+          <tr class="group"><td class="block">contact<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/contact" target="_blank" rel="noopener">Contact Britannia Customer Support For Any Query You have</a></td></tr>
+          <tr class="group"><td class="block">home-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">Britannia Biscuits and Dairy Trusted in India for 100+ Years</a></td></tr>
+          <tr class="group"><td class="block">impact-approach<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/impact" target="_blank" rel="noopener">Britannia Impact: About Britannia People, Growth and Expansion</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">impact-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/impact" target="_blank" rel="noopener">Britannia Impact: About Britannia People, Growth and Expansion</a></td></tr>
+          <tr><td><span class="variant">footer</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/impact" target="_blank" rel="noopener">Britannia Impact: About Britannia People, Growth and Expansion</a></td></tr>
+          <tr class="group"><td class="block">impact-highlights<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/impact" target="_blank" rel="noopener">Britannia Impact: About Britannia People, Growth and Expansion</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-7">
+          <tr class="group"><td class="block">impact-nav<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/impact" target="_blank" rel="noopener">Britannia Impact: About Britannia People, Growth and Expansion</a></td></tr>
+          <tr class="group"><td class="block">impact-pillars<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/impact" target="_blank" rel="noopener">Britannia Impact: About Britannia People, Growth and Expansion</a></td></tr>
+          <tr class="group"><td class="block">initiatives<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">Britannia Biscuits and Dairy Trusted in India for 100+ Years</a></td></tr>
+          <tr class="group"><td class="block">joint-venture<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+          <tr class="group"><td class="block">leadership<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-8">
+          <tr class="group"><td class="block">milestones<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+          <tr class="group"><td class="block">news-carousel<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">Britannia Biscuits and Dairy Trusted in India for 100+ Years</a></td></tr>
+          <tr class="group"><td class="block">news-media<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/news-and-media" target="_blank" rel="noopener">Britannia Latest Updates: About Blog, News and Media</a></td></tr>
+          <tr class="group"><td class="block">pillars<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/" target="_blank" rel="noopener">Britannia Biscuits and Dairy Trusted in India for 100+ Years</a></td></tr>
+          <tr class="group"><td class="block">pledge<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/do-not-litter" target="_blank" rel="noopener">Earth Day</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-9">
+          <tr class="group"><td class="block">pledge-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/do-not-litter" target="_blank" rel="noopener">Earth Day</a></td></tr>
+          <tr class="group"><td class="block">wadia-group<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/about-us" target="_blank" rel="noopener">Learn About Britannia’s Legacy and Products in India</a></td></tr>
+          <tr class="group"><td class="block">wisebite-facts<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--ca56cd07--aemcoder.aem.page/the-snack-trap" target="_blank" rel="noopener">the-snack-trap</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 43</span><span class="bp-range bp-range-2">Blocks 6–10 of 43</span><span class="bp-range bp-range-3">Blocks 11–15 of 43</span><span class="bp-range bp-range-4">Blocks 16–20 of 43</span><span class="bp-range bp-range-5">Blocks 21–25 of 43</span><span class="bp-range bp-range-6">Blocks 26–30 of 43</span><span class="bp-range bp-range-7">Blocks 31–35 of 43</span><span class="bp-range bp-range-8">Blocks 36–40 of 43</span><span class="bp-range bp-range-9">Blocks 41–43 of 43</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label><label for="bp-4" class="spectrum-button spectrum-button--quiet">4</label><label for="bp-5" class="spectrum-button spectrum-button--quiet">5</label><label for="bp-6" class="spectrum-button spectrum-button--quiet">6</label><label for="bp-7" class="spectrum-button spectrum-button--quiet">7</label><label for="bp-8" class="spectrum-button spectrum-button--quiet">8</label><label for="bp-9" class="spectrum-button spectrum-button--quiet">9</label></div></nav>
+      <div popover id="blocks-pages-0-0" class="blocks-popover" aria-labelledby="blocks-pages-0-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-0-title">blog-progress <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 40 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs" target="_blank" rel="noopener">Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/5-smart-indian-lunch-box-ideas-for-school-kids" target="_blank" rel="noopener">Healthy Indian Lunch Box Ideas for School</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular" target="_blank" rel="noopener">Are Britannia 50-50 Biscuits a Good Snack?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth" target="_blank" rel="noopener">Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet" target="_blank" rel="noopener">Can Britannia NutriChoice Oat Biscuits Fit Your Diet</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know" target="_blank" rel="noopener">Can Good Day Biscuits Be Consumed on a Diet?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cheese-vs-paneer-what-s-the-difference" target="_blank" rel="noopener">Cheese vs Paneer: What’s the Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference" target="_blank" rel="noopener">Cookies vs Biscuits: What’s the Real Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know" target="_blank" rel="noopener">Do Biscuits Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know" target="_blank" rel="noopener">Does Britannia Bread Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide" target="_blank" rel="noopener">Does Britannia Bread Contain Maida?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-lactose-what-you-should-know" target="_blank" rel="noopener">Does Cheese Have Lactose?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese" target="_blank" rel="noopener">Does Cheese Have Protein?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack" target="_blank" rel="noopener">Does Good Day Biscuit Contain Salt</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says" target="_blank" rel="noopener">Does Good Day Biscuits Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Iodised salt vs regular salt: The difference</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian" target="_blank" rel="noopener">Are Britannia Little Hearts Biscuits Veg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts" target="_blank" rel="noopener">Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range" target="_blank" rel="noopener">How Much Protein Is in Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving" target="_blank" rel="noopener">Easy Bread Snack Ideas for Every Craving at Home</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals" target="_blank" rel="noopener">How to Use Britannia The Laughing Cow Spread in Everyday Meals</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look" target="_blank" rel="noopener">Is Britannia Bread Vegetarian?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth" target="_blank" rel="noopener">Is Britannia Rusk Better Than Bread?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know" target="_blank" rel="noopener">Is Britannia The Laughing Cow Cheese Vegetarian?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-gluten-free" target="_blank" rel="noopener">Is Cheese Gluten-Free?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents" target="_blank" rel="noopener">Is Cheese Good for Kids?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-protein-or-fat-understanding-its-duality" target="_blank" rel="noopener">Is Cheese Protein Or Fat?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cottage-cheese-the-same-as-paneer" target="_blank" rel="noopener">Is Cottage Cheese the Same as Paneer?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-good-day-biscuit-vegetarian" target="_blank" rel="noopener">Is Britannia Good Day Biscuit Vegetarian or Not</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it" target="_blank" rel="noopener">Is Britannia Jim Jam Veg or Non-Veg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients" target="_blank" rel="noopener">Is NutriChoice Biscuit Made of Maida?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed" target="_blank" rel="noopener">Is Britannia NutriChoice High in Sugar Content</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-made-without-all-purpose-flour" target="_blank" rel="noopener">Is Britannia NutriChoice Made Without Maida Flour</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Is Britannia NutriChoice Sugar Free or Not?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly" target="_blank" rel="noopener">Easy Kids Lunch Ideas They’ll Love |</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/tasty-little-bites-simple-kids-tiffin-ideas" target="_blank" rel="noopener">Tasty Little Bites: Simple Kids Tiffin Ideas</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese" target="_blank" rel="noopener">What Kind of Cheese Is Britannia The Laughing Cow Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas" target="_blank" rel="noopener">What to Eat for Evening Snacks?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite" target="_blank" rel="noopener">Best Cheese for Sandwich: Guide to the Perfect Bite</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">blog-more <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 39 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/5-smart-indian-lunch-box-ideas-for-school-kids" target="_blank" rel="noopener">Healthy Indian Lunch Box Ideas for School</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular" target="_blank" rel="noopener">Are Britannia 50-50 Biscuits a Good Snack?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth" target="_blank" rel="noopener">Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet" target="_blank" rel="noopener">Can Britannia NutriChoice Oat Biscuits Fit Your Diet</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know" target="_blank" rel="noopener">Can Good Day Biscuits Be Consumed on a Diet?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cheese-vs-paneer-what-s-the-difference" target="_blank" rel="noopener">Cheese vs Paneer: What’s the Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference" target="_blank" rel="noopener">Cookies vs Biscuits: What’s the Real Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know" target="_blank" rel="noopener">Do Biscuits Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know" target="_blank" rel="noopener">Does Britannia Bread Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide" target="_blank" rel="noopener">Does Britannia Bread Contain Maida?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-lactose-what-you-should-know" target="_blank" rel="noopener">Does Cheese Have Lactose?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese" target="_blank" rel="noopener">Does Cheese Have Protein?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack" target="_blank" rel="noopener">Does Good Day Biscuit Contain Salt</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says" target="_blank" rel="noopener">Does Good Day Biscuits Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Iodised salt vs regular salt: The difference</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian" target="_blank" rel="noopener">Are Britannia Little Hearts Biscuits Veg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts" target="_blank" rel="noopener">Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range" target="_blank" rel="noopener">How Much Protein Is in Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving" target="_blank" rel="noopener">Easy Bread Snack Ideas for Every Craving at Home</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals" target="_blank" rel="noopener">How to Use Britannia The Laughing Cow Spread in Everyday Meals</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look" target="_blank" rel="noopener">Is Britannia Bread Vegetarian?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth" target="_blank" rel="noopener">Is Britannia Rusk Better Than Bread?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know" target="_blank" rel="noopener">Is Britannia The Laughing Cow Cheese Vegetarian?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-gluten-free" target="_blank" rel="noopener">Is Cheese Gluten-Free?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents" target="_blank" rel="noopener">Is Cheese Good for Kids?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-protein-or-fat-understanding-its-duality" target="_blank" rel="noopener">Is Cheese Protein Or Fat?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cottage-cheese-the-same-as-paneer" target="_blank" rel="noopener">Is Cottage Cheese the Same as Paneer?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-good-day-biscuit-vegetarian" target="_blank" rel="noopener">Is Britannia Good Day Biscuit Vegetarian or Not</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it" target="_blank" rel="noopener">Is Britannia Jim Jam Veg or Non-Veg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients" target="_blank" rel="noopener">Is NutriChoice Biscuit Made of Maida?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed" target="_blank" rel="noopener">Is Britannia NutriChoice High in Sugar Content</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-made-without-all-purpose-flour" target="_blank" rel="noopener">Is Britannia NutriChoice Made Without Maida Flour</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Is Britannia NutriChoice Sugar Free or Not?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly" target="_blank" rel="noopener">Easy Kids Lunch Ideas They’ll Love |</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/tasty-little-bites-simple-kids-tiffin-ideas" target="_blank" rel="noopener">Tasty Little Bites: Simple Kids Tiffin Ideas</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese" target="_blank" rel="noopener">What Kind of Cheese Is Britannia The Laughing Cow Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas" target="_blank" rel="noopener">What to Eat for Evening Snacks?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite" target="_blank" rel="noopener">Best Cheese for Sandwich: Guide to the Perfect Bite</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">blog-post-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 39 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/5-smart-indian-lunch-box-ideas-for-school-kids" target="_blank" rel="noopener">Healthy Indian Lunch Box Ideas for School</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular" target="_blank" rel="noopener">Are Britannia 50-50 Biscuits a Good Snack?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth" target="_blank" rel="noopener">Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet" target="_blank" rel="noopener">Can Britannia NutriChoice Oat Biscuits Fit Your Diet</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know" target="_blank" rel="noopener">Can Good Day Biscuits Be Consumed on a Diet?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cheese-vs-paneer-what-s-the-difference" target="_blank" rel="noopener">Cheese vs Paneer: What’s the Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference" target="_blank" rel="noopener">Cookies vs Biscuits: What’s the Real Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know" target="_blank" rel="noopener">Do Biscuits Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know" target="_blank" rel="noopener">Does Britannia Bread Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide" target="_blank" rel="noopener">Does Britannia Bread Contain Maida?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-lactose-what-you-should-know" target="_blank" rel="noopener">Does Cheese Have Lactose?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese" target="_blank" rel="noopener">Does Cheese Have Protein?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack" target="_blank" rel="noopener">Does Good Day Biscuit Contain Salt</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says" target="_blank" rel="noopener">Does Good Day Biscuits Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Iodised salt vs regular salt: The difference</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian" target="_blank" rel="noopener">Are Britannia Little Hearts Biscuits Veg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts" target="_blank" rel="noopener">Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range" target="_blank" rel="noopener">How Much Protein Is in Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving" target="_blank" rel="noopener">Easy Bread Snack Ideas for Every Craving at Home</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals" target="_blank" rel="noopener">How to Use Britannia The Laughing Cow Spread in Everyday Meals</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look" target="_blank" rel="noopener">Is Britannia Bread Vegetarian?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth" target="_blank" rel="noopener">Is Britannia Rusk Better Than Bread?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know" target="_blank" rel="noopener">Is Britannia The Laughing Cow Cheese Vegetarian?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-gluten-free" target="_blank" rel="noopener">Is Cheese Gluten-Free?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents" target="_blank" rel="noopener">Is Cheese Good for Kids?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-protein-or-fat-understanding-its-duality" target="_blank" rel="noopener">Is Cheese Protein Or Fat?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cottage-cheese-the-same-as-paneer" target="_blank" rel="noopener">Is Cottage Cheese the Same as Paneer?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-good-day-biscuit-vegetarian" target="_blank" rel="noopener">Is Britannia Good Day Biscuit Vegetarian or Not</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it" target="_blank" rel="noopener">Is Britannia Jim Jam Veg or Non-Veg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients" target="_blank" rel="noopener">Is NutriChoice Biscuit Made of Maida?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed" target="_blank" rel="noopener">Is Britannia NutriChoice High in Sugar Content</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-made-without-all-purpose-flour" target="_blank" rel="noopener">Is Britannia NutriChoice Made Without Maida Flour</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Is Britannia NutriChoice Sugar Free or Not?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly" target="_blank" rel="noopener">Easy Kids Lunch Ideas They’ll Love |</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/tasty-little-bites-simple-kids-tiffin-ideas" target="_blank" rel="noopener">Tasty Little Bites: Simple Kids Tiffin Ideas</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters" target="_blank" rel="noopener">Buy Healthy Snacks and Biscuits Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese" target="_blank" rel="noopener">What Kind of Cheese Is Britannia The Laughing Cow Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas" target="_blank" rel="noopener">What to Eat for Evening Snacks?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite" target="_blank" rel="noopener">Best Cheese for Sandwich: Guide to the Perfect Bite</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-0" class="blocks-popover" aria-labelledby="blocks-pages-3-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-0-title">pdp-banner <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 30 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/50-50" target="_blank" rel="noopener">Britannia 50-50 Biscuits Sweet and Salty Delight</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/bourbon" target="_blank" rel="noopener">Buy Britannia Snacks and Products Online for Every Occasion</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-fudge-it" target="_blank" rel="noopener">Chocolate Loaded Fudge Cake by Britannia Products</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-layerz" target="_blank" rel="noopener">Try Delicous Britannia Layerz Cake Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dahi" target="_blank" rel="noopener">Enjoy Dahlicious ComeAlive Curd from Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-cheese" target="_blank" rel="noopener">Cheese Cubes &amp; Cheese Blocks by Britannia Dairy Products</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-whitener" target="_blank" rel="noopener">Try Sweetening Britannia Dairy Whitener from Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/gobbles" target="_blank" rel="noopener">Britannia Cake Gobbles Choco Chill Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/good-day" target="_blank" rel="noopener">Order Crunchy Britannia Good Day Biscuits Online Now</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/gourmet-breads" target="_blank" rel="noopener">Britannia Crustworthy Gourmet Breads Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/jim-jam" target="_blank" rel="noopener">Get Britannia Jim Jam Biscuits at Affordable Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/little-hearts" target="_blank" rel="noopener">Order Britannia’s Iconic Heart-Shaped Treats</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/marie" target="_blank" rel="noopener">Buy Britannia&#39;s Most Trusted Marie Gold Biscuits at Best Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/milk-bikis" target="_blank" rel="noopener">Enjoy Britannia Milk Bikis for a Nutritious Snack Time</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/muffils" target="_blank" rel="noopener">Tiny and Sweet Britannia Muffillis Cakes | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nice-time" target="_blank" rel="noopener">Order Britannia Nice Time Biscuits Online Now</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nutrichoice" target="_blank" rel="noopener">Britannia Presents Nutri Choice Digestive Biscuits for Tea</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nuts-and-raisin" target="_blank" rel="noopener">Britannia Nuts and Raisin Cake Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/paneer" target="_blank" rel="noopener">Protein Rich Britannia Paneer / Cottage Cheese | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/pure-magic" target="_blank" rel="noopener">Britannia Pure Magic Biscuit Online | Britannia Store</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/roll-yo" target="_blank" rel="noopener">Britannia Cake Roll Yo Chocolate Flavoured | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiffin-fun" target="_blank" rel="noopener">Try Our Britannia Cake Tiffin Fun from Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiger" target="_blank" rel="noopener">Britannia Tiger Chocolate Biscuit Online For Great Deals</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/toastearusk" target="_blank" rel="noopener">Britannia Toastea Rusk Perfect for Tea-Time</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat" target="_blank" rel="noopener">Enjoy Britannia Treat Biscuits for a Crunchy Snack</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-creme-wafers" target="_blank" rel="noopener">Britannia Treat Creme Wafers Choco Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-croissant" target="_blank" rel="noopener">Trick or Treat? Find Happy Treats with Britannia Treat Croissant</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/veg-cake" target="_blank" rel="noopener">Order Britannia Veg Fruity Cake for a Tasty Treat</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/white-bread" target="_blank" rel="noopener">Buy Britannia White Bread for Soft and Fresh Slices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow" target="_blank" rel="noopener">Try Britannia Winkin Cow Milk for Pure Goodness</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-0" class="blocks-popover" aria-labelledby="blocks-pages-4-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-0-title">pdp-range <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 32 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/50-50" target="_blank" rel="noopener">Britannia 50-50 Biscuits Sweet and Salty Delight</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/biscafe" target="_blank" rel="noopener">Buy Britannia Biscafe Biscuits for a Coffee Treat</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/bourbon" target="_blank" rel="noopener">Buy Britannia Snacks and Products Online for Every Occasion</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-fudge-it" target="_blank" rel="noopener">Chocolate Loaded Fudge Cake by Britannia Products</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-layerz" target="_blank" rel="noopener">Try Delicous Britannia Layerz Cake Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dahi" target="_blank" rel="noopener">Enjoy Dahlicious ComeAlive Curd from Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-cheese" target="_blank" rel="noopener">Cheese Cubes &amp; Cheese Blocks by Britannia Dairy Products</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-whitener" target="_blank" rel="noopener">Try Sweetening Britannia Dairy Whitener from Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/gobbles" target="_blank" rel="noopener">Britannia Cake Gobbles Choco Chill Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/good-day" target="_blank" rel="noopener">Order Crunchy Britannia Good Day Biscuits Online Now</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/gourmet-breads" target="_blank" rel="noopener">Britannia Crustworthy Gourmet Breads Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/jim-jam" target="_blank" rel="noopener">Get Britannia Jim Jam Biscuits at Affordable Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/little-hearts" target="_blank" rel="noopener">Order Britannia’s Iconic Heart-Shaped Treats</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/marie" target="_blank" rel="noopener">Buy Britannia&#39;s Most Trusted Marie Gold Biscuits at Best Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/milk-bikis" target="_blank" rel="noopener">Enjoy Britannia Milk Bikis for a Nutritious Snack Time</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/muffils" target="_blank" rel="noopener">Tiny and Sweet Britannia Muffillis Cakes | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nice-time" target="_blank" rel="noopener">Order Britannia Nice Time Biscuits Online Now</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nutrichoice" target="_blank" rel="noopener">Britannia Presents Nutri Choice Digestive Biscuits for Tea</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nuts-and-raisin" target="_blank" rel="noopener">Britannia Nuts and Raisin Cake Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/paneer" target="_blank" rel="noopener">Protein Rich Britannia Paneer / Cottage Cheese | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/pure-magic" target="_blank" rel="noopener">Britannia Pure Magic Biscuit Online | Britannia Store</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/roll-yo" target="_blank" rel="noopener">Britannia Cake Roll Yo Chocolate Flavoured | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiffin-fun" target="_blank" rel="noopener">Try Our Britannia Cake Tiffin Fun from Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiger" target="_blank" rel="noopener">Britannia Tiger Chocolate Biscuit Online For Great Deals</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/toastearusk" target="_blank" rel="noopener">Britannia Toastea Rusk Perfect for Tea-Time</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat" target="_blank" rel="noopener">Enjoy Britannia Treat Biscuits for a Crunchy Snack</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-creme-wafers" target="_blank" rel="noopener">Britannia Treat Creme Wafers Choco Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-croissant" target="_blank" rel="noopener">Trick or Treat? Find Happy Treats with Britannia Treat Croissant</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/veg-cake" target="_blank" rel="noopener">Order Britannia Veg Fruity Cake for a Tasty Treat</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/wheat-flour-breads" target="_blank" rel="noopener">Britannia Wheat Flour Bread for a Nutritious Meal</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/white-bread" target="_blank" rel="noopener">Buy Britannia White Bread for Soft and Fresh Slices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow" target="_blank" rel="noopener">Try Britannia Winkin Cow Milk for Pure Goodness</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-0" class="blocks-popover" aria-labelledby="blocks-pages-5-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-0-title">pdp-related <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 32 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/50-50" target="_blank" rel="noopener">Britannia 50-50 Biscuits Sweet and Salty Delight</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/biscafe" target="_blank" rel="noopener">Buy Britannia Biscafe Biscuits for a Coffee Treat</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/bourbon" target="_blank" rel="noopener">Buy Britannia Snacks and Products Online for Every Occasion</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-fudge-it" target="_blank" rel="noopener">Chocolate Loaded Fudge Cake by Britannia Products</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/cakes-layerz" target="_blank" rel="noopener">Try Delicous Britannia Layerz Cake Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dahi" target="_blank" rel="noopener">Enjoy Dahlicious ComeAlive Curd from Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-cheese" target="_blank" rel="noopener">Cheese Cubes &amp; Cheese Blocks by Britannia Dairy Products</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/dairy-whitener" target="_blank" rel="noopener">Try Sweetening Britannia Dairy Whitener from Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/gobbles" target="_blank" rel="noopener">Britannia Cake Gobbles Choco Chill Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/good-day" target="_blank" rel="noopener">Order Crunchy Britannia Good Day Biscuits Online Now</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/gourmet-breads" target="_blank" rel="noopener">Britannia Crustworthy Gourmet Breads Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/jim-jam" target="_blank" rel="noopener">Get Britannia Jim Jam Biscuits at Affordable Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/little-hearts" target="_blank" rel="noopener">Order Britannia’s Iconic Heart-Shaped Treats</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/marie" target="_blank" rel="noopener">Buy Britannia&#39;s Most Trusted Marie Gold Biscuits at Best Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/milk-bikis" target="_blank" rel="noopener">Enjoy Britannia Milk Bikis for a Nutritious Snack Time</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/muffils" target="_blank" rel="noopener">Tiny and Sweet Britannia Muffillis Cakes | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nice-time" target="_blank" rel="noopener">Order Britannia Nice Time Biscuits Online Now</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nutrichoice" target="_blank" rel="noopener">Britannia Presents Nutri Choice Digestive Biscuits for Tea</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nuts-and-raisin" target="_blank" rel="noopener">Britannia Nuts and Raisin Cake Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/paneer" target="_blank" rel="noopener">Protein Rich Britannia Paneer / Cottage Cheese | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/pure-magic" target="_blank" rel="noopener">Britannia Pure Magic Biscuit Online | Britannia Store</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/roll-yo" target="_blank" rel="noopener">Britannia Cake Roll Yo Chocolate Flavoured | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiffin-fun" target="_blank" rel="noopener">Try Our Britannia Cake Tiffin Fun from Britannia Online</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiger" target="_blank" rel="noopener">Britannia Tiger Chocolate Biscuit Online For Great Deals</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/toastearusk" target="_blank" rel="noopener">Britannia Toastea Rusk Perfect for Tea-Time</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat" target="_blank" rel="noopener">Enjoy Britannia Treat Biscuits for a Crunchy Snack</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-creme-wafers" target="_blank" rel="noopener">Britannia Treat Creme Wafers Choco Online | Britannia</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/treat-croissant" target="_blank" rel="noopener">Trick or Treat? Find Happy Treats with Britannia Treat Croissant</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/veg-cake" target="_blank" rel="noopener">Order Britannia Veg Fruity Cake for a Tasty Treat</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/wheat-flour-breads" target="_blank" rel="noopener">Britannia Wheat Flour Bread for a Nutritious Meal</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/white-bread" target="_blank" rel="noopener">Buy Britannia White Bread for Soft and Fresh Slices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow" target="_blank" rel="noopener">Try Britannia Winkin Cow Milk for Pure Goodness</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-6-0" class="blocks-popover" aria-labelledby="blocks-pages-6-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-6-0-title">table <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-6-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth" target="_blank" rel="noopener">Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cheese-vs-paneer-what-s-the-difference" target="_blank" rel="noopener">Cheese vs Paneer: What’s the Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference" target="_blank" rel="noopener">Cookies vs Biscuits: What’s the Real Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite" target="_blank" rel="noopener">Iodised salt vs regular salt: The difference</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range" target="_blank" rel="noopener">How Much Protein Is in Cheese?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-gluten-free" target="_blank" rel="noopener">Is Cheese Gluten-Free?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents" target="_blank" rel="noopener">Is Cheese Good for Kids?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-protein-or-fat-understanding-its-duality" target="_blank" rel="noopener">Is Cheese Protein Or Fat?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients" target="_blank" rel="noopener">Is NutriChoice Biscuit Made of Maida?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese" target="_blank" rel="noopener">What Kind of Cheese Is Britannia The Laughing Cow Cheese?</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-6-1" class="blocks-popover" aria-labelledby="blocks-pages-6-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-6-1-title">table <span class="variant-inline">plain</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-6-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet" target="_blank" rel="noopener">Can Britannia NutriChoice Oat Biscuits Fit Your Diet</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know" target="_blank" rel="noopener">Can Good Day Biscuits Be Consumed on a Diet?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says" target="_blank" rel="noopener">Does Good Day Biscuits Contain Egg?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-made-without-all-purpose-flour" target="_blank" rel="noopener">Is Britannia NutriChoice Made Without Maida Flour</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-7-0" class="blocks-popover" aria-labelledby="blocks-pages-7-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-7-0-title">pdp-tales <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 11 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-7-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/biscafe" target="_blank" rel="noopener">Buy Britannia Biscafe Biscuits for a Coffee Treat</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/bourbon" target="_blank" rel="noopener">Buy Britannia Snacks and Products Online for Every Occasion</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/good-day" target="_blank" rel="noopener">Order Crunchy Britannia Good Day Biscuits Online Now</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/jim-jam" target="_blank" rel="noopener">Get Britannia Jim Jam Biscuits at Affordable Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/little-hearts" target="_blank" rel="noopener">Order Britannia’s Iconic Heart-Shaped Treats</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/marie" target="_blank" rel="noopener">Buy Britannia&#39;s Most Trusted Marie Gold Biscuits at Best Prices</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/milk-bikis" target="_blank" rel="noopener">Enjoy Britannia Milk Bikis for a Nutritious Snack Time</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/nutrichoice" target="_blank" rel="noopener">Britannia Presents Nutri Choice Digestive Biscuits for Tea</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/pure-magic" target="_blank" rel="noopener">Britannia Pure Magic Biscuit Online | Britannia Store</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/tiger" target="_blank" rel="noopener">Britannia Tiger Chocolate Biscuit Online For Great Deals</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/product/toastearusk" target="_blank" rel="noopener">Britannia Toastea Rusk Perfect for Tea-Time</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-8-0" class="blocks-popover" aria-labelledby="blocks-pages-8-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-8-0-title">campaign-banner <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-8-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/bourbon-it-season-2" target="_blank" rel="noopener">BourbonIT Season 2</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/britannia-a-eye" target="_blank" rel="noopener">campaign-britannia-a-eye</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/britannia-snackinc" target="_blank" rel="noopener">Britannia Snackinc | Discover Delicious Snacking Innovations</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/har-pocket-ab-dustbin" target="_blank" rel="noopener">Har Pocket Ab Dustbin | Britannia’s Sustainability Campaign</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/nutri-plus" target="_blank" rel="noopener">Nutri Plus | Health &amp; Wellness by Britannia NutriChoice</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/personalized-diet-charts-by-nutri-choice" target="_blank" rel="noopener">Personalized Diet Charts | NutriChoice’s Nutrition Plans</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/campaign/wise-bite" target="_blank" rel="noopener">campaign-wise-bite</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-0" class="blocks-popover" aria-labelledby="blocks-pages-9-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-0-title">columns <span class="variant-inline">fun-fact</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference" target="_blank" rel="noopener">Cookies vs Biscuits: What’s the Real Difference?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese" target="_blank" rel="noopener">Does Cheese Have Protein?</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack" target="_blank" rel="noopener">Does Good Day Biscuit Contain Salt</a></li>
+          <li><a href="https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts" target="_blank" rel="noopener">Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Analytics and tags</h2><span class="spectrum-badge">Switched off</span></summary>
+    <div class="panel-body">
+      <p>We carried over 1 tag, <strong>switched off</strong>: nothing loads on the new site until you turn it on.</p>
+      <table>
+        <thead><tr><th>Found on www.britannia.co.in</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Google Tag Manager</td><td><code>GTM-P4HP4X8</code></td></tr>
+          <tr><td>Consent manager</td><td>None found</td></tr>
+          <tr><td>Data layers</td><td><code>dataLayer</code></td></tr>
+          <tr><td>Loaded by your tags</td><td>session replay, ad / retargeting pixel</td></tr>
+        </tbody>
+      </table>
+      <p>We read the Google Tag Manager container (33 rules, 7 data elements).</p>
+      <h3>Before you switch them on</h3>
+      <ol class="todo">
+        <li><strong>Check 16 rules that target the old page structure</strong> (CSS selectors or URLs), for example <code>GA4 event supplier_form_submit</code>, <code>GA4 event shop_now_click</code>, <code>GA4 event {{Click Text}}_menu_navigation</code> and 13 more.
+          <details><summary>Show all 16</summary><ul class="all"><li><code>GA4 event supplier_form_submit</code></li><li><code>GA4 event shop_now_click</code></li><li><code>GA4 event {{Click Text}}_menu_navigation</code></li><li><code>GA4 event search_bar_clicks</code></li><li><code>GA4 event shop_now_{{Click Text}}</code></li><li><code>GA4 event footer_{{gtm.elementUrl}}</code></li><li><code>GA4 event body_{{gtm.elementUrl}}</code></li><li><code>GA4 event buy_now_{{Click Text}}</code></li><li><code>GA4 event media_and_blogs</code></li><li><code>GA4 event distributor_form_submit</code></li><li><code>GA4 event consumer_feedback_form_submit</code></li><li><code>GA4 event international_business_form_submit</code></li><li><code>GA4 event Earth-Day-Join_the_mission</code></li><li><code>GA4 event Earth-Day-Take_Pledge</code></li><li><code>GA4 event Annual Report 2023-24 DownloadCTA</code></li><li><code>GA4 event Annual Report 2023-24 FlipBookCTA</code></li></ul></details></li>
+        <li><strong>Send 6 data-layer events from the new pages</strong> so the tags fire, for example <code>page view (gtm.js)</code>, <code>click (all elements)</code>, <code>scroll depth 25/50/75/90%</code> and 3 more.
+          <details><summary>Show all 6</summary><ul class="all"><li><code>page view (gtm.js)</code></li><li><code>click (all elements)</code></li><li><code>scroll depth 25/50/75/90%</code></li><li><code>dataLayer push formSubmission</code></li><li><code>link click</code></li><li><code>timer</code></li></ul></details></li>
+        <li><strong>Decide how consent works.</strong> We found no consent manager on the pages we checked; once switched on, the tags load without one.</li>
+      </ol>
+      <p class="meta">Full details for your developers: <code>stardust/martech-handoff.md</code> in the repository.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

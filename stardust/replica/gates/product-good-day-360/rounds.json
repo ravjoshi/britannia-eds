@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-27T08:52:08.330Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-27T08:53:42.220Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-27T08:56:31.310Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: pixel 0.03%, Δh 0, structural red 0, nothing-lost 0, clipped 0, overflow ok; the only FAIL line was unit-geometry element rows mis-paired on live next/image sizer+real <img> twins (unit boxes Δ0); units made advisory in units.json (same class as home-news-card)",
+          "at": "2026-11-27T08:56:47.948Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-27T11-02-04-753Z",
+          "at": "2026-11-27T11:03:15.444Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-27T13-42-21-593Z",
+          "at": "2026-11-27T14:05:02.933Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-27T14-06-32-042Z",
+          "at": "2026-11-27T14:14:10.158Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-11-27T17-39-03-822Z",
+          "at": "2026-11-27T18:09:50.620Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

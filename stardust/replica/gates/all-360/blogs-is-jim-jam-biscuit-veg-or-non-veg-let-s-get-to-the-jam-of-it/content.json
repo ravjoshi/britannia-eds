@@ -1,0 +1,5392 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T17:56:53.004Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+  "at": "2026-11-27T17:56:52.820Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6362,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.top-[88px].h-[60px] > div.bg-[#fff].z-[4] > span.hover:text-red-500.duration-300",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.absolute.top-[-35px]",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb_logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.h-auto.w-full",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "veg britannia jim jam biscuit",
+    "file": "image_23_converted_f2d85ce0c5_0d18411754"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.flex > div.absolute.bottom-[12px] > img.w-[30px].h-[30px]",
+    "x": 298,
+    "y": 476,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.flex > div.absolute.bottom-[12px] > span.text-[6px].lg:text-[9px]",
+    "x": 301,
+    "y": 506,
+    "w": 24,
+    "h": 9,
+    "text": "biscuit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > span.font-semibold.text-[14px]",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "17 APR 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h1.font-semibold.text-[36px]",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 132,
+    "level": 1,
+    "text": "is jim jam biscuit veg or non-veg? let’s get to the jam of it"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.w-full.lg:w-1/2 > p.font-normal.text-[16px]",
+    "x": 20,
+    "y": 724,
+    "w": 320,
+    "h": 132,
+    "text": "Yes, Britannia Jim Jam Classic and Pops are both vegetarian. If you’re looking f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 944,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "inside the britannia jim jam biscuit"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > a",
+    "x": 20,
+    "y": 1018,
+    "w": 127,
+    "h": 17,
+    "text": "britannia jim jam",
+    "href": "/product/jim-jam"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1018,
+    "w": 317,
+    "h": 201,
+    "text": "biscuits contain zero trans fat and are made with familiar bakery ingredients su"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 1263,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "jim jam, two ways"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1301,
+    "w": 307,
+    "h": 63,
+    "text": "Britannia offers a couple of fun variations in the Jim Jam line, both of which a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-8 > div.BlogContentSection_sectionContent__gTO_z.flex-1 > h3",
+    "x": 20,
+    "y": 1384,
+    "w": 320,
+    "h": 25,
+    "level": 3,
+    "text": "1. britannia jim jam"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > h3 > span",
+    "x": 20,
+    "y": 1387,
+    "w": 145,
+    "h": 17,
+    "text": "1. Britannia Jim Jam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 1409,
+    "w": 320,
+    "h": 320,
+    "text": "britannia jim jam",
+    "file": "image_28_converted_0f5f0c8d49_1405028827"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 1678,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 301,
+    "y": 1708,
+    "w": 24,
+    "h": 9,
+    "text": "biscuit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1761,
+    "w": 309,
+    "h": 132,
+    "text": "These are the classic favourites many people grew up with. Two crunchy biscuits "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-8 > div.BlogContentSection_sectionContent__gTO_z.flex-1 > h3",
+    "x": 20,
+    "y": 1951,
+    "w": 320,
+    "h": 25,
+    "level": 3,
+    "text": "2. britannia jim jam pops"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > h3 > span",
+    "x": 20,
+    "y": 1954,
+    "w": 186,
+    "h": 17,
+    "text": "2. Britannia Jim Jam Pops"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 1976,
+    "w": 320,
+    "h": 320,
+    "text": "britannia jim jam pops",
+    "file": "Frame_2147225839_1_converted_2ec9a4b44c_"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 2245,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 301,
+    "y": 2275,
+    "w": 24,
+    "h": 9,
+    "text": "biscuit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 2328,
+    "w": 316,
+    "h": 178,
+    "text": "Britannia Jim Jam Pops take the same playful flavour in a slightly different for"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 2550,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "spot the vegetarian logo on your snack"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 2622,
+    "w": 320,
+    "h": 320,
+    "text": "green vegetarian logo on britannia jim jam",
+    "file": "image_27_1_converted_4889cf9f81_34eb75aa"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 2891,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 301,
+    "y": 2921,
+    "w": 24,
+    "h": 9,
+    "text": "biscuit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 2974,
+    "w": 308,
+    "h": 201,
+    "text": "In India, the green vegetarian logo on packaged foods helps everyone quickly ide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3197,
+    "w": 316,
+    "h": 109,
+    "text": "Since the Britannia Jim Jam range is completely vegetarian, it’s easy to pick th"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 3350,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "where crunchy biscuit meets jammy fun"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 3422,
+    "w": 320,
+    "h": 320,
+    "text": "britannia jim jam with crème and jam",
+    "file": "image_25_1_converted_4c33702dbe_d8b74fd5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 3691,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 301,
+    "y": 3721,
+    "w": 24,
+    "h": 9,
+    "text": "biscuit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3774,
+    "w": 310,
+    "h": 155,
+    "text": "With its signature biscuit, crème and jam combination, Britannia Jim Jam remains"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-8 > div.BlogContentSection_sectionContent__gTO_z.flex-1 > p",
+    "x": 20,
+    "y": 3993,
+    "w": 320,
+    "h": 44,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.w-full.h-auto > h2.w-full.text-center",
+    "x": 20,
+    "y": 4133,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.w-[110px].h-[110px] > img.w-full.h-full",
+    "x": 28,
+    "y": 4193,
+    "w": 110,
+    "h": 110,
+    "text": "britannia jim jam pops biscuits",
+    "file": "Jim_Jam_Pops_c8ae89e7b7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+    "x": 150,
+    "y": 4193,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "jim jam pops"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4219,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4238,
+    "w": 87,
+    "h": 15,
+    "text": "VANILLA CRÈME"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4257,
+    "w": 83,
+    "h": 15,
+    "text": "Zero Trans Fats"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.w-[110px].h-[110px] > img.w-full.h-full",
+    "x": 28,
+    "y": 4335,
+    "w": 110,
+    "h": 110,
+    "text": "winkin’ cow vanillicious thick shake",
+    "file": "Winkin_Cow_Winkin_Shake_Vanilla_Pack_New"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+    "x": 150,
+    "y": 4335,
+    "w": 182,
+    "h": 44,
+    "level": 3,
+    "text": "winkin’ cow vanillicious thick shake"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4383,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4402,
+    "w": 110,
+    "h": 15,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4421,
+    "w": 97,
+    "h": 15,
+    "text": "VANILLA DELIGHT"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.flex.flex-col > a.BlogContentSection_shopNowLink__QlSqH.font-WorkSansMedium",
+    "x": 150,
+    "y": 4444,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/40165623/britannia-winkin-cow-vanillicious-thick-milkshake-200-ml/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 4490,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/toastearusk"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h2.w-full.text-center",
+    "x": 20,
+    "y": 4608,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4660,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "5 smart indian lunch box ideas for school kids"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4732,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "do biscuits contain eggs? here is what you should know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4804,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are 50-50 biscuits a good snack? here’s what makes them so popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4900,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4996,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "smart kids lunch ideas for school: bright, balanced & lunch-box friendly"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 5084,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 5191,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 5191,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 5191,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5336,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5384,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5432,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5480,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5528,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5576,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5624,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 5336,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5384,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5432,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5480,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5528,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5576,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5684,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5732,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5732,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5804,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5804,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5852,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5852,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5900,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5940,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5980,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 6023,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 6088,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 6136,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 6136,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 6136,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 6136,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 6136,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 6136,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 6136,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 6136,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 6244,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6305,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6305,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6305,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6305,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 80,
+    "controls": 38,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "h3.font-WorkSansMedium.text-[16px]",
+     "path": "div.flex.gap-3 > div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+     "text": "winkin’ cow vanillicious thick shake",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+  "at": "2026-11-27T17:56:52.540Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6227,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "label": "current",
+    "value": "blogs",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "text": "blog sections"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "label": "blog sections",
+    "value": "blog sections",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-post-hero.block > div.bph-media > img.bph-badge",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb-logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-media > picture > img",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "veg britannia jim jam biscuit",
+    "file": "media_1217fd2af782bcd65e2d51b35eb8b710c1"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-media > div.bph-veg > p",
+    "x": 298,
+    "y": 476,
+    "w": 30,
+    "h": 39,
+    "text": "biscuit"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 476,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-date > p",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "17 APR 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-title > h1#is-jim-jam-biscuit-veg-or-non-veg-lets-get-to-the-jam-of-it",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 132,
+    "level": 1,
+    "text": "is jim jam biscuit veg or non-veg? let’s get to the jam of it"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-text > div.bph-deck > p",
+    "x": 20,
+    "y": 724,
+    "w": 320,
+    "h": 132,
+    "text": "Yes, Britannia Jim Jam Classic and Pops are both vegetarian. If you’re looking f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#inside-the-britannia-jim-jam-biscuit",
+    "x": 20,
+    "y": 944,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "inside the britannia jim jam biscuit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1016,
+    "w": 320,
+    "h": 207,
+    "text": "biscuits contain zero trans fat and are made with familiar bakery ingredients su"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 20,
+    "y": 1019,
+    "w": 127,
+    "h": 17,
+    "text": "britannia jim jam",
+    "href": "/product/jim-jam"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#jim-jam-two-ways",
+    "x": 20,
+    "y": 1239,
+    "w": 320,
+    "h": 60,
+    "level": 2,
+    "text": "jim jam, two ways"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1299,
+    "w": 320,
+    "h": 69,
+    "text": "Britannia offers a couple of fun variations in the Jim Jam line, both of which a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h3#britannia-jim-jam",
+    "x": 20,
+    "y": 1384,
+    "w": 320,
+    "h": 24,
+    "level": 3,
+    "text": "1. britannia jim jam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 1408,
+    "w": 320,
+    "h": 320,
+    "text": "britannia jim jam",
+    "file": "media_1abdcbcf4f23bd0a3f2fcc4bb9e6267659"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 1677,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1735,
+    "w": 320,
+    "h": 138,
+    "text": "These are the classic favourites many people grew up with. Two crunchy biscuits "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h3#britannia-jim-jam-pops",
+    "x": 20,
+    "y": 1927,
+    "w": 320,
+    "h": 24,
+    "level": 3,
+    "text": "2. britannia jim jam pops"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 1951,
+    "w": 320,
+    "h": 320,
+    "text": "britannia jim jam pops",
+    "file": "media_1d65aa108e77157940247528c664eb23dc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 2220,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 2278,
+    "w": 320,
+    "h": 184,
+    "text": "Britannia Jim Jam Pops take the same playful flavour in a slightly different for"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#spot-the-vegetarian-logo-on-your-snack",
+    "x": 20,
+    "y": 2478,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "spot the vegetarian logo on your snack"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 2574,
+    "w": 320,
+    "h": 320,
+    "text": "green vegetarian logo on britannia jim jam",
+    "file": "media_1258073c5f486a376855c0110b18e0ca82"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 2843,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 2901,
+    "w": 320,
+    "h": 207,
+    "text": "In India, the green vegetarian logo on packaged foods helps everyone quickly ide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3124,
+    "w": 320,
+    "h": 115,
+    "text": "Since the Britannia Jim Jam range is completely vegetarian, it’s easy to pick th"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#where-crunchy-biscuit-meets-jammy-fun",
+    "x": 20,
+    "y": 3255,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "where crunchy biscuit meets jammy fun"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 3351,
+    "w": 320,
+    "h": 320,
+    "text": "britannia jim jam with crème and jam",
+    "file": "media_1fc20418747ac64d96284934d2b6412b9a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 3620,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3678,
+    "w": 320,
+    "h": 161,
+    "text": "With its signature biscuit, crème and jam combination, Britannia Jim Jam remains"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3855,
+    "w": 320,
+    "h": 47,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-picks-top > div.bm-title > h2#britannia-picks",
+    "x": 20,
+    "y": 3998,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-media > picture > img",
+    "x": 28,
+    "y": 4058,
+    "w": 110,
+    "h": 110,
+    "text": "britannia jim jam pops biscuits",
+    "file": "media_1096342aa6f9a4620982731d6f8d636ecf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-info > div.pc-name > h3#jim-jam-pops",
+    "x": 150,
+    "y": 4058,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "jim jam pops"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4084,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4103,
+    "w": 87,
+    "h": 15,
+    "text": "VANILLA CRÈME"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4122,
+    "w": 83,
+    "h": 15,
+    "text": "Zero Trans Fats"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-media > picture > img",
+    "x": 28,
+    "y": 4200,
+    "w": 110,
+    "h": 110,
+    "text": "winkin’ cow vanillicious thick shake",
+    "file": "media_1db2864c3045f1107264eef0e4cd08599c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-info > div.pc-name > h3#winkin-cow-vanillicious-thick-shake",
+    "x": 150,
+    "y": 4200,
+    "w": 182,
+    "h": 44,
+    "level": 3,
+    "text": "winkin’ cow vanillicious thick shake"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4248,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4267,
+    "w": 110,
+    "h": 15,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4286,
+    "w": 97,
+    "h": 15,
+    "text": "VANILLA DELIGHT"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-shop > p > a",
+    "x": 150,
+    "y": 4309,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/40165623/britannia-winkin-cow-vanillicious-thick-milkshake-200-ml/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 4355,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/toastearusk"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-title > h2#more-to-munch-on",
+    "x": 20,
+    "y": 4473,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4525,
+    "w": 320,
+    "h": 48,
+    "text": "01 5 smart indian lunch box ideas for school kids",
+    "href": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#smart-indian-lunch-box-ideas-for-school-kids",
+    "x": 58,
+    "y": 4525,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "5 smart indian lunch box ideas for school kids"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4597,
+    "w": 320,
+    "h": 48,
+    "text": "02 do biscuits contain eggs? here is what you should know",
+    "href": "/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#do-biscuits-contain-eggs-here-is-what-you-should-know",
+    "x": 58,
+    "y": 4597,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "do biscuits contain eggs? here is what you should know"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4669,
+    "w": 320,
+    "h": 72,
+    "text": "03 are 50-50 biscuits a good snack? here’s what makes them so popular",
+    "href": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#are-50-50-biscuits-a-good-snack-heres-what-makes-them-so-popular",
+    "x": 58,
+    "y": 4669,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are 50-50 biscuits a good snack? here’s what makes them so popular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4765,
+    "w": 320,
+    "h": 72,
+    "text": "04 does good day biscuit contain salt? a closer look at what’s inside your favou",
+    "href": "/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#does-good-day-biscuit-contain-salt-a-closer-look-at-whats-inside-your-favourite-snack",
+    "x": 58,
+    "y": 4765,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4861,
+    "w": 320,
+    "h": 72,
+    "text": "05 smart kids lunch ideas for school: bright, balanced & lunch-box friendly",
+    "href": "/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#smart-kids-lunch-ideas-for-school-bright-balanced--lunch-box-friendly",
+    "x": 58,
+    "y": 4861,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "smart kids lunch ideas for school: bright, balanced & lunch-box friendly"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 4949,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 5056,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 5056,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 5201,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5249,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5297,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5345,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5393,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5441,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5489,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 5201,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5249,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5297,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5345,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5393,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5441,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 5549,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5597,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5597,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5669,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5669,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5717,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5717,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5765,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5805,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5845,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5888,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 5953,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 6001,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 6001,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 6001,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 6001,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 6001,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 6001,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 6001,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 6001,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 6001,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 6001,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 6109,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6170,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6170,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6170,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6170,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 80,
+    "controls": 44,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "h3#winkin-cow-vanillicious-thick-shake",
+     "path": "div.pc-body > div.pc-info > div.pc-name > h3#winkin-cow-vanillicious-thick-shake",
+     "text": "winkin’ cow vanillicious thick shake",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "div.pc-body > div.pc-info > div.pc-name > h3#winkin-cow-vanillicious-thick-shake",
+     "text": "winkin’ cow vanillicious thick shake",
+     "clipper": "h3#winkin-cow-vanillicious-thick-shake",
+     "rect": {
+      "l": 150,
+      "t": 4202,
+      "r": 246,
+      "b": 4219,
+      "w": 96,
+      "h": 17
+     },
+     "clip": {
+      "l": 150,
+      "t": 4200,
+      "r": 332,
+      "b": 4244,
+      "w": 182,
+      "h": 44
+     },
+     "lines": 3
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 3
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "is jim jam biscuit veg or non-veg? let’s get to the jam of it",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "inside the britannia jim jam biscuit",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "jim jam, two ways",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "1. britannia jim jam",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "2. britannia jim jam pops",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "spot the vegetarian logo on your snack",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "where crunchy biscuit meets jammy fun",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "britannia picks",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "jim jam pops",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "winkin’ cow vanillicious thick shake",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "more to munch on",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "5 smart indian lunch box ideas for school kids",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "do biscuits contain eggs? here is what you should know",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 14,
+   "heading": "are 50-50 biscuits a good snack? here’s what makes them so popular",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 15,
+   "heading": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 16,
+   "heading": "smart kids lunch ideas for school: bright, balanced & lunch-box friendly",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"blog sections\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "blog sections"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"01 5 smart indian lunch box ideas for school kids\" served in band \"5 smart indian lunch box ideas for school kids\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "01 5 smart indian lunch box ideas for school kids"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"02 do biscuits contain eggs? here is what you should know\" served in band \"do biscuits contain eggs? here is what you should know\", no origin link or button",
+   "band": 13,
+   "n": 1,
+   "text": "02 do biscuits contain eggs? here is what you should know"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"03 are 50-50 biscuits a good snack? here’s what makes them so popular\" served in band \"are 50-50 biscuits a good snack? here’s what makes them so popular\", no origin link or button",
+   "band": 14,
+   "n": 1,
+   "text": "03 are 50-50 biscuits a good snack? here’s what makes them so popular"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"04 does good day biscuit contain salt? a closer look at what’s inside your favou\" served in band \"does good day biscuit contain salt? a closer look at what’s inside your favourite snack\", no origin link or button",
+   "band": 15,
+   "n": 1,
+   "text": "04 does good day biscuit contain salt? a closer look at what’s inside your favou"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"05 smart kids lunch ideas for school: bright, balanced & lunch-box friendly\" served in band \"smart kids lunch ideas for school: bright, balanced & lunch-box friendly\", no origin link or button",
+   "band": 16,
+   "n": 1,
+   "text": "05 smart kids lunch ideas for school: bright, balanced & lunch-box friendly"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 6,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 507,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 98,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 296,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 268,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 639,
+    "w": 251,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 672,
+    "w": 146,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 726,
+    "w": 315,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 748,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 770,
+    "w": 296,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 792,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 814,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 836,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 949,
+    "w": 281,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 985,
+    "w": 138,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1018,
+    "w": 127,
+    "h": 17
+   },
+   {
+    "x": 147,
+    "y": 1018,
+    "w": 189,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1041,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1064,
+    "w": 274,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1087,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1110,
+    "w": 308,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1133,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1156,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1179,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1202,
+    "w": 185,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1268,
+    "w": 230,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1301,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1324,
+    "w": 246,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1347,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1387,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 1709,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 1761,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1784,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1807,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1830,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1853,
+    "w": 285,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1876,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1954,
+    "w": 186,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 2276,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 2328,
+    "w": 273,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2351,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2374,
+    "w": 308,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2397,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2420,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2443,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2466,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2489,
+    "w": 71,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2555,
+    "w": 296,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 2591,
+    "w": 166,
+    "h": 25
+   },
+   {
+    "x": 301,
+    "y": 2922,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 2974,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2997,
+    "w": 279,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3020,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3043,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3066,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3089,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3112,
+    "w": 308,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3135,
+    "w": 304,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3158,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3197,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3220,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3243,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3266,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3289,
+    "w": 237,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3355,
+    "w": 268,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3391,
+    "w": 214,
+    "h": 25
+   },
+   {
+    "x": 301,
+    "y": 3722,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 3774,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3797,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3820,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3843,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3866,
+    "w": 302,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3889,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3912,
+    "w": 222,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3995,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 108,
+    "y": 3995,
+    "w": 215,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4017,
+    "w": 173,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 4138,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4195,
+    "w": 110,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4221,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4240,
+    "w": 87,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4259,
+    "w": 83,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4337,
+    "w": 96,
+    "h": 17
+   },
+   {
+    "x": 150,
+    "y": 4359,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4385,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4404,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4423,
+    "w": 97,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4447,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4506,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4532,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4613,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4662,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4663,
+    "w": 276,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4687,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4734,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4735,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4759,
+    "w": 182,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4806,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4807,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4831,
+    "w": 223,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4855,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4902,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4903,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4927,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4951,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4998,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4999,
+    "w": 277,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 5023,
+    "w": 234,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 5047,
+    "w": 63,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 5100,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 5199,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5212,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5339,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5387,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5435,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5483,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5531,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5579,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5627,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5339,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5387,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5435,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5483,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5531,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5579,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5687,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5735,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5759,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5735,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5759,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5807,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5807,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5855,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5855,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5903,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5943,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5983,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6023,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 6091,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6246,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6266,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6305,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6305,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6325,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6305,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6325,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6305,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6325,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 507,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 98,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 296,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 268,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 639,
+    "w": 251,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 672,
+    "w": 146,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 726,
+    "w": 315,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 748,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 770,
+    "w": 296,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 792,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 814,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 836,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 949,
+    "w": 281,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 985,
+    "w": 138,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1019,
+    "w": 127,
+    "h": 17
+   },
+   {
+    "x": 147,
+    "y": 1019,
+    "w": 189,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1042,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1065,
+    "w": 274,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1088,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1111,
+    "w": 308,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1134,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1157,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1180,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1203,
+    "w": 185,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1268,
+    "w": 230,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1302,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1325,
+    "w": 246,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1348,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1387,
+    "w": 157,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 1708,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 1738,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1761,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1784,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1807,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1830,
+    "w": 285,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1853,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1930,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 2251,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 2281,
+    "w": 273,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2304,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2327,
+    "w": 308,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2350,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2373,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2396,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2419,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2442,
+    "w": 71,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2507,
+    "w": 296,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 2543,
+    "w": 166,
+    "h": 25
+   },
+   {
+    "x": 301,
+    "y": 2874,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 2904,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2927,
+    "w": 279,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2950,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2973,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2996,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3019,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3042,
+    "w": 308,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3065,
+    "w": 304,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3088,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3127,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3150,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3173,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3196,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3219,
+    "w": 237,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3284,
+    "w": 268,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3320,
+    "w": 214,
+    "h": 25
+   },
+   {
+    "x": 301,
+    "y": 3651,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 3681,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3704,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3727,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3750,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3773,
+    "w": 302,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3796,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3819,
+    "w": 222,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3859,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 108,
+    "y": 3858,
+    "w": 228,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3882,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 4003,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4060,
+    "w": 110,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4086,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4105,
+    "w": 87,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4124,
+    "w": 83,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4202,
+    "w": 96,
+    "h": 17
+   },
+   {
+    "x": 150,
+    "y": 4224,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4250,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4269,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4288,
+    "w": 97,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4312,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4371,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4397,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4478,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4527,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4528,
+    "w": 276,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4552,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4599,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4600,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4624,
+    "w": 182,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4671,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4672,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4696,
+    "w": 223,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4720,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4767,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4768,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4792,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4816,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4863,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4864,
+    "w": 277,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4888,
+    "w": 234,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4912,
+    "w": 63,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 4965,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 5064,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5077,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5204,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5252,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5300,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5348,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5396,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5444,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5492,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5204,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5252,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5300,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5348,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5396,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5444,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5552,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5600,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5624,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5600,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5624,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5672,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5672,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5720,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5720,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5768,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5808,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5848,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5888,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 5956,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6111,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6131,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6170,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6170,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6190,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6170,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6190,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6170,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6190,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

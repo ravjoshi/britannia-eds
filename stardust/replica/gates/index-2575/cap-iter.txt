@@ -1,0 +1,17 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  5 sections: capped 1720 ×1, 410 ×1, 385 ×1, 199 ×1 · full-bleed ×1
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/index-proposed.html
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div.site-footer > div.ftr-illus
+  modules  5 sections: capped 1720 ×1, 410 ×1, 385 ×1, 199 ×1 · full-bleed ×1
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > main.main-wrapper
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✓ module 1/5: 199px = 199px
+  ✓ module 2/5: full-bleed on both
+  ✓ module 3/5: 410px = 410px
+  ✓ module 4/5: 1720px = 1720px
+  ✓ module 5/5: 385px = 385px
+cap-probe: PASS at 2575 — 0 of 6 rows failed (evidence stardust/replica/gates/index-2575/cap-iter.json)

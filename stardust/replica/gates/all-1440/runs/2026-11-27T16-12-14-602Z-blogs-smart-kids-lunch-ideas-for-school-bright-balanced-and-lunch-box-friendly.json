@@ -1,0 +1,678 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-27T16:12:14.601Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.britannia.co.in",
+    "eds": "https://main--ca56cd07--aemcoder.aem.page",
+    "edsHostOverride": "https://main--ca56cd07--aemcoder.aem.page",
+    "only": [
+      "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite"
+    ]
+  },
+  "totals": {
+    "pages": 6,
+    "pass": 4,
+    "pixelOnlyPass": 5,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 1,
+    "failClip": 1,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 3,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 3,
+    "referenceUnstable": 0,
+    "passWithOverrides": 4
+  },
+  "rows": [
+    {
+      "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "path": "/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.47,
+      "textPct": 23.13,
+      "heightDelta": 83,
+      "originH": 4779,
+      "edsH": 4696,
+      "alignedPct": 4.55,
+      "alignedUsed": true,
+      "totalShift": 127,
+      "steps": [
+        {
+          "y": 906,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 1495,
+          "shift": -19,
+          "cumulative": -23
+        },
+        {
+          "y": 2019,
+          "shift": -41,
+          "cumulative": -64
+        },
+        {
+          "y": 2561,
+          "shift": -41,
+          "cumulative": -105
+        },
+        {
+          "y": 3387,
+          "shift": 22,
+          "cumulative": -83
+        }
+      ],
+      "offsetBound": 48,
+      "offsetTolerance": 238,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 127px total, largest step 41px (strict bound 48px, tolerance 238px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 9,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 28,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:27.6%",
+        "2000-2500:29.1%",
+        "2500-3000:39.5%",
+        "4000-4500:24.4%",
+        "4500-4696:32.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "path": "/blogs/tasty-little-bites-simple-kids-tiffin-ideas",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.11,
+      "textPct": 16.95,
+      "heightDelta": 8,
+      "originH": 4983,
+      "edsH": 4975,
+      "alignedPct": 1.01,
+      "alignedUsed": true,
+      "totalShift": 8,
+      "steps": [
+        {
+          "y": 798,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 1913,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 3579,
+          "shift": -5,
+          "cumulative": -8
+        }
+      ],
+      "offsetBound": 50,
+      "offsetTolerance": 249,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 1,
+      "clipPass": false,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "clip"
+      ],
+      "unwaived": [
+        "clip"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "clipped 1 (text 1, controls 0)"
+      ],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 1,
+          "clipper": "p",
+          "path": "main > div.blog-body.intro > div.default-content-wrapper > p",
+          "text": "sprinkle a little cinnamon and sugar on a lightly toasted sl",
+          "cutMin": 17,
+          "cutMax": 17
+        }
+      ],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 17,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "path": "/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.84,
+      "textPct": 23.76,
+      "heightDelta": 120,
+      "originH": 4901,
+      "edsH": 4781,
+      "alignedPct": 3.62,
+      "alignedUsed": true,
+      "totalShift": 122,
+      "steps": [
+        {
+          "y": 1263,
+          "shift": -14,
+          "cumulative": -14
+        },
+        {
+          "y": 2128,
+          "shift": -58,
+          "cumulative": -72
+        },
+        {
+          "y": 2612,
+          "shift": -41,
+          "cumulative": -113
+        },
+        {
+          "y": 3047,
+          "shift": -8,
+          "cumulative": -121
+        },
+        {
+          "y": 3656,
+          "shift": 1,
+          "cumulative": -120
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 245,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 122px total, largest step 58px (strict bound 49px, tolerance 245px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 25,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:16%",
+        "2000-2500:33.4%",
+        "2500-3000:46.6%",
+        "4000-4500:35.2%",
+        "4500-4781:25.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "path": "/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.73,
+      "textPct": 11.41,
+      "heightDelta": 80,
+      "originH": 4236,
+      "edsH": 4156,
+      "alignedPct": 2.6,
+      "alignedUsed": true,
+      "totalShift": 80,
+      "steps": [
+        {
+          "y": 1510,
+          "shift": -40,
+          "cumulative": -40
+        },
+        {
+          "y": 2703,
+          "shift": -40,
+          "cumulative": -80
+        }
+      ],
+      "offsetBound": 42,
+      "offsetTolerance": 211,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 80px total, largest step 40px (strict bound 42px, tolerance 211px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 22,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:18.2%",
+        "3500-4000:22.4%",
+        "4000-4156:37.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "path": "/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.78,
+      "textPct": 18.04,
+      "heightDelta": 268,
+      "originH": 4530,
+      "edsH": 4262,
+      "alignedPct": 6.72,
+      "alignedUsed": true,
+      "totalShift": 268,
+      "steps": [
+        {
+          "y": 2230,
+          "shift": -268,
+          "cumulative": -268
+        }
+      ],
+      "offsetBound": 45,
+      "offsetTolerance": 226,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 1 step(s), 268px total — −268px at y=2230 (bound 45px) — over the roster tolerance 226px",
+        "Δh 268px > 5% of 4530"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 16,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:53.5%",
+        "3000-3500:19.6%",
+        "3500-4000:59.2%",
+        "4000-4262:24.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "path": "/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "template": "blog-post",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.18,
+      "textPct": 16.48,
+      "heightDelta": 25,
+      "originH": 4182,
+      "edsH": 4157,
+      "alignedPct": 2.05,
+      "alignedUsed": true,
+      "totalShift": 25,
+      "steps": [
+        {
+          "y": 866,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 993,
+          "shift": -5,
+          "cumulative": -7
+        },
+        {
+          "y": 1173,
+          "shift": -2,
+          "cumulative": -9
+        },
+        {
+          "y": 2083,
+          "shift": -12,
+          "cumulative": -21
+        },
+        {
+          "y": 2475,
+          "shift": -1,
+          "cumulative": -22
+        },
+        {
+          "y": 2699,
+          "shift": -3,
+          "cumulative": -25
+        }
+      ],
+      "offsetBound": 42,
+      "offsetTolerance": 209,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 23,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:16%",
+        "2000-2500:16.1%",
+        "4000-4157:17.4%"
+      ],
+      "error": null
+    }
+  ]
+}

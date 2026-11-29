@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/distributor
+  shell      960px  fixed     div > div.main-wrapper > div > div  (tier 2, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  4 sections: capped 442 ×1 · full-bleed ×3
+  contentMaxWidth 960px (shell) · shellMaxWidth 960px · root body > div > div.main-wrapper
+build  http://localhost:8791/distributor-proposed.html
+  modules  4 sections: capped 960 ×1, 260 ×1 · full-bleed ×2
+  contentMaxWidth 960px (module) · shellMaxWidth fluid · root body
+rows
+  ✗ wrapper cap: live 960px (shell, div > div.main-wrapper > div > div) → build NONE: content runs 2575px wide at 2575 (module caps only: 960px ×1, 260px ×1) — fix the sizing rule, not pixels — deploy Step 3 scaffold: main { max-width: 960px; margin: 0 auto }
+  ✓ module 1/4: full-bleed on both
+  ✗ module 2/4: live full-bleed (div.main-wrapper > div > div > p.text-right) → build 960px (body > div.main-wrapper > div > div.partner-form)
+  ✗ module 3/4: live full-bleed (div.main-wrapper > div > div > div) → build 260px (body > div.site-footer > div.ftr-illus)
+  ✗ module 4/4: live 442px (div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f) → build full-bleed (body > div.site-copyright)
+cap-probe: FAIL at 2575 — 4 of 5 rows failed (evidence stardust/replica/gates/distributor-2575/cap-iter.json)

@@ -1,0 +1,383 @@
+{
+  "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+  "type": "blog-post",
+  "renderBranch": "A'",
+  "template": "blogs-is-cheese-gluten-free",
+  "modules": [
+    "blog-progress",
+    "blog-post-hero",
+    "blog-more"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "blog-progress",
+    "blog-hero",
+    "blog-body",
+    "blog-more"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Cheese vs Paneer: What’s the Difference?",
+    "description": "Cheese and Paneer are both protein-rich dairy foods, but they differ in texture, flavour and cooking style, making each suitable for different dishes.",
+    "canonical": "https://www.britannia.co.in/blogs/cheese-vs-paneer-what-s-the-difference",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cheese vs Paneer: What’s the Difference?",
+    "description": "Cheese and Paneer are both protein-rich dairy foods, but they differ in texture, flavour and cooking style, making each suitable for different dishes.",
+    "url": "https://www.britannia.co.in/blogs/cheese-vs-paneer-what-s-the-difference"
+  },
+  "migratedAt": "2026-11-27T13:10:39Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "041dc2d4726e",
+  "sourceProposedSha": "fd11f8ed6d53",
+  "fidelityTier": "sibling",
+  "archetypeSource": "blogs-is-cheese-gluten-free",
+  "archetypeSha": "172b30839fd3",
+  "variants": [
+    "section.blog-body.pimg"
+  ],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "variance-probe",
+    "delivery-lint",
+    "media-reconcile",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /blogs/cheese-vs-paneer-what-s-the-difference)",
+    "variance-probe": "stardust/.work/rollout/blog-post/variance.json (cluster blog-post-1, 8 siblings vs archetype, 10 probes): CMS-shape deltas → variants [\"section.blog-body.pimg\"]",
+    "media-reconcile": "12 hosted (media-reconcile --file content/blogs/cheese-vs-paneer-what-s-the-difference.html, ledger stardust/deploy/media-ledger.json)",
+    "content-count": "blog.mjs check vs capture: texts 62/62, links 5/5, imgs 12/12; gate content-presence MISSING 0/HIDDEN 0 at 1440+360",
+    "content-fidelity": "verbatim CMS record (__NEXT_DATA__ blog entry): h1/date/deck, every content section, picks, related posts, CTAs; texts 62/62, links 5/5, imgs 12/12; inline spans → section style, deviations recorded"
+  },
+  "contentDeviations": [
+    {
+      "kind": "styling",
+      "source": "CMS inline <span style=font-family/color…>, <p style=…>, link colour #1155cc, grey 'Disclaimer:' label",
+      "target": "plain DA text; the post's dominant CMS face painted by section style (blog-body, pimg)",
+      "reason": "DA drops inline styles; mixed per-span faces collapse to the dominant one (residual in gate text %)"
+    }
+  ],
+  "assetsBundled": 70,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/blogs/is-cheese-protein-or-fat-understanding-its-duality",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "blogs/cheese-vs-paneer-what-s-the-difference/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "blogs/cheese-vs-paneer-what-s-the-difference/_meta.json",
+  "driverVersion": "1"
+}

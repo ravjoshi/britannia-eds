@@ -1,0 +1,371 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T09:22:04.839Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/news-and-media",
+      "http://localhost:8791/news-and-media-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/news-and-media",
+    "http://localhost:8791/news-and-media-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 28,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "other",
+        "selector": "div.main-wrapper > div > div.page-banner > span",
+        "tier": 3,
+        "share": 0,
+        "section": 1,
+        "w1": 1296,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div > div.main-wrapper > div > h1.font-TankerComplete.uppercase",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div > div.main-wrapper > div > div.page-banner",
+        "px": 1600,
+        "capSelector": "div.main-wrapper > div > div.page-banner > span"
+      },
+      {
+        "index": 2,
+        "selector": "div > div.main-wrapper > div > div.Tabs_tabs__aWtYp.mt-8",
+        "px": 370,
+        "capSelector": "#panel > div.Tabs_grid-layout__SBgt_ > div.NewsCard_news-card__CteZF.Tabs_investor-news-card__VRABS"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1600,
+    "contentFrom": "module",
+    "maxCap": 1600,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 108
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body.page-news-and-media > div.main-wrapper",
+      "isBody": false,
+      "leaves": 28,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "other",
+        "selector": "div.main-wrapper > div.nm > div.page-banner.nm__banner > span.nimg",
+        "tier": 3,
+        "share": 0,
+        "section": 1,
+        "w1": 1296,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 370,
+        "via": "other",
+        "selector": "#panel > div.nm-grid > article.nm-card",
+        "tier": 5,
+        "share": 0.11,
+        "section": 2,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body.page-news-and-media > div.site-footer > div.ftr-illus",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.page-news-and-media > div.main-wrapper > div.nm > h1.nm__heading",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.page-news-and-media > div.main-wrapper > div.nm > div.page-banner.nm__banner",
+        "px": 1600,
+        "capSelector": "div.main-wrapper > div.nm > div.page-banner.nm__banner > span.nimg"
+      },
+      {
+        "index": 2,
+        "selector": "body.page-news-and-media > div.main-wrapper > div.nm > div.nm-tabs",
+        "px": 370,
+        "capSelector": "#panel > div.nm-grid > article.nm-card"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1600,
+    "contentFrom": "module",
+    "maxCap": 1600,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 104
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1600px = build 1600px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "1600px = 1600px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "370px = 370px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/news-and-media-2575/cap-iter.json"
+}

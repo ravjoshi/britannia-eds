@@ -1,0 +1,57 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+ "at": "2026-11-27T17:46:04.765Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 3,
+  "controlHidden": 1,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 92,
+  "controls": 61,
+  "total": 4
+ },
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 3,
+   "clipper": "p",
+   "path": "main > div.blog-body.pimg > div.default-content-wrapper > p",
+   "text": "the",
+   "cutMin": 17,
+   "cutMax": 17
+  },
+  {
+   "kind": "CONTROL HIDDEN",
+   "advisory": false,
+   "n": 1,
+   "clipper": "p",
+   "path": "div.blog-body.pimg > div.default-content-wrapper > p > a",
+   "text": "britannia wheat flour bread",
+   "cutMin": 17,
+   "cutMax": 17
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 3,
+   "controlHidden": 1,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 92,
+   "controls": 48,
+   "total": 4
+  }
+ }
+}

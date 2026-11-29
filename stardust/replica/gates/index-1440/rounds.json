@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-27T08:09:56.551Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-27T08:20:18.740Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-27T08:31:21.375Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.63% Δh 0, content-diff 0 red / 0 nothing-lost (iter3), chrome parity quiet (next/image sizer icons accepted), chrome crops header 99.68% footer 98.45%, cap-probe PASS. Residuals: clip-probe TEXT HIDDEN x2 = NewsCard copy height 3.9375rem+overflow:hidden mirrored from live (same truncation on live); header contract 4 errors classed instrument in stardust/chrome/header-decisions.json (live logo/About are router buttons the recorder read as panels).",
+          "at": "2026-11-27T08:33:29.521Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-27T10-53-17-063Z",
+          "at": "2026-11-27T10:54:39.583Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-27T10-56-36-836Z",
+          "at": "2026-11-27T10:58:00.635Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-27T11-05-43-507Z",
+          "at": "2026-11-27T11:07:05.662Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-27T17-37-55-545Z",
+          "at": "2026-11-27T18:16:02.202Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

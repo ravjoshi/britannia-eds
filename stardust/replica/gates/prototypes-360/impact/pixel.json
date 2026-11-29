@@ -1,0 +1,273 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/impact/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/impact/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6165,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 11355,
+  "pct": 0.51,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/impact/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6165,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.51,
+    "differingPixels": 11355,
+    "compared": {
+      "width": 360,
+      "height": 6165,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6165,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.51,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/impact-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/impact-proposed.html",
+      "source": "https://www.britannia.co.in/impact",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "ba3843bcb2bb838c",
+      "override": "74234e98afe7498f",
+      "units": "6467cc4f03513fa8",
+      "options": "f8db89973f508ac3",
+      "reference": "221f6d3dc572ef62",
+      "archetype": "e7feabb1015b6626",
+      "captures": "711774cdc98dfea6",
+      "instruments": "19645e9845285b49",
+      "prototype": "6155aa78bd8e819c",
+      "page content": "fb57d7a76345bf0a"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 4,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 99,
+          "controls": 44,
+          "total": 5
+        },
+        "groups": [
+          {
+            "kind": "CONTROL HIDDEN",
+            "advisory": false,
+            "n": 4,
+            "clipper": "ul",
+            "path": "div.imp-nav-m > ul > li > a",
+            "text": "governance",
+            "cutMin": 50,
+            "cutMax": 50
+          },
+          {
+            "kind": "TEXT CLIPPED",
+            "advisory": false,
+            "n": 1,
+            "clipper": "div.imp-pillars",
+            "path": "div.imp-pillars > div.imp-pillars__container > div.imp-pillars__heading > h2.imp-pillars__title",
+            "text": "4 pillars of responsible goodness",
+            "cutMin": 3,
+            "cutMax": 3
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 68,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T10:01:17.379Z"
+  }
+}

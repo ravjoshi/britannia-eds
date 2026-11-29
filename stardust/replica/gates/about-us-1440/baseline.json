@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-27T09:29:17.451Z",
+  "url": "https://www.britannia.co.in/about-us",
+  "width": 1440,
+  "vh": 900,
+  "height": 6363,
+  "settle": true,
+  "chunks": 8,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 2,
+    "chains": 11,
+    "delays": [
+      3800,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6363,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6363,
+    6363
+  ],
+  "noiseFloor": 4.92,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 92,
+      "h": 376,
+      "pct": 92.4
+    }
+  ],
+  "variableShare": 5.91,
+  "maskArg": "92:376",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-27T09:29:55.201Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

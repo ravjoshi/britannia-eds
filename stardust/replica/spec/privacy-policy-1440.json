@@ -1,0 +1,196 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T08:54:11.282Z",
+  "url": "https://www.britannia.co.in/privacy-policy",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/privacy-policy",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 4922,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Times New Roman\", serif",
+    "n": 59
+   },
+   {
+    "stack": "\"Work Sans\", sans-serif",
+    "n": 1
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Times New Roman",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Times New Roman",
+    "textTransform": "none",
+    "n": 47,
+    "roles": {
+     "p": 31,
+     "span": 4,
+     "link": 1,
+     "h2": 7,
+     "li": 4
+    },
+    "sample": "This Privacy Policy (the “Policy”) describes how Britannia Industries Limited (…"
+   },
+   {
+    "key": "16/24 700 Times New Roman",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Times New Roman",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "h2": 12
+    },
+    "sample": "Scope:"
+   },
+   {
+    "key": "51.3/76.95 400 TankerComplete uppercase",
+    "fontSize": 51.3,
+    "lineHeight": 76.95,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "PRIVACY POLICY"
+   },
+   {
+    "key": "16/24 400 Work Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Work Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "feedback@britindia.com"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 59
+   },
+   {
+    "color": "rgb(0, 0, 255)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 72,
+   "right": 72,
+   "content": 1296,
+   "leftCommon": {
+    "x": 72,
+    "n": 58
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":120,"h":77,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"h1.font-TankerComplete.uppercase","firstText":"PRIVACY POLICY"},
+  {"i":1,"region":"main","y":217,"h":4000,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Scope:"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"PRIVACY POLICY","x":72,"y":120,"w":1296,"h":77,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":76.95,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Scope:","x":72,"y":217,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"This Privacy Policy (the “Policy”) describes how Britannia Industries Limited (…","x":72,"y":242,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"This policy (“Privacy Policy”), together with the terms and conditions availabl…","x":72,"y":316,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"By using the Website and submitting personal information (if you are a minor, i…","x":72,"y":390,"w":1296,"h":100,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"This Privacy Policy is an electronic record in terms of the Information Technol…","x":72,"y":517,"w":1296,"h":67,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"terms of use","x":307,"y":567,"w":81,"h":17,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 255)","lines":1,"href":"/terms-of-use"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"for access or usage of the Website. This Privacy Policy is an electronic record…","x":72,"y":567,"w":1296,"h":42,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Changes to the Privacy Policy","x":72,"y":638,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We are obligated to protect your information in accordance with applicable laws…","x":72,"y":687,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"This Privacy Policy is subject to modification based on changes in the business…","x":72,"y":736,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Third Party Service","x":72,"y":810,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Please note that when you are on our server, your mobile service provider, mobi…","x":72,"y":859,"w":1296,"h":75,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Personal Information We Collect","x":72,"y":958,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Personal information is defined as information that can be used to identify you…","x":72,"y":1007,"w":1296,"h":75,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The following is the manner in which we collect, use, share and retain personal…","x":72,"y":1106,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Collection","x":72,"y":1155,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"You agree that the Website may collect such personal information, whenever rele…","x":72,"y":1204,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Usage","x":72,"y":1278,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The Website seeks your personal information for the following purposes: (i) to …","x":72,"y":1327,"w":1296,"h":175,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":7},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Sharing","x":72,"y":1526,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We do not sell or rent personal information to any third party entities. We lim…","x":72,"y":1575,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Mergers or acquisitions: In a scenario where we or our assets are merged or acq…","x":72,"y":1600,"w":1296,"h":75,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Partners: We engage vendors, consultants, contractors and technology enablement…","x":72,"y":1675,"w":1296,"h":125,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"We may share your Personal information with the government / government authori…","x":72,"y":1800,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"The information provided by you may be shared with our other entities and affil…","x":72,"y":1850,"w":1296,"h":98,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Retention and security","x":72,"y":1948,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The personal information so collected shall be retained only for a limited dura…","x":72,"y":1997,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We have adopted reasonable security practices and procedures as required under …","x":72,"y":2071,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Non-Personal Information","x":72,"y":2145,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Non-personal information is defined as any data that does not personally identi…","x":72,"y":2194,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Any non-personal information, which when clubbed with personal information beco…","x":72,"y":2243,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The following is the manner in which we collect, use, share and retain non-pers…","x":72,"y":2292,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Collection","x":72,"y":2341,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"You agree that the Website may collect diagnostic, technical and usage related …","x":72,"y":2390,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Usage","x":72,"y":2439,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The above mentioned information is gathered periodically to provide and improve…","x":72,"y":2488,"w":1296,"h":75,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"To enable the Website partners and third party developers to improve their soft…","x":72,"y":2587,"w":1296,"h":75,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Retention","x":72,"y":2686,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The information so collected shall be retained only for a limited duration nece…","x":72,"y":2735,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Location Services","x":72,"y":2809,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The Website, licensees, agents and other authorized persons may access, collect…","x":72,"y":2858,"w":1296,"h":75,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Except in cases where any specific service requested by you require or involve …","x":72,"y":2957,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Cookies","x":72,"y":3031,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Information collected by cookies and other technologies are treated as non-pers…","x":72,"y":3080,"w":1296,"h":75,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Other Information the Website Collects","x":72,"y":3179,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The Website also may collect other information about you in ways that the Websi…","x":72,"y":3228,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Third Party Applications, Websites & Services","x":72,"y":3302,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The Website may include links to other websites/applications or may display adv…","x":72,"y":3351,"w":1296,"h":100,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Access, Correction and Deletion","x":72,"y":3475,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The Website strives hard to keep its records updated and accurate with your lat…","x":72,"y":3524,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"You may note that deletion of certain information or withdrawal of consent may …","x":72,"y":3598,"w":1296,"h":100,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Liabilities","x":72,"y":3722,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We shall not be liable for any indirect, incidental, consequential, special or …","x":72,"y":3771,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We shall not be liable for any third party products, software or service provid…","x":72,"y":3845,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Queries and Complaints","x":72,"y":3919,"w":1296,"h":25,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"We are committed to protect your personal information collected and processed b…","x":72,"y":3971,"w":1296,"h":42,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"feedback@britindia.com","x":726,"y":3996,"w":172,"h":17,"fontFamily":"Work Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 255)","lines":1,"href":"mailto:feedback@britindia.com"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":".","x":897,"y":3996,"w":8,"h":17,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The Website seeks your personal information either (i) to validate and process …","x":72,"y":4042,"w":1296,"h":125,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"You agree that the Website may collect such personal information, whenever rele…","x":72,"y":4167,"w":1296,"h":50,"fontFamily":"Times New Roman","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":2}
+ ]
+}

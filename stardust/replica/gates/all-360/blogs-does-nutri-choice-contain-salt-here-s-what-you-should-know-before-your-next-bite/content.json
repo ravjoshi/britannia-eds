@@ -1,0 +1,6059 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T17:49:43.286Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+  "at": "2026-11-27T17:49:42.850Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6173,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.top-[88px].h-[60px] > div.bg-[#fff].z-[4] > span.hover:text-red-500.duration-300",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.absolute.top-[-35px]",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb_logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.h-auto.w-full",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "britannia nutrichoice cookies",
+    "file": "nutrichoice_contain_salt_e3cef27c9a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.flex > div.absolute.bottom-[12px] > img.w-[30px].h-[30px]",
+    "x": 298,
+    "y": 476,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.flex > div.absolute.bottom-[12px] > span.text-[6px].lg:text-[9px]",
+    "x": 301,
+    "y": 506,
+    "w": 24,
+    "h": 9,
+    "text": "biscuit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > span.font-semibold.text-[14px]",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "21 APR 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h1.font-semibold.text-[36px]",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 198,
+    "level": 1,
+    "text": "does nutrichoice contain salt? here’s what you should know before your next bite"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.w-full.lg:w-1/2 > p.font-normal.text-[16px]",
+    "x": 20,
+    "y": 790,
+    "w": 320,
+    "h": 176,
+    "text": "Yes, Britannia Nutrichoice cookies, like all cookies, contain salt, as it is inc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_richText__hSQM_ > p > span",
+    "x": 20,
+    "y": 1032,
+    "w": 313,
+    "h": 178,
+    "text": "Yes, Britannia Nutrichoice cookies, like all cookies, contain salt, as it is inc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 1238,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "what goes into britannia nutrichoice cookies?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1312,
+    "w": 266,
+    "h": 40,
+    "text": "When we look at the ingredients of all variants of"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > a",
+    "x": 98,
+    "y": 1336,
+    "w": 236,
+    "h": 17,
+    "text": "britannia nutrichoice cookies",
+    "href": "/product/nutrichoice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1335,
+    "w": 319,
+    "h": 63,
+    "text": ", you’ll find iodised salt included in the ingredients section."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1381,
+    "w": 265,
+    "h": 40,
+    "text": "Salt is added in a required amount for flavour purposes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 1441,
+    "w": 320,
+    "h": 320,
+    "text": "iodised salt in britannia nutrichoice cookies",
+    "file": "small_nutrichoice_cookies_ce6b80b162"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 1710,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 300,
+    "y": 1740,
+    "w": 27,
+    "h": 9,
+    "text": "cookies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1771,
+    "w": 305,
+    "h": 109,
+    "text": "Ingredients typically listed for varieties like the Britannia NutriChoice 5 Grai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1902,
+    "w": 306,
+    "h": 86,
+    "text": "Britannia NutriChoice cookies are baked to be a slightly more fibre-focused opti"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 2032,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "iodised salt vs regular salt: the difference"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 21,
+    "y": 2125,
+    "w": 159,
+    "h": 67,
+    "text": "Iodised Salt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 180,
+    "y": 2125,
+    "w": 159,
+    "h": 67,
+    "text": "Regular Salt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2216,
+    "w": 138,
+    "h": 22,
+    "text": "What it is"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2242,
+    "w": 138,
+    "h": 44,
+    "text": "Salt with added iodine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2216,
+    "w": 139,
+    "h": 22,
+    "text": "What it is"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2242,
+    "w": 139,
+    "h": 44,
+    "text": "Salt without added iodine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2334,
+    "w": 138,
+    "h": 44,
+    "text": "Goodness benefit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2382,
+    "w": 138,
+    "h": 88,
+    "text": "Supports healthy thyroid function due to iodine content"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2334,
+    "w": 139,
+    "h": 22,
+    "text": "Goodness benefit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2360,
+    "w": 139,
+    "h": 44,
+    "text": "Does not provide significant iodine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2518,
+    "w": 138,
+    "h": 22,
+    "text": "Common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2544,
+    "w": 138,
+    "h": 110,
+    "text": "Widely used in packaged foods and households to prevent iodine deficiency"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2518,
+    "w": 139,
+    "h": 22,
+    "text": "Common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2544,
+    "w": 139,
+    "h": 66,
+    "text": "Used in cooking, baking and seasoning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2702,
+    "w": 138,
+    "h": 22,
+    "text": "Taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2728,
+    "w": 138,
+    "h": 22,
+    "text": "Same salty taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2702,
+    "w": 139,
+    "h": 22,
+    "text": "Taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2728,
+    "w": 139,
+    "h": 22,
+    "text": "Same salty taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2798,
+    "w": 138,
+    "h": 44,
+    "text": "Why it’s used in packaged foods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2846,
+    "w": 138,
+    "h": 66,
+    "text": "Enhances flavour and contributes to iodine intake"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2798,
+    "w": 139,
+    "h": 44,
+    "text": "Why it’s used in packaged foods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 190,
+    "y": 2846,
+    "w": 139,
+    "h": 44,
+    "text": "Primarily for flavour"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 2961,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "why is salt included in cookies?"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 3033,
+    "w": 320,
+    "h": 320,
+    "text": "salt in britannia cookies",
+    "file": "small_Frame_2147225851_167ad2ba40"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 298,
+    "y": 3302,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 300,
+    "y": 3332,
+    "w": 27,
+    "h": 9,
+    "text": "cookies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3363,
+    "w": 293,
+    "h": 63,
+    "text": "Salt is not just added for taste but plays a small but important role in the bak"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 3448,
+    "w": 278,
+    "h": 63,
+    "text": "A pinch of salt enhances flavour and prevents cookies from tasting overtly sweet"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 3521,
+    "w": 283,
+    "h": 63,
+    "text": "It strengthens the dough structure, helping create the right crumb and bite."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span",
+    "x": 52,
+    "y": 3594,
+    "w": 249,
+    "h": 63,
+    "text": "Salt interacts with other ingredients to ensure consistent results."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3679,
+    "w": 92,
+    "h": 17,
+    "text": "Read more :"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > a",
+    "x": 20,
+    "y": 3679,
+    "w": 296,
+    "h": 40,
+    "text": "is nutrichoice made without all-purpose flour (maida)?",
+    "href": "/blogs/is-nutri-choice-made-without-all-purpose-flour"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 3763,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "a balanced bite, made simple"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3837,
+    "w": 307,
+    "h": 132,
+    "text": "In most sweet cookies, the quantity is carefully measured. If you’re mindful of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span > strong",
+    "x": 20,
+    "y": 3991,
+    "w": 88,
+    "h": 17,
+    "text": "Disclaimer:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3991,
+    "w": 303,
+    "h": 39,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.w-full.h-auto > h2.w-full.text-center",
+    "x": 20,
+    "y": 4129,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.w-[110px].h-[110px] > img.w-full.h-full",
+    "x": 28,
+    "y": 4189,
+    "w": 110,
+    "h": 110,
+    "text": "britannia nutrichoice thin arrowroot biscuits",
+    "file": "Nutri_Choice_Thin_Arrow_f53ed095fa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+    "x": 150,
+    "y": 4189,
+    "w": 182,
+    "h": 44,
+    "level": 3,
+    "text": "nutrichoice thin arrowroot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4237,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4256,
+    "w": 79,
+    "h": 15,
+    "text": "NO TRANS FAT"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.flex.flex-col > a.BlogContentSection_shopNowLink__QlSqH.font-WorkSansMedium",
+    "x": 150,
+    "y": 4279,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/277570/britannia-nutrichoice-thin-arrowroot-biscuits-150-g/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 4325,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/nutrichoice"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h2.w-full.text-center",
+    "x": 20,
+    "y": 4443,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4495,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "is nutrichoice made without all-purpose flour (maida)?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4567,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "can britannia nutrichoice oat biscuits be included in a diet?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4639,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4735,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are 50-50 biscuits a good snack? here’s what makes them so popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4831,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "feeling the love: are little hearts biscuits vegetarian?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 4895,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 5002,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 5002,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 5002,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5147,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5195,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5243,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5291,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5339,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5387,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5435,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 5147,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5195,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5243,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5291,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5339,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5387,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5495,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5543,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5543,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5615,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5615,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5663,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5663,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5711,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5751,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5791,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 5834,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 5899,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5947,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 5947,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 5947,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 5947,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 5947,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 5947,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 5947,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 5947,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 6055,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6116,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6116,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6116,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6116,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 104,
+    "controls": 39,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+  "at": "2026-11-27T17:49:43.213Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6162,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "label": "current",
+    "value": "blogs",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "text": "blog sections"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "label": "blog sections",
+    "value": "blog sections",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-post-hero.block > div.bph-media > img.bph-badge",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb-logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-media > picture > img",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "britannia nutrichoice cookies",
+    "file": "media_11bca7c472b9e18ad68aec1d330c871f5a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-media > div.bph-veg > p",
+    "x": 298,
+    "y": 476,
+    "w": 30,
+    "h": 39,
+    "text": "biscuit"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 476,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-date > p",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "21 APR 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-title > h1#does-nutrichoice-contain-salt-heres-what-you-should-know-before-your-next-bite",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 198,
+    "level": 1,
+    "text": "does nutrichoice contain salt? here’s what you should know before your next bite"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-text > div.bph-deck > p",
+    "x": 20,
+    "y": 790,
+    "w": 320,
+    "h": 176,
+    "text": "Yes, Britannia Nutrichoice cookies, like all cookies, contain salt, as it is inc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1030,
+    "w": 320,
+    "h": 184,
+    "text": "Yes, Britannia Nutrichoice cookies, like all cookies, contain salt, as it is inc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#what-goes-into-britannia-nutrichoice-cookies",
+    "x": 20,
+    "y": 1214,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "what goes into britannia nutrichoice cookies?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1310,
+    "w": 320,
+    "h": 116,
+    "text": "When we look at the ingredients of all variants of , you’ll find iodised salt in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > strong > a",
+    "x": 98,
+    "y": 1337,
+    "w": 236,
+    "h": 17,
+    "text": "britannia nutrichoice cookies",
+    "href": "/product/nutrichoice"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 1442,
+    "w": 320,
+    "h": 320,
+    "text": "iodised salt in britannia nutrichoice cookies",
+    "file": "media_1835b327b9547b9e2425aeb411bc378fd0"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 1711,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1769,
+    "w": 320,
+    "h": 115,
+    "text": "Ingredients typically listed for varieties like the Britannia NutriChoice 5 Grai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1900,
+    "w": 320,
+    "h": 92,
+    "text": "Britannia NutriChoice cookies are baked to be a slightly more fibre-focused opti"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#iodised-salt-vs-regular-salt-the-difference",
+    "x": 20,
+    "y": 2008,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "iodised salt vs regular salt: the difference"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > th > p",
+    "x": 31,
+    "y": 2143,
+    "w": 139,
+    "h": 30,
+    "text": "Iodised Salt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > th > p",
+    "x": 191,
+    "y": 2143,
+    "w": 138,
+    "h": 30,
+    "text": "Regular Salt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2216,
+    "w": 139,
+    "h": 22,
+    "text": "What it is"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2242,
+    "w": 139,
+    "h": 44,
+    "text": "Salt with added iodine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2216,
+    "w": 138,
+    "h": 22,
+    "text": "What it is"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2242,
+    "w": 138,
+    "h": 44,
+    "text": "Salt without added iodine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2334,
+    "w": 139,
+    "h": 22,
+    "text": "Goodness benefit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2360,
+    "w": 139,
+    "h": 94,
+    "text": "Supports healthy thyroid function due to iodine content"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2334,
+    "w": 138,
+    "h": 44,
+    "text": "Goodness benefit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2382,
+    "w": 138,
+    "h": 44,
+    "text": "Does not provide significant iodine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2502,
+    "w": 139,
+    "h": 22,
+    "text": "Common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2528,
+    "w": 139,
+    "h": 110,
+    "text": "Widely used in packaged foods and households to prevent iodine deficiency"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2502,
+    "w": 138,
+    "h": 22,
+    "text": "Common use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2528,
+    "w": 138,
+    "h": 66,
+    "text": "Used in cooking, baking and seasoning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2686,
+    "w": 139,
+    "h": 22,
+    "text": "Taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2712,
+    "w": 139,
+    "h": 22,
+    "text": "Same salty taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2686,
+    "w": 138,
+    "h": 22,
+    "text": "Taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2712,
+    "w": 138,
+    "h": 22,
+    "text": "Same salty taste"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2782,
+    "w": 139,
+    "h": 44,
+    "text": "Why it’s used in packaged foods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2830,
+    "w": 139,
+    "h": 66,
+    "text": "Enhances flavour and contributes to iodine intake"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2782,
+    "w": 138,
+    "h": 44,
+    "text": "Why it’s used in packaged foods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2830,
+    "w": 138,
+    "h": 44,
+    "text": "Primarily for flavour"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#why-is-salt-included-in-cookies",
+    "x": 20,
+    "y": 2921,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "why is salt included in cookies?"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 3017,
+    "w": 320,
+    "h": 320,
+    "text": "salt in britannia cookies",
+    "file": "media_18d25dde9855ff5e19e7b1b14040db711a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 298,
+    "y": 3286,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3344,
+    "w": 320,
+    "h": 69,
+    "text": "Salt is not just added for taste but plays a small but important role in the bak"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 3429,
+    "w": 288,
+    "h": 70,
+    "text": "A pinch of salt enhances flavour and prevents cookies from tasting overtly sweet"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 3503,
+    "w": 288,
+    "h": 70,
+    "text": "It strengthens the dough structure, helping create the right crumb and bite."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 52,
+    "y": 3577,
+    "w": 288,
+    "h": 70,
+    "text": "Salt interacts with other ingredients to ensure consistent results."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3663,
+    "w": 320,
+    "h": 46,
+    "text": "Read more :"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 20,
+    "y": 3666,
+    "w": 296,
+    "h": 40,
+    "text": "is nutrichoice made without all-purpose flour (maida)?",
+    "href": "/blogs/is-nutri-choice-made-without-all-purpose-flour"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#a-balanced-bite-made-simple",
+    "x": 20,
+    "y": 3725,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "a balanced bite, made simple"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3821,
+    "w": 320,
+    "h": 138,
+    "text": "In most sweet cookies, the quantity is carefully measured. If you’re mindful of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3975,
+    "w": 320,
+    "h": 47,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-picks-top > div.bm-title > h2#britannia-picks",
+    "x": 20,
+    "y": 4118,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-media > picture > img",
+    "x": 28,
+    "y": 4178,
+    "w": 110,
+    "h": 110,
+    "text": "britannia nutrichoice thin arrowroot biscuits",
+    "file": "media_19212c8209ebb47c85565f505743a98f03"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-info > div.pc-name > h3#nutrichoice-thin-arrowroot",
+    "x": 150,
+    "y": 4178,
+    "w": 182,
+    "h": 44,
+    "level": 3,
+    "text": "nutrichoice thin arrowroot"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4226,
+    "w": 68,
+    "h": 15,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4245,
+    "w": 79,
+    "h": 15,
+    "text": "NO TRANS FAT"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-shop > p > a",
+    "x": 150,
+    "y": 4268,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pd/277570/britannia-nutrichoice-thin-arrowroot-biscuits-150-g/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 4314,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/nutrichoice"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-title > h2#more-to-munch-on",
+    "x": 20,
+    "y": 4432,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4484,
+    "w": 320,
+    "h": 48,
+    "text": "01 is nutrichoice made without all-purpose flour (maida)?",
+    "href": "/blogs/is-nutri-choice-made-without-all-purpose-flour"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#is-nutrichoice-made-without-all-purpose-flour-maida",
+    "x": 58,
+    "y": 4484,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "is nutrichoice made without all-purpose flour (maida)?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4556,
+    "w": 320,
+    "h": 48,
+    "text": "02 can britannia nutrichoice oat biscuits be included in a diet?",
+    "href": "/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#can-britannia-nutrichoice-oat-biscuits-be-included-in-a-diet",
+    "x": 58,
+    "y": 4556,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "can britannia nutrichoice oat biscuits be included in a diet?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4628,
+    "w": 320,
+    "h": 72,
+    "text": "03 does good day biscuit contain salt? a closer look at what’s inside your favou",
+    "href": "/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#does-good-day-biscuit-contain-salt-a-closer-look-at-whats-inside-your-favourite-snack",
+    "x": 58,
+    "y": 4628,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4724,
+    "w": 320,
+    "h": 72,
+    "text": "04 are 50-50 biscuits a good snack? here’s what makes them so popular",
+    "href": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#are-50-50-biscuits-a-good-snack-heres-what-makes-them-so-popular",
+    "x": 58,
+    "y": 4724,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are 50-50 biscuits a good snack? here’s what makes them so popular"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4820,
+    "w": 320,
+    "h": 48,
+    "text": "05 feeling the love: are little hearts biscuits vegetarian?",
+    "href": "/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#feeling-the-love-are-little-hearts-biscuits-vegetarian",
+    "x": 58,
+    "y": 4820,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "feeling the love: are little hearts biscuits vegetarian?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 4884,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 4991,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 4991,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 5136,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5184,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5232,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5280,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5328,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5376,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5424,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 5136,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5184,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5232,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5280,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5328,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5376,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 5484,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5532,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5532,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5604,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5604,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5652,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5652,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5700,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5740,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5780,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5823,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 5888,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 5936,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 5936,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 5936,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 5936,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 5936,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 5936,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 5936,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 5936,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 5936,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 5936,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 6044,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6105,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6105,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6105,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6105,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 102,
+    "controls": 45,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 3
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "does nutrichoice contain salt? here’s what you should know before your next bite",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "what goes into britannia nutrichoice cookies?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 6,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "iodised salt vs regular salt: the difference",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 22,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 22,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "why is salt included in cookies?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 6,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "a balanced bite, made simple",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "britannia picks",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "nutrichoice thin arrowroot",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "more to munch on",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "is nutrichoice made without all-purpose flour (maida)?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 10,
+   "heading": "can britannia nutrichoice oat biscuits be included in a diet?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 11,
+   "heading": "does good day biscuit contain salt? a closer look at what’s inside your favourite snack",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 12,
+   "heading": "are 50-50 biscuits a good snack? here’s what makes them so popular",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "feeling the love: are little hearts biscuits vegetarian?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"blog sections\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "blog sections"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"01 is nutrichoice made without all-purpose flour (maida)?\" served in band \"is nutrichoice made without all-purpose flour (maida)?\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "01 is nutrichoice made without all-purpose flour (maida)?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"02 can britannia nutrichoice oat biscuits be included in a diet?\" served in band \"can britannia nutrichoice oat biscuits be included in a diet?\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "02 can britannia nutrichoice oat biscuits be included in a diet?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"03 does good day biscuit contain salt? a closer look at what’s inside your favou\" served in band \"does good day biscuit contain salt? a closer look at what’s inside your favourite snack\", no origin link or button",
+   "band": 11,
+   "n": 1,
+   "text": "03 does good day biscuit contain salt? a closer look at what’s inside your favou"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"04 are 50-50 biscuits a good snack? here’s what makes them so popular\" served in band \"are 50-50 biscuits a good snack? here’s what makes them so popular\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "04 are 50-50 biscuits a good snack? here’s what makes them so popular"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"05 feeling the love: are little hearts biscuits vegetarian?\" served in band \"feeling the love: are little hearts biscuits vegetarian?\", no origin link or button",
+   "band": 13,
+   "n": 1,
+   "text": "05 feeling the love: are little hearts biscuits vegetarian?"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 6,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 507,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 283,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 217,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 639,
+    "w": 261,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 672,
+    "w": 215,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 705,
+    "w": 270,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 738,
+    "w": 63,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 792,
+    "w": 302,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 814,
+    "w": 320,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 836,
+    "w": 319,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 858,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 880,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 902,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 924,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 946,
+    "w": 281,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1032,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1055,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1078,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1101,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1124,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1147,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1170,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1193,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1243,
+    "w": 291,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1279,
+    "w": 252,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1312,
+    "w": 266,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1335,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 98,
+    "y": 1336,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 335,
+    "y": 1335,
+    "w": 4,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1358,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1381,
+    "w": 142,
+    "h": 17
+   },
+   {
+    "x": 162,
+    "y": 1381,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1404,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 282,
+    "y": 1404,
+    "w": 4,
+    "h": 17
+   },
+   {
+    "x": 300,
+    "y": 1741,
+    "w": 27,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 1771,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1794,
+    "w": 305,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1817,
+    "w": 292,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1840,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1863,
+    "w": 142,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1902,
+    "w": 303,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1925,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1948,
+    "w": 270,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1971,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2037,
+    "w": 267,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 2073,
+    "w": 234,
+    "h": 25
+   },
+   {
+    "x": 42,
+    "y": 2147,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 200,
+    "y": 2147,
+    "w": 119,
+    "h": 21
+   },
+   {
+    "x": 31,
+    "y": 2218,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2244,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2266,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2218,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2244,
+    "w": 96,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2266,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2336,
+    "w": 77,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2358,
+    "w": 56,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2384,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2406,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2428,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2450,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 92,
+    "y": 2447,
+    "w": 13,
+    "h": 13
+   },
+   {
+    "x": 190,
+    "y": 2336,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2362,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2384,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2520,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2546,
+    "w": 114,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2568,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2590,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2612,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2634,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2520,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2546,
+    "w": 128,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2568,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2590,
+    "w": 77,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2704,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2730,
+    "w": 131,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2704,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2730,
+    "w": 131,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2800,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2822,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2848,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2870,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2892,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2800,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2822,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2848,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2870,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2966,
+    "w": 270,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3002,
+    "w": 105,
+    "h": 25
+   },
+   {
+    "x": 300,
+    "y": 3333,
+    "w": 27,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 3363,
+    "w": 293,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3386,
+    "w": 261,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3409,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3449,
+    "w": 164,
+    "h": 17
+   },
+   {
+    "x": 216,
+    "y": 3448,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3471,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3494,
+    "w": 186,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3522,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 192,
+    "y": 3521,
+    "w": 128,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3544,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3567,
+    "w": 115,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3595,
+    "w": 217,
+    "h": 17
+   },
+   {
+    "x": 269,
+    "y": 3594,
+    "w": 32,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3617,
+    "w": 235,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3640,
+    "w": 181,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3679,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 3679,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3702,
+    "w": 191,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3768,
+    "w": 263,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3804,
+    "w": 81,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3837,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3860,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3883,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3906,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3929,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3952,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3991,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 113,
+    "y": 3991,
+    "w": 210,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4013,
+    "w": 173,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 4134,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4191,
+    "w": 131,
+    "h": 17
+   },
+   {
+    "x": 150,
+    "y": 4213,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4239,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4258,
+    "w": 79,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4282,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4341,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4367,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4448,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4497,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4498,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4522,
+    "w": 181,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4569,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4570,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4594,
+    "w": 239,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4641,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4642,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4666,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4690,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4737,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4738,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4762,
+    "w": 223,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4786,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4833,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4834,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4858,
+    "w": 158,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 4911,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 5010,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5023,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5150,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5198,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5246,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5294,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5342,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5390,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5438,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5150,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5198,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5246,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5294,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5342,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5390,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5498,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5546,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5570,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5546,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5570,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5618,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5618,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5666,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5666,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5714,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5754,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5794,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5834,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 5902,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6057,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6077,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6116,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6116,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6136,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6116,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6136,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6116,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6136,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 301,
+    "y": 507,
+    "w": 24,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 283,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 217,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 639,
+    "w": 261,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 672,
+    "w": 215,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 705,
+    "w": 270,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 738,
+    "w": 63,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 792,
+    "w": 302,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 814,
+    "w": 320,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 836,
+    "w": 319,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 858,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 880,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 902,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 924,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 946,
+    "w": 281,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1033,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1056,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1079,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1102,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1125,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1148,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1171,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1194,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1243,
+    "w": 291,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1279,
+    "w": 252,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1313,
+    "w": 266,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1336,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 98,
+    "y": 1337,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 335,
+    "y": 1336,
+    "w": 4,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1360,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1383,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1406,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 300,
+    "y": 1742,
+    "w": 27,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 1772,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1795,
+    "w": 305,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1818,
+    "w": 292,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1841,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1864,
+    "w": 142,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1903,
+    "w": 303,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1926,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1949,
+    "w": 270,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1972,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2037,
+    "w": 267,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 2073,
+    "w": 234,
+    "h": 25
+   },
+   {
+    "x": 43,
+    "y": 2147,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 200,
+    "y": 2147,
+    "w": 119,
+    "h": 21
+   },
+   {
+    "x": 31,
+    "y": 2218,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2244,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2266,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2218,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2244,
+    "w": 96,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2266,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2336,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2362,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2384,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2406,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2434,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 92,
+    "y": 2430,
+    "w": 14,
+    "h": 14
+   },
+   {
+    "x": 191,
+    "y": 2336,
+    "w": 77,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2358,
+    "w": 56,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2384,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2406,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2504,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2530,
+    "w": 114,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2552,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2574,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2596,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2618,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2504,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2530,
+    "w": 128,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2552,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2574,
+    "w": 77,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2688,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2714,
+    "w": 131,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2688,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2714,
+    "w": 131,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2784,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2806,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2832,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2854,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2876,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2784,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2806,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2832,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2854,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2950,
+    "w": 270,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 2986,
+    "w": 105,
+    "h": 25
+   },
+   {
+    "x": 300,
+    "y": 3317,
+    "w": 27,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 3347,
+    "w": 293,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3370,
+    "w": 261,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3393,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3433,
+    "w": 164,
+    "h": 17
+   },
+   {
+    "x": 216,
+    "y": 3432,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3456,
+    "w": 278,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3479,
+    "w": 186,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3507,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 192,
+    "y": 3506,
+    "w": 128,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3530,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3553,
+    "w": 110,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3581,
+    "w": 217,
+    "h": 17
+   },
+   {
+    "x": 269,
+    "y": 3580,
+    "w": 32,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3604,
+    "w": 235,
+    "h": 17
+   },
+   {
+    "x": 52,
+    "y": 3627,
+    "w": 181,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3666,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 3666,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3689,
+    "w": 191,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3754,
+    "w": 263,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3790,
+    "w": 81,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3824,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3847,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3870,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3893,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3916,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3939,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3979,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 108,
+    "y": 3978,
+    "w": 228,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4002,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 4123,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4180,
+    "w": 131,
+    "h": 17
+   },
+   {
+    "x": 150,
+    "y": 4202,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4228,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4247,
+    "w": 79,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4271,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4330,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4356,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4437,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4486,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4487,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4511,
+    "w": 181,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4558,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4559,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4583,
+    "w": 239,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4630,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4631,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4655,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4679,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4726,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4727,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4751,
+    "w": 223,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4775,
+    "w": 60,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4822,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4823,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4847,
+    "w": 158,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 4900,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 4999,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5012,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5139,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5187,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5235,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5283,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5331,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5379,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5427,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5139,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5187,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5235,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5283,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5331,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5379,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5487,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5535,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5559,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5535,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5559,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5607,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5607,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5655,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5655,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5703,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5743,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5783,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5823,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 5891,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6046,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6066,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6105,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6105,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6125,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6105,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6125,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6105,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6125,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

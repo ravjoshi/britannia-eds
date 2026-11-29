@@ -1,0 +1,194 @@
+/* pledge — live EarthDay container2 (7b9e3da554f0e015.css + Tailwind utilities), lifted from
+   stardust/prototypes/do-not-litter.css § pledge section; class names kebab-cased under .pledge.
+   Faces: Chaloops / Raleway from styles/fonts.css (live files). Counter digits use the body face
+   (the live font-chaloops utility is undefined). Mobile-first: the live (max-width: 768px)
+   layout is the base, the desktop layout from 769px. */
+
+.pledge.block {
+  display: flex;
+  flex-direction: column;
+  padding-top: 120px;
+  background-image: url("dustbin-section.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.pledge .pledge-left {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.pledge .pledge-right {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.pledge .pledge-text {
+  width: 448px;
+}
+
+.pledge .pledge-title {
+  padding-bottom: 30px;
+  color: #0e8550;
+  font-family: Chaloops, sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.pledge .pledge-title :is(h1, h2, h3) {
+  color: inherit;
+  font: inherit;
+}
+
+.pledge .pledge-text p {
+  padding-bottom: 30px;
+  color: #0e8550;
+  font-family: Raleway, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 1px;
+}
+
+.pledge .pledge-btn {
+  display: inline-block;
+  position: relative;
+  background: transparent;
+  cursor: pointer;
+}
+
+.pledge .pledge-btn.is-active {
+  animation: pledge-btn-click 0.5s ease;
+}
+
+@keyframes pledge-btn-click {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.pledge .pledge-btn-label {
+  position: absolute;
+  top: 17%;
+  left: 13%;
+  color: #fff8d9;
+  font-family: Raleway, sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.pledge .pledge-btn-label :is(h2, h3, h4, h5, h6) {
+  color: inherit;
+  font: inherit;
+}
+
+.pledge .pledge-text .pledge-status {
+  padding: 8px 0 0;
+  font-size: 14px;
+}
+
+.pledge .pledge-text .pledge-status:empty {
+  display: none;
+}
+
+/* counter: the authored digits paragraph is the 8-tile flex row */
+.pledge .pledge-counter {
+  position: absolute;
+  top: 2%;
+  z-index: 4;
+}
+
+.pledge .pledge-counter p {
+  display: flex;
+  gap: 8px;
+}
+
+.pledge .pledge-digit {
+  display: block;
+  position: relative;
+  width: 36px;
+  height: 69px;
+}
+
+.pledge .pledge-digit svg {
+  width: 100%;
+  height: 100%;
+}
+
+.pledge .pledge-digit span {
+  display: flex;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  color: #fcf5d5;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.pledge .pledge-counted {
+  padding-top: 100px;
+  color: #315f95;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+}
+
+.pledge .pledge-dustbin {
+  padding-top: 50px;
+}
+
+.pledge .pledge-lottie {
+  overflow: hidden;
+  margin: 0 auto;
+  outline: none;
+}
+
+@media (width >= 769px) {
+  .pledge.block {
+    flex-direction: row;
+  }
+
+  .pledge .pledge-left,
+  .pledge .pledge-right {
+    width: 50%;
+    padding: 0;
+  }
+
+  .pledge .pledge-title {
+    font-size: 44px;
+  }
+
+  .pledge .pledge-text p {
+    font-size: 18px;
+  }
+
+  .pledge .pledge-text .pledge-status {
+    font-size: 14px;
+  }
+
+  .pledge .pledge-dustbin {
+    padding-top: 0;
+  }
+}

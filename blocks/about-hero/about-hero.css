@@ -1,0 +1,143 @@
+/* about-hero — lifted from stardust/prototypes/about-us.css (react-slick marquee + next/image
+   intrinsic frame), scoped under the block class. Live values, verbatim. */
+
+.about-hero {
+  overflow: hidden;
+}
+
+.about-hero .nimg {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  width: initial;
+  max-width: 100%;
+  height: initial;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+  background: none;
+  opacity: 1;
+}
+
+.about-hero .nimg-sz {
+  display: block;
+  box-sizing: border-box;
+  width: initial;
+  max-width: 100%;
+  height: initial;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: none;
+  opacity: 1;
+}
+
+.about-hero .nimg-sz img {
+  display: block;
+  width: initial;
+  max-width: 100%;
+  height: initial;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: none;
+  opacity: 1;
+}
+
+.about-hero .nimg img:not(.nimg-sz img) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  height: 0;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  border: none;
+  padding: 0;
+}
+
+.about-hero .hero-slider {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.about-hero .hero-list {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* track: pre-clones + real + post-clones; 2 per view, 4 from 768px */
+.about-hero .hero-track {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+  width: calc((var(--pre-m) + 2 * var(--slides)) * 50%);
+}
+
+.about-hero .hero-slide {
+  display: flex;
+  flex: 0 0 auto;
+  width: calc(100% / (var(--pre-m) + 2 * var(--slides)));
+  min-height: 1px;
+}
+
+.about-hero .hero-slide.is-clone-far {
+  display: none;
+}
+
+.about-hero .hero-arrow {
+  display: none;
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: none;
+  outline: none;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.about-hero .hero-arrow-prev {
+  left: -25px;
+}
+
+.about-hero .hero-arrow-next {
+  right: -25px;
+}
+
+@media (width >= 640px) {
+  .about-hero .hero-arrow {
+    display: block;
+  }
+}
+
+@media (width >= 768px) {
+  .about-hero .hero-track {
+    width: calc((var(--pre-d) + 2 * var(--slides)) * 25%);
+  }
+
+  .about-hero .hero-slide {
+    width: calc(100% / (var(--pre-d) + 2 * var(--slides)));
+  }
+
+  .about-hero .hero-slide.is-clone-far {
+    display: flex;
+  }
+}

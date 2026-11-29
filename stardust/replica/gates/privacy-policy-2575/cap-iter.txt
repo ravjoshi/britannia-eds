@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/privacy-policy
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  2 sections: capped 2060 ×1 · full-bleed ×1
+  contentMaxWidth 2060px (module) · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/privacy-policy-proposed.html
+  modules  4 sections: capped 2060 ×1, 260 ×1 · full-bleed ×2
+  contentMaxWidth 2060px (module) · shellMaxWidth fluid · root body
+rows
+  ✓ content cap: live 2060px = build 2060px (±20, shared module cap)
+  ⚠ sections: live 2 vs build 4 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/2: full-bleed on both
+  ✓ module 2/2: 2060px = 2060px
+cap-probe: PASS at 2575 — 0 of 4 rows failed (evidence stardust/replica/gates/privacy-policy-2575/cap-iter.json)

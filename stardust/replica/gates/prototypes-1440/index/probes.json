@@ -1,0 +1,67 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T09:57:51.847Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 2,
+   "collapsed": 3,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 43,
+   "textNodes": 114,
+   "controls": 98,
+   "total": 2
+  },
+  "groups": [
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 2,
+    "clipper": "p.news-card__copy",
+    "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+    "text": "the collaboration builds on the trending croissant-and-ice-c",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "CONTROL COLLAPSED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "section.home-hero",
+    "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+    "text": "1",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 2,
+    "clipper": "h3.news-card__title",
+    "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > h3.news-card__title",
+    "text": "britannia treat croissant & havmor blockbuster team up for i",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 11,
+   "within": 43,
+   "off": 9,
+   "hidden": 0,
+   "missing": 19,
+   "errors": 0,
+   "requiredOff": 28
+  },
+  "required": false,
+  "errors": []
+ }
+}

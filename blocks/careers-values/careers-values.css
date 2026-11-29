@@ -1,0 +1,50 @@
+/* careers-values — live Career_ourValues (lifted from stardust/prototypes/careers.css § Our values) */
+.careers-values {
+  scroll-margin-top: 100px;
+}
+
+.careers-values .careers-values-title :is(h1, h2, h3) {
+  padding: 0 clamp(20px, calc(20px + ((1vw - 3.75px) * 0.6472)), 30px);
+  color: var(--c-ink);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8123)), 60px);
+  line-height: clamp(40px, calc(40px + ((1vw - 3.75px) * 2.3301)), 76px);
+  letter-spacing: 0.05em;
+  text-align: center;
+  text-transform: lowercase;
+}
+
+.careers-values .careers-values-title strong {
+  color: var(--c-red);
+  font-weight: inherit;
+}
+
+.careers-values .careers-values-title strong em {
+  font-family: var(--f-semibold);
+  font-style: normal;
+}
+
+.careers-values .careers-values-desc {
+  max-width: 100rem;
+  margin: 0 auto clamp(20px, calc(20px + ((1vw - 3.75px) * 1.9417)), 50px);
+  padding: 0 clamp(20px, calc(20px + ((1vw - 3.75px) * 0.6472)), 30px);
+  color: var(--c-ink);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5178)), 24px);
+  line-height: clamp(26px, calc(26px + ((1vw - 3.75px) * 0.8414)), 39px);
+  text-align: center;
+}
+
+.careers-values .careers-values-desc p {
+  max-width: 50.625rem;
+  margin: 0 auto clamp(20px, calc(20px + ((1vw - 3.75px) * 1.1974)), 38.5px);
+}
+
+.careers-values .careers-values-embed {
+  display: flex;
+  justify-content: center;
+}
+
+/* the source's closing paragraph opens with a <br>: one line box above its copy */
+.careers-values .careers-values-tail {
+  padding-top: clamp(26px, calc(26px + ((1vw - 3.75px) * 0.8414)), 39px);
+}

@@ -1,0 +1,259 @@
+/* initiatives — lifted from stardust/prototypes/index.css (Initiatives, CampaignCard) + canon
+   sec-head / carousel modules, scoped under the block class. Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.initiatives {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--c-cream);
+}
+
+.initiatives .initiatives-content {
+  position: relative;
+  z-index: 2;
+  padding: clamp(5px, calc(5px + ((1vw - 3.75px) * 0.3236245955)), 10px) 0 clamp(130px, calc(130px + ((1vw - 3.75px) * 4.5307443366)), 200px);
+}
+
+.initiatives .initiatives-sec-head {
+  position: relative;
+  text-align: center;
+}
+
+.initiatives .initiatives-title {
+  margin-bottom: 1.5rem;
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: var(--fs-title);
+  line-height: var(--lh-title);
+  text-transform: uppercase;
+}
+
+.initiatives .initiatives-title :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+/* carousel */
+.initiatives .initiatives-carousel {
+  position: relative;
+  display: block;
+  margin-bottom: clamp(28px, calc(28px + ((1vw - 3.75px) * 3.6893203883)), 85px);
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.initiatives .initiatives-list {
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.initiatives .initiatives-track {
+  position: relative;
+  top: 0;
+  left: 0;
+  display: flex;
+  margin-right: auto;
+  margin-left: 0;
+  transition: transform 0.5s ease;
+}
+
+.initiatives .initiatives-slide {
+  flex: 0 0 auto;
+  width: 90.9091%;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+@media (width >= 640px) {
+  .initiatives .initiatives-slide {
+    width: 50%;
+  }
+}
+
+@media (width >= 1024px) {
+  .initiatives .initiatives-slide {
+    width: 25%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .initiatives .initiatives-track {
+    transition: none;
+  }
+}
+
+/* campaign card */
+.initiatives .campaign-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  height: 470px;
+  margin: 0 auto;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+@media (width >= 993px) {
+  .initiatives .campaign-card {
+    width: 100%;
+    height: 490px;
+  }
+}
+
+.initiatives .campaign-card-media {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+/* live next/image intrinsic 410x252: the image frame never grows past 410px */
+.initiatives .campaign-card-frame {
+  display: block;
+  width: 100%;
+  max-width: 410px;
+}
+
+.initiatives .campaign-card-frame img {
+  width: 100%;
+  aspect-ratio: 410 / 252;
+  object-fit: cover;
+}
+
+.initiatives .campaign-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 0;
+  margin: 20px;
+}
+
+@media (width >= 1024px) {
+  .initiatives .campaign-card-body {
+    margin: 32px;
+  }
+}
+
+.initiatives .campaign-card-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.initiatives .campaign-card-title {
+  color: #000;
+  font-family: var(--f-display);
+  font-size: 1.5rem;
+  line-height: 2.25rem;
+  text-transform: uppercase;
+}
+
+.initiatives .campaign-card-title :is(h2, h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.initiatives .campaign-card-copy {
+  color: var(--c-ink);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.2rem;
+}
+
+.initiatives .campaign-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 0.75rem;
+  padding-top: 5px;
+}
+
+.initiatives .campaign-card-go {
+  display: block;
+  margin-left: auto;
+  line-height: 1.5rem;
+}
+
+.initiatives .campaign-card-go img {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  vertical-align: baseline;
+}
+
+/* arrows (canon carousel module) */
+.initiatives .initiatives-arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  display: block;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.initiatives .initiatives-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.initiatives .initiatives-arrow:hover::before,
+.initiatives .initiatives-arrow:focus::before {
+  opacity: 1;
+}
+
+.initiatives .initiatives-arrow.is-disabled::before {
+  opacity: 0.25;
+}
+
+.initiatives .initiatives-arrow-prev {
+  left: 0;
+}
+
+.initiatives .initiatives-arrow-next {
+  right: 0;
+}
+
+.initiatives .initiatives-arrow-prev::before {
+  background-image: url("angle-left.svg");
+}
+
+.initiatives .initiatives-arrow-next::before {
+  background-image: url("angle-right.svg");
+}
+
+@media (width >= 768px) {
+  .initiatives .initiatives-arrow-prev {
+    left: 1.25rem;
+  }
+
+  .initiatives .initiatives-arrow-next {
+    right: 1.25rem;
+  }
+}

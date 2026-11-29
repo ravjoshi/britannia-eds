@@ -1,0 +1,341 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6487,
+    "mode": "overlap"
+  },
+  "heightDelta": -11,
+  "differingPixels": 251686,
+  "pct": 10.78,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.9,
+  "textBoxes": 164,
+  "textPixels": 493335,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 16.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 18.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 14.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 13.8
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 16.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 12
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3
+    },
+    {
+      "y0": 6000,
+      "y1": 6487,
+      "pct": 9.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.19,
+    "differingPixels": 27974,
+    "compared": {
+      "width": 360,
+      "height": 6503,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1053,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1200,
+        "shift": 2,
+        "cumulative": 3
+      },
+      {
+        "y": 1531,
+        "shift": 3,
+        "cumulative": 6
+      },
+      {
+        "y": 1674,
+        "shift": -1,
+        "cumulative": 5
+      },
+      {
+        "y": 2059,
+        "shift": 2,
+        "cumulative": 7
+      },
+      {
+        "y": 2331,
+        "shift": -2,
+        "cumulative": 5
+      },
+      {
+        "y": 2718,
+        "shift": 2,
+        "cumulative": 7
+      },
+      {
+        "y": 2975,
+        "shift": -2,
+        "cumulative": 5
+      },
+      {
+        "y": 3359,
+        "shift": 2,
+        "cumulative": 7
+      },
+      {
+        "y": 3815,
+        "shift": 2,
+        "cumulative": 9
+      },
+      {
+        "y": 4243,
+        "shift": 2,
+        "cumulative": 11
+      }
+    ],
+    "maxOffset": 11,
+    "totalShift": 21,
+    "insertedRows": 16,
+    "deletedRows": 5,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.7,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.9,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.6,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.5,
+        "unaligned": 16.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 18.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.5,
+        "unaligned": 14.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.9,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 16.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 12
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 3
+      },
+      {
+        "y0": 6000,
+        "y1": 6487,
+        "pct": 0,
+        "unaligned": 9.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 21,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "source": "https://www.britannia.co.in/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "bf5047b0a5c65691",
+      "reference": "be51d94788ecb5b4",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "11d63f86e9c53659",
+      "instruments": "19645e9845285b49",
+      "page content": "bcd4c432b5835d84",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 98,
+          "controls": 46,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 98,
+          "controls": 40,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 24,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:52:02.666Z"
+  }
+}

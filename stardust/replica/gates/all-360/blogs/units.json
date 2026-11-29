@@ -1,0 +1,1280 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T17:42:09.131Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs",
+  "at": "2026-11-27T09:11:56.096Z",
+  "docH": 4355
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs",
+  "at": "2026-11-27T17:42:09.005Z",
+  "docH": 4355
+ },
+ "results": [
+  {
+   "sel": "a[aria-label^=\"Read \"][href^=\"/blogs/\"]=.bl-list__grid > .blog-card, .bll-grid > .bll-card:not([hidden])",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.w-full.pt-6 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.bll-grid-wrap > div.bll-grid > a.bll-card"
+     },
+     "rows": [
+      {
+       "key": "image:popular biscuit choices in india: our to",
+       "role": "image",
+       "text": "popular biscuit choices in india: our top picks",
+       "edsText": "popular biscuit choices in india: our top picks",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:popular biscuit choices in india: our to",
+       "role": "heading",
+       "text": "popular biscuit choices in india: our top picks",
+       "edsText": "popular biscuit choices in india: our top picks",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 56
+       },
+       "eds": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 56,
+        "sel": "h3#popular-biscuit-choices-in-india-our-top-picks",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:popular biscuit choices in india range f",
+       "role": "text",
+       "text": "popular biscuit choices in india range from tea time to gene",
+       "edsText": "popular biscuit choices in india range from tea time to gene",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 300,
+        "w": 272,
+        "h": 90
+       },
+       "eds": {
+        "x": 24,
+        "y": 300,
+        "w": 272,
+        "h": 90,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "text:11 sept 2026",
+       "role": "text",
+       "text": "11 sept 2026",
+       "edsText": "11 sept 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 400,
+        "w": 78,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 400,
+        "w": 78,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/17/400",
+        "eds": "12/17/400"
+       }
+      },
+      {
+       "key": "box:span.flex.h-10#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 400,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 256,
+        "y": 400,
+        "w": 40,
+        "h": 40,
+        "sel": "span.bll-go",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 268,
+        "y": 412,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 268,
+        "y": 412,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 320,
+       "h": 220,
+       "absY": 525,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 525,
+       "w": 320,
+       "h": 460
+      },
+      "eds": {
+       "x": 20,
+       "y": 525,
+       "w": 320,
+       "h": 460
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.w-full.pt-6 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.bll-grid-wrap > div.bll-grid > a.bll-card"
+     },
+     "rows": [
+      {
+       "key": "image:are britannia biscuits vegetarian? let’s",
+       "role": "image",
+       "text": "are britannia biscuits vegetarian? let’s get a closer look a",
+       "edsText": "are britannia biscuits vegetarian? let’s get a closer look a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:are britannia biscuits vegetarian? let’s",
+       "role": "heading",
+       "text": "are britannia biscuits vegetarian? let’s get a closer look a",
+       "edsText": "are britannia biscuits vegetarian? let’s get a closer look a",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 84
+       },
+       "eds": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 84,
+        "sel": "h3#are-britannia-biscuits-vegetarian-lets-get-a-closer-look-at-your-snack",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:most britannia biscuits sold in india ar",
+       "role": "text",
+       "text": "most britannia biscuits sold in india are vegetarian and car",
+       "edsText": "most britannia biscuits sold in india are vegetarian and car",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 328,
+        "w": 272,
+        "h": 90
+       },
+       "eds": {
+        "x": 24,
+        "y": 328,
+        "w": 272,
+        "h": 90,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "text:09 sept 2026",
+       "role": "text",
+       "text": "09 sept 2026",
+       "edsText": "09 sept 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 428,
+        "w": 83,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 428,
+        "w": 83,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/17/400",
+        "eds": "12/17/400"
+       }
+      },
+      {
+       "key": "box:span.flex.h-10#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 428,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 256,
+        "y": 428,
+        "w": 40,
+        "h": 40,
+        "sel": "span.bll-go",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 268,
+        "y": 440,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 268,
+        "y": 440,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 320,
+       "h": 220,
+       "absY": 1009,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1009,
+       "w": 320,
+       "h": 488
+      },
+      "eds": {
+       "x": 20,
+       "y": 1009,
+       "w": 320,
+       "h": 488
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.w-full.pt-6 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.bll-grid-wrap > div.bll-grid > a.bll-card"
+     },
+     "rows": [
+      {
+       "key": "image:assorted biscuits for everyday snacking ",
+       "role": "image",
+       "text": "assorted biscuits for everyday snacking with tea or coffee",
+       "edsText": "assorted biscuits for everyday snacking with tea or coffee",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:how biscuits fit into snacking habits?",
+       "role": "heading",
+       "text": "how biscuits fit into snacking habits?",
+       "edsText": "how biscuits fit into snacking habits?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 56
+       },
+       "eds": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 56,
+        "sel": "h3#how-biscuits-fit-into-snacking-habits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:biscuits are a deeply ingrained part of ",
+       "role": "text",
+       "text": "biscuits are a deeply ingrained part of snacking habits glob",
+       "edsText": "biscuits are a deeply ingrained part of snacking habits glob",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 300,
+        "w": 272,
+        "h": 90
+       },
+       "eds": {
+        "x": 24,
+        "y": 300,
+        "w": 272,
+        "h": 90,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "text:04 sept 2026",
+       "role": "text",
+       "text": "04 sept 2026",
+       "edsText": "04 sept 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 400,
+        "w": 83,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 400,
+        "w": 83,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/17/400",
+        "eds": "12/17/400"
+       }
+      },
+      {
+       "key": "box:span.flex.h-10#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 400,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 256,
+        "y": 400,
+        "w": 40,
+        "h": 40,
+        "sel": "span.bll-go",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 268,
+        "y": 412,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 268,
+        "y": 412,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 320,
+       "h": 220,
+       "absY": 1520,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1520,
+       "w": 320,
+       "h": 460
+      },
+      "eds": {
+       "x": 20,
+       "y": 1520,
+       "w": 320,
+       "h": 460
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.w-full.pt-6 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.bll-grid-wrap > div.bll-grid > a.bll-card"
+     },
+     "rows": [
+      {
+       "key": "image:britannia nutrichoice sugar-free cracker",
+       "role": "image",
+       "text": "britannia nutrichoice sugar-free crackers for everyday snack",
+       "edsText": "britannia nutrichoice sugar-free crackers for everyday snack",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:what you need to know about sugar-free c",
+       "role": "heading",
+       "text": "what you need to know about sugar-free cookies in daily diet",
+       "edsText": "what you need to know about sugar-free cookies in daily diet",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 84
+       },
+       "eds": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 84,
+        "sel": "h3#what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:sugar-free cookies can be an option for ",
+       "role": "text",
+       "text": "sugar-free cookies can be an option for those looking to red",
+       "edsText": "sugar-free cookies can be an option for those looking to red",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 328,
+        "w": 272,
+        "h": 90
+       },
+       "eds": {
+        "x": 24,
+        "y": 328,
+        "w": 272,
+        "h": 90,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "text:02 sept 2026",
+       "role": "text",
+       "text": "02 sept 2026",
+       "edsText": "02 sept 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 428,
+        "w": 83,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 428,
+        "w": 83,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/17/400",
+        "eds": "12/17/400"
+       }
+      },
+      {
+       "key": "box:span.flex.h-10#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 428,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 256,
+        "y": 428,
+        "w": 40,
+        "h": 40,
+        "sel": "span.bll-go",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 268,
+        "y": 440,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 268,
+        "y": 440,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 320,
+       "h": 220,
+       "absY": 2004,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2004,
+       "w": 320,
+       "h": 488
+      },
+      "eds": {
+       "x": 20,
+       "y": 2004,
+       "w": 320,
+       "h": 488
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.w-full.pt-6 > div.grid.grid-cols-1 > a.group.flex"
+     },
+     "eds": {
+      "path": "div.bll-grid-wrap > div.bll-grid > a.bll-card"
+     },
+     "rows": [
+      {
+       "key": "image:oats-based cookies and regular biscuits ",
+       "role": "image",
+       "text": "oats-based cookies and regular biscuits for everyday snackin",
+       "edsText": "oats-based cookies and regular biscuits for everyday snackin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:oats-based cookies and regular biscuits:",
+       "role": "heading",
+       "text": "oats-based cookies and regular biscuits: what you should kno",
+       "edsText": "oats-based cookies and regular biscuits: what you should kno",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 84
+       },
+       "eds": {
+        "x": 24,
+        "y": 240,
+        "w": 272,
+        "h": 84,
+        "sel": "h3#oats-based-cookies-and-regular-biscuits-what-you-should-know",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/28/400",
+        "eds": "20/28/400"
+       }
+      },
+      {
+       "key": "text:oat-based cookies are not automatically ",
+       "role": "text",
+       "text": "oat-based cookies are not automatically healthier than regul",
+       "edsText": "oat-based cookies are not automatically healthier than regul",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 328,
+        "w": 272,
+        "h": 90
+       },
+       "eds": {
+        "x": 24,
+        "y": 328,
+        "w": 272,
+        "h": 90,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/400",
+        "eds": "16/22/400"
+       }
+      },
+      {
+       "key": "text:01 sept 2026",
+       "role": "text",
+       "text": "01 sept 2026",
+       "edsText": "01 sept 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 428,
+        "w": 81,
+        "h": 17
+       },
+       "eds": {
+        "x": 24,
+        "y": 428,
+        "w": 81,
+        "h": 17,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/17/400",
+        "eds": "12/17/400"
+       }
+      },
+      {
+       "key": "box:span.flex.h-10#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 256,
+        "y": 428,
+        "w": 40,
+        "h": 40
+       },
+       "eds": {
+        "x": 256,
+        "y": 428,
+        "w": 40,
+        "h": 40,
+        "sel": "span.bll-go",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 268,
+        "y": 440,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 268,
+        "y": 440,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 320,
+       "h": 220,
+       "absY": 2515,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2515,
+       "w": 320,
+       "h": 488
+      },
+      "eds": {
+       "x": 20,
+       "y": 2515,
+       "w": 320,
+       "h": 488
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 5,
+  "within": 30,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

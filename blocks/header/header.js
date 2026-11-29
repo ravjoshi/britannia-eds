@@ -1,160 +1,348 @@
+/**
+ * header — the Britannia fixed header, template-slotted from the gated canon
+ * (stardust/prototypes/canon/header.html); behaviour per stardust/chrome/header-contract.json.
+ *
+ * Authored document /nav (default content, three sections):
+ *   1. brand — the logo link(s): first = desktop logo, second (optional) = mobile logo
+ *   2. links — one <ul>: a plain link per item; an item with a nested <ul> is a mega menu
+ *      (item text = trigger label; each nested <li> = a category: its text = tab label,
+ *      its nested <ul> = products, each <li> = optional image + product link)
+ *   3. tools — one <ul>: the global link (an :icon: link) and the shop link
+ *
+ * Authored nodes are MOVED into the canon template (desktop bar). The mobile bar is a
+ * second rendering of the same nav: its nodes are presentational clones (EW4).
+ * @ew-exempt chrome — fragment document, edited as its own page (never instrumented here)
+ */
+
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
 
-// media query match that indicates mobile/tablet width
-const isDesktop = window.matchMedia('(min-width: 900px)');
+const isDesktop = window.matchMedia('(width >= 1024px)');
+const ICONS = `${window.hlx?.codeBasePath || ''}/icons`;
 
-/**
- * Closes the open nav dropdown (desktop) or the nav menu (mobile) on Escape
- * @param {KeyboardEvent} e keydown event
- */
-function closeOnEscape(e) {
-  if (e.code === 'Escape') {
-    const nav = document.getElementById('nav');
-    const navSections = nav.querySelector('.nav-sections');
-    if (!navSections) return;
-    const navSectionExpanded = navSections.querySelector('[aria-expanded="true"]');
-    if (navSectionExpanded && isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleAllNavSections(navSections);
-      navSectionExpanded.focus();
-    } else if (!isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleMenu(nav, navSections);
-      nav.querySelector('button').focus();
-    }
-  }
+/* ---------- helpers ---------- */
+function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  Object.entries(attrs).forEach(([k, v]) => {
+    if (k === 'class') node.className = v;
+    else node.setAttribute(k, v);
+  });
+  node.append(...children);
+  return node;
 }
 
-/**
- * Closes the open nav dropdown (desktop) or the nav menu (mobile) when focus leaves the nav
- * @param {FocusEvent} e focusout event
- */
-function closeOnFocusLost(e) {
-  const nav = e.currentTarget;
-  if (!nav.contains(e.relatedTarget)) {
-    const navSections = nav.querySelector('.nav-sections');
-    if (!navSections) return;
-    const navSectionExpanded = navSections.querySelector('[aria-expanded="true"]');
-    if (navSectionExpanded && isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleAllNavSections(navSections, false);
-    } else if (!isDesktop.matches) {
-      // eslint-disable-next-line no-use-before-define
-      toggleMenu(nav, navSections, false);
-    }
-  }
-}
-
-/**
- * Toggles all nav sections
- * @param {Element} sections The container element
- * @param {Boolean|string} expanded Whether the element should be expanded or collapsed
- */
-function toggleAllNavSections(sections, expanded = false) {
-  if (!sections) return;
-  sections.querySelectorAll('.nav-drop > button').forEach((button) => {
-    button.setAttribute('aria-expanded', expanded);
+function icon(name, alt = '') {
+  return el('img', {
+    src: `${ICONS}/${name}`, alt, width: 32, height: 32,
   });
 }
 
-/**
- * Toggles the entire nav
- * @param {Element} nav The container element
- * @param {Element} navSections The nav sections within the container element
- * @param {*} forceExpanded Optional param to force nav expand behavior when not null
- */
-function toggleMenu(nav, navSections, forceExpanded = null) {
-  const expanded = forceExpanded !== null ? !forceExpanded : nav.getAttribute('aria-expanded') === 'true';
-  const button = nav.querySelector('.nav-hamburger button');
-  document.body.style.overflowY = (expanded || isDesktop.matches) ? '' : 'hidden';
-  // the desktop nav is always expanded, so aria-expanded only applies to the mobile menu
-  if (isDesktop.matches) nav.removeAttribute('aria-expanded');
-  else nav.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-  toggleAllNavSections(navSections, expanded || isDesktop.matches ? 'false' : 'true');
-  button.setAttribute('aria-label', expanded ? 'Open navigation' : 'Close navigation');
+function stripInstrumentation(node) {
+  node.querySelectorAll('[data-prose-index], [data-image-index]').forEach((n) => {
+    n.removeAttribute('data-prose-index');
+    n.removeAttribute('data-image-index');
+  });
+  return node;
+}
 
-  // enable menu collapse on escape keypress
-  if (!expanded || isDesktop.matches) {
-    // collapse menu on escape press
-    window.addEventListener('keydown', closeOnEscape);
-    // collapse menu on focus lost
-    nav.addEventListener('focusout', closeOnFocusLost);
-  } else {
-    window.removeEventListener('keydown', closeOnEscape);
-    nav.removeEventListener('focusout', closeOnFocusLost);
-  }
+const clone = (node) => {
+  const copy = node.cloneNode(true);
+  return copy.nodeType === 1 ? stripInstrumentation(copy) : copy;
+};
+
+/** the item's own label nodes (text / inline / <p> children), excluding nested lists */
+function labelNodes(li) {
+  const nodes = [];
+  [...li.childNodes].forEach((n) => {
+    if (n.nodeType === 1 && n.tagName === 'UL') return;
+    if (n.nodeType === 1 && n.tagName === 'P') nodes.push(...n.childNodes);
+    else if (n.nodeType === 1 || n.textContent.trim()) nodes.push(n);
+  });
+  return nodes;
+}
+
+/** read the authored nav list into a model of node references (nothing moved yet) */
+function readNav(list) {
+  if (!list) return [];
+  return [...list.children].map((li) => {
+    const sub = li.querySelector(':scope > ul');
+    if (!sub) return { kind: 'link', a: li.querySelector('a') };
+    return {
+      kind: 'menu',
+      label: labelNodes(li),
+      cats: [...sub.children].map((cat) => {
+        const products = cat.querySelector(':scope > ul');
+        return {
+          label: labelNodes(cat),
+          products: products ? [...products.children].map((p) => ({
+            a: p.querySelector('a'),
+            pic: p.querySelector('picture') || p.querySelector('img'),
+          })).filter((p) => p.a) : [],
+        };
+      }),
+    };
+  }).filter((item) => item.kind === 'menu' || item.a);
+}
+
+/* ---------- desktop bar ---------- */
+function buildMega(item, idx) {
+  const li = el('li', { class: 'hdr-nav-item has-mega' });
+  const megaId = `hdr-mega-${idx}`;
+  const btn = el('button', {
+    class: 'hdr-nav-link', type: 'button', 'aria-expanded': 'false', 'aria-controls': megaId,
+  });
+  btn.append(...item.label);
+  const tabs = el('div', { class: 'hdr-mega-tabs', role: 'tablist' });
+  const panels = el('div', { class: 'hdr-mega-panels' });
+  item.cats.forEach((cat, i) => {
+    const tab = el('button', {
+      class: 'hdr-mega-tab',
+      type: 'button',
+      role: 'tab',
+      'aria-selected': String(i === 0),
+      'data-tab': String(i),
+    });
+    tab.append(...cat.label);
+    tabs.append(tab);
+    const grid = el('div', { class: 'hdr-mega-grid', role: 'tabpanel', 'data-panel': String(i) });
+    if (i) grid.hidden = true;
+    cat.products.forEach(({ a, pic }) => {
+      // card-as-link (EW6): the generated card takes the href, the authored anchor unwraps
+      const card = el('a', { class: 'hdr-mega-product', href: a.getAttribute('href') });
+      const span = el('span');
+      if (pic) span.append(pic);
+      span.append(...a.childNodes);
+      a.remove();
+      card.append(span);
+      grid.append(card);
+    });
+    panels.append(grid);
+  });
+  const mega = el(
+    'div',
+    { class: 'hdr-mega', id: megaId },
+    el('div', { class: 'hdr-mega-nav' }, tabs),
+    panels,
+  );
+  li.append(btn, mega);
+
+  const set = (open) => {
+    mega.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  };
+  btn.addEventListener('click', () => set(!mega.classList.contains('is-open')));
+  li.addEventListener('mouseenter', () => btn.setAttribute('aria-expanded', 'true'));
+  li.addEventListener('mouseleave', () => set(false));
+  li.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      set(false);
+      btn.focus();
+    }
+  });
+  li.addEventListener('focusout', (e) => {
+    if (!li.contains(e.relatedTarget)) set(false);
+  });
+  const tabButtons = [...tabs.children];
+  tabButtons.forEach((t) => {
+    const show = () => {
+      tabButtons.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
+      panels.querySelectorAll('.hdr-mega-grid').forEach((p) => {
+        p.hidden = p.dataset.panel !== t.dataset.tab;
+      });
+    };
+    t.addEventListener('click', show);
+    t.addEventListener('mouseenter', show);
+  });
+  return li;
+}
+
+/* ---------- mobile bar (clones) ---------- */
+function buildMobileList(model, tools) {
+  const list = el('ul', { class: 'hdr-m-list' });
+  model.forEach((item, idx) => {
+    if (item.kind === 'link') {
+      const a = clone(item.a);
+      a.className = 'hdr-m-link';
+      list.append(el('li', {}, a));
+      return;
+    }
+    const subId = `hdr-m-sub-${idx}`;
+    const open = el('button', {
+      class: 'hdr-m-link', type: 'button', 'aria-expanded': 'false', 'aria-controls': subId,
+    });
+    open.append(...item.label.map(clone), el('img', {
+      class: 'hdr-m-chev', src: `${ICONS}/angle-right-red.svg`, alt: '',
+    }));
+    const back = el('li', { class: 'hdr-m-back', role: 'button', tabindex: '0' });
+    back.textContent = '< Back';
+    const subList = el('ul', {}, back);
+    item.cats.forEach((cat) => {
+      const catBtn = el('button', { class: 'hdr-m-cat', type: 'button', 'aria-expanded': 'false' });
+      catBtn.append(...cat.label.map(clone), el('img', {
+        class: 'hdr-m-chev', src: `${ICONS}/angle-right-red.svg`, alt: '',
+      }));
+      const products = el('div', { class: 'hdr-m-products' });
+      cat.products.forEach(({ a, pic }) => {
+        const card = el('a', { class: 'hdr-m-product', href: a.getAttribute('href') });
+        card.append(el('span', {}, ...[...a.childNodes].map(clone)));
+        if (pic) {
+          const p = clone(pic);
+          p.querySelectorAll('img').forEach((img) => { img.alt = ''; });
+          if (p.tagName === 'IMG') p.alt = '';
+          card.append(p);
+        }
+        products.append(card);
+      });
+      catBtn.addEventListener('click', () => {
+        const isOpen = !products.classList.contains('is-open');
+        products.classList.toggle('is-open', isOpen);
+        catBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      subList.append(el('li', {}, catBtn, products));
+    });
+    const sub = el('div', { class: 'hdr-m-sub', id: subId }, subList);
+    const close = () => {
+      sub.classList.remove('is-open');
+      open.setAttribute('aria-expanded', 'false');
+    };
+    open.addEventListener('click', () => {
+      sub.classList.add('is-open');
+      open.setAttribute('aria-expanded', 'true');
+    });
+    back.addEventListener('click', close);
+    back.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') close();
+    });
+    list.append(el('li', {}, open, sub));
+  });
+  if (tools.global) list.append(el('li', { class: 'hdr-m-global' }, clone(tools.global)));
+  return list;
+}
+
+function buildSearch() {
+  const input = el('input', {
+    type: 'search', name: 'q', placeholder: 'SEARCH', 'aria-label': 'Search',
+  });
+  const submit = el('button', { type: 'submit' });
+  submit.textContent = 'Submit';
+  const form = el('form', { role: 'search', action: '/search' }, input, submit);
+  // submission disabled, as on the live site (search is a dynamics row the owner decides)
+  form.addEventListener('submit', (e) => e.preventDefault());
+  return el('div', { class: 'hdr-search', id: 'hdr-search' }, form);
 }
 
 /**
- * loads and decorates the header, mainly the nav
+ * loads and decorates the header
  * @param {Element} block The header block element
  */
 export default async function decorate(block) {
-  // load nav as fragment
   const navMeta = getMetadata('nav');
   const navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';
   const fragment = await loadFragment(navPath);
+  if (!fragment) return;
 
-  // decorate nav DOM
-  block.textContent = '';
-  const nav = document.createElement('nav');
-  nav.id = 'nav';
-  while (fragment.firstElementChild) nav.append(fragment.firstElementChild);
+  const sections = [...fragment.querySelectorAll(':scope > .section')];
+  const [brandSec, linksSec, toolsSec] = sections;
 
-  const classes = ['brand', 'sections', 'tools'];
-  classes.forEach((c, i) => {
-    const section = nav.children[i];
-    if (section) section.classList.add(`nav-${c}`);
-  });
-
-  const navBrand = nav.querySelector('.nav-brand');
-  const brandLink = navBrand.querySelector('.button');
-  if (brandLink) {
-    brandLink.className = '';
-    brandLink.closest('.button-container').className = '';
-  }
-
-  const navSections = nav.querySelector('.nav-sections');
-  if (navSections) {
-    navSections.querySelectorAll(':scope .default-content-wrapper > ul > li').forEach((navSection) => {
-      const subList = navSection.querySelector(':scope > ul');
-      if (!subList) return;
-      navSection.classList.add('nav-drop');
-      // wrap the dropdown label in a button so it is announced as expandable
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.setAttribute('aria-expanded', false);
-      [...navSection.childNodes].forEach((node) => {
-        if (node !== subList) button.append(node);
-      });
-      navSection.prepend(button);
-      button.addEventListener('click', () => {
-        const expanded = button.getAttribute('aria-expanded') === 'true';
-        if (isDesktop.matches) {
-          button.focus();
-          toggleAllNavSections(navSections);
-        }
-        button.setAttribute('aria-expanded', !expanded);
-      });
+  // 1. QUERY the authored nodes (nothing moved yet)
+  const logos = brandSec ? [...brandSec.querySelectorAll('a')] : [];
+  const model = readNav(linksSec && linksSec.querySelector('ul'));
+  const toolLinks = toolsSec ? [...toolsSec.querySelectorAll('a')] : [];
+  const tools = {
+    global: toolLinks.find((a) => a.querySelector('.icon, img')),
+    shop: toolLinks.find((a) => !a.querySelector('.icon, img')),
+  };
+  if (tools.global) {
+    tools.global.querySelectorAll('img').forEach((img) => {
+      if (!img.alt) img.alt = 'Global Icon';
     });
   }
 
-  // hamburger for mobile
-  const hamburger = document.createElement('div');
-  hamburger.classList.add('nav-hamburger');
-  hamburger.innerHTML = `<button type="button" aria-controls="nav" aria-label="Open navigation">
-      <span class="nav-hamburger-icon"></span>
-    </button>`;
-  hamburger.addEventListener('click', () => toggleMenu(nav, navSections));
-  nav.prepend(hamburger);
-  nav.setAttribute('aria-expanded', 'false');
-  // prevent mobile nav behavior on window resize
-  toggleMenu(nav, navSections, isDesktop.matches);
-  isDesktop.addEventListener('change', () => toggleMenu(nav, navSections, isDesktop.matches));
+  // 2. mobile clones first (they copy the authored nodes before the desktop moves them)
+  const mobileList = buildMobileList(model, tools);
+  const mobileShop = tools.shop ? clone(tools.shop) : null;
+  const mobileLogo = logos[1] || (logos[0] ? clone(logos[0]) : null);
 
-  const navWrapper = document.createElement('div');
-  navWrapper.className = 'nav-wrapper';
-  navWrapper.append(nav);
-  block.append(navWrapper);
+  // 3. desktop bar: MOVE the authored nodes into the canon template
+  const bar = el('nav', { class: 'hdr-bar', 'aria-label': 'Main' });
+  const logoSlot = el('div', { class: 'hdr-logo' });
+  if (logos[0]) logoSlot.append(logos[0]);
+  const navList = el('ul', { class: 'hdr-nav' });
+  model.forEach((item, i) => {
+    if (item.kind === 'link') {
+      item.a.classList.add('hdr-nav-link');
+      navList.append(el('li', { class: 'hdr-nav-item' }, item.a));
+    } else navList.append(buildMega(item, i));
+  });
+  const searchToggle = () => el(
+    'button',
+    {
+      type: 'button', class: 'js-search-toggle', 'aria-expanded': 'false', 'aria-controls': 'hdr-search',
+    },
+  );
+  const deskSearch = searchToggle();
+  deskSearch.append(icon('search-white.svg', 'Search'));
+  const toolList = el('ul', { class: 'hdr-tools' }, el('li', { class: 'hdr-tools-search' }, deskSearch));
+  if (tools.global) toolList.append(el('li', { class: 'hdr-tools-global' }, tools.global));
+  if (tools.shop) {
+    const label = el('span', { class: 'hdr-shop-text' });
+    label.append(...tools.shop.childNodes);
+    tools.shop.append(label, icon('linkto.svg'));
+    toolList.append(el('li', {}, el('div', { class: 'hdr-shop' }, tools.shop)));
+  }
+  bar.append(logoSlot, navList, toolList);
+
+  // 4. mobile bar
+  const toggle = el('button', {
+    class: 'hdr-m-toggle', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'hdr-m-panel',
+  });
+  const toggleIcon = icon('hamburger.svg', 'Britannia menu');
+  toggle.append(toggleIcon);
+  const panel = el('div', { class: 'hdr-m-panel', id: 'hdr-m-panel' }, mobileList);
+  if (mobileShop) {
+    mobileShop.className = 'hdr-m-shop';
+    mobileShop.append(icon('linkto.svg', 'Shop Now'));
+    panel.append(mobileShop);
+  }
+  const mSearch = searchToggle();
+  mSearch.append(icon('search.svg', 'Search'));
+  const mRow = el(
+    'ul',
+    { class: 'hdr-m-row' },
+    el('li', {}, toggle, panel),
+    el('li', { class: 'hdr-m-logo' }, ...(mobileLogo ? [mobileLogo] : [])),
+    el('li', { class: 'hdr-m-search' }, mSearch),
+  );
+  const mobile = el('div', { class: 'hdr-m' }, mRow);
+
+  const search = buildSearch();
+  const root = el('div', { class: 'site-header' }, bar, search, mobile);
+
+  // 5. behaviour (header contract: search overlay, mega menu, mobile drawer)
+  const searchButtons = [deskSearch, mSearch];
+  const setSearch = (open) => {
+    search.classList.toggle('is-open', open);
+    searchButtons.forEach((b) => b.setAttribute('aria-expanded', String(open)));
+    if (open) search.querySelector('input').focus();
+  };
+  searchButtons.forEach((b) => b.addEventListener('click', () => {
+    setSearch(!search.classList.contains('is-open'));
+  }));
+  const setMenu = (open) => {
+    panel.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggleIcon.src = `${ICONS}/${open ? 'hamburger-close.svg' : 'hamburger.svg'}`;
+  };
+  toggle.addEventListener('click', () => setMenu(!panel.classList.contains('is-open')));
+  root.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (search.classList.contains('is-open')) setSearch(false);
+    if (!isDesktop.matches && panel.classList.contains('is-open')) {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  isDesktop.addEventListener('change', () => setMenu(false));
+
+  block.replaceChildren(root);
 }

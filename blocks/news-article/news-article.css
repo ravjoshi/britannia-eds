@@ -1,0 +1,301 @@
+/* news-article — prototype .article-banner / .article-content / .article-share / mobile share FAB
+   + modal (live Article_* / SocialShare_* CSS modules; Tailwind hr, sm:hidden / sm:flex @640px) */
+
+/* ---- banner (Article_banner) ---- */
+.news-article .na-banner {
+  min-height: 400px;
+  padding: 40px 20px 20px;
+  background: var(--c-red);
+  color: #fff;
+}
+
+.news-article .na-title {
+  font-family: var(--f-display);
+  font-size: clamp(40px, calc(40px + ((1vw - 3.75px) * 2.589)), 80px);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.news-article .na-title :is(h1, h2) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.news-article .na-desc {
+  width: 100%;
+  margin: 0 auto 100px;
+  text-align: center;
+}
+
+/* ---- content row (Article_content-wrapper) ---- */
+.news-article .na-content {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 500px;
+}
+
+.news-article .na-left {
+  position: relative;
+  top: -100px;
+  order: 2;
+  width: 100%;
+}
+
+.news-article .na-middle {
+  position: relative;
+  top: -100px;
+  order: 1;
+  width: 100%;
+  padding: 20px;
+  border-radius: 30px 30px 0 0;
+  background-color: #fff8e5;
+}
+
+.news-article .na-right {
+  position: relative;
+  top: -100px;
+  order: 3;
+  width: 100%;
+}
+
+/* rich text: the CMS spans carried Verdana / #000 / justify inline (not authorable in DA).
+   Live lines measure 25px (Verdana inline box on the Work Sans 24px strut). */
+.news-article .na-body {
+  padding-bottom: 48px;
+}
+
+.news-article .na-body :is(p, li) {
+  color: #000;
+  font-family: Verdana, sans-serif;
+  line-height: 25px;
+  text-align: justify;
+}
+
+/* the CMS blank lines (<br><br>, <p>&nbsp;</p>) around body images and at the end of the text
+   do not survive the DA pipeline: their 2 x 24px lines are restored as padding */
+.news-article .na-body p:has(picture),
+.news-article .na-body p:has(picture) + p {
+  padding-top: 48px;
+}
+
+.news-article .na-body a {
+  color: #15c;
+}
+
+.news-article .na-divider {
+  height: 0;
+  margin: 2rem 0;
+  border-top-width: 1px;
+  border-bottom: 3px solid var(--c-ink);
+  color: inherit;
+}
+
+/* ---- share panel (Article_right-section + SocialShare) ---- */
+.news-article .na-share {
+  width: auto;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.news-article .na-share-title {
+  color: var(--c-red);
+  font-family: var(--f-display);
+  text-transform: uppercase;
+}
+
+.news-article .na-share-title :is(h2, h3, h4, h5, h6),
+.news-article .na-modal-heading :is(h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.news-article .na-share-icons {
+  margin-top: 1rem;
+}
+
+.news-article .na-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.news-article .na-social li > a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.news-article .na-share-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  background-color: var(--c-yellow);
+}
+
+.news-article .na-share-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+.news-article .na-social .na-sm-hidden {
+  display: flex;
+}
+
+.news-article .na-social .na-sm-flex {
+  display: none;
+}
+
+.news-article .na-copied {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #4ade80;
+  border-radius: 0.25rem;
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* ---- mobile share FAB + modal (Article_social-share-mobile, SocialShare_modal-*) ---- */
+.news-article .na-fab {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 3px 6px rgb(0 0 0 / 16.1%);
+  cursor: pointer;
+}
+
+.news-article .na-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 50%);
+}
+
+.news-article .na-modal[hidden] {
+  display: none;
+}
+
+.news-article .na-modal-box {
+  position: relative;
+  width: 90vw;
+  max-height: 80vh;
+  padding: 20px;
+  overflow-y: scroll;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.news-article .na-modal-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.news-article .na-modal-heading {
+  margin-bottom: 10px;
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: 24px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.news-article .na-social-modal {
+  flex-direction: column;
+}
+
+.news-article .na-social-modal li {
+  padding: 0 0 10px 48px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.news-article .na-social-modal li:first-child {
+  border-top: 1px solid #e6e6e6;
+}
+
+.news-article .na-underline {
+  text-decoration-line: underline;
+}
+
+body.overflow-hidden:has(.news-article) {
+  overflow: hidden;
+}
+
+@media (width >= 640px) {
+  .news-article .na-social .na-sm-hidden {
+    display: none;
+  }
+
+  .news-article .na-social .na-sm-flex {
+    display: flex;
+  }
+}
+
+@media (width >= 768px) {
+  .news-article .na-desc {
+    width: 45%;
+  }
+
+  .news-article .na-left {
+    top: 0;
+    order: 1;
+    width: 25%;
+  }
+
+  .news-article .na-middle {
+    order: 2;
+    width: 50%;
+  }
+
+  .news-article .na-right {
+    top: 0;
+    display: block;
+    width: 25%;
+  }
+
+  .news-article .na-share {
+    margin: 10% 10% 10% 5%;
+  }
+
+  .news-article .na-fab,
+  .news-article .na-modal {
+    display: none;
+  }
+}
+
+/* variant small-images: the CMS "image_resized" pictures (inline width ~34.5% of the text
+   column on live, e.g. the Fudge It reel pair) — stacked, left-aligned */
+.news-article.small-images .na-body picture {
+  width: 34.5%;
+}
+
+.news-article.small-images .na-body picture img {
+  width: 100%;
+}
+
+/* variant spaced: paragraphs separated by one blank line — the CMS <p>&nbsp;</p> / <br>&nbsp;
+   rhythm of the page, which the DA pipeline drops (whitespace-only paragraphs never survive) */
+.news-article.spaced .na-body p + p {
+  margin-top: 24px;
+}

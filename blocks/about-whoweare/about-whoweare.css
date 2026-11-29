@@ -1,0 +1,29 @@
+/* about-whoweare — lifted from stardust/prototypes/about-us.css (AboutUs_whoweare), scoped under
+   the block class. Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.about-whoweare {
+  padding: clamp(30px, calc(30px + ((1vw - 3.75px) * 1.2944983819)), 50px) 0.625rem;
+  background-color: #fff;
+  text-align: center;
+  scroll-margin-top: 100px;
+  scroll-behavior: smooth;
+}
+
+.about-whoweare .au-whoweare-heading {
+  font-family: var(--f-display);
+  font-size: clamp(24px, calc(24px + ((1vw - 3.75px) * 2.3300970874)), 60px);
+  text-transform: uppercase;
+}
+
+.about-whoweare .au-whoweare-description {
+  width: 100%;
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5177993528)), 24px);
+}
+
+@media (width >= 768px) {
+  .about-whoweare .au-whoweare-description {
+    width: 60%;
+    margin: 0 auto;
+  }
+}

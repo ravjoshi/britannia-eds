@@ -1,0 +1,249 @@
+{
+  "a": "stardust/replica/gates/all-360/product-winkin-cow/origin.png",
+  "b": "stardust/replica/gates/all-360/product-winkin-cow/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3672,
+    "mode": "overlap"
+  },
+  "heightDelta": 24,
+  "differingPixels": 193972,
+  "pct": 14.67,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/product-winkin-cow/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.73,
+  "textBoxes": 70,
+  "textPixels": 183348,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 21.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 32.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 20.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.8
+    },
+    {
+      "y0": 3500,
+      "y1": 3672,
+      "pct": 21.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.95,
+    "differingPixels": 12659,
+    "compared": {
+      "width": 360,
+      "height": 3696,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 547,
+        "shift": -24,
+        "cumulative": -24
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 24,
+    "insertedRows": 0,
+    "deletedRows": 24,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.2,
+        "unaligned": 21.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 32.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.3,
+        "unaligned": 20.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 3500,
+        "y1": 3696,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/product-winkin-cow/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 37,
+    "totalShift": 24,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow",
+      "source": "https://www.britannia.co.in/product/winkin-cow",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "bf5047b0a5c65691",
+      "reference": "58f9dccc10dcd5dd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "cc53d3fc1ed790dc",
+      "instruments": "19645e9845285b49",
+      "page content": "b39ae6ab87426d52",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 1,
+          "textNodes": 50,
+          "controls": 44,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+            "text": "dairy whitener",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 1,
+          "textNodes": 50,
+          "controls": 44,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 2,
+          "within": 6,
+          "off": 0,
+          "hidden": 0,
+          "missing": 2,
+          "errors": 1,
+          "requiredOff": 2
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:18:41.859Z"
+  }
+}

@@ -1,0 +1,219 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:41:25.170Z",
+  "url": "https://www.britannia.co.in/do-not-litter",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/do-not-litter",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3121,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 9
+   },
+   {
+    "stack": "Raleway",
+    "n": 4
+   },
+   {
+    "stack": "Chaloops",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal",
+   "Chaloops normal normal",
+   "Raleway normal normal",
+   "Raleway-Bold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "36/54 700 WorkSans-Regular",
+    "fontSize": 36,
+    "lineHeight": 54,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "span": 8
+    },
+    "sample": "0"
+   },
+   {
+    "key": "44/normal 400 Chaloops",
+    "fontSize": 44,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Chaloops",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "TODAY I TAKE A PLEDGE"
+   },
+   {
+    "key": "20/30 700 Raleway",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "700",
+    "fontFamily": "Raleway",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h4": 1
+    },
+    "sample": "Take the Pledge"
+   },
+   {
+    "key": "20/20 400 WorkSans-Regular",
+    "fontSize": 20,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "have pledged till now"
+   },
+   {
+    "key": "18/normal 500 Raleway",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "500",
+    "fontFamily": "Raleway",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "achieves 2 years of PLASTIC NEUTRALITY"
+   },
+   {
+    "key": "18/27 700 Raleway",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "700",
+    "fontFamily": "Raleway",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Join the Mission"
+   },
+   {
+    "key": "18/normal 600 Raleway",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Raleway",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "At Britannia, we are committed to being a responsible company. Through partners…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(252, 245, 213)",
+    "n": 8
+   },
+   {
+    "color": "rgb(14, 133, 80)",
+    "n": 2
+   },
+   {
+    "color": "rgb(17, 122, 66)",
+    "n": 1
+   },
+   {
+    "color": "rgb(255, 247, 216)",
+    "n": 1
+   },
+   {
+    "color": "rgb(255, 248, 217)",
+    "n": 1
+   },
+   {
+    "color": "rgb(49, 95, 149)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 136,
+   "right": 181,
+   "content": 1123,
+   "leftCommon": {
+    "x": 136,
+    "n": 3
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":100,"h":800,"background":"image(hero-banner.svg)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.EarthDay_container1__bo3hI","firstText":"achieves 2 years of PLASTIC NEUTRALITY"},
+  {"i":1,"region":"main","y":900,"h":756,"background":"image(dustbin-section.svg)","paddingTop":120,"paddingBottom":0,"selectorHint":"div#container2.EarthDay_container2__XHNo8","firstText":"TODAY I TAKE A PLEDGE"},
+  {"i":2,"region":"main","y":1656,"h":760,"background":"none","paddingTop":80,"paddingBottom":80,"selectorHint":"div.EarthDay_video_container__ghHbP","firstText":""}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":100,"w":720,"h":697,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[865,837],"src":"https://www.britannia.co.in/images/pocket.svg"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1008,"y":125,"w":144,"h":49,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[144,49],"src":"https://www.britannia.co.in/images/brit-logo.svg"},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"achieves 2 years of PLASTIC NEUTRALITY","x":954,"y":174,"w":253,"h":96,"fontFamily":"Raleway","fontSize":18,"lineHeight":"normal","fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 247, 216)","lines":2},
+  {"section":0,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":915,"y":227,"w":330,"h":343,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":990,"y":570,"w":180,"h":56,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[180,56],"src":"https://www.britannia.co.in/images/join-mission-btn.svg"},
+  {"section":0,"region":"main","kind":"control","tag":"button","role":"button","text":"Join the Mission","x":990,"y":570,"w":180,"h":56,"fontFamily":"Raleway","fontSize":18,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(17, 122, 66)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"TODAY I TAKE A PLEDGE","x":136,"y":1020,"w":448,"h":101,"fontFamily":"Chaloops","fontSize":44,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(14, 133, 80)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"At Britannia, we are committed to being a responsible company. Through partners…","x":136,"y":1121,"w":448,"h":450,"fontFamily":"Raleway","fontSize":18,"lineHeight":"normal","fontWeight":"600","letterSpacing":1,"textTransform":"none","textAlign":"start","color":"rgb(14, 133, 80)","lines":16},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":136,"y":1571,"w":206,"h":55,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[206,55],"src":"https://www.britannia.co.in/images/pledge-btn.svg"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"h4","text":"Take the Pledge","x":136,"y":1571,"w":206,"h":55,"fontFamily":"Raleway","fontSize":20,"lineHeight":30,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 248, 217)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":915,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"0","x":915,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":959,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"0","x":959,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1003,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"0","x":1003,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1047,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"2","x":1047,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1091,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"4","x":1091,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1135,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"2","x":1135,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1179,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"3","x":1179,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1223,"y":1033,"w":36,"h":69,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"7","x":1223,"y":1033,"w":36,"h":69,"fontFamily":"WorkSans-Regular","fontSize":36,"lineHeight":54,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(252, 245, 213)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"have pledged till now","x":915,"y":1020,"w":330,"h":120,"fontFamily":"WorkSans-Regular","fontSize":20,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(49, 95, 149)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":915,"y":1140,"w":330,"h":516,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"iframe","role":null,"text":"","x":120,"y":1736,"w":1200,"h":600,"fit":"fill","shape":{"pos":"50% 50%"},"src":"https://www.youtube.com/embed/FigGTM3U_d4?rel=0&autoplay=1"}
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T10:01:25.157Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 14,
+   "textNodes": 84,
+   "controls": 68,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel__list",
+    "path": "div.carousel__slide > div.pdp-tale > div.pdp-tale__desc > p",
+    "text": "good day cashew cookies | tamil",
+    "cutMin": 326,
+    "cutMax": 326
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 6,
+   "within": 15,
+   "off": 3,
+   "hidden": 0,
+   "missing": 9,
+   "errors": 0,
+   "requiredOff": 12
+  },
+  "required": false,
+  "errors": []
+ }
+}

@@ -1,0 +1,163 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 4467,
+    "mode": "overlap"
+  },
+  "heightDelta": 22,
+  "differingPixels": 310759,
+  "pct": 2.7,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4467,
+      "pct": 6.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.11,
+    "differingPixels": 128634,
+    "compared": {
+      "width": 2575,
+      "height": 4491,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1660,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 2372,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 2787,
+        "shift": -22,
+        "cumulative": -22
+      }
+    ],
+    "maxOffset": 22,
+    "totalShift": 26,
+    "insertedRows": 2,
+    "deletedRows": 24,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.9,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.4,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4489,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 45,
+    "totalShift": 26,
+    "pass": true
+  },
+  "reason": null
+}

@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T20:28:58.557Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2575,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/wisebite",
+  "at": "2026-11-27T20:28:40.498Z",
+  "docH": 3289
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/wisebite",
+  "at": "2026-11-27T20:28:58.491Z",
+  "docH": 3297
+ },
+ "results": [
+  {
+   "sel": ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (3 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

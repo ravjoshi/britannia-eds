@@ -1,0 +1,5755 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T17:53:49.824Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+  "at": "2026-11-27T17:53:49.693Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6399,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.top-[88px].h-[60px] > div.bg-[#fff].z-[4] > span.hover:text-red-500.duration-300",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.absolute.top-[-35px]",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb_logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.relative.flex > img.h-auto.w-full",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "cheese platter",
+    "file": "image_3_0297cc9260"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > span.font-semibold.text-[14px]",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "26 JUN 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h1.font-semibold.text-[36px]",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 66,
+    "level": 1,
+    "text": "is cheese gluten-free?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.bg-[#E12726].w-full > div.w-full.lg:w-1/2 > p.font-normal.text-[16px]",
+    "x": 20,
+    "y": 658,
+    "w": 320,
+    "h": 110,
+    "text": "Yes, most natural cheeses are inherently gluten-free, as they’re made using simp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 858,
+    "w": 299,
+    "h": 86,
+    "text": "Gluten is a protein found in grains such as wheat, rye, and barley, whereas chee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 966,
+    "w": 298,
+    "h": 109,
+    "text": "That said, trace amounts can occasionally occur due to cross-contamination durin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1097,
+    "w": 299,
+    "h": 132,
+    "text": "Extra caution is needed with processed or flavoured cheeses, as they may contain"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 1273,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "when you should double-check the label"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 1345,
+    "w": 320,
+    "h": 320,
+    "text": "britannia laughing cow cheese",
+    "file": "small_Frame_1_73ebfd44d8"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 282,
+    "y": 1614,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 266,
+    "y": 1644,
+    "w": 62,
+    "h": 9,
+    "text": "Processed Cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1675,
+    "w": 310,
+    "h": 86,
+    "text": "Some varieties may include ingredients that introduce gluten during processing. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1783,
+    "w": 316,
+    "h": 63,
+    "text": "Many cheese options are quite simple in composition, but labels help confirm whe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 1890,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "cheese options you can try in everyday meals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 1964,
+    "w": 319,
+    "h": 132,
+    "text": "When you’re putting together quick meals at home, having a few versatile cheese "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > figure.image > img",
+    "x": 20,
+    "y": 2116,
+    "w": 320,
+    "h": 320,
+    "text": "cheese options for everyday meals",
+    "file": "small_Frame_2_eb3a2c36e1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > img",
+    "x": 282,
+    "y": 2385,
+    "w": 30,
+    "h": 30,
+    "text": "vegetarian",
+    "file": "veg_icon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.image > div.veg-badge > span",
+    "x": 266,
+    "y": 2415,
+    "w": 62,
+    "h": 9,
+    "text": "Processed Cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-8 > div.BlogContentSection_sectionContent__gTO_z.flex-1 > p",
+    "x": 20,
+    "y": 2468,
+    "w": 320,
+    "h": 66,
+    "text": "Here are a few convenient options you might enjoy:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > a",
+    "x": 20,
+    "y": 2470,
+    "w": 314,
+    "h": 39,
+    "text": "britannia the laughing cow cheese britannia cheese",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > strong",
+    "x": 31,
+    "y": 2593,
+    "w": 137,
+    "h": 81,
+    "text": "Britannia The Laughing Cow Cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > strong",
+    "x": 201,
+    "y": 2608,
+    "w": 117,
+    "h": 51,
+    "text": "Best Way to Enjoy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 21,
+    "y": 2698,
+    "w": 159,
+    "h": 192,
+    "text": "Britannia The Laughing Cow Cheese Slices"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 180,
+    "y": 2698,
+    "w": 159,
+    "h": 192,
+    "text": "Layer into sandwiches or melt over warm toast with tomatoes and capsicum."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 21,
+    "y": 2890,
+    "w": 159,
+    "h": 144,
+    "text": "Britannia The Laughing Cow Cheese Block Cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 180,
+    "y": 2890,
+    "w": 159,
+    "h": 144,
+    "text": "Grate over pasta or melt into homemade cheese toasties."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 21,
+    "y": 3034,
+    "w": 159,
+    "h": 192,
+    "text": "Britannia The Laughing Cow Garlic Cheese Spread"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 180,
+    "y": 3034,
+    "w": 159,
+    "h": 192,
+    "text": "Spread over toast, crackers, or use in quick veggie sandwiches for a garlicky tw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 21,
+    "y": 3226,
+    "w": 159,
+    "h": 216,
+    "text": "Britannia The Laughing Cow Diced Cheese- Pizza Blend"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tbody > tr > td",
+    "x": 180,
+    "y": 3226,
+    "w": 159,
+    "h": 216,
+    "text": "Sprinkle generously over homemade pizzas, garlic bread, or baked pasta for a mel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > div.raw-html-embed > p",
+    "x": 20,
+    "y": 3481,
+    "w": 320,
+    "h": 44,
+    "text": "Also read :"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span > a",
+    "x": 20,
+    "y": 3483,
+    "w": 232,
+    "h": 39,
+    "text": "cheese vs paneer: understanding the difference",
+    "href": "/blogs/cheese-vs-paneer-what-s-the-difference"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:max-w-[840px] > article.pt-6.lg:pt-10 > h2.text-2xl.lg:text-[32px]",
+    "x": 20,
+    "y": 3641,
+    "w": 320,
+    "h": 72,
+    "level": 2,
+    "text": "the bottom line on cheese and gluten"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3715,
+    "w": 319,
+    "h": 132,
+    "text": "Many natural cheeses are typically gluten-free because they are made from milk, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 3869,
+    "w": 298,
+    "h": 86,
+    "text": "Checking the ingredient list on packaged cheese products is always recommended, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span > strong",
+    "x": 20,
+    "y": 4015,
+    "w": 88,
+    "h": 17,
+    "text": "Disclaimer:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BlogContentSection_sectionContent__gTO_z.flex-1 > p > span",
+    "x": 20,
+    "y": 4015,
+    "w": 303,
+    "h": 39,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.w-full.h-auto > h2.w-full.text-center",
+    "x": 20,
+    "y": 4191,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.w-[110px].h-[110px] > img.w-full.h-full",
+    "x": 28,
+    "y": 4251,
+    "w": 110,
+    "h": 110,
+    "text": "cheese block",
+    "file": "Cheese_Blocks_200g_42546fd41f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+    "x": 150,
+    "y": 4251,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "cheese block"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4277,
+    "w": 110,
+    "h": 15,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4296,
+    "w": 94,
+    "h": 15,
+    "text": "Source of Protein"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4315,
+    "w": 92,
+    "h": 15,
+    "text": "Creamy Richness"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.flex.flex-col > a.BlogContentSection_shopNowLink__QlSqH.font-WorkSansMedium",
+    "x": 150,
+    "y": 4339,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pn/boat-stone-1010-14w-bluetooth-speaker-with-8-hours-playback-bluetooth-v50-ipx5-navy-blue/pvid/90aaf877-560e-4b74-a3d0-376c4356269b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.w-[110px].h-[110px] > img.w-full.h-full",
+    "x": 28,
+    "y": 4393,
+    "w": 110,
+    "h": 110,
+    "text": "cheese cubes",
+    "file": "Cheese_Cubes_200g_e307b8e17b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.flex-col > h3.font-WorkSansMedium.text-[16px]",
+    "x": 150,
+    "y": 4393,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "cheese cubes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4419,
+    "w": 110,
+    "h": 15,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4438,
+    "w": 158,
+    "h": 15,
+    "text": "NATURALLY RICH IN PROTEIN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.flex.gap-1 > span.font-WorkSansMedium.text-[11px]",
+    "x": 168,
+    "y": 4457,
+    "w": 92,
+    "h": 15,
+    "text": "Creamy Richness"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.gap-3 > div.flex.flex-col > a.BlogContentSection_shopNowLink__QlSqH.font-WorkSansMedium",
+    "x": 150,
+    "y": 4481,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pn/britannia-cheese-cubes/pvid/08933994-11dd-4bcb-b40b-526dbf3b9b14"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 4527,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.lg:w-1/2 > div.flex.flex-col > h2.w-full.text-center",
+    "x": 20,
+    "y": 4645,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4697,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are britannia the laughing cow cheese slices cheddar cheese? let’s slice into the truth"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4793,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "does cheese have lactose? what you should know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4865,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does cheese have protein? the truth about how protein works in cheese"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 4961,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "is britannia the laughing cow cheese vegetarian? here’s what you should know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.flex > div.flex.gap-2 > h3.BlogContentSection_blogLink__81Dya.cursor-pointer",
+    "x": 58,
+    "y": 5057,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "is cottage cheese the same as paneer?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.w-full.h-auto > div.w-full.lg:w-1/2 > a.BlogContentSection_ctaButton__BmtAX.bg-[#E1141E]",
+    "x": 20,
+    "y": 5121,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 5228,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 5228,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 5228,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5373,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5421,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5469,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5517,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5565,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5613,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5661,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 5373,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5421,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5469,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5517,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5565,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5613,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5721,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5769,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5769,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5841,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5841,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5889,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5889,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5937,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5977,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 6017,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 6060,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 6125,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 6173,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 6173,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 6173,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 6173,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 6173,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 6173,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 6173,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 6173,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 6281,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6342,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6342,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6342,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6342,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 90,
+    "controls": 40,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-gluten-free",
+  "at": "2026-11-27T17:53:49.689Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6381,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "label": "current",
+    "value": "blogs",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > span.bp-label",
+    "x": 143,
+    "y": 106,
+    "w": 53,
+    "h": 24,
+    "text": "Blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "text": "blog sections"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bp-bar.bp-bar-mob > div.bp-mcur > button.bp-toggle.bp-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "label": "blog sections",
+    "value": "blog sections",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-post-hero.block > div.bph-media > img.bph-badge",
+    "x": 10,
+    "y": 142,
+    "w": 110,
+    "h": 110,
+    "text": "wisebite logo",
+    "file": "wb-logo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-media > picture > img",
+    "x": 20,
+    "y": 177,
+    "w": 320,
+    "h": 350,
+    "text": "cheese platter",
+    "file": "media_16f702aa110ee301098b9e0ee97a4f3f9b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-date > p",
+    "x": 20,
+    "y": 551,
+    "w": 320,
+    "h": 21,
+    "text": "26 JUN 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-head > div.bph-title > h1#is-cheese-gluten-free",
+    "x": 20,
+    "y": 576,
+    "w": 320,
+    "h": 66,
+    "level": 1,
+    "text": "is cheese gluten-free?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bph-text > div.bph-deck > p",
+    "x": 20,
+    "y": 658,
+    "w": 320,
+    "h": 110,
+    "text": "Yes, most natural cheeses are inherently gluten-free, as they’re made using simp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 856,
+    "w": 320,
+    "h": 92,
+    "text": "Gluten is a protein found in grains such as wheat, rye, and barley, whereas chee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 964,
+    "w": 320,
+    "h": 115,
+    "text": "That said, trace amounts can occasionally occur due to cross-contamination durin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1095,
+    "w": 320,
+    "h": 138,
+    "text": "Extra caution is needed with processed or flavoured cheeses, as they may contain"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#when-you-should-double-check-the-label",
+    "x": 20,
+    "y": 1249,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "when you should double-check the label"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 1345,
+    "w": 320,
+    "h": 320,
+    "text": "britannia laughing cow cheese",
+    "file": "media_18a56765f9396a9319e9d63fabc17091b2"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 282,
+    "y": 1614,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1672,
+    "w": 320,
+    "h": 92,
+    "text": "Some varieties may include ingredients that introduce gluten during processing. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1780,
+    "w": 320,
+    "h": 69,
+    "text": "Many cheese options are quite simple in composition, but labels help confirm whe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#cheese-options-you-can-try-in-everyday-meals",
+    "x": 20,
+    "y": 1865,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "cheese options you can try in everyday meals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1961,
+    "w": 320,
+    "h": 138,
+    "text": "When you’re putting together quick meals at home, having a few versatile cheese "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 20,
+    "y": 2115,
+    "w": 320,
+    "h": 320,
+    "text": "cheese options for everyday meals",
+    "file": "media_1fee96881c4c6479f87eabe155441f9a4e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span.icon.icon-veg > img",
+    "x": 282,
+    "y": 2384,
+    "w": 30,
+    "h": 30,
+    "text": "",
+    "file": "veg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 2442,
+    "w": 320,
+    "h": 69,
+    "text": "Here are a few convenient options you might enjoy:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 20,
+    "y": 2445,
+    "w": 289,
+    "h": 40,
+    "text": "britannia the laughing cow cheese britannia cheese",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "th > p > strong",
+    "x": 32,
+    "y": 2570,
+    "w": 137,
+    "h": 81,
+    "text": "Britannia The Laughing Cow Cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "th > p > strong",
+    "x": 202,
+    "y": 2585,
+    "w": 117,
+    "h": 51,
+    "text": "Best Way to Enjoy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2699,
+    "w": 139,
+    "h": 72,
+    "text": "Britannia The Laughing Cow Cheese Slices"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2699,
+    "w": 138,
+    "h": 144,
+    "text": "Layer into sandwiches or melt over warm toast with tomatoes and capsicum."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 2891,
+    "w": 139,
+    "h": 96,
+    "text": "Britannia The Laughing Cow Cheese Block Cheese"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 2891,
+    "w": 138,
+    "h": 96,
+    "text": "Grate over pasta or melt into homemade cheese toasties."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 3035,
+    "w": 139,
+    "h": 96,
+    "text": "Britannia The Laughing Cow Garlic Cheese Spread"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 3035,
+    "w": 138,
+    "h": 144,
+    "text": "Spread over toast, crackers, or use in quick veggie sandwiches for a garlicky tw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 31,
+    "y": 3227,
+    "w": 139,
+    "h": 96,
+    "text": "Britannia The Laughing Cow Diced Cheese- Pizza Blend"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > p",
+    "x": 191,
+    "y": 3227,
+    "w": 138,
+    "h": 168,
+    "text": "Sprinkle generously over homemade pizzas, garlic bread, or baked pasta for a mel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3458,
+    "w": 320,
+    "h": 46,
+    "text": "Also read :"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 20,
+    "y": 3461,
+    "w": 217,
+    "h": 40,
+    "text": "cheese vs paneer: understanding the difference",
+    "href": "/blogs/cheese-vs-paneer-what-s-the-difference"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > h2#the-bottom-line-on-cheese-and-gluten",
+    "x": 20,
+    "y": 3596,
+    "w": 320,
+    "h": 96,
+    "level": 2,
+    "text": "the bottom line on cheese and gluten"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3692,
+    "w": 320,
+    "h": 138,
+    "text": "Many natural cheeses are typically gluten-free because they are made from milk, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3846,
+    "w": 320,
+    "h": 92,
+    "text": "Checking the ingredient list on packaged cheese products is always recommended, "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-body.arial > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 3992,
+    "w": 320,
+    "h": 47,
+    "text": "All images displayed in the blog are AI-generated."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-picks-top > div.bm-title > h2#britannia-picks",
+    "x": 20,
+    "y": 4173,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "britannia picks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-media > picture > img",
+    "x": 28,
+    "y": 4233,
+    "w": 110,
+    "h": 110,
+    "text": "cheese block",
+    "file": "media_1786b759e74ea3b1dc5a86713587680a66"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-info > div.pc-name > h3#cheese-block",
+    "x": 150,
+    "y": 4233,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "cheese block"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4259,
+    "w": 110,
+    "h": 15,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4278,
+    "w": 94,
+    "h": 15,
+    "text": "Source of Protein"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4297,
+    "w": 92,
+    "h": 15,
+    "text": "Creamy Richness"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-shop > p > a",
+    "x": 150,
+    "y": 4321,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pn/boat-stone-1010-14w-bluetooth-speaker-with-8-hours-playback-bluetooth-v50-ipx5-navy-blue/pvid/90aaf877-560e-4b74-a3d0-376c4356269b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-media > picture > img",
+    "x": 28,
+    "y": 4375,
+    "w": 110,
+    "h": 110,
+    "text": "cheese cubes",
+    "file": "media_126054d20dee5da29dada21495aa95b36b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-info > div.pc-name > h3#cheese-cubes",
+    "x": 150,
+    "y": 4375,
+    "w": 182,
+    "h": 22,
+    "level": 3,
+    "text": "cheese cubes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4401,
+    "w": 110,
+    "h": 15,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4420,
+    "w": 158,
+    "h": 15,
+    "text": "NATURALLY RICH IN PROTEIN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-chip > p > span",
+    "x": 168,
+    "y": 4439,
+    "w": 92,
+    "h": 15,
+    "text": "Creamy Richness"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pc-shop > p > a",
+    "x": 150,
+    "y": 4463,
+    "w": 182,
+    "h": 22,
+    "text": "shop now",
+    "href": "/pn/britannia-cheese-cubes/pvid/08933994-11dd-4bcb-b40b-526dbf3b9b14"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 4509,
+    "w": 320,
+    "h": 78,
+    "text": "view related products",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-title > h2#more-to-munch-on",
+    "x": 20,
+    "y": 4627,
+    "w": 320,
+    "h": 36,
+    "level": 2,
+    "text": "more to munch on"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4679,
+    "w": 320,
+    "h": 72,
+    "text": "01 are britannia the laughing cow cheese slices cheddar cheese? let’s slice into",
+    "href": "/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-lets-slice-into-the-truth",
+    "x": 58,
+    "y": 4679,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "are britannia the laughing cow cheese slices cheddar cheese? let’s slice into the truth"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4775,
+    "w": 320,
+    "h": 48,
+    "text": "02 does cheese have lactose? what you should know",
+    "href": "/blogs/does-cheese-have-lactose-what-you-should-know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#does-cheese-have-lactose-what-you-should-know",
+    "x": 58,
+    "y": 4775,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "does cheese have lactose? what you should know"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4847,
+    "w": 320,
+    "h": 72,
+    "text": "03 does cheese have protein? the truth about how protein works in cheese",
+    "href": "/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+    "x": 58,
+    "y": 4847,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "does cheese have protein? the truth about how protein works in cheese"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 4943,
+    "w": 320,
+    "h": 72,
+    "text": "04 is britannia the laughing cow cheese vegetarian? here’s what you should know",
+    "href": "/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#is-britannia-the-laughing-cow-cheese-vegetarian-heres-what-you-should-know",
+    "x": 58,
+    "y": 4943,
+    "w": 282,
+    "h": 72,
+    "level": 3,
+    "text": "is britannia the laughing cow cheese vegetarian? here’s what you should know"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item",
+    "x": 20,
+    "y": 5039,
+    "w": 320,
+    "h": 48,
+    "text": "05 is cottage cheese the same as paneer?",
+    "href": "/blogs/is-cottage-cheese-the-same-as-paneer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.munch-item > div.mi-link > h3#is-cottage-cheese-the-same-as-paneer",
+    "x": 58,
+    "y": 5039,
+    "w": 282,
+    "h": 48,
+    "level": 3,
+    "text": "is cottage cheese the same as paneer?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bm-cta > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 5103,
+    "w": 320,
+    "h": 52,
+    "text": "view all blogs",
+    "href": "/blogs"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 5210,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 5210,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 5355,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5403,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5451,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5499,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5547,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/blogs/is-cheese-gluten-free"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5595,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5643,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 5355,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5403,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5451,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5499,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5547,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5595,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 5703,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5751,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5751,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5823,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5823,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5871,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5871,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5919,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5959,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5999,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 6042,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 6107,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 6155,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 6155,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 6155,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 6155,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 6155,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 6155,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 6155,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 6155,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 6155,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 6155,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 6263,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6324,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6324,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6324,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6324,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 90,
+    "controls": 46,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "is cheese gluten-free?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "when you should double-check the label",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "cheese options you can try in everyday meals",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 14,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 13,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "the bottom line on cheese and gluten",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "britannia picks",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "cheese block",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "cheese cubes",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "more to munch on",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "are britannia the laughing cow cheese slices cheddar cheese? let’s slice into the truth",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 10,
+   "heading": "does cheese have lactose? what you should know",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 11,
+   "heading": "does cheese have protein? the truth about how protein works in cheese",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 12,
+   "heading": "is britannia the laughing cow cheese vegetarian? here’s what you should know",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "is cottage cheese the same as paneer?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"blog sections\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "blog sections"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"01 are britannia the laughing cow cheese slices cheddar cheese? let’s slice into\" served in band \"are britannia the laughing cow cheese slices cheddar cheese? let’s slice into the truth\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "01 are britannia the laughing cow cheese slices cheddar cheese? let’s slice into"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"02 does cheese have lactose? what you should know\" served in band \"does cheese have lactose? what you should know\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "02 does cheese have lactose? what you should know"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"03 does cheese have protein? the truth about how protein works in cheese\" served in band \"does cheese have protein? the truth about how protein works in cheese\", no origin link or button",
+   "band": 11,
+   "n": 1,
+   "text": "03 does cheese have protein? the truth about how protein works in cheese"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"04 is britannia the laughing cow cheese vegetarian? here’s what you should know\" served in band \"is britannia the laughing cow cheese vegetarian? here’s what you should know\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "04 is britannia the laughing cow cheese vegetarian? here’s what you should know"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"05 is cottage cheese the same as paneer?\" served in band \"is cottage cheese the same as paneer?\", no origin link or button",
+   "band": 13,
+   "n": 1,
+   "text": "05 is cottage cheese the same as paneer?"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 6,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 103,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 293,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 88,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 660,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 682,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 704,
+    "w": 258,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 726,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 748,
+    "w": 117,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 858,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 881,
+    "w": 282,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 904,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 927,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 966,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 989,
+    "w": 285,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1012,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1035,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1058,
+    "w": 189,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1097,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1120,
+    "w": 281,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1143,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1166,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1189,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1212,
+    "w": 71,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1278,
+    "w": 304,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1314,
+    "w": 181,
+    "h": 25
+   },
+   {
+    "x": 266,
+    "y": 1645,
+    "w": 62,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 1675,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1698,
+    "w": 249,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1721,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1744,
+    "w": 228,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1783,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1806,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1829,
+    "w": 229,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1895,
+    "w": 320,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1931,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1964,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1987,
+    "w": 315,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2010,
+    "w": 300,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2033,
+    "w": 319,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2056,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2079,
+    "w": 117,
+    "h": 17
+   },
+   {
+    "x": 266,
+    "y": 2416,
+    "w": 62,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 2470,
+    "w": 210,
+    "h": 17
+   },
+   {
+    "x": 230,
+    "y": 2470,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2492,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2514,
+    "w": 192,
+    "h": 17
+   },
+   {
+    "x": 34,
+    "y": 2593,
+    "w": 131,
+    "h": 21
+   },
+   {
+    "x": 31,
+    "y": 2623,
+    "w": 137,
+    "h": 21
+   },
+   {
+    "x": 64,
+    "y": 2653,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 201,
+    "y": 2608,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 233,
+    "y": 2638,
+    "w": 53,
+    "h": 21
+   },
+   {
+    "x": 31,
+    "y": 2725,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2749,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2773,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2725,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2749,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2773,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2797,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2821,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2845,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2917,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2941,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2965,
+    "w": 105,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2989,
+    "w": 57,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2917,
+    "w": 130,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2941,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2965,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 2989,
+    "w": 127,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3061,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3085,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3109,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3133,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3061,
+    "w": 94,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3085,
+    "w": 120,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3109,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3133,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3157,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3181,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3253,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3277,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3301,
+    "w": 115,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3325,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3253,
+    "w": 64,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3277,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3301,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3325,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3349,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3373,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 190,
+    "y": 3397,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3483,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 109,
+    "y": 3483,
+    "w": 143,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3505,
+    "w": 229,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3646,
+    "w": 232,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3682,
+    "w": 223,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3715,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3738,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3761,
+    "w": 279,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3784,
+    "w": 319,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3807,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3830,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3869,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3892,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3915,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3938,
+    "w": 30,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4015,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 108,
+    "y": 4015,
+    "w": 215,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4037,
+    "w": 173,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 4196,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4253,
+    "w": 106,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4279,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4298,
+    "w": 94,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4317,
+    "w": 92,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4342,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4395,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4421,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4440,
+    "w": 158,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4459,
+    "w": 92,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4484,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4543,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4569,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4650,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4699,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4700,
+    "w": 250,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4724,
+    "w": 250,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4748,
+    "w": 194,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4795,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4796,
+    "w": 266,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4820,
+    "w": 136,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4867,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4868,
+    "w": 248,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4892,
+    "w": 268,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4916,
+    "w": 57,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4963,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4964,
+    "w": 237,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4988,
+    "w": 252,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 5012,
+    "w": 136,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 5059,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 5060,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 5084,
+    "w": 63,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 5137,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 5236,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5249,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5376,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5424,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5472,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5520,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5568,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5616,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5664,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5376,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5424,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5472,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5520,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5568,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5616,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5724,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5772,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5796,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5772,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5796,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5844,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5844,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5892,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5892,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5940,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5980,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6020,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6060,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 6128,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6283,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6303,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6342,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6342,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6362,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6342,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6362,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6342,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6362,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 143,
+    "y": 109,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 554,
+    "w": 103,
+    "h": 15
+   },
+   {
+    "x": 20,
+    "y": 573,
+    "w": 293,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 606,
+    "w": 88,
+    "h": 38
+   },
+   {
+    "x": 20,
+    "y": 660,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 682,
+    "w": 269,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 704,
+    "w": 258,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 726,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 748,
+    "w": 117,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 859,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 882,
+    "w": 282,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 905,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 928,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 967,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 990,
+    "w": 285,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1013,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1036,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1059,
+    "w": 189,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1098,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1121,
+    "w": 281,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1144,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1167,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1190,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1213,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1278,
+    "w": 304,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1314,
+    "w": 181,
+    "h": 25
+   },
+   {
+    "x": 266,
+    "y": 1645,
+    "w": 62,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 1675,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1698,
+    "w": 249,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1721,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1744,
+    "w": 228,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1783,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1806,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1829,
+    "w": 224,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1894,
+    "w": 320,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1930,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 1964,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1987,
+    "w": 315,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2010,
+    "w": 300,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2033,
+    "w": 319,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2056,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2079,
+    "w": 117,
+    "h": 17
+   },
+   {
+    "x": 266,
+    "y": 2415,
+    "w": 62,
+    "h": 6
+   },
+   {
+    "x": 20,
+    "y": 2445,
+    "w": 191,
+    "h": 17
+   },
+   {
+    "x": 211,
+    "y": 2445,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2468,
+    "w": 289,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2491,
+    "w": 173,
+    "h": 17
+   },
+   {
+    "x": 35,
+    "y": 2570,
+    "w": 131,
+    "h": 21
+   },
+   {
+    "x": 32,
+    "y": 2600,
+    "w": 137,
+    "h": 21
+   },
+   {
+    "x": 65,
+    "y": 2630,
+    "w": 71,
+    "h": 21
+   },
+   {
+    "x": 202,
+    "y": 2585,
+    "w": 117,
+    "h": 21
+   },
+   {
+    "x": 233,
+    "y": 2615,
+    "w": 53,
+    "h": 21
+   },
+   {
+    "x": 31,
+    "y": 2702,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2726,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2750,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2702,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2726,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2750,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2774,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2798,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2822,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2894,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2918,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2942,
+    "w": 105,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 2966,
+    "w": 57,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2894,
+    "w": 130,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2918,
+    "w": 93,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2942,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 2966,
+    "w": 127,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3038,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3062,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3086,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3110,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3038,
+    "w": 94,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3062,
+    "w": 120,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3086,
+    "w": 116,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3110,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3134,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3158,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3230,
+    "w": 103,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3254,
+    "w": 108,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3278,
+    "w": 115,
+    "h": 17
+   },
+   {
+    "x": 31,
+    "y": 3302,
+    "w": 90,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3230,
+    "w": 64,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3254,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3278,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3302,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3326,
+    "w": 123,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3350,
+    "w": 133,
+    "h": 17
+   },
+   {
+    "x": 191,
+    "y": 3374,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3461,
+    "w": 81,
+    "h": 17
+   },
+   {
+    "x": 101,
+    "y": 3461,
+    "w": 136,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3484,
+    "w": 205,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3625,
+    "w": 232,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3661,
+    "w": 223,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 3695,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3718,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3741,
+    "w": 279,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3764,
+    "w": 319,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3787,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3810,
+    "w": 118,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3849,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3872,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3895,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3918,
+    "w": 30,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3996,
+    "w": 88,
+    "h": 17
+   },
+   {
+    "x": 108,
+    "y": 3995,
+    "w": 228,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4019,
+    "w": 124,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 4178,
+    "w": 170,
+    "h": 25
+   },
+   {
+    "x": 150,
+    "y": 4235,
+    "w": 106,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4261,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4280,
+    "w": 94,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4299,
+    "w": 92,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4324,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 150,
+    "y": 4377,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 168,
+    "y": 4403,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4422,
+    "w": 158,
+    "h": 11
+   },
+   {
+    "x": 168,
+    "y": 4441,
+    "w": 92,
+    "h": 11
+   },
+   {
+    "x": 150,
+    "y": 4466,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 4525,
+    "w": 133,
+    "h": 19
+   },
+   {
+    "x": 131,
+    "y": 4551,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 75,
+    "y": 4632,
+    "w": 210,
+    "h": 25
+   },
+   {
+    "x": 20,
+    "y": 4681,
+    "w": 24,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4682,
+    "w": 250,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4706,
+    "w": 250,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4730,
+    "w": 194,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4777,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4778,
+    "w": 266,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4802,
+    "w": 136,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4849,
+    "w": 28,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4850,
+    "w": 248,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4874,
+    "w": 268,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4898,
+    "w": 57,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4945,
+    "w": 30,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 4946,
+    "w": 237,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4970,
+    "w": 252,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 4994,
+    "w": 136,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 5041,
+    "w": 29,
+    "h": 25
+   },
+   {
+    "x": 58,
+    "y": 5042,
+    "w": 243,
+    "h": 17
+   },
+   {
+    "x": 58,
+    "y": 5066,
+    "w": 63,
+    "h": 17
+   },
+   {
+    "x": 105,
+    "y": 5119,
+    "w": 151,
+    "h": 19
+   },
+   {
+    "x": 159,
+    "y": 5218,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5231,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5358,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5406,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5454,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5502,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5550,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5598,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5646,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5358,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5406,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5454,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5502,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5550,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5598,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5706,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5754,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5778,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5754,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5778,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5826,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5826,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5874,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5874,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5922,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5962,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6002,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6042,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 6110,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6265,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6285,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6324,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6324,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6344,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6324,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6344,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6324,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6344,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

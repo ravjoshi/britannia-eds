@@ -1,0 +1,693 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T08:32:31.328Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/",
+      "http://localhost:8791/index-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/",
+    "http://localhost:8791/index-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 102,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 199,
+        "via": "other",
+        "selector": "div.absolute.flex > div.text-white.my-6 > p > strong",
+        "tier": 11,
+        "share": 0.01,
+        "section": 0,
+        "w1": 412,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "other",
+        "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+        "tier": 11,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 1720,
+        "via": "max-width",
+        "selector": "div > div.main-wrapper > div > div.CulturePillars_container__V2_qb",
+        "tier": 2,
+        "share": 0.12,
+        "section": 3,
+        "w1": 1400,
+        "maxWidth": "1720px"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "div > div.CulturePillars_container__V2_qb > div.text-center > p",
+        "tier": 4,
+        "share": 0.01,
+        "section": 3,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-active > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-active > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-active > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-cloned > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-cloned > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-cloned > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-cloned > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-cloned > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-cloned > div",
+        "tier": 6,
+        "share": 0.03,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 380,
+        "via": "other",
+        "selector": "div.main-wrapper > div > div.text-center.mt-8 > a.uppercase.Cta_cta__rlphv",
+        "tier": 3,
+        "share": 0.01,
+        "section": 4,
+        "w1": 355,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > div > div.main-wrapper > section.relative.h-auto",
+        "px": 199,
+        "capSelector": "div.absolute.flex > div.text-white.my-6 > p > strong"
+      },
+      {
+        "index": 1,
+        "selector": "body > div > div.main-wrapper > div.OurBrands_our-brands__Be6_7",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body > div > div.main-wrapper > div.Intiavtes_our-brands__L0g1u",
+        "px": 410,
+        "capSelector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span"
+      },
+      {
+        "index": 3,
+        "selector": "body > div > div.main-wrapper > div",
+        "px": 1720,
+        "capSelector": "div > div.main-wrapper > div > div.CulturePillars_container__V2_qb"
+      },
+      {
+        "index": 4,
+        "selector": "body > div > div.main-wrapper > div",
+        "px": 385,
+        "capSelector": "div.slick-list > div.slick-track > div.slick-slide > div"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 1720,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 436
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > main.main-wrapper",
+      "isBody": false,
+      "leaves": 78,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 199,
+        "via": "other",
+        "selector": "div.home-hero__caption > div.home-hero__text > p > strong",
+        "tier": 9,
+        "share": 0.01,
+        "section": 0,
+        "w1": 412,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 410,
+        "via": "max-width",
+        "selector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame",
+        "tier": 9,
+        "share": 0,
+        "section": 2,
+        "w1": 340,
+        "maxWidth": "410px"
+      },
+      {
+        "kind": "module",
+        "px": 1720,
+        "via": "max-width",
+        "selector": "body > main.main-wrapper > section.pillars > div.pillars__container",
+        "tier": 2,
+        "share": 0.15,
+        "section": 3,
+        "w1": 1400,
+        "maxWidth": "1720px"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "section.pillars > div.pillars__container > div.sec-head.pillars__head > p.pillars__desc",
+        "tier": 4,
+        "share": 0.01,
+        "section": 3,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.carousel__list > div.carousel__track > div.carousel__slide.news__slide > article.news-card",
+        "tier": 6,
+        "share": 0.04,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.carousel__list > div.carousel__track > div.carousel__slide.news__slide > article.news-card",
+        "tier": 6,
+        "share": 0.04,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.carousel__list > div.carousel__track > div.carousel__slide.news__slide > article.news-card",
+        "tier": 6,
+        "share": 0.04,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.carousel__list > div.carousel__track > div.carousel__slide.news__slide > article.news-card",
+        "tier": 6,
+        "share": 0.04,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.carousel__list > div.carousel__track > div.carousel__slide.news__slide > article.news-card",
+        "tier": 6,
+        "share": 0.04,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.carousel__list > div.carousel__track > div.carousel__slide.news__slide > article.news-card",
+        "tier": 6,
+        "share": 0.04,
+        "section": 4,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 380,
+        "via": "other",
+        "selector": "main.main-wrapper > section.news > div.news__cta > a.btn-pill.news__all",
+        "tier": 3,
+        "share": 0.01,
+        "section": 4,
+        "w1": 355,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main.main-wrapper > section.home-hero",
+        "px": 199,
+        "capSelector": "div.home-hero__caption > div.home-hero__text > p > strong"
+      },
+      {
+        "index": 1,
+        "selector": "body > main.main-wrapper > section.brands",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body > main.main-wrapper > section.initiatives",
+        "px": 410,
+        "capSelector": "div.carousel__slide.initiatives__slide > a.campaign-card > span.campaign-card__media > span.campaign-card__frame"
+      },
+      {
+        "index": 3,
+        "selector": "body > main.main-wrapper > section.pillars",
+        "px": 1720,
+        "capSelector": "body > main.main-wrapper > section.pillars > div.pillars__container"
+      },
+      {
+        "index": 4,
+        "selector": "body > main.main-wrapper > section.news",
+        "px": 385,
+        "capSelector": "div.carousel__list > div.carousel__track > div.carousel__slide.news__slide > article.news-card"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 1720,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 241
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "fluid on both sides — no wrapper, no shared module cap",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/5",
+        "detail": "199px = 199px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/5",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/5",
+        "detail": "410px = 410px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/5",
+        "detail": "1720px = 1720px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/5",
+        "detail": "385px = 385px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/index-2575/cap-iter.json"
+}

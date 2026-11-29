@@ -1,0 +1,939 @@
+{
+ "url": "http://localhost:8791/news-and-media-proposed.html",
+ "at": "2026-11-27T09:19:12.751Z",
+ "width": 1440,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 2681,
+ "pageW": 1440,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 7,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 6,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 69,
+  "controls": 62,
+  "total": 7
+ },
+ "findings": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 3,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+   "text": "two indulgences. one delicious bite: britannia treat croissa",
+   "clipper": "h3.nm-card__title",
+   "rect": {
+    "l": 181,
+    "t": 853,
+    "r": 469,
+    "b": 878,
+    "w": 287,
+    "h": 25
+   },
+   "clip": {
+    "l": 181,
+    "t": 850,
+    "r": 494,
+    "b": 917,
+    "w": 313,
+    "h": 67
+   },
+   "lines": 6
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 2,
+   "cut": 15,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "clipper": "p.nm-card__copy",
+   "rect": {
+    "l": 181,
+    "t": 929,
+    "r": 478,
+    "b": 944,
+    "w": 296,
+    "h": 15
+   },
+   "clip": {
+    "l": 181,
+    "t": 926,
+    "r": 494,
+    "b": 989,
+    "w": 313,
+    "h": 63
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+   "text": "britannia treat croissant & havmor blockbuster team up for i",
+   "clipper": "h3.nm-card__title",
+   "rect": {
+    "l": 563,
+    "t": 853,
+    "r": 850,
+    "b": 878,
+    "w": 286,
+    "h": 25
+   },
+   "clip": {
+    "l": 563,
+    "t": 850,
+    "r": 876,
+    "b": 917,
+    "w": 313,
+    "h": 67
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "the collaboration builds on the trending croissant-and-ice-c",
+   "clipper": "p.nm-card__copy",
+   "rect": {
+    "l": 563,
+    "t": 929,
+    "r": 839,
+    "b": 944,
+    "w": 276,
+    "h": 15
+   },
+   "clip": {
+    "l": 563,
+    "t": 926,
+    "r": 876,
+    "b": 989,
+    "w": 313,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+   "clipper": "h3.nm-card__title",
+   "rect": {
+    "l": 945,
+    "t": 853,
+    "r": 1236,
+    "b": 878,
+    "w": 291,
+    "h": 25
+   },
+   "clip": {
+    "l": 945,
+    "t": 850,
+    "r": 1258,
+    "b": 917,
+    "w": 313,
+    "h": 67
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+   "text": "from the planner to the foodie, 7 road trip personalities & ",
+   "clipper": "h3.nm-card__title",
+   "rect": {
+    "l": 181,
+    "t": 1270,
+    "r": 487,
+    "b": 1295,
+    "w": 306,
+    "h": 25
+   },
+   "clip": {
+    "l": 181,
+    "t": 1267,
+    "r": 494,
+    "b": 1334,
+    "w": 313,
+    "h": 67
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "every friend group has its own road-trip personalities, from",
+   "clipper": "p.nm-card__copy",
+   "rect": {
+    "l": 181,
+    "t": 1346,
+    "r": 456,
+    "b": 1361,
+    "w": 275,
+    "h": 15
+   },
+   "clip": {
+    "l": 181,
+    "t": 1343,
+    "r": 494,
+    "b": 1406,
+    "w": 313,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 2,
+   "cut": 15,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "clipper": "p.nm-card__copy",
+   "rect": {
+    "l": 563,
+    "t": 1346,
+    "r": 860,
+    "b": 1361,
+    "w": 296,
+    "h": 15
+   },
+   "clip": {
+    "l": 563,
+    "t": 1343,
+    "r": 876,
+    "b": 1406,
+    "w": 313,
+    "h": 63
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+   "text": "britannia bourbon & bombay sweet shop bring back bourbon cho",
+   "clipper": "h3.nm-card__title",
+   "rect": {
+    "l": 945,
+    "t": 1270,
+    "r": 1226,
+    "b": 1295,
+    "w": 281,
+    "h": 25
+   },
+   "clip": {
+    "l": 945,
+    "t": 1267,
+    "r": 1258,
+    "b": 1334,
+    "w": 313,
+    "h": 67
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 2,
+   "cut": 15,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "after winning over chocolate and mithai lovers last ganesh c",
+   "clipper": "p.nm-card__copy",
+   "rect": {
+    "l": 945,
+    "t": 1346,
+    "r": 1219,
+    "b": 1361,
+    "w": 274,
+    "h": 15
+   },
+   "clip": {
+    "l": 945,
+    "t": 1343,
+    "r": 1258,
+    "b": 1406,
+    "w": 313,
+    "h": 63
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "the ritual has led consumers to call it ‘poo potta border bi",
+   "clipper": "p.nm-card__copy",
+   "rect": {
+    "l": 372,
+    "t": 1763,
+    "r": 668,
+    "b": 1778,
+    "w": 295,
+    "h": 15
+   },
+   "clip": {
+    "l": 372,
+    "t": 1760,
+    "r": 685,
+    "b": 1823,
+    "w": 313,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+   "text": "britannia milk bikis and talented set out to solve tamil nad",
+   "clipper": "h3.nm-card__title",
+   "rect": {
+    "l": 754,
+    "t": 1687,
+    "r": 1049,
+    "b": 1712,
+    "w": 294,
+    "h": 25
+   },
+   "clip": {
+    "l": 754,
+    "t": 1684,
+    "r": 1067,
+    "b": 1751,
+    "w": 313,
+    "h": 67
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 5,
+   "cut": 15,
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "for decades, tamil nadu has had a very particular way of eat",
+   "clipper": "p.nm-card__copy",
+   "rect": {
+    "l": 754,
+    "t": 1763,
+    "r": 1026,
+    "b": 1778,
+    "w": 271,
+    "h": 15
+   },
+   "clip": {
+    "l": 754,
+    "t": 1760,
+    "r": 1067,
+    "b": 1823,
+    "w": 313,
+    "h": 63
+   },
+   "lines": 8
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 307,
+   "y": 42,
+   "w": 51,
+   "h": 15
+  },
+  {
+   "x": 376,
+   "y": 42,
+   "w": 81,
+   "h": 15
+  },
+  {
+   "x": 475,
+   "y": 42,
+   "w": 56,
+   "h": 15
+  },
+  {
+   "x": 549,
+   "y": 42,
+   "w": 164,
+   "h": 15
+  },
+  {
+   "x": 731,
+   "y": 42,
+   "w": 72,
+   "h": 15
+  },
+  {
+   "x": 822,
+   "y": 42,
+   "w": 69,
+   "h": 15
+  },
+  {
+   "x": 909,
+   "y": 42,
+   "w": 113,
+   "h": 15
+  },
+  {
+   "x": 1040,
+   "y": 42,
+   "w": 70,
+   "h": 15
+  },
+  {
+   "x": 1349,
+   "y": 42,
+   "w": 60,
+   "h": 13
+  },
+  {
+   "x": 571,
+   "y": 127,
+   "w": 299,
+   "h": 62
+  },
+  {
+   "x": 597,
+   "y": 517,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 790,
+   "y": 516,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 181,
+   "y": 853,
+   "w": 287,
+   "h": 25
+  },
+  {
+   "x": 181,
+   "y": 885,
+   "w": 306,
+   "h": 25
+  },
+  {
+   "x": 181,
+   "y": 885,
+   "w": 296,
+   "h": 25
+  },
+  {
+   "x": 181,
+   "y": 929,
+   "w": 296,
+   "h": 15
+  },
+  {
+   "x": 181,
+   "y": 950,
+   "w": 311,
+   "h": 15
+  },
+  {
+   "x": 181,
+   "y": 971,
+   "w": 246,
+   "h": 15
+  },
+  {
+   "x": 395,
+   "y": 1006,
+   "w": 69,
+   "h": 11
+  },
+  {
+   "x": 563,
+   "y": 853,
+   "w": 286,
+   "h": 25
+  },
+  {
+   "x": 563,
+   "y": 885,
+   "w": 279,
+   "h": 25
+  },
+  {
+   "x": 563,
+   "y": 929,
+   "w": 276,
+   "h": 15
+  },
+  {
+   "x": 563,
+   "y": 950,
+   "w": 273,
+   "h": 15
+  },
+  {
+   "x": 563,
+   "y": 971,
+   "w": 303,
+   "h": 15
+  },
+  {
+   "x": 776,
+   "y": 1006,
+   "w": 71,
+   "h": 11
+  },
+  {
+   "x": 945,
+   "y": 853,
+   "w": 291,
+   "h": 25
+  },
+  {
+   "x": 945,
+   "y": 885,
+   "w": 294,
+   "h": 25
+  },
+  {
+   "x": 945,
+   "y": 929,
+   "w": 302,
+   "h": 15
+  },
+  {
+   "x": 945,
+   "y": 950,
+   "w": 308,
+   "h": 15
+  },
+  {
+   "x": 945,
+   "y": 971,
+   "w": 259,
+   "h": 15
+  },
+  {
+   "x": 1158,
+   "y": 1006,
+   "w": 70,
+   "h": 11
+  },
+  {
+   "x": 181,
+   "y": 1270,
+   "w": 306,
+   "h": 25
+  },
+  {
+   "x": 181,
+   "y": 1303,
+   "w": 256,
+   "h": 25
+  },
+  {
+   "x": 181,
+   "y": 1346,
+   "w": 275,
+   "h": 15
+  },
+  {
+   "x": 181,
+   "y": 1367,
+   "w": 258,
+   "h": 15
+  },
+  {
+   "x": 181,
+   "y": 1388,
+   "w": 264,
+   "h": 15
+  },
+  {
+   "x": 394,
+   "y": 1423,
+   "w": 70,
+   "h": 11
+  },
+  {
+   "x": 563,
+   "y": 1270,
+   "w": 306,
+   "h": 25
+  },
+  {
+   "x": 563,
+   "y": 1303,
+   "w": 222,
+   "h": 25
+  },
+  {
+   "x": 563,
+   "y": 1346,
+   "w": 296,
+   "h": 15
+  },
+  {
+   "x": 563,
+   "y": 1367,
+   "w": 311,
+   "h": 15
+  },
+  {
+   "x": 563,
+   "y": 1388,
+   "w": 246,
+   "h": 15
+  },
+  {
+   "x": 778,
+   "y": 1423,
+   "w": 68,
+   "h": 11
+  },
+  {
+   "x": 945,
+   "y": 1270,
+   "w": 281,
+   "h": 25
+  },
+  {
+   "x": 945,
+   "y": 1303,
+   "w": 289,
+   "h": 25
+  },
+  {
+   "x": 945,
+   "y": 1346,
+   "w": 274,
+   "h": 15
+  },
+  {
+   "x": 945,
+   "y": 1367,
+   "w": 265,
+   "h": 15
+  },
+  {
+   "x": 945,
+   "y": 1388,
+   "w": 297,
+   "h": 15
+  },
+  {
+   "x": 1160,
+   "y": 1423,
+   "w": 69,
+   "h": 11
+  },
+  {
+   "x": 372,
+   "y": 1687,
+   "w": 281,
+   "h": 25
+  },
+  {
+   "x": 372,
+   "y": 1720,
+   "w": 254,
+   "h": 25
+  },
+  {
+   "x": 372,
+   "y": 1763,
+   "w": 295,
+   "h": 15
+  },
+  {
+   "x": 372,
+   "y": 1784,
+   "w": 285,
+   "h": 15
+  },
+  {
+   "x": 372,
+   "y": 1805,
+   "w": 312,
+   "h": 15
+  },
+  {
+   "x": 584,
+   "y": 1840,
+   "w": 71,
+   "h": 11
+  },
+  {
+   "x": 754,
+   "y": 1687,
+   "w": 294,
+   "h": 25
+  },
+  {
+   "x": 754,
+   "y": 1720,
+   "w": 263,
+   "h": 25
+  },
+  {
+   "x": 754,
+   "y": 1763,
+   "w": 271,
+   "h": 15
+  },
+  {
+   "x": 754,
+   "y": 1784,
+   "w": 296,
+   "h": 15
+  },
+  {
+   "x": 754,
+   "y": 1805,
+   "w": 302,
+   "h": 15
+  },
+  {
+   "x": 966,
+   "y": 1840,
+   "w": 71,
+   "h": 11
+  },
+  {
+   "x": 641,
+   "y": 1943,
+   "w": 158,
+   "h": 17
+  },
+  {
+   "x": 1238,
+   "y": 2103,
+   "w": 43,
+   "h": 10
+  },
+  {
+   "x": 1239,
+   "y": 2116,
+   "w": 41,
+   "h": 38
+  },
+  {
+   "x": 180,
+   "y": 2208,
+   "w": 87,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 2256,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 2304,
+   "w": 40,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 2352,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 2400,
+   "w": 38,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 2448,
+   "w": 46,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 2496,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 2208,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 2256,
+   "w": 47,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 2304,
+   "w": 55,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 2352,
+   "w": 59,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 2400,
+   "w": 121,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 2448,
+   "w": 109,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2208,
+   "w": 75,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2256,
+   "w": 159,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2304,
+   "w": 146,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2352,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2400,
+   "w": 140,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2448,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2496,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 691,
+   "y": 2544,
+   "w": 89,
+   "h": 17
+  },
+  {
+   "x": 1002,
+   "y": 2208,
+   "w": 145,
+   "h": 17
+  },
+  {
+   "x": 1002,
+   "y": 2248,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 1002,
+   "y": 2288,
+   "w": 237,
+   "h": 21
+  },
+  {
+   "x": 1002,
+   "y": 2356,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 40,
+   "y": 2644,
+   "w": 381,
+   "h": 14
+  },
+  {
+   "x": 986,
+   "y": 2644,
+   "w": 77,
+   "h": 14
+  },
+  {
+   "x": 1088,
+   "y": 2644,
+   "w": 90,
+   "h": 14
+  },
+  {
+   "x": 1201,
+   "y": 2644,
+   "w": 86,
+   "h": 14
+  },
+  {
+   "x": 1312,
+   "y": 2644,
+   "w": 88,
+   "h": 14
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 7,
+   "clipper": "p.nm-card__copy",
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 6,
+   "clipper": "h3.nm-card__title",
+   "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+   "text": "two indulgences. one delicious bite: britannia treat croissa",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "tier": "chrome"
+}

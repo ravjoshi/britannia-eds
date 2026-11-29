@@ -1,0 +1,9 @@
+measure: http://localhost:8791/india-love-snacking-proposed.html @360: horizontal overflow +25px (scrollWidth 385 > viewport 360)
+measure  http://localhost:8791/india-love-snacking-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   385  viewport 360  scrollHeight   2361  ◄◄ OVERFLOW +25px
+  html
+       x     0  y      0  w   360  h  2361  vis  "INDIA LOVES SNACKING Snacking isn't jus…"
+      display: block

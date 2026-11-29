@@ -1,0 +1,21 @@
+{
+  "/news-and-media": {
+    "status": "live",
+    "attempts": 2,
+    "ts": "2026-11-27T12:19:24.654Z",
+    "put": 200,
+    "preview": 200,
+    "lastError": "preview 409 error from content-bus [x-error: [admin] Unable to fetch '/news-and-media.md' from 'html2md': (409) - error fetching resource at https://content.da.live/aemcoder/ca56cd07/news-and-media: maximum number of images reached: 259 of 200 m]",
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fragments/news-and-media-more": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-27T12:19:12.619Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "a": "stardust/replica/gates/all-360/product-wheat-flour-breads/origin.png",
+  "b": "stardust/replica/gates/all-360/product-wheat-flour-breads/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3658,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 122316,
+  "pct": 9.7,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/product-wheat-flour-breads/diff.png",
+  "masks": [
+    {
+      "yA": 132,
+      "h": 156,
+      "yB": 132
+    }
+  ],
+  "maskedRows": 156,
+  "textPct": 20.41,
+  "textBoxes": 68,
+  "textPixels": 184900,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 22.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.7
+    },
+    {
+      "y0": 3500,
+      "y1": 3658,
+      "pct": 10.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.66,
+    "differingPixels": 8289,
+    "compared": {
+      "width": 360,
+      "height": 3510,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 337,
+        "shift": -8,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 8,
+    "insertedRows": 0,
+    "deletedRows": 8,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.2,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.2,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 3500,
+        "y1": 3666,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/product-wheat-flour-breads/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 37,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.21%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/wheat-flour-breads",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/wheat-flour-breads",
+      "source": "https://www.britannia.co.in/product/wheat-flour-breads",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "bf5047b0a5c65691",
+      "reference": "e9f80eeebfdb44ca",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "964ed3066bb03954",
+      "instruments": "19645e9845285b49",
+      "page content": "6fe777ca3ddfb66a",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 3,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 3,
+          "textNodes": 50,
+          "controls": 45,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+            "text": "gourmet breads",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 3,
+          "textNodes": 49,
+          "controls": 45,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 2,
+          "within": 6,
+          "off": 0,
+          "hidden": 0,
+          "missing": 2,
+          "errors": 1,
+          "requiredOff": 2
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:18:02.073Z"
+  }
+}

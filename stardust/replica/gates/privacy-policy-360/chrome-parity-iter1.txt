@@ -1,0 +1,16 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.britannia.co.in/privacy-policy (live side from cache stardust/replica/gates/privacy-policy-360/chrome-live.json, probed 2026-11-27T08:52:42.088Z — delete the file to re-probe)
+  build: http://localhost:8791/privacy-policy-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 6/3 icons
+  region live:  div.Header_header__1mdCC — auto-detected (no usable <header> landmark), box 0,0 360×91; selector #__next > div:nth-of-type(1)
+  region build: header.site-header — outermost <header>, box 0,0 360×91; selector body > header
+  🟢 ICONS        6 live vs 3 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate  — accepted: canon header (all pages): live header images are next/image — each real <img> is preceded by a transparent data:image/svg+xml sizer <img> of the same box (signature %3e). chrome-parity pairs icons by order, so the live sizers shift every pairing; its ICON/ICONS findings carry no text, so this entry cannot be narrowed by text. Verified by hand (chrome-parity --json, 2026-11-27): the build carries each real glyph once at the live box — logo 160x53 @28,23; search-white 15x14; GlobalIcon 32x32; linkto 13x13 (1440); humburger 36x36 @20,24; logo.svg 150x83 @104,0; search.svg 22x36 (360). Re-verify icon boxes by hand when the header changes.
+  🟢 ICON         icon #1: Δw +114px (36→150); Δh +47px (36→83); signature "humburger.svg" → "logo.svg"  — accepted: canon header (all pages): live header images are next/image — each real <img> is preceded by a transparent data:image/svg+xml sizer <img> of the same box (signature %3e). chrome-parity pairs icons by order, so the live sizers shift every pairing; its ICON/ICONS findings carry no text, so this entry cannot be narrowed by text. Verified by hand (chrome-parity --json, 2026-11-27): the build carries each real glyph once at the live box — logo 160x53 @28,23; search-white 15x14; GlobalIcon 32x32; linkto 13x13 (1440); humburger 36x36 @20,24; logo.svg 150x83 @104,0; search.svg 22x36 (360). Re-verify icon boxes by hand when the header changes.
+  🟢 ICON         icon #2: Δw -128px (150→22); Δh -47px (83→36); signature "%3e" → "search.svg"  — accepted: canon header (all pages): live header images are next/image — each real <img> is preceded by a transparent data:image/svg+xml sizer <img> of the same box (signature %3e). chrome-parity pairs icons by order, so the live sizers shift every pairing; its ICON/ICONS findings carry no text, so this entry cannot be narrowed by text. Verified by hand (chrome-parity --json, 2026-11-27): the build carries each real glyph once at the live box — logo 160x53 @28,23; search-white 15x14; GlobalIcon 32x32; linkto 13x13 (1440); humburger 36x36 @20,24; logo.svg 150x83 @104,0; search.svg 22x36 (360). Re-verify icon boxes by hand when the header changes.
+
+■ footer: ✓ parity — 5 paired of 5/5 texts, 0/0 icons
+  region live:  div.Footer_copyright__nZB6a — auto-detected (no usable <footer> landmark), box 0,11044 360×138; selector #__next > div:nth-of-type(4)
+  region build: div.site-copyright — auto-detected (no usable <footer> landmark), box 0,11044 360×138; selector body > div:nth-of-type(3)
+
+✓ chrome parity within tolerance, 3 accepted — run crop-compare (pass bar item 5) to confirm in pixels.

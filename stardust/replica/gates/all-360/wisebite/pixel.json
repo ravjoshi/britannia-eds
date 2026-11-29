@@ -1,0 +1,215 @@
+{
+  "a": "stardust/replica/gates/all-360/wisebite/origin.png",
+  "b": "stardust/replica/gates/all-360/wisebite/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2502,
+    "mode": "overlap"
+  },
+  "heightDelta": -8,
+  "differingPixels": 82988,
+  "pct": 9.21,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/wisebite/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.2,
+  "textBoxes": 66,
+  "textPixels": 98429,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 17.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.8
+    },
+    {
+      "y0": 2500,
+      "y1": 2502,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.79,
+    "differingPixels": 7173,
+    "compared": {
+      "width": 360,
+      "height": 2510,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 345,
+        "shift": 8,
+        "cumulative": 8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 8,
+    "insertedRows": 8,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.9,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1,
+        "unaligned": 17.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 12.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 2500,
+        "y1": 2502,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/wisebite/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 25,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/wisebite",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/wisebite",
+      "source": "https://www.britannia.co.in/wisebite",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "2ee70926245c32fd",
+      "options": "bf5047b0a5c65691",
+      "reference": "18ba4ae820e3909a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "bf3232eea269ee2f",
+      "instruments": "19645e9845285b49",
+      "page content": "92cdbff7e84d55f8",
+      "shared code": "e320954b41e01340",
+      "block wisebite-banner": "9c6ebe8c07a00770",
+      "block wisebite-cards": "8a11b7785792630d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 2,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 4,
+          "textNodes": 55,
+          "controls": 46,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 52,
+          "controls": 40,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 0,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 1,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": [
+          ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card — no visible unit on the origin side (3 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:19:48.946Z"
+  }
+}

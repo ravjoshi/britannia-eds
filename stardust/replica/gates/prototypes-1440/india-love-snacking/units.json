@@ -1,0 +1,628 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T10:00:54.073Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/india-love-snacking",
+  "at": "2026-11-27T10:00:41.719Z",
+  "docH": 2576
+ },
+ "eds": {
+  "url": "http://localhost:8791/india-love-snacking-proposed.html",
+  "at": "2026-11-27T10:00:53.999Z",
+  "docH": 2576
+ },
+ "results": [
+  {
+   "sel": ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.p-0.m-0 > div.w-full.bg-white > div.h-[475px].w-[275px]"
+     },
+     "eds": {
+      "path": "div.main-wrapper > div.wb-cards.wb-cards--desk > div.wb-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.h-[40px].w-[211px]#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 8,
+        "w": 211,
+        "h": 40
+       },
+       "eds": {
+        "x": 28,
+        "y": 8,
+        "w": 211,
+        "h": 40,
+        "sel": "div.wb-card__pill",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:box img",
+       "role": "image",
+       "text": "box img",
+       "edsText": "box img",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 264,
+        "h": 352
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 264,
+        "h": 352,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:card img",
+       "role": "image",
+       "text": "card img",
+       "edsText": "card img",
+       "byPosition": false,
+       "origin": {
+        "x": 9,
+        "y": 24,
+        "w": 266,
+        "h": 371
+       },
+       "eds": {
+        "x": 9,
+        "y": 24,
+        "w": 266,
+        "h": 371,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.h-[129.96px].w-[129.96px]#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 64,
+        "y": 301,
+        "w": 130,
+        "h": 130
+       },
+       "eds": {
+        "x": 64,
+        "y": 301,
+        "w": 130,
+        "h": 130,
+        "sel": "div.wb-card__dot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 56,
+        "y": 315,
+        "w": 184,
+        "h": 159
+       },
+       "eds": {
+        "x": 56,
+        "y": 315,
+        "w": 184,
+        "h": 159,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 268,
+       "y": 1395,
+       "w": 275,
+       "h": 475
+      },
+      "eds": {
+       "x": 268,
+       "y": 1395,
+       "w": 275,
+       "h": 475
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.p-0.m-0 > div.w-full.bg-white > div.h-[475px].w-[275px]"
+     },
+     "eds": {
+      "path": "div.main-wrapper > div.wb-cards.wb-cards--desk > div.wb-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.h-[40px].w-[211px]#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 8,
+        "w": 211,
+        "h": 40
+       },
+       "eds": {
+        "x": 28,
+        "y": 8,
+        "w": 211,
+        "h": 40,
+        "sel": "div.wb-card__pill",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:box img",
+       "role": "image",
+       "text": "box img",
+       "edsText": "box img",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 264,
+        "h": 352
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 264,
+        "h": 352,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:card img",
+       "role": "image",
+       "text": "card img",
+       "edsText": "card img",
+       "byPosition": false,
+       "origin": {
+        "x": 9,
+        "y": 24,
+        "w": 266,
+        "h": 371
+       },
+       "eds": {
+        "x": 9,
+        "y": 24,
+        "w": 266,
+        "h": 371,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.h-[129.96px].w-[129.96px]#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 64,
+        "y": 301,
+        "w": 130,
+        "h": 130
+       },
+       "eds": {
+        "x": 64,
+        "y": 301,
+        "w": 130,
+        "h": 130,
+        "sel": "div.wb-card__dot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 56,
+        "y": 315,
+        "w": 184,
+        "h": 159
+       },
+       "eds": {
+        "x": 56,
+        "y": 315,
+        "w": 184,
+        "h": 159,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 583,
+       "y": 1395,
+       "w": 275,
+       "h": 475
+      },
+      "eds": {
+       "x": 583,
+       "y": 1395,
+       "w": 275,
+       "h": 475
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.p-0.m-0 > div.w-full.bg-white > div.h-[475px].w-[275px]"
+     },
+     "eds": {
+      "path": "div.main-wrapper > div.wb-cards.wb-cards--desk > div.wb-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.h-[40px].w-[211px]#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 8,
+        "w": 211,
+        "h": 40
+       },
+       "eds": {
+        "x": 28,
+        "y": 8,
+        "w": 211,
+        "h": 40,
+        "sel": "div.wb-card__pill",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:box img",
+       "role": "image",
+       "text": "box img",
+       "edsText": "box img",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 24,
+        "w": 264,
+        "h": 352
+       },
+       "eds": {
+        "x": 0,
+        "y": 24,
+        "w": 264,
+        "h": 352,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:card img",
+       "role": "image",
+       "text": "card img",
+       "edsText": "card img",
+       "byPosition": false,
+       "origin": {
+        "x": 9,
+        "y": 24,
+        "w": 266,
+        "h": 371
+       },
+       "eds": {
+        "x": 9,
+        "y": 24,
+        "w": 266,
+        "h": 371,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.h-[129.96px].w-[129.96px]#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 64,
+        "y": 301,
+        "w": 130,
+        "h": 130
+       },
+       "eds": {
+        "x": 64,
+        "y": 301,
+        "w": 130,
+        "h": 130,
+        "sel": "div.wb-card__dot",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 56,
+        "y": 315,
+        "w": 184,
+        "h": 159
+       },
+       "eds": {
+        "x": 56,
+        "y": 315,
+        "w": 184,
+        "h": 159,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 898,
+       "y": 1395,
+       "w": 275,
+       "h": 475
+      },
+      "eds": {
+       "x": 898,
+       "y": 1395,
+       "w": 275,
+       "h": 475
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 15,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

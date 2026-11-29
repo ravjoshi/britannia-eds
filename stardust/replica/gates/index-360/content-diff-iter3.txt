@@ -1,0 +1,207 @@
+[live-session] waiting to pace live navigations to www.britannia.co.in (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 482 ms
+
+Content diff @ 360px (profile "generic", roots: .main-wrapper, header, footer)
+root ".main-wrapper"
+  source: 97 text nodes — 29 headings, 30 eyebrows, 1 CTAs, 37 body; 106 img
+  build: 85 text nodes — 25 headings, 26 eyebrows, 1 CTAs, 33 body; 52 img
+  editable texts (outermost h*/p/ul/ol): source 66 / build 54
+  attributes (placeholder/aria-label/title): source 66 / build 51; icons: source 38 / build 15
+  accepted (invisible, nothing lost): 8 SAME IMAGE — "data:image/svg+xml… ↔ campaignButton.svg", "data:image/svg+xml… ↔ campaignButton.svg", "data:image/svg+xml… ↔ campaignButton.svg", "data:image/svg+xml… ↔ campaignButton.svg" …
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 106 text nodes — 0 headings, 2 eyebrows, 88 CTAs, 16 body; 81 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 4; icons: source 0 / build 6
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 146 (4 structural 🔴)
+Tiers: looks-same 🔴 4 · nothing-lost 🟡 0 · accepted 🟢 51 (owner 43, auto 8) · advisory 142
+  🔴 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (40×40) vs build image campaignButton.svg (40×40) at "bourbonit season 2". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (40×40) vs build image campaignButton.svg (40×40) at "wisebite". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (40×40) vs build image campaignButton.svg (40×40) at "britannia a-eye". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [.main-wrapper]: source image data:image/svg+xml… (12×10) vs build image arrow-right.svg (12×10) at "two indulgences. one delicious bite: bri". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia Bourbon & Bombay Sweet Shop bring back" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "14-Sep-2026" has no source source — Unexpected node with no source.
+  🟠 FONT FORK [.main-wrapper]: 1 matched line(s) render a DIFFERENT face: body "A first for women in India, ": source Segoe UI→sys vs build WorkSans-Regular (15%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Products" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Submit" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [.main-wrapper]: source body "The limited-period collaboration brings the Croi"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.main-wrapper]: source body "The collaboration builds on the trending croissa"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.main-wrapper]: source body "Every friend group has its own road-trip persona"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.main-wrapper]: source body "During this indulgence, we relished the soft, fu"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.main-wrapper]: source body "The limited-period collaboration brings the Croi"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [.main-wrapper]: build body "After winning over chocolate and mithai lovers l" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [.main-wrapper]: build has 54 outermost editable element(s) vs 66 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-27" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-25" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-21" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-27" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-25" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-21" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <section> aria-label="Highlights" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <div> aria-label="Product categories" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <select> aria-label="Product category" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [.main-wrapper]: build <a> title="Britannia Bourbon & Bombay Sweet Shop bring back" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [.main-wrapper]: build <a> title="Britannia Bourbon & Bombay Sweet Shop bring back" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (12×10) at "two indulgences. one delicious bite: bri" is at "britannia bourbon & bombay sweet shop br" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Products" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "< Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="britannia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="SEARCH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image humburger.svg (36×36) at "button#1" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image search.svg (22×36) at "button#2" has no source source. Build-only icon — confirm it is intended.
+  🟢 MISSING HEADING [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING EYEBROW [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING HEADING [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING EYEBROW [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING HEADING [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING EYEBROW [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING HEADING [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING EYEBROW [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING HEADING [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING EYEBROW [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING TITLE [.main-wrapper] accepted (stardust/replica/accepted.json): index: live react-slick infinite news carousel renders its loop CLONES with full text (each card twice); replica clones are presentational per recreation-procedure § Carousels (no text in clones) — the build carries every real card once (verified in the raw inventory).
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.
+  🟢 MISSING ICON [.main-wrapper] accepted (stardust/replica/accepted.json): index: live next/image renders a transparent data:image/svg+xml sizer <img> (and a lazy data:image/gif placeholder until scrolled) beside every real image; the build carries the real glyph once at the same anchor — the extra live <img>s paint nothing.

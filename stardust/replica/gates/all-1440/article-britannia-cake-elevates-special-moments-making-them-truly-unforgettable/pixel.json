@@ -1,0 +1,235 @@
+{
+  "a": "stardust/replica/gates/all-1440/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/origin.png",
+  "b": "stardust/replica/gates/all-1440/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3073,
+    "mode": "overlap"
+  },
+  "heightDelta": 24,
+  "differingPixels": 421407,
+  "pct": 9.52,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.33,
+  "textBoxes": 100,
+  "textPixels": 615948,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 10
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 8.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3073,
+      "pct": 36
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.08,
+    "differingPixels": 92912,
+    "compared": {
+      "width": 1440,
+      "height": 3098,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 667,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 1511,
+        "shift": 1,
+        "cumulative": -23
+      },
+      {
+        "y": 2625,
+        "shift": -1,
+        "cumulative": -24
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 26,
+    "insertedRows": 1,
+    "deletedRows": 25,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7,
+        "unaligned": 10
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 21.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.8,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.6,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3097,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 31,
+    "totalShift": 26,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "source": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1aab7d1d1ff0fdf6",
+      "options": "8a9d0203c520c6bb",
+      "reference": "1122bf0efeacc3ad",
+      "archetype": "cf250020489c53b8",
+      "captures": "0b1c6a23dca492cf",
+      "instruments": "19645e9845285b49",
+      "page content": "4c79754a4b3e5859",
+      "shared code": "e320954b41e01340",
+      "block news-article": "85494f42d827c2cf"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 5,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 68,
+          "controls": 49,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 68,
+          "controls": 48,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 0,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 1,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": [
+          ".Article_social-share-icons____KZC .SocialShare_share-icon__m9Ckp=.article-share — no visible unit on the served side (6 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T17:39:38.939Z"
+  }
+}

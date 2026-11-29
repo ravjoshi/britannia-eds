@@ -1,0 +1,853 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-11-27T10:11:53.268Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-27T21:05:38.367Z",
+  "blocks": [
+    {
+      "id": "about-hero",
+      "label": "about-hero",
+      "kind": "module",
+      "signature": "module:about-hero",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "about-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:15.930Z"
+      }
+    },
+    {
+      "id": "about-pillars",
+      "label": "about-pillars",
+      "kind": "module",
+      "signature": "module:about-pillars",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "about-pillars",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:16.167Z"
+      }
+    },
+    {
+      "id": "about-whoweare",
+      "label": "about-whoweare",
+      "kind": "module",
+      "signature": "module:about-whoweare",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "about-whoweare",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:15.994Z"
+      }
+    },
+    {
+      "id": "awards",
+      "label": "awards",
+      "kind": "module",
+      "signature": "module:awards",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "awards",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:16.280Z"
+      }
+    },
+    {
+      "id": "blog-list",
+      "label": "blog-list",
+      "kind": "module",
+      "signature": "module:blog-list",
+      "source": null,
+      "usedByTemplates": [
+        "blogs"
+      ],
+      "usedByPages": [
+        "blogs"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-list",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:06:41.585Z"
+      }
+    },
+    {
+      "id": "blog-listing-hero",
+      "label": "blog-listing-hero",
+      "kind": "module",
+      "signature": "module:blog-listing-hero",
+      "source": null,
+      "usedByTemplates": [
+        "blogs"
+      ],
+      "usedByPages": [
+        "blogs"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-listing-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:06:41.531Z"
+      }
+    },
+    {
+      "id": "blog-more",
+      "label": "blog-more",
+      "kind": "module",
+      "signature": "module:blog-more",
+      "source": null,
+      "usedByTemplates": [
+        "blogs-is-cheese-gluten-free"
+      ],
+      "usedByPages": [
+        "blogs-is-cheese-gluten-free"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-more",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:10:59.034Z"
+      }
+    },
+    {
+      "id": "blog-post-hero",
+      "label": "blog-post-hero",
+      "kind": "module",
+      "signature": "module:blog-post-hero",
+      "source": null,
+      "usedByTemplates": [
+        "blogs-is-cheese-gluten-free"
+      ],
+      "usedByPages": [
+        "blogs-is-cheese-gluten-free"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-post-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:10:58.966Z"
+      }
+    },
+    {
+      "id": "blog-progress",
+      "label": "blog-progress",
+      "kind": "module",
+      "signature": "module:blog-progress",
+      "source": null,
+      "usedByTemplates": [
+        "blogs-is-cheese-gluten-free"
+      ],
+      "usedByPages": [
+        "blogs-is-cheese-gluten-free"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "blog-progress",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:10:58.909Z"
+      }
+    },
+    {
+      "id": "brands",
+      "label": "brands",
+      "kind": "module",
+      "signature": "module:brands",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "brands",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T10:53:14.652Z"
+      }
+    },
+    {
+      "id": "campaign-banner",
+      "label": "campaign-banner",
+      "kind": "module",
+      "signature": "module:campaign-banner",
+      "source": null,
+      "usedByTemplates": [
+        "campaign-cheese-it-up"
+      ],
+      "usedByPages": [
+        "campaign-cheese-it-up"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "campaign-banner",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T10:50:59.017Z"
+      }
+    },
+    {
+      "id": "careers-culture",
+      "label": "careers-culture",
+      "kind": "module",
+      "signature": "module:careers-culture",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "careers-culture",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:04.176Z"
+      }
+    },
+    {
+      "id": "careers-hero",
+      "label": "careers-hero",
+      "kind": "module",
+      "signature": "module:careers-hero",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "careers-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:04.076Z"
+      }
+    },
+    {
+      "id": "careers-policies",
+      "label": "careers-policies",
+      "kind": "module",
+      "signature": "module:careers-policies",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "careers-policies",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:04.231Z"
+      }
+    },
+    {
+      "id": "careers-values",
+      "label": "careers-values",
+      "kind": "module",
+      "signature": "module:careers-values",
+      "source": null,
+      "usedByTemplates": [
+        "careers"
+      ],
+      "usedByPages": [
+        "careers"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "careers-values",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:04.126Z"
+      }
+    },
+    {
+      "id": "contact",
+      "label": "contact",
+      "kind": "module",
+      "signature": "module:contact",
+      "source": null,
+      "usedByTemplates": [
+        "contact"
+      ],
+      "usedByPages": [
+        "contact"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "contact",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T13:01:06.063Z"
+      }
+    },
+    {
+      "id": "home-hero",
+      "label": "home-hero",
+      "kind": "module",
+      "signature": "module:home-hero",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "home-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T10:53:14.587Z"
+      }
+    },
+    {
+      "id": "impact-approach",
+      "label": "impact-approach",
+      "kind": "module",
+      "signature": "module:impact-approach",
+      "source": null,
+      "usedByTemplates": [
+        "impact"
+      ],
+      "usedByPages": [
+        "impact"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "impact-approach",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:09.273Z"
+      }
+    },
+    {
+      "id": "impact-hero",
+      "label": "impact-hero",
+      "kind": "module",
+      "signature": "module:impact-hero",
+      "source": null,
+      "usedByTemplates": [
+        "impact"
+      ],
+      "usedByPages": [
+        "impact"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "impact-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:09.212Z"
+      }
+    },
+    {
+      "id": "impact-highlights",
+      "label": "impact-highlights",
+      "kind": "module",
+      "signature": "module:impact-highlights",
+      "source": null,
+      "usedByTemplates": [
+        "impact"
+      ],
+      "usedByPages": [
+        "impact"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "impact-highlights",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:09.375Z"
+      }
+    },
+    {
+      "id": "impact-nav",
+      "label": "impact-nav",
+      "kind": "module",
+      "signature": "module:impact-nav",
+      "source": null,
+      "usedByTemplates": [
+        "impact"
+      ],
+      "usedByPages": [
+        "impact"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "impact-nav",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:09.161Z"
+      }
+    },
+    {
+      "id": "impact-pillars",
+      "label": "impact-pillars",
+      "kind": "module",
+      "signature": "module:impact-pillars",
+      "source": null,
+      "usedByTemplates": [
+        "impact"
+      ],
+      "usedByPages": [
+        "impact"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "impact-pillars",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:49:09.329Z"
+      }
+    },
+    {
+      "id": "initiatives",
+      "label": "initiatives",
+      "kind": "module",
+      "signature": "module:initiatives",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "initiatives",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T10:53:14.719Z"
+      }
+    },
+    {
+      "id": "joint-venture",
+      "label": "joint-venture",
+      "kind": "module",
+      "signature": "module:joint-venture",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "joint-venture",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:16.336Z"
+      }
+    },
+    {
+      "id": "leadership",
+      "label": "leadership",
+      "kind": "module",
+      "signature": "module:leadership",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "leadership",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:16.109Z"
+      }
+    },
+    {
+      "id": "legal-body",
+      "label": "legal-body",
+      "kind": "module",
+      "signature": "module:legal-body",
+      "source": null,
+      "usedByTemplates": [
+        "privacy-policy"
+      ],
+      "usedByPages": [
+        "privacy-policy"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "default-content",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T21:05:38.367Z"
+      }
+    },
+    {
+      "id": "milestones",
+      "label": "milestones",
+      "kind": "module",
+      "signature": "module:milestones",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "milestones",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:16.055Z"
+      }
+    },
+    {
+      "id": "news-article",
+      "label": "news-article",
+      "kind": "module",
+      "signature": "module:news-article",
+      "source": null,
+      "usedByTemplates": [
+        "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable"
+      ],
+      "usedByPages": [
+        "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "news-article",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:46:26.393Z"
+      }
+    },
+    {
+      "id": "news-carousel",
+      "label": "news-carousel",
+      "kind": "module",
+      "signature": "module:news-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "news-carousel",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T10:53:14.824Z"
+      }
+    },
+    {
+      "id": "news-media",
+      "label": "news-media",
+      "kind": "module",
+      "signature": "module:news-media",
+      "source": null,
+      "usedByTemplates": [
+        "news-and-media"
+      ],
+      "usedByPages": [
+        "news-and-media"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "news-media",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:25:22.622Z"
+      }
+    },
+    {
+      "id": "partner-form",
+      "label": "partner-form",
+      "kind": "module",
+      "signature": "module:partner-form",
+      "source": null,
+      "usedByTemplates": [
+        "distributor"
+      ],
+      "usedByPages": [
+        "distributor"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "partner-form",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:42:45.781Z"
+      }
+    },
+    {
+      "id": "pdp-banner",
+      "label": "pdp-banner",
+      "kind": "module",
+      "signature": "module:pdp-banner",
+      "source": null,
+      "usedByTemplates": [
+        "product-good-day"
+      ],
+      "usedByPages": [
+        "product-good-day"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pdp-banner",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:03:31.657Z"
+      }
+    },
+    {
+      "id": "pdp-range",
+      "label": "pdp-range",
+      "kind": "module",
+      "signature": "module:pdp-range",
+      "source": null,
+      "usedByTemplates": [
+        "product-good-day"
+      ],
+      "usedByPages": [
+        "product-good-day"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pdp-range",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:03:31.706Z"
+      }
+    },
+    {
+      "id": "pdp-related",
+      "label": "pdp-related",
+      "kind": "module",
+      "signature": "module:pdp-related",
+      "source": null,
+      "usedByTemplates": [
+        "product-good-day"
+      ],
+      "usedByPages": [
+        "product-good-day"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pdp-related",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:03:31.820Z"
+      }
+    },
+    {
+      "id": "pdp-tales",
+      "label": "pdp-tales",
+      "kind": "module",
+      "signature": "module:pdp-tales",
+      "source": null,
+      "usedByTemplates": [
+        "product-good-day"
+      ],
+      "usedByPages": [
+        "product-good-day"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pdp-tales",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T11:03:31.763Z"
+      }
+    },
+    {
+      "id": "pillars",
+      "label": "pillars",
+      "kind": "module",
+      "signature": "module:pillars",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pillars",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T10:53:14.773Z"
+      }
+    },
+    {
+      "id": "pledge",
+      "label": "pledge",
+      "kind": "module",
+      "signature": "module:pledge",
+      "source": null,
+      "usedByTemplates": [
+        "do-not-litter"
+      ],
+      "usedByPages": [
+        "do-not-litter"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pledge",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T13:16:07.487Z"
+      }
+    },
+    {
+      "id": "pledge-hero",
+      "label": "pledge-hero",
+      "kind": "module",
+      "signature": "module:pledge-hero",
+      "source": null,
+      "usedByTemplates": [
+        "do-not-litter"
+      ],
+      "usedByPages": [
+        "do-not-litter"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pledge-hero",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T13:16:07.435Z"
+      }
+    },
+    {
+      "id": "pledge-video",
+      "label": "pledge-video",
+      "kind": "module",
+      "signature": "module:pledge-video",
+      "source": null,
+      "usedByTemplates": [
+        "do-not-litter"
+      ],
+      "usedByPages": [
+        "do-not-litter"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "pledge-video",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T13:16:07.548Z"
+      }
+    },
+    {
+      "id": "wadia-group",
+      "label": "wadia-group",
+      "kind": "module",
+      "signature": "module:wadia-group",
+      "source": null,
+      "usedByTemplates": [
+        "about-us"
+      ],
+      "usedByPages": [
+        "about-us"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "wadia-group",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:32:16.223Z"
+      }
+    },
+    {
+      "id": "wisebite-banner",
+      "label": "wisebite-banner",
+      "kind": "module",
+      "signature": "module:wisebite-banner",
+      "source": null,
+      "usedByTemplates": [
+        "india-love-snacking"
+      ],
+      "usedByPages": [
+        "india-love-snacking"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "wisebite-banner",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:00:47.859Z"
+      }
+    },
+    {
+      "id": "wisebite-cards",
+      "label": "wisebite-cards",
+      "kind": "module",
+      "signature": "module:wisebite-cards",
+      "source": null,
+      "usedByTemplates": [
+        "india-love-snacking"
+      ],
+      "usedByPages": [
+        "india-love-snacking"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "wisebite-cards",
+        "blockPath": null,
+        "convertedAt": "2026-11-27T12:00:47.904Z"
+      }
+    }
+  ]
+}

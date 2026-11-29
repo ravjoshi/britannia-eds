@@ -1,0 +1,131 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-wheat-flour-breads/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-wheat-flour-breads/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 3185,
+    "mode": "overlap"
+  },
+  "heightDelta": -113,
+  "differingPixels": 1708149,
+  "pct": 20.83,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/product-wheat-flour-breads/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 17.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 36.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 18.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 25.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3185,
+      "pct": 34.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 10.78,
+    "differingPixels": 915087,
+    "compared": {
+      "width": 2575,
+      "height": 3298,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 820,
+        "shift": 113,
+        "cumulative": 113
+      }
+    ],
+    "maxOffset": 113,
+    "totalShift": 113,
+    "insertedRows": 113,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 17.5,
+        "unaligned": 17.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 38.3,
+        "unaligned": 36.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.2,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.1,
+        "unaligned": 25.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3185,
+        "pct": 0.1,
+        "unaligned": 34.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/product-wheat-flour-breads/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 32,
+    "totalShift": 113,
+    "pass": false
+  },
+  "reason": "pixel aligned 10.78% (unaligned 20.83%) > 10%"
+}

@@ -1,0 +1,109 @@
+[live-session] waiting to pace live navigations to www.britannia.co.in (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 1440px, tol 4px — https://www.britannia.co.in/ vs http://localhost:8791/index-proposed.html
+unit 1 of home-campaign-card (required) .Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card: origin 10,1688 340×490 vs served 10,1688 340×490 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 2 within 4px, 2 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 340×209 | 0,0 340×209 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover#1" | 0,0 340×209 | 256,410 40×40 | +256 | +410 | -300 | -169 | ✗ |
+| heading "nutriplus" ≈ "bourbonit season 2" (by position) | 32,241 276×36 | 32,241 276×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "get fit and get rewarded for it. onl" ≈ "it’s baking time! ju" (by position) | 32,277 276×96 | 32,277 276×77 | 0 | 0 | 0 | -19 | ✗ |
+| image "image:img#2" | 256,410 40×40 | — | | | | | ✗ missing |
+| image "back to top" | 256,410 40×40 | — | | | | | ✗ missing |
+unit 2 of home-campaign-card (required) .Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card: origin 370,1688 340×490 vs served 370,1688 340×490 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 1 within 4px, 3 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 340×209 | 0,0 340×209 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover#1" | 0,0 340×209 | 256,410 40×40 | +256 | +410 | -300 | -169 | ✗ |
+| heading "nutrichoice's diet planning chatbot" ≈ "wisebite" (by position) | 32,241 276×72 | 32,241 276×36 | 0 | 0 | 0 | -36 | ✗ |
+| text "get a free, personalised diet plan f" ≈ "not all delightful t" (by position) | 32,313 276×96 | 32,277 276×58 | 0 | -36 | 0 | -38 | ✗ |
+| image "image:img#2" | 256,414 40×40 | — | | | | | ✗ missing |
+| image "back to top" | 256,414 40×40 | — | | | | | ✗ missing |
+unit 3 of home-campaign-card (required) .Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card: origin 730,1688 340×490 vs served 730,1688 340×490 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 2 within 4px, 2 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 340×209 | 0,0 340×209 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover#1" | 0,0 340×209 | 256,410 40×40 | +256 | +410 | -300 | -169 | ✗ |
+| heading "britannia snackinc" | 32,241 276×36 | 32,241 276×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "party-starter alert! we love helping" ≈ "this helps users to " (by position) | 32,277 276×96 | 32,277 276×115 | 0 | 0 | 0 | +19 | ✗ |
+| image "image:img#2" | 256,410 40×40 | — | | | | | ✗ missing |
+| image "back to top" | 256,410 40×40 | — | | | | | ✗ missing |
+unit 4 of home-campaign-card (required) .Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card: origin 1090,1688 340×490 vs served 1090,1688 340×490 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 2 within 4px, 2 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 340×209 | 0,0 340×209 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover#1" | 0,0 340×209 | 256,410 40×40 | +256 | +410 | -300 | -169 | ✗ |
+| heading "cheese it up!" ≈ "har pocket ab dustbi" (by position) | 32,241 276×36 | 32,241 276×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "it’s not easy being really cheesy. b" ≈ "get your hands dirty" (by position) | 32,277 276×96 | 32,277 276×115 | 0 | 0 | 0 | +19 | ✗ |
+| image "image:img#2" | 256,410 40×40 | — | | | | | ✗ missing |
+| image "back to top" | 256,410 40×40 | — | | | | | ✗ missing |
+unit 1 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 20,2883 327×439 vs served 20,2883 327×439 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 3 within 4px, 0 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 327×431 | 0,0 327×431 | 0 | 0 | 0 | 0 | ✓ |
+| heading "invi ting" | 32,366 78×41 | 32,366 78×41 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 69,369 42×33 | 69,369 42×33 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 327×439 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 327×431 | — | | | | | ✗ missing |
+unit 2 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 378,2883 327×439 vs served 378,2883 327×439 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 3 within 4px, 0 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 327×431 | 0,0 327×431 | 0 | 0 | 0 | 0 | ✓ |
+| heading "igni ting" | 32,366 79×41 | 32,366 79×41 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 70,369 42×33 | 70,369 42×33 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 327×439 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 327×431 | — | | | | | ✗ missing |
+unit 3 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 735,2883 327×439 vs served 735,2883 327×439 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 3 within 4px, 0 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 327×431 | 0,0 327×431 | 0 | 0 | 0 | 0 | ✓ |
+| heading "crea ting" | 32,366 87×41 | 32,366 87×41 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 78,369 42×33 | 78,369 42×33 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 327×439 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 327×431 | — | | | | | ✗ missing |
+unit 4 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 1093,2883 327×439 vs served 1093,2883 327×439 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 3 within 4px, 0 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 327×431 | 0,0 327×431 | 0 | 0 | 0 | 0 | ✓ |
+| heading "respec ting" | 32,366 110×41 | 32,366 110×41 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 101,369 42×33 | 101,369 42×33 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 327×439 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 327×431 | — | | | | | ✗ missing |
+unit 1 of home-news-card (required) .NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_news-card__CteZF=.news__carousel .news-card: origin 48,3692 385×403 vs served 92,3692 385×403 → Δx +44 Δy 0 Δw 0 Δh 0; 9 elements: 8 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.NewsCard_link-overlay__LKmOf#" | 0,0 385×403 | 0,0 385×403 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover.rounded-[25px" | 0,0 385×195 | 0,0 385×195 | 0 | 0 | 0 | 0 | ✓ |
+| heading "britannia bourbon & bombay sweet sho" | 18,207 348×67 | 18,207 348×67 | 0 | 0 | 0 | 0 | ✓ |
+| text "after winning over chocolate and mit" ≈ "the collaboration bu" (by position) | 18,283 348×63 | 18,283 348×63 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.NewsCard_link__3E7xi#1" | 18,354 32×30 | 18,354 32×30 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.RightArrowIcon_icon-wrapper" | 18,354 30×30 | 18,354 30×30 | 0 | 0 | 0 | 0 | ✓ |
+| text "14-sep-2026" ≈ "25-sep-2026" (by position) | 286,361 69×17 | 284,361 71×17 | -2 | 0 | +2 | 0 | ✓ |
+| image "image:img#1" | 28,364 12×10 | 28,364 12×10 | 0 | 0 | 0 | 0 | ✓ |
+| image "read more about britannia bourbon & " | 28,364 12×10 | — | | | | | ✗ missing |
+unit 2 of home-news-card (required) .NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_news-card__CteZF=.news__carousel .news-card: origin 528,3692 385×403 vs served 572,3692 385×403 → Δx +44 Δy 0 Δw 0 Δh 0; 9 elements: 8 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.NewsCard_link-overlay__LKmOf#" | 0,0 385×403 | 0,0 385×403 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover.rounded-[25px" | 0,0 385×195 | 0,0 385×195 | 0 | 0 | 0 | 0 | ✓ |
+| heading "culture, not code: britannia's punee" ≈ "from the planner to " (by position) | 18,207 348×67 | 18,207 348×67 | 0 | 0 | 0 | 0 | ✓ |
+| text "at the pitch cmo summit 2026, the br" ≈ "every friend group h" (by position) | 18,283 348×63 | 18,283 348×63 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.NewsCard_link__3E7xi#1" | 18,354 32×30 | 18,354 32×30 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.RightArrowIcon_icon-wrapper" | 18,354 30×30 | 18,354 30×30 | 0 | 0 | 0 | 0 | ✓ |
+| text "09-sep-2026" ≈ "22-sep-2026" (by position) | 283,361 71×17 | 284,361 70×17 | +1 | 0 | -1 | 0 | ✓ |
+| image "image:img#1" | 28,364 12×10 | 28,364 12×10 | 0 | 0 | 0 | 0 | ✓ |
+| image "read more about culture, not code: b" | 28,364 12×10 | — | | | | | ✗ missing |
+unit 3 of home-news-card (required) .NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_news-card__CteZF=.news__carousel .news-card: origin 1008,3692 385×403 vs served 1052,3692 385×403 → Δx +44 Δy 0 Δw 0 Δh 0; 9 elements: 8 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.NewsCard_link-overlay__LKmOf#" | 0,0 385×403 | 0,0 385×403 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover.rounded-[25px" | 0,0 385×195 | 0,0 385×195 | 0 | 0 | 0 | 0 | ✓ |
+| heading "britannia milk bikis explores tamil " ≈ "ganeshotsav 2026: ch" (by position) | 18,207 348×67 | 18,207 348×67 | 0 | 0 | 0 | 0 | ✓ |
+| text "the ritual has led consumers to call" ≈ "during this indulgen" (by position) | 18,283 348×63 | 18,283 348×63 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.NewsCard_link__3E7xi#1" | 18,354 32×30 | 18,354 32×30 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.RightArrowIcon_icon-wrapper" | 18,354 30×30 | 18,354 30×30 | 0 | 0 | 0 | 0 | ✓ |
+| text "09-sep-2026" ≈ "22-sep-2026" (by position) | 283,361 71×17 | 284,361 70×17 | +1 | 0 | -1 | 0 | ✓ |
+| image "image:img#1" | 28,364 12×10 | 28,364 12×10 | 0 | 0 | 0 | 0 | ✓ |
+| image "read more about britannia milk bikis" | 28,364 12×10 | — | | | | | ✗ missing |
+.OurBrands_brands-carousel__n2Q4r .BrandsCard_brands-card__VTtEV=.brands__carousel .brand-card: no visible unit on the served side (13 / 13 DOM matches)
+Units: 11 compared; elements within 43, off 9, hidden 0, missing 19; 1 selector error(s) → FAIL
+json → stardust/replica/gates/index-1440/units-iter2.json

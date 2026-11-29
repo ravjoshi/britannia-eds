@@ -1,0 +1,18 @@
+/* pledge-video (widget) — live EarthDay video row, lifted from
+   stardust/prototypes/do-not-litter.css § video */
+.pledge-video {
+  display: flex;
+  justify-content: center;
+  padding: 80px 120px;
+}
+
+@media (width <= 768px) {
+  .pledge-video {
+    padding: 50px 20px 40px;
+  }
+
+  .pledge-video iframe {
+    width: 100%;
+    height: 100%;
+  }
+}

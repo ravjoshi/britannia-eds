@@ -1,0 +1,197 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-nice-time/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-nice-time/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 2830,
+    "mode": "overlap"
+  },
+  "heightDelta": -113,
+  "differingPixels": 1830035,
+  "pct": 25.11,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/product-nice-time/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 23.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 37.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 27.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 27.7
+    },
+    {
+      "y0": 2500,
+      "y1": 2830,
+      "pct": 20.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.76,
+    "differingPixels": 436422,
+    "compared": {
+      "width": 2575,
+      "height": 2943,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 152,
+        "shift": 56,
+        "cumulative": 56
+      },
+      {
+        "y": 820,
+        "shift": 57,
+        "cumulative": 113
+      }
+    ],
+    "maxOffset": 113,
+    "totalShift": 113,
+    "insertedRows": 113,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15,
+        "unaligned": 23.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 11.6,
+        "unaligned": 37.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 27.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.2,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.7,
+        "unaligned": 27.7
+      },
+      {
+        "y0": 2500,
+        "y1": 2830,
+        "pct": 0.2,
+        "unaligned": 20.4
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/product-nice-time/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 28,
+    "totalShift": 113,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 113px total — +56px at y=152, +57px at y=820 (bound 28px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/nice-time",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/nice-time",
+      "source": "https://www.britannia.co.in/product/nice-time",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "b1d2ee445f456a47",
+      "reference": "628317100e5a0059",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9a9ec40cbed9abc3",
+      "instruments": "19645e9845285b49",
+      "page content": "5476c4bb5044aa79",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 0,
+          "textNodes": 61,
+          "controls": 54,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 4,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 6,
+          "off": 3,
+          "hidden": 0,
+          "missing": 3,
+          "errors": 1,
+          "requiredOff": 6
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T20:06:59.723Z"
+  }
+}

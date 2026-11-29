@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/careers
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  4 sections: capped 1640 ×1, 1600 ×1, 1408 ×1, 943 ×1 · full-bleed ×0
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/careers-proposed.html
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div.site-footer > div.ftr-illus
+  modules  4 sections: capped 1640 ×1, 1600 ×1, 1408 ×1, 943 ×1 · full-bleed ×0
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > main.main-wrapper
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✓ module 1/4: 943px = 943px
+  ✓ module 2/4: 1600px = 1600px
+  ✓ module 3/4: 1408px = 1408px
+  ✓ module 4/4: 1640px = 1640px
+cap-probe: PASS at 2575 — 0 of 5 rows failed (evidence stardust/replica/gates/careers-2575/cap-iter.json)

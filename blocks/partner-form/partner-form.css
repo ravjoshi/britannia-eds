@@ -1,0 +1,125 @@
+/* partner-form — values lifted from the live ComapnyForm CSS module (205d8d847c107397.css) +
+   Tailwind utilities (text-right, mt-2, flex/gap-4/mb-4), via stardust/prototypes/distributor.css */
+/* stylelint-disable number-max-precision */
+.partner-form {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--c-cream);
+  font-size: clamp(14px, calc(14px + ((1vw - 3.75px) * 0.1294498382)), 16px);
+}
+
+@media (width >= 1024px) {
+  .partner-form {
+    width: 960px;
+  }
+}
+
+.partner-form .partner-form-heading {
+  padding: 2% 0;
+  font-family: var(--f-display);
+  font-size: clamp(42px, calc(42px + (1vw - 3.75px) * 1.9047619048), 60px);
+  text-align: center;
+  text-transform: uppercase;
+}
+/* stylelint-enable number-max-precision */
+
+.partner-form .partner-form-heading :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.partner-form .partner-form-note {
+  text-align: right;
+}
+
+.partner-form .partner-form-subheading {
+  margin-bottom: 1rem;
+  color: var(--c-red);
+  font-family: var(--f-medium);
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.partner-form .partner-form-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.partner-form .partner-form-field {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 98%;
+  margin-bottom: 1rem;
+}
+
+@media (width >= 768px) {
+  .partner-form .partner-form-field {
+    width: 48%;
+  }
+}
+
+.partner-form .partner-form-label {
+  margin-bottom: 5px;
+}
+
+.partner-form :where(input[type="number"], input[type="text"], input[type="email"], input[type="tel"], input[type="url"], select, textarea) {
+  width: 100%;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid var(--c-border);
+  border-radius: 4px;
+  background: #fff 0 0 no-repeat padding-box;
+}
+
+@media (width >= 768px) {
+  .partner-form select {
+    width: 75%;
+  }
+}
+
+.partner-form textarea {
+  height: 100px;
+  margin-top: 0.5rem;
+  resize: vertical;
+}
+
+.partner-form :is(input, textarea)::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+
+.partner-form .partner-form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.partner-form .partner-form-submit {
+  padding: 10px 40px;
+  border-radius: 35px;
+  background: var(--c-red) 0 0 no-repeat padding-box;
+  background-image: none;
+  box-shadow: 0 20px 30px rgb(127 189 63 / 11%);
+  color: #fff;
+  font-family: var(--f-medium);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.partner-form .partner-form-status {
+  color: var(--c-red);
+  text-align: center;
+}
+
+.partner-form .partner-form-status:empty {
+  display: none;
+}

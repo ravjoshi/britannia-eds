@@ -1,0 +1,289 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5142,
+    "mode": "overlap"
+  },
+  "heightDelta": 26,
+  "differingPixels": 292239,
+  "pct": 15.79,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.97,
+  "textBoxes": 124,
+  "textPixels": 335503,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 30.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 46.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 12.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 24.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 17.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9
+    },
+    {
+      "y0": 5000,
+      "y1": 5142,
+      "pct": 23.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.57,
+    "differingPixels": 29239,
+    "compared": {
+      "width": 360,
+      "height": 5172,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1102,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1590,
+        "shift": -15,
+        "cumulative": -14
+      },
+      {
+        "y": 1996,
+        "shift": -15,
+        "cumulative": -29
+      },
+      {
+        "y": 2537,
+        "shift": 1,
+        "cumulative": -28
+      },
+      {
+        "y": 2870,
+        "shift": 2,
+        "cumulative": -26
+      }
+    ],
+    "maxOffset": 29,
+    "totalShift": 34,
+    "insertedRows": 4,
+    "deletedRows": 30,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.7,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.5,
+        "unaligned": 30.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.5,
+        "unaligned": 46.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.9,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 24.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 17.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 9
+      },
+      {
+        "y0": 5000,
+        "y1": 5168,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 52,
+    "totalShift": 34,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "source": "https://www.britannia.co.in/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "bf5047b0a5c65691",
+      "reference": "1cf1a9015786eb2e",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0dfa976a18f212f2",
+      "instruments": "19645e9845285b49",
+      "page content": "0e2089382ecab754",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 82,
+          "controls": 46,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 82,
+          "controls": 40,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 27,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:57:42.458Z"
+  }
+}

@@ -1,0 +1,103 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:02:53.805Z",
+  "url": "https://www.britannia.co.in/india-love-snacking",
+  "width": 360,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/india-love-snacking",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 2361,
+  "scrollWidth": 385,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 3
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "9/0 500 WorkSans-Regular",
+    "fontSize": 9,
+    "lineHeight": 0,
+    "fontWeight": "500",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "3"
+   },
+   {
+    "key": "12/16 500 WorkSans-Regular",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "500",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Snacking isn't just a habit - it's a way of life in India! With new food option…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 3
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 360,
+   "leftCommon": {
+    "x": 0,
+    "n": 1
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":143,"h":210,"background":"rgb(225, 39, 38)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.bg-[#E12726]","firstText":""},
+  {"i":1,"region":"main","y":353,"h":283,"background":"rgb(225, 39, 38)","paddingTop":24,"paddingBottom":35,"selectorHint":"div.bg-[#E12726].px-mTobo","firstText":"Snacking isn't just a habit - it's a way of life in India! …"},
+  {"i":2,"region":"main","y":636,"h":539,"background":"rgb(255, 255, 255)","paddingTop":32,"paddingBottom":32,"selectorHint":"div.lg:hidden.md:hidden","firstText":""}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":143,"w":360,"h":202,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[5000,2800],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%275000%27%20height=%272800%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"header banner","x":0,"y":143,"w":360,"h":202,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[3840,2104],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2Fsnack-ride%2Flove-snacking-banner.webp&w=3840&q=75"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Snacking isn't just a habit - it's a way of life in India! With new food option…","x":0,"y":353,"w":360,"h":283,"fontFamily":"WorkSans-Regular","fontSize":12,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":11},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"3","x":181,"y":456,"w":5,"h":9,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":0,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://godrejyummiez.in/pdf/the_india_snacking_report.pdf"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"3","x":116,"y":520,"w":5,"h":9,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":0,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://godrejyummiez.in/pdf/the_india_snacking_report.pdf"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"card Img","x":51,"y":692,"w":266,"h":371,"fit":"scale-down","shape":{"pos":"50% 50%"},"natural":[1065,1446],"src":"https://www.britannia.co.in/images/snack-ride/box-shadow.webp"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"box img","x":42,"y":692,"w":264,"h":352,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1051,1408],"src":"https://www.britannia.co.in/images/snack-ride/img-box-1.webp"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":99,"y":983,"w":184,"h":159,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[762,658],"src":"https://www.britannia.co.in/images/snack-ride/read-more-button.webp"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Next","x":365,"y":895,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[6,10],"src":"https://www.britannia.co.in/images/snack-ride/next-arrow.svg"}
+ ]
+}

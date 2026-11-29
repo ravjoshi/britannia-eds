@@ -1,0 +1,415 @@
+/* blog-post-hero — prototype section .blog-hero (live: Tailwind utilities on the blog post hero) */
+.blog-post-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+  padding: 24px 20px;
+  background: #e12726;
+}
+
+.blog-post-hero .bph-media {
+  position: relative;
+  display: flex;
+  flex: 1 1 0%;
+  min-height: 350px;
+}
+
+.blog-post-hero .bph-badge {
+  position: absolute;
+  top: -35px;
+  left: -10px;
+  width: 110px;
+  height: 110px;
+}
+
+.blog-post-hero .bph-veg {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 0;
+}
+
+.blog-post-hero .bph-veg p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  color: #000;
+  font-family: var(--f-semibold);
+  font-size: 6px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.blog-post-hero .bph-veg .icon-veg {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.blog-post-hero .bph-veg .icon-veg img {
+  width: 100%;
+  height: 100%;
+}
+
+.blog-post-hero .bph-media picture {
+  display: flex;
+  flex: 1 1 0%;
+}
+
+.blog-post-hero .bph-media img:not(.bph-badge, .icon img) {
+  flex: 1 1 0%;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
+
+.blog-post-hero .bph-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+  width: 100%;
+}
+
+.blog-post-hero .bph-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.blog-post-hero .bph-date {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.blog-post-hero .bph-title {
+  color: #ffd900;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 33px;
+  letter-spacing: -1.44px;
+}
+
+.blog-post-hero .bph-deck {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.blog-post-hero .bph-date :is(p, span),
+.blog-post-hero .bph-title :is(h1, h2, h3),
+.blog-post-hero .bph-deck :is(p, ul, ol) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.blog-post-hero .bph-deck a:any-link {
+  text-decoration: underline;
+}
+
+@media (width >= 1024px) {
+  .blog-post-hero {
+    flex-direction: row;
+    gap: 40px;
+    min-height: 560px;
+    padding: 40px 80px;
+  }
+
+  .blog-post-hero .bph-media {
+    width: 50%;
+    height: auto;
+  }
+
+  .blog-post-hero .bph-badge {
+    top: -40px;
+    left: -40px;
+    width: 120px;
+    height: 120px;
+  }
+
+  .blog-post-hero .bph-media img:not(.bph-badge, .icon img) {
+    border-radius: 1rem;
+  }
+
+  .blog-post-hero .bph-veg {
+    right: 16px;
+    bottom: 24px;
+  }
+
+  .blog-post-hero .bph-veg p {
+    font-size: 9px;
+  }
+
+  .blog-post-hero .bph-veg .icon-veg {
+    width: 42.5px;
+    height: 42.5px;
+  }
+
+  .blog-post-hero .bph-text {
+    width: 50%;
+  }
+
+  /* live: the (empty) share row is a flex item at >= 1024 — its gap lifts the text 16px */
+  .blog-post-hero .bph-text::after {
+    content: "";
+    display: flex;
+  }
+
+  .blog-post-hero .bph-date {
+    font-size: 16px;
+    letter-spacing: 1.6px;
+  }
+
+  .blog-post-hero .bph-title {
+    font-size: 48px;
+    line-height: 1.15;
+    letter-spacing: -0.96px;
+  }
+
+  .blog-post-hero .bph-deck {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+}
+
+/*
+ * Section style `blog-body` — the post's article body is DEFAULT CONTENT (live: the
+ * BlogContentSection module, e338b5c375ae442e.css). The foundation is frozen, so the style
+ * rides this block's CSS (every blog post loads it before the body section shows); the move
+ * into styles/styles.css is filed in stardust/rollout/foundation-requests.md.
+ */
+main .section.blog-body {
+  width: 100%;
+  padding: 64px 20px 40px;
+  background-color: #fff;
+  background-image: url("/icons/blog-bg-texture.svg");
+  background-repeat: repeat-y;
+  background-position: top center;
+  background-size: auto;
+}
+
+main .section.blog-body > div {
+  width: 100%;
+  margin: 0 auto;
+}
+
+main .section.blog-body .default-content-wrapper :is(h2, h3) {
+  margin: 0;
+  padding-top: 24px;
+  color: #000;
+  font-family: var(--f-medium);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+main .section.blog-body .default-content-wrapper :is(p, li) {
+  margin: 0 0 16px;
+  color: #000;
+  font-family: var(--f-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+/* style `blog-body, arial`: the CMS's inline Arial face on most of the post's copy (DA drops the
+   spans; the live mixed-font line box is 23px) — set per post from the captured source */
+main .section.blog-body.arial .default-content-wrapper :is(p, li):not(:has(sub, .icon)) {
+  font-family: arial, "Liberation Sans", arimo, sans-serif;
+  line-height: 23px;
+}
+
+/* style `blog-body, calibri`: the CMS's inline `Calibri, sans-serif` face (not served on live
+   either — the platform resolves it the same way) */
+main .section.blog-body.calibri .default-content-wrapper :is(p, li):not(:has(sub, .icon)) {
+  font-family: calibri, sans-serif;
+}
+
+/* the first article's top padding is folded into the section padding (live article pt-6/pt-10) */
+main .section.blog-body .default-content-wrapper:first-child > h2:first-child {
+  padding-top: 0;
+}
+
+/* a CMS h3 inside an article body has no module rule on live: inherited 16px/24px copy */
+main .section.blog-body .default-content-wrapper h3 {
+  padding-top: 0;
+  font-family: var(--f-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+/* the CMS's empty spacer paragraphs (authored as a zero-width <sub>; DA drops &nbsp; ones) */
+main .section.blog-body .default-content-wrapper sub {
+  font-size: inherit;
+  vertical-align: baseline;
+}
+
+main .section.blog-body .default-content-wrapper strong {
+  font-family: var(--f-semibold);
+  font-weight: 600;
+}
+
+main .section.blog-body .default-content-wrapper em {
+  font-family: var(--f-body);
+  font-style: italic;
+}
+
+main .section.blog-body .default-content-wrapper a:any-link {
+  color: #000;
+  text-decoration: underline;
+  transition: opacity 0.2s ease;
+}
+
+main .section.blog-body .default-content-wrapper a:hover {
+  opacity: 0.7;
+}
+
+main .section.blog-body .default-content-wrapper a:active {
+  opacity: 0.5;
+}
+
+main .section.blog-body .default-content-wrapper ul {
+  padding-left: 1.5em;
+  list-style: disc;
+}
+
+main .section.blog-body .default-content-wrapper ol {
+  padding-left: 1.5em;
+  list-style: decimal;
+}
+
+/* CMS body lists (live, measured on 2 posts): 32px indent, 16px block margin, 4px between items */
+main .section.blog-body .default-content-wrapper :is(ul, ol) {
+  margin: 0 0 16px;
+  padding-left: 32px;
+}
+
+main .section.blog-body .default-content-wrapper :is(ul, ol) > li {
+  margin-bottom: 4px;
+}
+
+/* the CMS figure: an inline-block image (13px radius) sitting on the text baseline */
+main .section.blog-body .default-content-wrapper p:has(picture) {
+  margin-bottom: 7px;
+}
+
+main .section.blog-body .default-content-wrapper picture img {
+  width: 100%;
+  height: 320px;
+  border-radius: 13px;
+  object-fit: cover;
+}
+
+/* the veg badge (authored `:veg: <label>` paragraph) overlays the image above it */
+main .section.blog-body .default-content-wrapper p:has(.icon-veg) {
+  position: relative;
+  top: -19px; /* live: badge bottom 12px (24px >= 769) above the image's bottom edge */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* zero-height box: the badge grows upward, label or not */
+  align-items: center;
+  width: max-content;
+  height: 0;
+  margin: 0 12px 0 auto;
+  font-family: var(--f-semibold);
+  font-size: 6px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+main .section.blog-body .default-content-wrapper .icon-veg {
+  width: 30px;
+  height: 30px;
+}
+
+/* style `pimg`: CMS images inline in a paragraph (no figure) — live crops them to a 320px box */
+main .section.blog-body.pimg .default-content-wrapper p:has(picture) {
+  box-sizing: border-box;
+  height: 320px;
+  margin-bottom: 16px;
+  padding-block: 16px;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+main .section.blog-body.pimg .default-content-wrapper picture img {
+  display: block; /* height: 320px < 769 (cropped by the box), auto above — the figure rules */
+}
+
+/* `pimg` in a post that also has CMS figures: a veg-badged image is always a figure (live: the
+   badge only exists inside figures) — it keeps the figure rules, only inline images are boxed */
+main .section.blog-body.pimg .default-content-wrapper p:has(picture):has(+ p .icon-veg),
+main .section.blog-body.pimg .default-content-wrapper p.fig:has(picture) {
+  height: auto;
+  margin-bottom: 7px;
+  padding-block: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+
+main .section.blog-body.pimg .default-content-wrapper p:is(.fig, :has(+ p .icon-veg)) picture img {
+  display: inline;
+}
+
+/* style `intro`: the CMS rich-text intro (live .richText, no article padding above it, p margin 0) */
+main .section.blog-body.intro {
+  padding-top: 40px;
+}
+
+main .section.blog-body.intro .default-content-wrapper:first-child > p:not(h2 ~ p) {
+  margin-bottom: 0;
+}
+
+@media (width >= 769px) {
+  main .section.blog-body .default-content-wrapper picture img {
+    height: auto;
+  }
+
+  main .section.blog-body .default-content-wrapper p:has(.icon-veg) {
+    top: -31px;
+    margin: 0 16px 0 auto;
+    font-size: 9px;
+  }
+
+  main .section.blog-body .default-content-wrapper .icon-veg {
+    width: 42.5px;
+    height: 42.5px;
+  }
+}
+
+@media (width >= 1024px) {
+  main .section.blog-body {
+    padding: 84px 0 44px;
+  }
+
+  main .section.blog-body > div {
+    max-width: 840px;
+  }
+
+  main .section.blog-body .default-content-wrapper h2 {
+    padding-top: 40px;
+    font-size: 32px;
+  }
+
+  main .section.blog-body .default-content-wrapper:first-child > h2:first-child {
+    padding-top: 0;
+  }
+
+  main .section.blog-body.intro {
+    padding-top: 44px;
+  }
+}

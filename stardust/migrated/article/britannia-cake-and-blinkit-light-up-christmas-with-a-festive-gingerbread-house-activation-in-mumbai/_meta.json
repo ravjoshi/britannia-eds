@@ -1,0 +1,394 @@
+{
+  "slug": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+  "type": "news-article",
+  "renderBranch": "A'",
+  "template": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+  "modules": [
+    "news-article"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "div"
+  ],
+  "canonShas": {
+    "header": "e9c5013ab1ea",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+    "description": "Click and buy snacks online from India&#x27;s best online snacks store. For delicious snacks for your guest or evening tea, visit Britannia now.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Buy Healthy Snacks and Biscuits Online | Britannia",
+    "description": "Click and buy snacks online from India&#x27;s best online snacks store. For delicious snacks for your guest or evening tea, visit Britannia now.",
+    "url": "https://www.britannia.co.in/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai"
+  },
+  "migratedAt": "2026-11-27T11:52:23Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "18ae4de7c35f",
+  "sourceProposedSha": "d00d1bc1f0b4",
+  "fidelityTier": "sibling",
+  "archetypeSource": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+  "archetypeSha": "e2598958aaa1",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "media-reconcile",
+    "delivery-lint",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/.work/rollout/news-article/variance.json: content-only deltas (heights, image sizes, centered/justify clusters), no variant needed",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai)",
+    "content-count": "OPEN: content-diff: 188 (3 structural 🔴) (na-cd-blinkit.log)",
+    "media-reconcile": "3 hosted (article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai-mr.log)",
+    "content-fidelity": "verbatim h1/deck/body (18 CMS paragraphs, 3 images, Instagram link) from the capture; CMS spans/inline styles → block CSS, <i>→<em>, blank paragraphs dropped by DA (deviations recorded); metadata publication-date 2025-12-26, news-type news, tags blogs (CMS record)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "styling",
+      "source": "<span style=\"color:#000000;font-family:Verdana,sans-serif;background-color:…\">, <p style=\"text-align:justify|center\">",
+      "target": "plain <p>; Verdana/#000/justify painted by news-article block CSS",
+      "reason": "CMS inline styles are not authorable in DA (archetype decision); body text renders the same"
+    },
+    {
+      "kind": "whitespace",
+      "source": "<p>&nbsp;</p>, <br>&nbsp;, leading &nbsp; runs (CMS blank lines)",
+      "target": "dropped by the DA pipeline; height modelled as block CSS (image-paragraph padding; spaced variant on fudge-it)",
+      "reason": "whitespace-only content never survives DA (encode-contract #112); no authored whitespace"
+    },
+    {
+      "kind": "markup",
+      "source": "<i>",
+      "target": "<em>",
+      "reason": "DA canonical emphasis (archetype encoder)"
+    },
+    {
+      "kind": "icon-pairing",
+      "source": "next/image sizer placeholders (data:svg 20×20 per share icon) + lazy 1×1 gif on the sm:hidden WhatsApp icon",
+      "target": "one <img> per share icon (block code assets)",
+      "reason": "content-diff 3 🔴 MISSING ICON are the source placeholders consuming the pairing; every share target (Facebook, Twitter, LinkedIn, WhatsApp pair, copy link) is present in the build sidebar"
+    }
+  ],
+  "assetsBundled": 69,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/wisebite",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/wisebite",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/_meta.json",
+  "driverVersion": "1"
+}

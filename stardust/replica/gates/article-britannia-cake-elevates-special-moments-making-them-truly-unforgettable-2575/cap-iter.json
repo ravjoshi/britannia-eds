@@ -1,0 +1,199 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T08:58:26.948Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "http://localhost:8791/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+    "http://localhost:8791/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 21,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 274,
+        "via": "other",
+        "selector": "div > p > span > strong",
+        "tier": 8,
+        "share": 0.05,
+        "section": 1,
+        "w1": 680,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 910,
+        "via": "other",
+        "selector": "div > div > p > span",
+        "tier": 7,
+        "share": 0.05,
+        "section": 1,
+        "w1": 680,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div > div.main-wrapper > div > div.Article_banner__SFXkM",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div > div.main-wrapper > div > div.Article_content-wrapper__Vw8Py",
+        "px": 910,
+        "capSelector": "div > div > p > span"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 910,
+    "contentFrom": "module",
+    "maxCap": 910,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 60
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > main.main-wrapper",
+      "isBody": false,
+      "leaves": 21,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 274,
+        "via": "other",
+        "selector": "div > p > span > strong",
+        "tier": 8,
+        "share": 0.05,
+        "section": 1,
+        "w1": 680,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 910,
+        "via": "other",
+        "selector": "div > div > p > span",
+        "tier": 7,
+        "share": 0.05,
+        "section": 1,
+        "w1": 680,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main.main-wrapper > div > div.article-banner",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > main.main-wrapper > div > div.article-content",
+        "px": 910,
+        "capSelector": "div > div > p > span"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 910,
+    "contentFrom": "module",
+    "maxCap": 910,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 56
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 910px = build 910px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "910px = 910px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable-2575/cap-iter.json"
+}

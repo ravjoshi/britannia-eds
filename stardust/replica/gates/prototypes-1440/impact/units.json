@@ -1,0 +1,2485 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T09:59:00.768Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/impact",
+  "at": "2026-11-27T09:58:45.526Z",
+  "docH": 4571
+ },
+ "eds": {
+  "url": "http://localhost:8791/impact-proposed.html",
+  "at": "2026-11-27T09:59:00.671Z",
+  "docH": 4571
+ },
+ "results": [
+  {
+   "sel": ".ExpandablePillar_expandable-pillar__A_IKb > .ExpandablePillar_pillars-item__G0HqY=.imp-ep > .imp-ep__item",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.imp-pillars__container > div.imp-ep > div.imp-ep__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_2082745618 (1).jpg",
+       "role": "image",
+       "text": "shutterstock_2082745618 (1).jpg",
+       "edsText": "shutterstock_2082745618 (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616,
+        "sel": "img.nimg__img.is-cover-top",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:governance",
+       "role": "heading",
+       "text": "governance",
+       "edsText": "governance",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 441,
+        "w": 182,
+        "h": 45
+       },
+       "eds": {
+        "x": 37,
+        "y": 441,
+        "w": 182,
+        "h": 45,
+        "sel": "h3#h_Governance",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "41/45/400",
+        "eds": "41/45/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56,
+        "sel": "a#Governance",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "eds": {
+       "x": 20,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.imp-pillars__container > div.imp-ep > div.imp-ep__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:nutrichoice_1000x1000_18-08-2022.jpg",
+       "role": "image",
+       "text": "nutrichoice_1000x1000_18-08-2022.jpg",
+       "edsText": "nutrichoice_1000x1000_18-08-2022.jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616,
+        "sel": "img.nimg__img.is-cover-top",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:people",
+       "role": "heading",
+       "text": "people",
+       "edsText": "people",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 441,
+        "w": 101,
+        "h": 45
+       },
+       "eds": {
+        "x": 37,
+        "y": 441,
+        "w": 101,
+        "h": 45,
+        "sel": "h3#h_People",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "41/45/400",
+        "eds": "41/45/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56,
+        "sel": "a#People",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 370,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "eds": {
+       "x": 370,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.imp-pillars__container > div.imp-ep > div.imp-ep__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_727265005 (1).jpg",
+       "role": "image",
+       "text": "shutterstock_727265005 (1).jpg",
+       "edsText": "shutterstock_727265005 (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616,
+        "sel": "img.nimg__img.is-cover-top",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:resources",
+       "role": "heading",
+       "text": "resources",
+       "edsText": "resources",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 441,
+        "w": 160,
+        "h": 45
+       },
+       "eds": {
+        "x": 37,
+        "y": 441,
+        "w": 160,
+        "h": 45,
+        "sel": "h3#h_Resources",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "41/45/400",
+        "eds": "41/45/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56,
+        "sel": "a#Resources",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 720,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "eds": {
+       "x": 720,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.imp-pillars__container > div.imp-ep > div.imp-ep__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 719,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_1732057171 (1).jpg",
+       "role": "image",
+       "text": "shutterstock_1732057171 (1).jpg",
+       "edsText": "shutterstock_1732057171 (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 616,
+        "sel": "img.nimg__img.is-cover-top",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:growth",
+       "role": "heading",
+       "text": "growth",
+       "edsText": "growth",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 441,
+        "w": 117,
+        "h": 45
+       },
+       "eds": {
+        "x": 37,
+        "y": 441,
+        "w": 117,
+        "h": 45,
+        "sel": "h3#h_Growth",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "41/45/400",
+        "eds": "41/45/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56,
+        "sel": "a#Growth",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1070,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "eds": {
+       "x": 1070,
+       "y": 1164,
+       "w": 350,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".Highlights_highlights-wrapper__e0nJx > .Highlights_highlights-item__amMIf=.imp-hl__grid > .imp-hl__item",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Highlights_container__noP0J > div.grid.grid-cols-1 > div.Highlights_highlights-item__amMIf"
+     },
+     "eds": {
+      "path": "div.imp-hl__container > div.imp-hl__grid > div.imp-hl__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:final (1).png",
+       "role": "image",
+       "text": "final (1).png",
+       "edsText": "final (1).png",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img.nimg__img.is-contain-left",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:resources",
+       "role": "heading",
+       "text": "resources",
+       "edsText": "resources",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75
+       },
+       "eds": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75,
+        "sel": "h2.imp-hl__heading",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/32/400",
+        "eds": "32/32/400"
+       }
+      },
+      {
+       "key": "text:35%",
+       "role": "text",
+       "text": "35%",
+       "edsText": "35%",
+       "byPosition": false,
+       "origin": {
+        "x": 103,
+        "y": 361,
+        "w": 44,
+        "h": 34
+       },
+       "eds": {
+        "x": 103,
+        "y": 361,
+        "w": 44,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:0.180 tco₂e/ton",
+       "role": "text",
+       "text": "0.180 tco₂e/ton",
+       "edsText": "0.180 tco₂e/ton",
+       "byPosition": false,
+       "origin": {
+        "x": 238,
+        "y": 361,
+        "w": 161,
+        "h": 34
+       },
+       "eds": {
+        "x": 238,
+        "y": 361,
+        "w": 161,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:renewable electricity",
+       "role": "text",
+       "text": "renewable electricity",
+       "edsText": "renewable electricity",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 24
+       },
+       "eds": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:scope 1 & 2 ghg emissions intensity",
+       "role": "text",
+       "text": "scope 1 & 2 ghg emissions intensity",
+       "edsText": "scope 1 & 2 ghg emissions intensity",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:0.80 kl/ton",
+       "role": "text",
+       "text": "0.80 kl/ton",
+       "edsText": "0.80 kl/ton",
+       "byPosition": false,
+       "origin": {
+        "x": 65,
+        "y": 485,
+        "w": 120,
+        "h": 34
+       },
+       "eds": {
+        "x": 65,
+        "y": 485,
+        "w": 120,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:85%",
+       "role": "text",
+       "text": "85%",
+       "edsText": "85%",
+       "byPosition": false,
+       "origin": {
+        "x": 297,
+        "y": 485,
+        "w": 44,
+        "h": 34
+       },
+       "eds": {
+        "x": 297,
+        "y": 485,
+        "w": 44,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:freshwater consumption intensity",
+       "role": "text",
+       "text": "freshwater consumption intensity",
+       "edsText": "freshwater consumption intensity",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:laminate waste recycled",
+       "role": "text",
+       "text": "laminate waste recycled",
+       "edsText": "laminate waste recycled",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:fy 2025–26 figures; year-on-year changes",
+       "role": "text",
+       "text": "fy 2025–26 figures; year-on-year changes are versus fy 2024–",
+       "edsText": "fy 2025–26 figures; year-on-year changes are versus fy 2024–",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:note:",
+       "role": "text",
+       "text": "note:",
+       "edsText": "note:",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 628,
+        "w": 42,
+        "h": 17
+       },
+       "eds": {
+        "x": 34,
+        "y": 628,
+        "w": 42,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1950,
+       "w": 444,
+       "h": 779
+      },
+      "eds": {
+       "x": 20,
+       "y": 1950,
+       "w": 444,
+       "h": 779
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 13,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Highlights_container__noP0J > div.grid.grid-cols-1 > div.Highlights_highlights-item__amMIf"
+     },
+     "eds": {
+      "path": "div.imp-hl__container > div.imp-hl__grid > div.imp-hl__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:factory-(1).png",
+       "role": "image",
+       "text": "factory-(1).png",
+       "edsText": "factory-(1).png",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img.nimg__img.is-contain-left",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:people",
+       "role": "heading",
+       "text": "people",
+       "edsText": "people",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75
+       },
+       "eds": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75,
+        "sel": "h2.imp-hl__heading",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/32/400",
+        "eds": "32/32/400"
+       }
+      },
+      {
+       "key": "text:44.74%",
+       "role": "text",
+       "text": "44.74%",
+       "edsText": "44.74%",
+       "byPosition": false,
+       "origin": {
+        "x": 88,
+        "y": 361,
+        "w": 75,
+        "h": 34
+       },
+       "eds": {
+        "x": 88,
+        "y": 361,
+        "w": 75,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:19 of 20",
+       "role": "text",
+       "text": "19 of 20",
+       "edsText": "19 of 20",
+       "byPosition": false,
+       "origin": {
+        "x": 279,
+        "y": 361,
+        "w": 79,
+        "h": 34
+       },
+       "eds": {
+        "x": 279,
+        "y": 361,
+        "w": 79,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:gender diversity among workmen",
+       "role": "text",
+       "text": "gender diversity among workmen",
+       "edsText": "gender diversity among workmen",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:sites iso 45001 certified",
+       "role": "text",
+       "text": "sites iso 45001 certified",
+       "edsText": "sites iso 45001 certified",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:zero",
+       "role": "text",
+       "text": "zero",
+       "edsText": "zero",
+       "byPosition": false,
+       "origin": {
+        "x": 102,
+        "y": 485,
+        "w": 47,
+        "h": 34
+       },
+       "eds": {
+        "x": 102,
+        "y": 485,
+        "w": 47,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:5,10,025",
+       "role": "text",
+       "text": "5,10,025",
+       "edsText": "5,10,025",
+       "byPosition": false,
+       "origin": {
+        "x": 278,
+        "y": 485,
+        "w": 81,
+        "h": 34
+       },
+       "eds": {
+        "x": 278,
+        "y": 485,
+        "w": 81,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:fatalities",
+       "role": "text",
+       "text": "fatalities",
+       "edsText": "fatalities",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 24
+       },
+       "eds": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:beneficiaries reached through bnf",
+       "role": "text",
+       "text": "beneficiaries reached through bnf",
+       "edsText": "beneficiaries reached through bnf",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:: fy 2025–26 figures; year-on-year chang",
+       "role": "text",
+       "text": ": fy 2025–26 figures; year-on-year changes are versus fy 202",
+       "edsText": ": fy 2025–26 figures; year-on-year changes are versus fy 202",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:note",
+       "role": "text",
+       "text": "note",
+       "edsText": "note",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 628,
+        "w": 37,
+        "h": 17
+       },
+       "eds": {
+        "x": 34,
+        "y": 628,
+        "w": 37,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 498,
+       "y": 1950,
+       "w": 444,
+       "h": 779
+      },
+      "eds": {
+       "x": 498,
+       "y": 1950,
+       "w": 444,
+       "h": 779
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 13,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Highlights_container__noP0J > div.grid.grid-cols-1 > div.Highlights_highlights-item__amMIf"
+     },
+     "eds": {
+      "path": "div.imp-hl__container > div.imp-hl__grid > div.imp-hl__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:organic-food-(1).png",
+       "role": "image",
+       "text": "organic-food-(1).png",
+       "edsText": "organic-food-(1).png",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img.nimg__img.is-contain-left",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:growth",
+       "role": "heading",
+       "text": "growth",
+       "edsText": "growth",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75
+       },
+       "eds": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75,
+        "sel": "h2.imp-hl__heading",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/32/400",
+        "eds": "32/32/400"
+       }
+      },
+      {
+       "key": "text:3.5%",
+       "role": "text",
+       "text": "3.5%",
+       "edsText": "3.5%",
+       "byPosition": false,
+       "origin": {
+        "x": 101,
+        "y": 361,
+        "w": 49,
+        "h": 34
+       },
+       "eds": {
+        "x": 101,
+        "y": 361,
+        "w": 49,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:12.23%",
+       "role": "text",
+       "text": "12.23%",
+       "edsText": "12.23%",
+       "byPosition": false,
+       "origin": {
+        "x": 284,
+        "y": 361,
+        "w": 69,
+        "h": 34
+       },
+       "eds": {
+        "x": 284,
+        "y": 361,
+        "w": 69,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:reduction in sugar per serving",
+       "role": "text",
+       "text": "reduction in sugar per serving",
+       "edsText": "reduction in sugar per serving",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:reduction in sodium per serving",
+       "role": "text",
+       "text": "reduction in sodium per serving",
+       "edsText": "reduction in sodium per serving",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:269.47%",
+       "role": "text",
+       "text": "269.47%",
+       "edsText": "269.47%",
+       "byPosition": false,
+       "origin": {
+        "x": 82,
+        "y": 485,
+        "w": 86,
+        "h": 34
+       },
+       "eds": {
+        "x": 82,
+        "y": 485,
+        "w": 86,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:~99%",
+       "role": "text",
+       "text": "~99%",
+       "edsText": "~99%",
+       "byPosition": false,
+       "origin": {
+        "x": 291,
+        "y": 485,
+        "w": 56,
+        "h": 34
+       },
+       "eds": {
+        "x": 291,
+        "y": 485,
+        "w": 56,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:increase in whole grain per serving",
+       "role": "text",
+       "text": "increase in whole grain per serving",
+       "edsText": "increase in whole grain per serving",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:consumer satisfaction sustained",
+       "role": "text",
+       "text": "consumer satisfaction sustained",
+       "edsText": "consumer satisfaction sustained",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:fy 2025–26 figures. changes in sugar, so",
+       "role": "text",
+       "text": "fy 2025–26 figures. changes in sugar, sodium and whole grain",
+       "edsText": "fy 2025–26 figures. changes in sugar, sodium and whole grain",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 120
+       },
+       "eds": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:note:",
+       "role": "text",
+       "text": "note:",
+       "edsText": "note:",
+       "byPosition": false,
+       "origin": {
+        "x": 51,
+        "y": 628,
+        "w": 47,
+        "h": 17
+       },
+       "eds": {
+        "x": 34,
+        "y": 628,
+        "w": 47,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": -17,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 976,
+       "y": 1950,
+       "w": 444,
+       "h": 779
+      },
+      "eds": {
+       "x": 976,
+       "y": 1950,
+       "w": 444,
+       "h": 779
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 12,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.Highlights_container__noP0J > div.grid.grid-cols-1 > div.Highlights_highlights-item__amMIf"
+     },
+     "eds": {
+      "path": "div.imp-hl__container > div.imp-hl__grid > div.imp-hl__item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:esg.png",
+       "role": "image",
+       "text": "esg.png",
+       "edsText": "esg.png",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238
+       },
+       "eds": {
+        "x": 34,
+        "y": 20,
+        "w": 377,
+        "h": 238,
+        "sel": "img.nimg__img.is-contain-left",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:governance",
+       "role": "heading",
+       "text": "governance",
+       "edsText": "governance",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75
+       },
+       "eds": {
+        "x": 34,
+        "y": 274,
+        "w": 377,
+        "h": 75,
+        "sel": "h2.imp-hl__heading",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "32/32/400",
+        "eds": "32/32/400"
+       }
+      },
+      {
+       "key": "text:60",
+       "role": "text",
+       "text": "60",
+       "edsText": "60",
+       "byPosition": false,
+       "origin": {
+        "x": 112,
+        "y": 361,
+        "w": 26,
+        "h": 34
+       },
+       "eds": {
+        "x": 112,
+        "y": 361,
+        "w": 26,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:b",
+       "role": "text",
+       "text": "b",
+       "edsText": "b",
+       "byPosition": false,
+       "origin": {
+        "x": 312,
+        "y": 361,
+        "w": 13,
+        "h": 34
+       },
+       "eds": {
+        "x": 312,
+        "y": 361,
+        "w": 13,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:s&p global csa score",
+       "role": "text",
+       "text": "s&p global csa score",
+       "edsText": "s&p global csa score",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 24
+       },
+       "eds": {
+        "x": 34,
+        "y": 396,
+        "w": 183,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:cdp climate change & water security",
+       "role": "text",
+       "text": "cdp climate change & water security",
+       "edsText": "cdp climate change & water security",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 227,
+        "y": 396,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:6.45%",
+       "role": "text",
+       "text": "6.45%",
+       "edsText": "6.45%",
+       "byPosition": false,
+       "origin": {
+        "x": 94,
+        "y": 485,
+        "w": 63,
+        "h": 34
+       },
+       "eds": {
+        "x": 94,
+        "y": 485,
+        "w": 63,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:zero",
+       "role": "text",
+       "text": "zero",
+       "edsText": "zero",
+       "byPosition": false,
+       "origin": {
+        "x": 295,
+        "y": 485,
+        "w": 47,
+        "h": 34
+       },
+       "eds": {
+        "x": 295,
+        "y": 485,
+        "w": 47,
+        "h": 34,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/28/400",
+        "eds": "28/28/400"
+       }
+      },
+      {
+       "key": "text:women in top management",
+       "role": "text",
+       "text": "women in top management",
+       "edsText": "women in top management",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 520,
+        "w": 183,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:data privacy breaches",
+       "role": "text",
+       "text": "data privacy breaches",
+       "edsText": "data privacy breaches",
+       "byPosition": false,
+       "origin": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 24
+       },
+       "eds": {
+        "x": 227,
+        "y": 520,
+        "w": 183,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:fy 2025–26 figures; year-on-year changes",
+       "role": "text",
+       "text": "fy 2025–26 figures; year-on-year changes are versus fy 2024–",
+       "edsText": "fy 2025–26 figures; year-on-year changes are versus fy 2024–",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 48
+       },
+       "eds": {
+        "x": 34,
+        "y": 625,
+        "w": 377,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:note:",
+       "role": "text",
+       "text": "note:",
+       "edsText": "note:",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 628,
+        "w": 47,
+        "h": 17
+       },
+       "eds": {
+        "x": 34,
+        "y": 628,
+        "w": 47,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2763,
+       "w": 444,
+       "h": 707
+      },
+      "eds": {
+       "x": 20,
+       "y": 2763,
+       "w": 444,
+       "h": 707
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 13,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 67,
+  "off": 1,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 1
+ }
+}

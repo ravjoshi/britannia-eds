@@ -1,0 +1,47 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T19:51:24.103Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 2,
+   "textNodes": 64,
+   "controls": 58,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 4,
+    "clipper": "a",
+    "path": "div.pdp-banner-social > ul > li > a",
+    "text": "facebook",
+    "cutMin": 0,
+    "cutMax": 0
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 4,
+   "within": 8,
+   "off": 5,
+   "hidden": 0,
+   "missing": 4,
+   "errors": 0,
+   "requiredOff": 9
+  },
+  "required": false,
+  "errors": []
+ }
+}

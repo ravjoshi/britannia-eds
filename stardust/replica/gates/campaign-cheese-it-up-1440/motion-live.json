@@ -1,0 +1,75 @@
+{
+  "url": "https://www.britannia.co.in/campaign/cheese-it-up",
+  "width": 1440,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [],
+  "hoverSamples": [
+    {
+      "sel": ".main-wrapper a",
+      "changed": [
+        "self.transform",
+        "self.boxShadow"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(225, 20, 30)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, -4)",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(225, 20, 30)",
+          "boxShadow": "rgb(252, 124, 154) 0px 8px 8px -6.4px",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "div.main-wrapper > div.ProductBanner_product-banner__dMJZv.flex.flex-col-reverse > div.ProductBanner_product-banner-content__Wy0Wu > div.ProductBanner_cta_container__f67o_ > a.uppercase.Cta_cta__rlphv.ProductBanner_cta-button__Vx4xG",
+        "y": 108,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "div.main-wrapper > div.ProductBanner_product-banner__dMJZv.flex.flex-col-reverse > div.ProductBanner_product-banner-content__Wy0Wu > div.ProductBanner_cta_container__f67o_ > a.uppercase.Cta_cta__rlphv.ProductBanner_cta-button__Vx4xG",
+        "y": 108,
+        "dur": "0.3s"
+      }
+    ],
+    "classMutations": []
+  }
+}

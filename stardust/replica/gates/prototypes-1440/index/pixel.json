@@ -1,0 +1,261 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/index/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/index/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5012,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 45159,
+  "pct": 0.63,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/index/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5012,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.63,
+    "differingPixels": 45159,
+    "compared": {
+      "width": 1440,
+      "height": 5012,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5012,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.63,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/index-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/index-proposed.html",
+      "source": "https://www.britannia.co.in/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "7bf38124779f41d8",
+      "override": "74234e98afe7498f",
+      "units": "63ec956c46053a03",
+      "options": "faf5acd1dd9e54c8",
+      "reference": "2b366bf90745c233",
+      "archetype": "1b2e3b56667052d3",
+      "captures": "444e24b1a19db0ad",
+      "instruments": "19645e9845285b49",
+      "prototype": "b0928c077888a09e",
+      "page content": "a8e1a6eccd5d90ec"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 2,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 2,
+          "collapsed": 3,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 43,
+          "textNodes": 114,
+          "controls": 98,
+          "total": 2
+        },
+        "groups": [
+          {
+            "kind": "TEXT HIDDEN",
+            "advisory": false,
+            "n": 2,
+            "clipper": "p.news-card__copy",
+            "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+            "text": "the collaboration builds on the trending croissant-and-ice-c",
+            "cutMin": 15,
+            "cutMax": 15
+          },
+          {
+            "kind": "CONTROL COLLAPSED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "section.home-hero",
+            "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+            "text": "1",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 2,
+            "clipper": "h3.news-card__title",
+            "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > h3.news-card__title",
+            "text": "britannia treat croissant & havmor blockbuster team up for i",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 11,
+          "within": 43,
+          "off": 9,
+          "hidden": 0,
+          "missing": 19,
+          "errors": 0,
+          "requiredOff": 28
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T09:57:55.263Z"
+  }
+}

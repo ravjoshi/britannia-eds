@@ -1,0 +1,106 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T18:02:38.998Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 4,
+   "hiddenHeadings": 0,
+   "extraHeadings": 5,
+   "missingLinks": 11,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 13,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 4,
+   "findings": 33,
+   "structural": 12,
+   "missing": 15,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 3,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 38,
+   "textNodes": 128,
+   "controls": 98,
+   "total": 2
+  },
+  "groups": [
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 2,
+    "clipper": "div.news-card-copy",
+    "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+    "text": "every friend group has its own road-trip personalities, from",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "CONTROL COLLAPSED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.home-hero.block",
+    "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+    "text": "1",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.news-card-title",
+    "path": "article.news-card > div.news-card-content > div.news-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+    "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 3,
+   "controlHidden": 3,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 88,
+   "textNodes": 138,
+   "controls": 115,
+   "total": 6
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 3,
+   "requiredOff": 0
+  },
+  "required": false,
+  "errors": [
+   ".Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives_ — no visible unit on the served side (9 / 0 DOM matches)",
+   ".CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar — no visible unit on the served side (4 / 0 DOM matches)",
+   ".NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_new — no visible unit on the served side (8 / 0 DOM matches)"
+  ]
+ }
+}

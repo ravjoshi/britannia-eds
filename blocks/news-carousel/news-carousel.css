@@ -1,0 +1,319 @@
+/* news-carousel — lifted from stardust/prototypes/index.css (NewsAndMedia, NewsCard, Cta) +
+   canon sec-head / carousel modules, scoped under the block class. Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.news-carousel {
+  position: relative;
+  padding: clamp(88px, calc(88px + ((1vw - 3.75px) * 2.7184466019)), 130px) 0 clamp(24px, calc(24px + ((1vw - 3.75px) * 1.6828478964)), 50px);
+  background-color: var(--c-cream);
+}
+
+.news-carousel .news-carousel-head {
+  position: relative;
+  text-align: center;
+}
+
+.news-carousel .news-carousel-deco {
+  position: absolute;
+  top: clamp(-130px, calc(-88px + ((1vw - 3.75px) * -2.7184466019)), -88px);
+  left: 50%;
+  width: 9.375rem;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: darken;
+}
+
+.news-carousel .news-carousel-deco img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 150 / 111;
+  object-fit: cover;
+}
+
+@media (width >= 640px) {
+  .news-carousel .news-carousel-deco {
+    width: 0;
+    overflow: hidden;
+  }
+}
+
+.news-carousel .news-carousel-title {
+  margin-bottom: 1.5rem;
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: var(--fs-title);
+  line-height: var(--lh-title);
+  text-transform: uppercase;
+}
+
+.news-carousel .news-carousel-title :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+/* carousel */
+.news-carousel .news-carousel-carousel {
+  position: relative;
+  display: block;
+  padding: 20px 0;
+  overflow: hidden;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+@media (width >= 480px) {
+  .news-carousel .news-carousel-carousel {
+    margin-bottom: 5rem;
+  }
+}
+
+.news-carousel .news-carousel-list {
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.news-carousel .news-carousel-track {
+  position: relative;
+  top: 0;
+  left: 0;
+  display: flex;
+  margin-right: auto;
+  margin-left: 0;
+  transition: transform 0.5s linear;
+}
+
+.news-carousel .news-carousel-slide {
+  flex: 0 0 auto;
+  width: 100%;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+@media (width >= 768px) {
+  .news-carousel .news-carousel-slide {
+    width: 50%;
+  }
+}
+
+@media (width >= 1024px) {
+  .news-carousel .news-carousel-slide {
+    width: 33.3333%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-carousel .news-carousel-track {
+    transition: none;
+  }
+}
+
+/* news card */
+.news-carousel .news-card {
+  position: relative;
+  width: 280px;
+  margin: 0 auto;
+  border-radius: var(--radius-card);
+  background-color: #fff;
+  box-shadow: 0 5px 7px rgb(0 0 0 / 10%);
+  cursor: pointer;
+  transition: all 0.1s ease-in-out;
+}
+
+@media (width >= 640px) {
+  .news-carousel .news-card {
+    width: 300px;
+  }
+}
+
+@media (width >= 1024px) {
+  .news-carousel .news-card {
+    width: 385px;
+  }
+}
+
+.news-carousel .news-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 6;
+  width: 100%;
+  height: 100%;
+}
+
+.news-carousel .news-card-overlay:focus {
+  outline: 2px solid blue;
+}
+
+.news-carousel .news-card-img img {
+  width: 100%;
+  border-radius: 25px 25px 0 0;
+  aspect-ratio: 395 / 200;
+  object-fit: cover;
+}
+
+.news-carousel .news-card-content {
+  display: grid;
+  margin-top: -0.375rem;
+  border-radius: 0 0 1.5625rem 1.5625rem;
+  padding: clamp(15px, calc(15px + ((1vw - 3.75px) * 0.3236245955)), 20px);
+  color: var(--c-ink);
+}
+
+.news-carousel .news-card-title {
+  display: -webkit-box;
+  height: clamp(50px, calc(50px + ((1vw - 3.75px) * 1.6181229773)), 75px);
+  margin-bottom: clamp(6px, calc(6px + ((1vw - 3.75px) * 0.2588996764)), 10px);
+  overflow: hidden;
+  font-family: var(--f-display);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5177993528)), 24px);
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.news-carousel .news-card-title :is(h2, h3, h4) {
+  display: inline;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.news-carousel .news-card-copy {
+  height: 3.9375rem;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  font-size: 0.875rem;
+  line-height: 1.3125rem;
+  text-overflow: ellipsis;
+}
+
+.news-carousel .news-card-copy p {
+  margin: 0;
+}
+
+.news-carousel .news-card-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: clamp(9px, calc(9px + ((1vw - 3.75px) * 0.1941747573)), 12px);
+  font-weight: 600;
+}
+
+.news-carousel .news-card-link {
+  display: block;
+  width: 32px;
+}
+
+.news-carousel .news-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: clamp(26px, calc(26px + ((1vw - 3.75px) * 0.3883495146)), 32px);
+  height: clamp(26px, calc(26px + ((1vw - 3.75px) * 0.3883495146)), 32px);
+  border-radius: 50%;
+  background-color: #7fbd3f;
+}
+
+.news-carousel .news-card-icon img {
+  width: 12px;
+  height: 10px;
+}
+
+.news-carousel .news-card-date {
+  margin-right: 0.75rem;
+  text-transform: uppercase;
+}
+
+.news-carousel .news-card-date p {
+  margin: 0;
+}
+
+/* arrows (canon carousel module) */
+.news-carousel .news-carousel-arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  display: block;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.news-carousel .news-carousel-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.news-carousel .news-carousel-arrow:hover::before,
+.news-carousel .news-carousel-arrow:focus::before {
+  opacity: 1;
+}
+
+.news-carousel .news-carousel-arrow-prev {
+  left: 0;
+}
+
+.news-carousel .news-carousel-arrow-next {
+  right: 0;
+}
+
+.news-carousel .news-carousel-arrow-prev::before {
+  background-image: url("angle-left.svg");
+}
+
+.news-carousel .news-carousel-arrow-next::before {
+  background-image: url("angle-right.svg");
+}
+
+@media (width >= 768px) {
+  .news-carousel .news-carousel-arrow-prev {
+    left: 1.25rem;
+  }
+
+  .news-carousel .news-carousel-arrow-next {
+    right: 1.25rem;
+  }
+}
+
+/* View All News & Media — the site's red pill, at the CTA module's size */
+.news-carousel .news-carousel-cta {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.news-carousel .news-carousel-cta a:any-link {
+  width: clamp(300px, calc(300px + ((1vw - 3.75px) * 5.1779935275)), 380px);
+  padding: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.3883495146)), 24px);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.1294498382)), 18px);
+  line-height: 1.5;
+  transition: all 0.3s;
+}
+
+.news-carousel .news-carousel-cta a:hover {
+  box-shadow: 0 0.5em 0.5em -0.4em #fc7c9a;
+  opacity: 1;
+  transform: translateY(-0.25em);
+}

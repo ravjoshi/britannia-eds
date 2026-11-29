@@ -1,0 +1,186 @@
+/* blog-progress — Wisebite sub-navigation + reading-progress bar (prototype .blog-subnav,
+   .blog-progress; live: Tailwind utilities on the blog post page) */
+
+/* ---------- sub-navigation (in flow 60px; painted at 88px / 100px from the top, as on live) ---------- */
+.blog-progress .bp-subnav {
+  position: relative;
+  z-index: 4;
+  top: calc(88px - var(--nav-height));
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.blog-progress .bp-bar {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+}
+
+.blog-progress .bp-bar-desk {
+  display: none;
+  background: #ededed;
+}
+
+.blog-progress .bp-bar-mob {
+  display: flex;
+  background: #fff;
+}
+
+.blog-progress .bp-mcur {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: #fff;
+}
+
+.blog-progress .bp-label {
+  cursor: pointer;
+  transition-duration: 0.3s;
+}
+
+.blog-progress .bp-label:hover,
+.blog-progress .bp-label[aria-current] {
+  color: #ef4444;
+}
+
+.blog-progress .bp-bar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blog-progress .bp-bar-desk > ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 80px;
+}
+
+.blog-progress .bp-bar-desk li {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: var(--bp-dd-gap, 16px);
+}
+
+.blog-progress .bp-bar-desk li:has(ul) {
+  z-index: 1;
+}
+
+.blog-progress .bp-toggle {
+  display: block;
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.blog-progress .bp-toggle img {
+  width: auto;
+  height: 8px;
+}
+
+.blog-progress .bp-bar-desk li ul {
+  display: none;
+}
+
+/* mobile: the switcher opens the full list below the bar */
+.blog-progress .bp-subnav.is-open .bp-bar-desk {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  display: flex;
+  height: auto;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 10%);
+}
+
+.blog-progress .bp-subnav.is-open .bp-bar-desk > ul {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.blog-progress .bp-bar-desk li .bp-toggle[aria-expanded="true"] + ul {
+  position: absolute;
+  top: 28px;
+  right: -2vw;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 4px;
+  background: #ededed;
+  color: #000;
+  white-space: nowrap;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -2px rgb(0 0 0 / 10%);
+}
+
+@media (width >= 768px) {
+  .blog-progress .bp-subnav {
+    top: calc(100px - var(--nav-height));
+  }
+
+  .blog-progress .bp-bar-desk,
+  .blog-progress .bp-subnav.is-open .bp-bar-desk {
+    position: relative;
+    top: auto;
+    display: flex;
+    height: 60px;
+    padding: 0;
+    background: #ededed;
+    box-shadow: none;
+  }
+
+  .blog-progress .bp-subnav.is-open .bp-bar-desk > ul {
+    flex-direction: row;
+    gap: 80px;
+  }
+
+  .blog-progress .bp-bar-mob {
+    display: none;
+  }
+}
+
+/* ---------- reading progress (sticky under the fixed header) ---------- */
+.blog-progress .bp-progress {
+  position: relative;
+  z-index: 3;
+  height: 10px;
+}
+
+.blog-progress .bp-track {
+  width: 100%;
+  height: 10px;
+  background-color: #d5f2b7;
+}
+
+.blog-progress .bp-progress.is-stuck .bp-track {
+  position: fixed;
+  top: 90px;
+  left: 0;
+  right: 0;
+  z-index: 3;
+}
+
+.blog-progress .bp-fill {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background-color: rgb(127 189 63);
+  transform: scale(0, 1);
+  transform-origin: 0% center;
+}
+
+@media (width >= 1024px) {
+  .blog-progress .bp-progress.is-stuck .bp-track {
+    top: 100px;
+  }
+}

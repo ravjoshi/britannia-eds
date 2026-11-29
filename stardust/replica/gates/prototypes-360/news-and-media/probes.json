@@ -1,0 +1,57 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T10:03:03.018Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 8,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 2,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 58,
+   "controls": 52,
+   "total": 8
+  },
+  "groups": [
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 8,
+    "clipper": "p.nm-card__copy",
+    "path": "div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy",
+    "text": "the limited-period collaboration brings the croissant blockb",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 2,
+    "clipper": "h3.nm-card__title",
+    "path": "div.nm-grid > article.nm-card > div.nm-card__content > h3.nm-card__title",
+    "text": "two indulgences. one delicious bite: britannia treat croissa",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 8,
+   "within": 88,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

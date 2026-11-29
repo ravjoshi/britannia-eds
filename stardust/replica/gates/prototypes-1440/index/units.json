@@ -1,0 +1,2512 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T09:57:51.771Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/",
+  "at": "2026-11-27T08:31:05.487Z",
+  "docH": 5012
+ },
+ "eds": {
+  "url": "http://localhost:8791/index-proposed.html",
+  "at": "2026-11-27T09:57:51.627Z",
+  "docH": 5012
+ },
+ "results": [
+  {
+   "sel": ".Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > a > div.CampaignCard_brands-card__0tuU9.Intiavtes_brands-carousel-item__ofDHB"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide.initiatives__slide > a.campaign-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "back to top",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 256,
+        "y": 410,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 256,
+       "dy": 410,
+       "dw": -300,
+       "dh": -169,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:nutriplus",
+       "role": "heading",
+       "text": "nutriplus",
+       "edsText": "bourbonit season 2",
+       "byPosition": true,
+       "origin": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 36
+       },
+       "eds": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 36,
+        "sel": "h3.campaign-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/400",
+        "eds": "24/36/400"
+       }
+      },
+      {
+       "key": "text:get fit and get rewarded for it. only wi",
+       "role": "text",
+       "text": "get fit and get rewarded for it. only with the nutriplus app",
+       "edsText": "it’s baking time! jump into season 2 of bourbonit with chef ",
+       "byPosition": true,
+       "origin": {
+        "x": 32,
+        "y": 277,
+        "w": 276,
+        "h": 96
+       },
+       "eds": {
+        "x": 32,
+        "y": 277,
+        "w": 276,
+        "h": 77,
+        "sel": "p.campaign-card__copy",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -19,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 256,
+       "y": 410,
+       "w": 40,
+       "h": 40,
+       "absY": 2098,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "back to top",
+       "boxed": false,
+       "x": 256,
+       "y": 410,
+       "w": 40,
+       "h": 40,
+       "absY": 2098,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:back to top"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 10,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "eds": {
+       "x": 10,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > a > div.CampaignCard_brands-card__0tuU9.Intiavtes_brands-carousel-item__ofDHB"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide.initiatives__slide > a.campaign-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "back to top",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 256,
+        "y": 410,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 256,
+       "dy": 410,
+       "dw": -300,
+       "dh": -169,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:nutrichoice's diet planning chatbot",
+       "role": "heading",
+       "text": "nutrichoice's diet planning chatbot",
+       "edsText": "wisebite",
+       "byPosition": true,
+       "origin": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 72
+       },
+       "eds": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 36,
+        "sel": "h3.campaign-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -36,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/400",
+        "eds": "24/36/400"
+       }
+      },
+      {
+       "key": "text:get a free, personalised diet plan from ",
+       "role": "text",
+       "text": "get a free, personalised diet plan from celebrity nutritioni",
+       "edsText": "not all delightful things are bad for you! smart snacking ca",
+       "byPosition": true,
+       "origin": {
+        "x": 32,
+        "y": 313,
+        "w": 276,
+        "h": 96
+       },
+       "eds": {
+        "x": 32,
+        "y": 277,
+        "w": 276,
+        "h": 58,
+        "sel": "p.campaign-card__copy",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -36,
+       "dw": 0,
+       "dh": -38,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 256,
+       "y": 414,
+       "w": 40,
+       "h": 40,
+       "absY": 2102,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "back to top",
+       "boxed": false,
+       "x": 256,
+       "y": 414,
+       "w": 40,
+       "h": 40,
+       "absY": 2102,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:back to top"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 370,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "eds": {
+       "x": 370,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 1,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > a > div.CampaignCard_brands-card__0tuU9.Intiavtes_brands-carousel-item__ofDHB"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide.initiatives__slide > a.campaign-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "back to top",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 256,
+        "y": 410,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 256,
+       "dy": 410,
+       "dw": -300,
+       "dh": -169,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:britannia snackinc",
+       "role": "heading",
+       "text": "britannia snackinc",
+       "edsText": "britannia a-eye",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 36
+       },
+       "eds": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 36,
+        "sel": "h3.campaign-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/400",
+        "eds": "24/36/400"
+       }
+      },
+      {
+       "key": "text:party-starter alert! we love helping you",
+       "role": "text",
+       "text": "party-starter alert! we love helping you snack and now we’d ",
+       "edsText": "this helps users to scan their surroundings and packs throug",
+       "byPosition": true,
+       "origin": {
+        "x": 32,
+        "y": 277,
+        "w": 276,
+        "h": 96
+       },
+       "eds": {
+        "x": 32,
+        "y": 277,
+        "w": 276,
+        "h": 115,
+        "sel": "p.campaign-card__copy",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 19,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 256,
+       "y": 410,
+       "w": 40,
+       "h": 40,
+       "absY": 2098,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "back to top",
+       "boxed": false,
+       "x": 256,
+       "y": 410,
+       "w": 40,
+       "h": 40,
+       "absY": 2098,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:back to top"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "eds": {
+       "x": 730,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > a > div.CampaignCard_brands-card__0tuU9.Intiavtes_brands-carousel-item__ofDHB"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide.initiatives__slide > a.campaign-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "back to top",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 340,
+        "h": 209
+       },
+       "eds": {
+        "x": 256,
+        "y": 410,
+        "w": 40,
+        "h": 40,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 256,
+       "dy": 410,
+       "dw": -300,
+       "dh": -169,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:cheese it up!",
+       "role": "heading",
+       "text": "cheese it up!",
+       "edsText": "har pocket ab dustbin",
+       "byPosition": true,
+       "origin": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 36
+       },
+       "eds": {
+        "x": 32,
+        "y": 241,
+        "w": 276,
+        "h": 36,
+        "sel": "h3.campaign-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/36/400",
+        "eds": "24/36/400"
+       }
+      },
+      {
+       "key": "text:it’s not easy being really cheesy. but w",
+       "role": "text",
+       "text": "it’s not easy being really cheesy. but we tried, just for yo",
+       "edsText": "get your hands dirty for the cleanest of causes. because tac",
+       "byPosition": true,
+       "origin": {
+        "x": 32,
+        "y": 277,
+        "w": 276,
+        "h": 96
+       },
+       "eds": {
+        "x": 32,
+        "y": 277,
+        "w": 276,
+        "h": 115,
+        "sel": "p.campaign-card__copy",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 19,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 256,
+       "y": 410,
+       "w": 40,
+       "h": 40,
+       "absY": 2098,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "back to top",
+       "boxed": false,
+       "x": 256,
+       "y": 410,
+       "w": 40,
+       "h": 40,
+       "absY": 2098,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:back to top"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1090,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "eds": {
+       "x": 1090,
+       "y": 1688,
+       "w": 340,
+       "h": 490
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.CulturePillars_container__V2_qb > div.grid.grid-cols-1 > div.rounded-3xl.overflow-hidden"
+     },
+     "eds": {
+      "path": "div.pillars__container > div.pillars__grid > a.pillar"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:invi ting",
+       "role": "heading",
+       "text": "invi ting",
+       "edsText": "invi ting",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 366,
+        "w": 78,
+        "h": 41
+       },
+       "eds": {
+        "x": 32,
+        "y": 366,
+        "w": 78,
+        "h": 41,
+        "sel": "h3.pillar__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      },
+      {
+       "key": "text:ting",
+       "role": "text",
+       "text": "ting",
+       "edsText": "ting",
+       "byPosition": false,
+       "origin": {
+        "x": 69,
+        "y": 369,
+        "w": 42,
+        "h": 33
+       },
+       "eds": {
+        "x": 69,
+        "y": 369,
+        "w": 42,
+        "h": 33,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.Card_card__CPZd3",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 439,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "box:span.Card_card__CPZd3#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.object-cover",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 431,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img.object-cover#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "eds": {
+       "x": 20,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.CulturePillars_container__V2_qb > div.grid.grid-cols-1 > div.rounded-3xl.overflow-hidden"
+     },
+     "eds": {
+      "path": "div.pillars__container > div.pillars__grid > a.pillar"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:igni ting",
+       "role": "heading",
+       "text": "igni ting",
+       "edsText": "igni ting",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 366,
+        "w": 79,
+        "h": 41
+       },
+       "eds": {
+        "x": 32,
+        "y": 366,
+        "w": 79,
+        "h": 41,
+        "sel": "h3.pillar__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      },
+      {
+       "key": "text:ting",
+       "role": "text",
+       "text": "ting",
+       "edsText": "ting",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 369,
+        "w": 42,
+        "h": 33
+       },
+       "eds": {
+        "x": 70,
+        "y": 369,
+        "w": 42,
+        "h": 33,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.Card_card__CPZd3",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 439,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "box:span.Card_card__CPZd3#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.object-cover",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 431,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img.object-cover#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 378,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "eds": {
+       "x": 378,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.CulturePillars_container__V2_qb > div.grid.grid-cols-1 > div.rounded-3xl.overflow-hidden"
+     },
+     "eds": {
+      "path": "div.pillars__container > div.pillars__grid > a.pillar"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:crea ting",
+       "role": "heading",
+       "text": "crea ting",
+       "edsText": "crea ting",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 366,
+        "w": 87,
+        "h": 41
+       },
+       "eds": {
+        "x": 32,
+        "y": 366,
+        "w": 87,
+        "h": 41,
+        "sel": "h3.pillar__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      },
+      {
+       "key": "text:ting",
+       "role": "text",
+       "text": "ting",
+       "edsText": "ting",
+       "byPosition": false,
+       "origin": {
+        "x": 78,
+        "y": 369,
+        "w": 42,
+        "h": 33
+       },
+       "eds": {
+        "x": 78,
+        "y": 369,
+        "w": 42,
+        "h": 33,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.Card_card__CPZd3",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 439,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "box:span.Card_card__CPZd3#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.object-cover",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 431,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img.object-cover#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 735,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "eds": {
+       "x": 735,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.CulturePillars_container__V2_qb > div.grid.grid-cols-1 > div.rounded-3xl.overflow-hidden"
+     },
+     "eds": {
+      "path": "div.pillars__container > div.pillars__grid > a.pillar"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 431,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:respec ting",
+       "role": "heading",
+       "text": "respec ting",
+       "edsText": "respec ting",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 366,
+        "w": 110,
+        "h": 41
+       },
+       "eds": {
+        "x": 32,
+        "y": 366,
+        "w": 110,
+        "h": 41,
+        "sel": "h3.pillar__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      },
+      {
+       "key": "text:ting",
+       "role": "text",
+       "text": "ting",
+       "edsText": "ting",
+       "byPosition": false,
+       "origin": {
+        "x": 101,
+        "y": 369,
+        "w": 42,
+        "h": 33
+       },
+       "eds": {
+        "x": 101,
+        "y": 369,
+        "w": 42,
+        "h": 33,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "27/41/400",
+        "eds": "27/41/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.Card_card__CPZd3",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 439,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "box:span.Card_card__CPZd3#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.object-cover",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 327,
+       "h": 431,
+       "absY": 2883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img.object-cover#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1093,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "eds": {
+       "x": 1093,
+       "y": 2883,
+       "w": 327,
+       "h": 439
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_news-card__CteZF=.news__carousel .news-card",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide.news__slide > article.news-card"
+     },
+     "rows": [
+      {
+       "key": "link:a.NewsCard_link-overlay__LKmOf#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 403
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 403,
+        "sel": "a.news-card__overlay",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover.rounded-[25px_25px_0_0]#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 195
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 195,
+        "sel": "img.news-card__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:britannia bourbon & bombay sweet shop br",
+       "role": "heading",
+       "text": "britannia bourbon & bombay sweet shop bring back bourbon cho",
+       "edsText": "britannia treat croissant & havmor blockbuster team up for i",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 207,
+        "w": 348,
+        "h": 67
+       },
+       "eds": {
+        "x": 18,
+        "y": 207,
+        "w": 348,
+        "h": 67,
+        "sel": "h3.news-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/32/400",
+        "eds": "22/32/400"
+       }
+      },
+      {
+       "key": "text:after winning over chocolate and mithai ",
+       "role": "text",
+       "text": "after winning over chocolate and mithai lovers last ganesh c",
+       "edsText": "the collaboration builds on the trending croissant-and-ice-c",
+       "byPosition": true,
+       "origin": {
+        "x": 18,
+        "y": 283,
+        "w": 348,
+        "h": 63
+       },
+       "eds": {
+        "x": 18,
+        "y": 283,
+        "w": 348,
+        "h": 63,
+        "sel": "p.news-card__copy",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "link:a.NewsCard_link__3E7xi#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 354,
+        "w": 32,
+        "h": 30
+       },
+       "eds": {
+        "x": 18,
+        "y": 354,
+        "w": 32,
+        "h": 30,
+        "sel": "a.news-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "box:span.RightArrowIcon_icon-wrapper__hCQhI.RightArrowIcon_green__LwXiS#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 354,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 18,
+        "y": 354,
+        "w": 30,
+        "h": 30,
+        "sel": "span.news-card__icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "text:14-sep-2026",
+       "role": "text",
+       "text": "14-sep-2026",
+       "edsText": "25-sep-2026",
+       "byPosition": true,
+       "origin": {
+        "x": 286,
+        "y": 361,
+        "w": 69,
+        "h": 17
+       },
+       "eds": {
+        "x": 284,
+        "y": 361,
+        "w": 71,
+        "h": 17,
+        "sel": "p.news-card__date",
+        "role": "text"
+       },
+       "dx": -2,
+       "dy": 0,
+       "dw": 2,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "read more about britannia treat croissant & havmor blockbust",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 364,
+        "w": 12,
+        "h": 10
+       },
+       "eds": {
+        "x": 28,
+        "y": 364,
+        "w": 12,
+        "h": 10,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "read more about britannia bourbon & bombay sweet shop bring ",
+       "boxed": false,
+       "x": 28,
+       "y": 364,
+       "w": 12,
+       "h": 10,
+       "absY": 4056,
+       "hidden": false,
+       "fs": 11,
+       "lh": 17,
+       "fw": "600",
+       "color": "rgb(43, 43, 43)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:read more about britannia bourbon & bomb"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 48,
+       "y": 3692,
+       "w": 385,
+       "h": 403
+      },
+      "eds": {
+       "x": 52,
+       "y": 3692,
+       "w": 385,
+       "h": 403
+      },
+      "dx": 4,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide.news__slide > article.news-card"
+     },
+     "rows": [
+      {
+       "key": "link:a.NewsCard_link-overlay__LKmOf#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 403
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 403,
+        "sel": "a.news-card__overlay",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover.rounded-[25px_25px_0_0]#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 195
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 195,
+        "sel": "img.news-card__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:culture, not code: britannia's puneet da",
+       "role": "heading",
+       "text": "culture, not code: britannia's puneet das on what really bui",
+       "edsText": "from the planner to the foodie, 7 road trip personalities & ",
+       "byPosition": true,
+       "origin": {
+        "x": 18,
+        "y": 207,
+        "w": 348,
+        "h": 67
+       },
+       "eds": {
+        "x": 18,
+        "y": 207,
+        "w": 348,
+        "h": 67,
+        "sel": "h3.news-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/32/400",
+        "eds": "22/32/400"
+       }
+      },
+      {
+       "key": "text:at the pitch cmo summit 2026, the britan",
+       "role": "text",
+       "text": "at the pitch cmo summit 2026, the britannia cmo emphasised t",
+       "edsText": "every friend group has its own road-trip personalities, from",
+       "byPosition": true,
+       "origin": {
+        "x": 18,
+        "y": 283,
+        "w": 348,
+        "h": 63
+       },
+       "eds": {
+        "x": 18,
+        "y": 283,
+        "w": 348,
+        "h": 63,
+        "sel": "p.news-card__copy",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "link:a.NewsCard_link__3E7xi#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 354,
+        "w": 32,
+        "h": 30
+       },
+       "eds": {
+        "x": 18,
+        "y": 354,
+        "w": 32,
+        "h": 30,
+        "sel": "a.news-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "box:span.RightArrowIcon_icon-wrapper__hCQhI.RightArrowIcon_green__LwXiS#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 354,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 18,
+        "y": 354,
+        "w": 30,
+        "h": 30,
+        "sel": "span.news-card__icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "text:09-sep-2026",
+       "role": "text",
+       "text": "09-sep-2026",
+       "edsText": "22-sep-2026",
+       "byPosition": true,
+       "origin": {
+        "x": 283,
+        "y": 361,
+        "w": 71,
+        "h": 17
+       },
+       "eds": {
+        "x": 284,
+        "y": 361,
+        "w": 70,
+        "h": 17,
+        "sel": "p.news-card__date",
+        "role": "text"
+       },
+       "dx": 1,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "read more about from the planner to the foodie, 7 road trip ",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 364,
+        "w": 12,
+        "h": 10
+       },
+       "eds": {
+        "x": 28,
+        "y": 364,
+        "w": 12,
+        "h": 10,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "read more about culture, not code: britannia's puneet das on",
+       "boxed": false,
+       "x": 28,
+       "y": 364,
+       "w": 12,
+       "h": 10,
+       "absY": 4056,
+       "hidden": false,
+       "fs": 11,
+       "lh": 17,
+       "fw": "600",
+       "color": "rgb(43, 43, 43)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:read more about culture, not code: brita"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 528,
+       "y": 3692,
+       "w": 385,
+       "h": 403
+      },
+      "eds": {
+       "x": 532,
+       "y": 3692,
+       "w": 385,
+       "h": 403
+      },
+      "dx": 4,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide.news__slide > article.news-card"
+     },
+     "rows": [
+      {
+       "key": "link:a.NewsCard_link-overlay__LKmOf#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 403
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 403,
+        "sel": "a.news-card__overlay",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover.rounded-[25px_25px_0_0]#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 195
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 195,
+        "sel": "img.news-card__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:britannia milk bikis explores tamil nadu",
+       "role": "heading",
+       "text": "britannia milk bikis explores tamil nadu’s ‘poo potta’ biscu",
+       "edsText": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+       "byPosition": true,
+       "origin": {
+        "x": 18,
+        "y": 207,
+        "w": 348,
+        "h": 67
+       },
+       "eds": {
+        "x": 18,
+        "y": 207,
+        "w": 348,
+        "h": 67,
+        "sel": "h3.news-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/32/400",
+        "eds": "22/32/400"
+       }
+      },
+      {
+       "key": "text:the ritual has led consumers to call it ",
+       "role": "text",
+       "text": "the ritual has led consumers to call it ‘poo potta border bi",
+       "edsText": "during this indulgence, we relished the soft, fudgy interior",
+       "byPosition": true,
+       "origin": {
+        "x": 18,
+        "y": 283,
+        "w": 348,
+        "h": 63
+       },
+       "eds": {
+        "x": 18,
+        "y": 283,
+        "w": 348,
+        "h": 63,
+        "sel": "p.news-card__copy",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "link:a.NewsCard_link__3E7xi#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 354,
+        "w": 32,
+        "h": 30
+       },
+       "eds": {
+        "x": 18,
+        "y": 354,
+        "w": 32,
+        "h": 30,
+        "sel": "a.news-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "box:span.RightArrowIcon_icon-wrapper__hCQhI.RightArrowIcon_green__LwXiS#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 354,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 18,
+        "y": 354,
+        "w": 30,
+        "h": 30,
+        "sel": "span.news-card__icon",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "text:09-sep-2026",
+       "role": "text",
+       "text": "09-sep-2026",
+       "edsText": "22-sep-2026",
+       "byPosition": true,
+       "origin": {
+        "x": 283,
+        "y": 361,
+        "w": 71,
+        "h": 17
+       },
+       "eds": {
+        "x": 284,
+        "y": 361,
+        "w": 70,
+        "h": 17,
+        "sel": "p.news-card__date",
+        "role": "text"
+       },
+       "dx": 1,
+       "dy": 0,
+       "dw": -1,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "read more about ganeshotsav 2026: chocolate lovers can indul",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 364,
+        "w": 12,
+        "h": 10
+       },
+       "eds": {
+        "x": 28,
+        "y": 364,
+        "w": 12,
+        "h": 10,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/17/600",
+        "eds": "11/17/600"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "read more about britannia milk bikis explores tamil nadu’s ‘",
+       "boxed": false,
+       "x": 28,
+       "y": 364,
+       "w": 12,
+       "h": 10,
+       "absY": 4056,
+       "hidden": false,
+       "fs": 11,
+       "lh": 17,
+       "fw": "600",
+       "color": "rgb(43, 43, 43)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:read more about britannia milk bikis exp"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1008,
+       "y": 3692,
+       "w": 385,
+       "h": 403
+      },
+      "eds": {
+       "x": 1012,
+       "y": 3692,
+       "w": 385,
+       "h": 403
+      },
+      "dx": 4,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 43,
+  "off": 9,
+  "hidden": 0,
+  "missing": 19,
+  "errors": 0,
+  "requiredOff": 28
+ }
+}

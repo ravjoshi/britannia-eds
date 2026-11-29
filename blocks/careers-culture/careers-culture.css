@@ -1,0 +1,448 @@
+/* careers-culture — live Culture_* tab cards / accordion + CarouselSlick rails
+   (lifted from stardust/prototypes/careers.css § Culture and canon.css § carousel) */
+.careers-culture {
+  display: flex;
+  flex-direction: column;
+  margin-right: auto;
+  margin-left: auto;
+  overflow: hidden;
+}
+
+/* next/image intrinsic frame */
+.careers-culture .nimg {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.careers-culture .nimg-sizer {
+  display: block;
+  max-width: 100%;
+}
+
+.careers-culture .nimg-sizer img {
+  display: block;
+  max-width: 100%;
+}
+
+.careers-culture .nimg picture img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 0;
+  height: 0;
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  object-fit: cover;
+}
+
+/* ---- tab cards (>= 640px) ---- */
+.careers-culture .careers-culture-tabs {
+  display: none;
+  justify-content: space-between;
+  max-width: 102.5rem;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.careers-culture .cr-tab {
+  max-width: 22rem;
+  padding: 0 0.625rem;
+  border-bottom: 5px solid transparent;
+  border-radius: 0.625rem 0.625rem 0 0;
+  background: transparent;
+  color: var(--c-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.careers-culture .cr-tab.is-active {
+  border-color: var(--c-red);
+}
+
+.careers-culture .cr-tab-card {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  margin-bottom: 0.625rem;
+  border-radius: 1.5625rem;
+  box-shadow: 0 5px 7px rgb(0 0 0 / 10%);
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.1s ease-in-out;
+}
+
+.careers-culture .cr-tab-card:hover {
+  border: 0;
+  transform: scale(1.04);
+}
+
+.careers-culture .cr-tab-card::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 50%;
+  background: transparent linear-gradient(180deg, transparent, #000) 0 0 no-repeat padding-box;
+}
+
+.careers-culture .cr-tab-img {
+  display: block;
+  height: 100%;
+  margin-bottom: 0.625rem;
+}
+
+.careers-culture .cr-tab-img .nimg {
+  width: 100%;
+  height: 100%;
+}
+
+.careers-culture .cr-tab-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  display: block;
+  margin-bottom: 0.625rem;
+  padding: 0 10px;
+  color: #fff;
+}
+
+.careers-culture .cr-tab-body :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--f-display);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 1.0356)), 32px);
+  text-transform: uppercase;
+}
+
+.careers-culture .cr-tab:hover .cr-tab-body :is(h1, h2, h3, h4, h5, h6),
+.careers-culture .cr-tab.is-active .cr-tab-body :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--c-red);
+  text-decoration: none;
+}
+
+.careers-culture .cr-tab-body p {
+  display: none;
+  font-size: clamp(12px, calc(12px + ((1vw - 3.75px) * 0.2589)), 16px);
+  line-height: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.3883)), 26px);
+}
+
+/* ---- panels ---- */
+.careers-culture .careers-culture-content {
+  padding: 0;
+  background-color: #fff;
+  box-shadow: 0 0 1.25rem rgb(0 0 0 / 16.1%);
+}
+
+.careers-culture .cr-item {
+  color: var(--c-ink);
+}
+
+/* live `.cr-item h3` / `.cr-item p` reach the accordion heads and the panel copy alike */
+.careers-culture .cr-acc-title :is(h1, h2, h3, h4, h5, h6),
+.careers-culture .careers-culture-copy :is(h1, h2, h3, h4, h5, h6),
+.careers-culture .careers-culture-inner-title {
+  margin-bottom: clamp(10px, calc(10px + ((1vw - 3.75px) * 1.2945)), 30px);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7767)), 32px);
+  line-height: clamp(25px, calc(25px + ((1vw - 3.75px) * 0.9709)), 40px);
+}
+
+.careers-culture .careers-culture-inner-title :is(h4, h5, h6) {
+  margin: 0;
+}
+
+.careers-culture .cr-acc-desc p,
+.careers-culture .careers-culture-copy p {
+  max-width: 50.625rem;
+  margin: 0 auto clamp(20px, calc(20px + ((1vw - 3.75px) * 1.1974)), 38.5px);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5178)), 24px);
+  line-height: clamp(26px, calc(26px + ((1vw - 3.75px) * 0.8414)), 39px);
+}
+
+.careers-culture .cr-acc {
+  display: block;
+  padding: 1.25rem clamp(24px, calc(24px + ((1vw - 3.75px) * 1.0356)), 40px) 1.5625rem;
+  border-bottom: 1px solid hsl(0deg 0% 44% / 20%);
+  background-color: #fffdf7;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.careers-culture .cr-acc.is-active {
+  border-bottom: 1px solid hsl(0deg 0% 44% / 0%);
+  background-color: #fff;
+}
+
+.careers-culture .cr-acc-title :is(h1, h2, h3, h4, h5, h6) {
+  display: flex;
+  align-items: center;
+  color: var(--c-ink);
+  font-family: var(--f-display);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.careers-culture .cr-acc-title :is(h1, h2, h3, h4, h5, h6)::before {
+  content: "+";
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-right: 0.8125rem;
+  border: 1px solid var(--c-red);
+  border-radius: 50%;
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: 2rem;
+}
+
+.careers-culture .cr-acc.is-active .cr-acc-title :is(h1, h2, h3, h4, h5, h6)::before {
+  content: "-";
+}
+
+.careers-culture .cr-panel {
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 0 clamp(0px, calc(20px + ((1vw - 3.75px) * -1.2945)), 20px) clamp(0px, calc(17px + ((1vw - 3.75px) * -1.1003)), 17px);
+}
+
+.careers-culture .cr-panel.is-hidden {
+  display: none;
+}
+
+.careers-culture .careers-culture-inner-title {
+  font-family: var(--f-display);
+  text-transform: uppercase;
+}
+
+/* ---- card rail (live slick: CarouselSlick_carousel + Culture_card-carousel-wrap) ---- */
+.careers-culture .carousel {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  padding-bottom: clamp(0px, calc(48px + ((1vw - 3.75px) * -3.1068)), 48px);
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.careers-culture .carousel-list {
+  position: relative;
+  display: block;
+  overflow: visible;
+  margin: 0;
+  padding: 0;
+  container-type: inline-size;
+}
+
+.careers-culture .carousel-track {
+  position: relative;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: max-content;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.careers-culture .carousel-slide {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: center;
+  width: round(up, 100cqw, 1px);
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+.careers-culture .carousel-arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  display: block;
+  overflow: hidden;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.careers-culture .carousel-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.careers-culture .carousel-arrow:hover::before,
+.careers-culture .carousel-arrow:focus::before {
+  opacity: 1;
+}
+
+.careers-culture .carousel-arrow.is-disabled::before {
+  opacity: 0.25;
+}
+
+.careers-culture .carousel-arrow-prev {
+  left: 0;
+}
+
+.careers-culture .carousel-arrow-next {
+  right: 0;
+}
+
+.careers-culture .carousel-arrow-prev::before {
+  background-image: url("angle-left.svg");
+}
+
+.careers-culture .carousel-arrow-next::before {
+  background-image: url("angle-right.svg");
+}
+
+.careers-culture .cr-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+}
+
+.careers-culture .cr-card:hover {
+  transform: scale(1.04);
+}
+
+.careers-culture .cr-card-link {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  border-radius: clamp(15px, calc(15px + ((1vw - 3.75px) * 0.9709)), 30px);
+  background-color: var(--c-ink);
+  cursor: pointer;
+}
+
+.careers-culture .cr-card-img {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.careers-culture .cr-card-text {
+  display: block;
+  color: hsl(0deg 0% 100% / 90%);
+  font-family: var(--f-display);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.6472)), 30px);
+  text-align: center;
+}
+
+/* the live label span is the padded box: the authored label (p, or the bare cell) carries it */
+.careers-culture .cr-card-text :is(p, div) {
+  display: block;
+  height: clamp(75px, calc(75px + ((1vw - 3.75px) * 3.2362)), 125px);
+  margin: 0;
+  padding: clamp(11px, calc(11px + ((1vw - 3.75px) * 0.9061)), 25px) clamp(12px, calc(12px + ((1vw - 3.75px) * 0.8414)), 25px) clamp(11px, calc(11px + ((1vw - 3.75px) * 0.6472)), 21px);
+}
+
+.careers-culture .cr-card-launch {
+  position: absolute;
+  right: -16px;
+  bottom: -3px;
+  display: block;
+  width: clamp(30px, calc(30px + ((1vw - 3.75px) * 1.2945)), 50px);
+  height: clamp(30px, calc(30px + ((1vw - 3.75px) * 1.2945)), 50px);
+  border-radius: 50%;
+  background: #fdd700 url("plus.svg") 50% 50% no-repeat;
+  background-size: clamp(11px, calc(11px + ((1vw - 3.75px) * 0.6667)), 21.3px);
+  cursor: pointer;
+}
+
+@media (width >= 640px) {
+  .careers-culture .careers-culture-tabs {
+    display: flex;
+  }
+
+  .careers-culture .cr-acc {
+    display: none;
+  }
+
+  .careers-culture .cr-acc-desc p,
+  .careers-culture .careers-culture-copy p {
+    text-align: center;
+  }
+
+  .careers-culture .cr-panel,
+  .careers-culture .careers-culture-inner-title {
+    text-align: center;
+  }
+
+  .careers-culture .carousel-slide {
+    width: round(up, 50cqw, 1px);
+  }
+
+  .careers-culture .cr-card-text {
+    text-align: left;
+  }
+}
+
+@media (width >= 768px) {
+  .careers-culture .cr-tab-body {
+    padding: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5178)), 24px);
+  }
+
+  .careers-culture .cr-tab-body :is(h1, h2, h3, h4, h5, h6) {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid #fff;
+  }
+
+  .careers-culture .cr-tab-body p {
+    display: block;
+  }
+}
+
+@media (width >= 1024px) {
+  .careers-culture .careers-culture-content {
+    padding: clamp(0px, calc(0px + ((1vw - 3.75px) * 3.8835)), 60px) clamp(0px, calc(0px + ((1vw - 3.75px) * 1.9417)), 30px) clamp(0px, calc(0px + ((1vw - 3.75px) * 2.589)), 40px);
+  }
+
+  .careers-culture .carousel-slide {
+    width: round(up, 25cqw, 1px);
+  }
+
+  .careers-culture .carousel-arrow {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .careers-culture .cr-tab,
+  .careers-culture .cr-tab-card,
+  .careers-culture .cr-card,
+  .careers-culture .carousel-track {
+    transition: none;
+  }
+}

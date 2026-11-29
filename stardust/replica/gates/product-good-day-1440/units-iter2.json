@@ -1,0 +1,1039 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T08:55:36.397Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/product/good-day",
+  "at": "2026-11-27T08:55:22.645Z",
+  "docH": 3222
+ },
+ "eds": {
+  "url": "http://localhost:8791/product-good-day-proposed.html",
+  "at": "2026-11-27T08:55:36.311Z",
+  "docH": 3222
+ },
+ "results": [
+  {
+   "sel": ".BrandCampaigns_card-item__7cXVj=.pdp-tale",
+   "family": "product-tale-card",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -170,
+       "dy": -81,
+       "dw": 339,
+       "dh": 170,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "play",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 189,
+        "y": 101,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:good day chocochip cookies | hindi",
+       "role": "text",
+       "text": "good day chocochip cookies | hindi",
+       "edsText": "good day chocochip cookies | hindi",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30
+       },
+       "eds": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 299,
+       "absY": 1731,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1731,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img#4"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 42,
+       "y": 1711,
+       "w": 439,
+       "h": 320
+      },
+      "eds": {
+       "x": 42,
+       "y": 1711,
+       "w": 439,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "play",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 189,
+        "y": 101,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "screenshot 2022-08-11 at 12.07.23 am.png",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -170,
+       "dy": -81,
+       "dw": 339,
+       "dh": 170,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:good day cashew cookies | hindi",
+       "role": "text",
+       "text": "good day cashew cookies | hindi",
+       "edsText": "good day cashew cookies | hindi",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30
+       },
+       "eds": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 218,
+       "absY": 1731,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "screenshot 2022-08-11 at 12.07.23 am.png",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1731,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:screenshot 2022-08-11 at 12.07.23 am.png"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 501,
+       "y": 1711,
+       "w": 439,
+       "h": 320
+      },
+      "eds": {
+       "x": 501,
+       "y": 1711,
+       "w": 439,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "play",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 189,
+        "y": 101,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "screenshot 2022-08-11 at 12.09.00 am.png",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -170,
+       "dy": -81,
+       "dw": 339,
+       "dh": 170,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:good day cashew cookies | hindi",
+       "role": "text",
+       "text": "good day cashew cookies | hindi",
+       "edsText": "good day cashew cookies | hindi",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30
+       },
+       "eds": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 215,
+       "absY": 1731,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "screenshot 2022-08-11 at 12.09.00 am.png",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1731,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:screenshot 2022-08-11 at 12.09.00 am.png"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 960,
+       "y": 1711,
+       "w": 439,
+       "h": 320
+      },
+      "eds": {
+       "x": 959,
+       "y": 1711,
+       "w": 439,
+       "h": 320
+      },
+      "dx": -1,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".RelatedBrand_brand-item__FIBmH=.pdp-brand",
+   "family": "product-related-brand",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 194
+       },
+       "eds": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 194,
+        "sel": "a.pdp-brand__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:milk bikis",
+       "role": "heading",
+       "text": "milk bikis",
+       "edsText": "milk bikis",
+       "byPosition": false,
+       "origin": {
+        "x": 70,
+        "y": 18,
+        "w": 110,
+        "h": 42
+       },
+       "eds": {
+        "x": 70,
+        "y": 18,
+        "w": 110,
+        "h": 42,
+        "sel": "h3.pdp-brand__name.u-display",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "britannia milk bikis biscuits",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.object-contain",
+       "text": "britannia milk bikis biscuits",
+       "boxed": false,
+       "x": 50,
+       "y": 72,
+       "w": 150,
+       "h": 100,
+       "absY": 2359,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:britannia milk bikis biscuits"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 2287,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 135,
+       "y": 2287,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 194
+       },
+       "eds": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 194,
+        "sel": "a.pdp-brand__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:marie gold",
+       "role": "heading",
+       "text": "marie gold",
+       "edsText": "marie gold",
+       "byPosition": false,
+       "origin": {
+        "x": 64,
+        "y": 18,
+        "w": 122,
+        "h": 42
+       },
+       "eds": {
+        "x": 64,
+        "y": 18,
+        "w": 122,
+        "h": 42,
+        "sel": "h3.pdp-brand__name.u-display",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "britannia marie gold biscuit alt new",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.object-contain",
+       "text": "britannia marie gold biscuit alt new",
+       "boxed": false,
+       "x": 50,
+       "y": 72,
+       "w": 150,
+       "h": 100,
+       "absY": 2359,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:britannia marie gold biscuit alt new"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 595,
+       "y": 2287,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 595,
+       "y": 2287,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel__track > div.carousel__slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 194
+       },
+       "eds": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 194,
+        "sel": "a.pdp-brand__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:nutrichoice",
+       "role": "heading",
+       "text": "nutrichoice",
+       "edsText": "nutrichoice",
+       "byPosition": false,
+       "origin": {
+        "x": 57,
+        "y": 18,
+        "w": 135,
+        "h": 42
+       },
+       "eds": {
+        "x": 57,
+        "y": 18,
+        "w": 135,
+        "h": 42,
+        "sel": "h3.pdp-brand__name.u-display",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.object-contain",
+       "text": "",
+       "boxed": false,
+       "x": 50,
+       "y": 72,
+       "w": 150,
+       "h": 100,
+       "absY": 2359,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img.object-contain#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1055,
+       "y": 2287,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 1055,
+       "y": 2287,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 15,
+  "off": 3,
+  "hidden": 0,
+  "missing": 9,
+  "errors": 0,
+  "requiredOff": 12
+ }
+}

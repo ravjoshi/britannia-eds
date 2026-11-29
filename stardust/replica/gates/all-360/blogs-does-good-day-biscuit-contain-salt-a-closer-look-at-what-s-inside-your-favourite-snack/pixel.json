@@ -1,0 +1,311 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5558,
+    "mode": "overlap"
+  },
+  "heightDelta": 21,
+  "differingPixels": 264131,
+  "pct": 13.2,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.68,
+  "textBoxes": 146,
+  "textPixels": 474117,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 16
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 28
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 29.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 21.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 19
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 12.6
+    },
+    {
+      "y0": 5500,
+      "y1": 5558,
+      "pct": 8.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.02,
+    "differingPixels": 40696,
+    "compared": {
+      "width": 360,
+      "height": 5605,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 946,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1050,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 1508,
+        "shift": -22,
+        "cumulative": -22
+      },
+      {
+        "y": 2358,
+        "shift": -23,
+        "cumulative": -45
+      },
+      {
+        "y": 2903,
+        "shift": 24,
+        "cumulative": -21
+      },
+      {
+        "y": 3075,
+        "shift": 1,
+        "cumulative": -20
+      },
+      {
+        "y": 3425,
+        "shift": -1,
+        "cumulative": -21
+      }
+    ],
+    "maxOffset": 45,
+    "totalShift": 73,
+    "insertedRows": 26,
+    "deletedRows": 47,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.1,
+        "unaligned": 16
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.6,
+        "unaligned": 28
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 9.9,
+        "unaligned": 29.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 13
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 21.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 19
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 5500,
+        "y1": 5579,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 56,
+    "totalShift": 73,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 73px total — +1px at y=946, −1px at y=1050, −22px at y=1508, −23px at y=2358, +24px at y=2903, +1px at y=3075, … 1 more (bound 56px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "source": "https://www.britannia.co.in/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "masks": "74234e98afe7498f",
+      "presence": "710791edabfb28cc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "bf5047b0a5c65691",
+      "reference": "0290e88dd478f7f4",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6cf1acefb7c9a840",
+      "instruments": "19645e9845285b49",
+      "page content": "fdb8f08e93edc617",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3",
+      "block columns": "09c02a062223d6fa"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 76,
+          "controls": 46,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 78,
+          "controls": 40,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 24,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:49:16.508Z"
+  }
+}

@@ -1,0 +1,177 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T08:53:12.554Z",
+  "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+  "width": 360,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 4456,
+  "scrollWidth": 360,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Verdana, sans-serif",
+    "n": 9
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 2
+   },
+   {
+    "stack": "WorkSans-Regular",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Verdana",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Verdana",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "p": 5,
+     "span": 2,
+     "link": 1
+    },
+    "sample": "National, 19 December 2025: The holiday season is here, and Britannia Cakes is …"
+   },
+   {
+    "key": "40/60 400 TankerComplete uppercase",
+    "fontSize": 40,
+    "lineHeight": 60,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Britannia Cake elevates special moments, making them truly unforgettable"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "~Launches three new festive cake variants: Double Choco Chip, Veg Plum Cake, an…"
+   },
+   {
+    "key": "16/24 700 Verdana",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Verdana",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Ria Shah, Associate Vice President – Integrated Solutions, Schbang, said, “The …"
+   },
+   {
+    "key": "16/24 400 TankerComplete uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Share this page"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 8
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 2
+   },
+   {
+    "color": "rgb(17, 85, 204)",
+    "n": 1
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 20,
+   "right": 20,
+   "content": 320,
+   "leftCommon": {
+    "x": 20,
+    "n": 10
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":83,"h":556,"background":"rgb(225, 20, 30)","paddingTop":40,"paddingBottom":20,"selectorHint":"div.Article_banner__SFXkM","firstText":"Britannia Cake elevates special moments, making them truly …"},
+  {"i":1,"region":"main","y":639,"h":2631,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Article_content-wrapper__Vw8Py","firstText":"National, 19 December 2025: The holiday season is here, and…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Britannia Cake elevates special moments, making them truly unforgettable","x":20,"y":123,"w":320,"h":300,"fontFamily":"TankerComplete","fontSize":40,"lineHeight":60,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":5},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"~Launches three new festive cake variants: Double Choco Chip, Veg Plum Cake, an…","x":20,"y":423,"w":320,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"National, 19 December 2025: The holiday season is here, and Britannia Cakes is …","x":20,"y":559,"w":320,"h":225,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":9},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The campaign also marks the launch of three new festive cake variants, Double C…","x":20,"y":808,"w":320,"h":300,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":12},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":1156,"w":320,"h":320,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1600,1600],"src":"https://media.britannia.co.in/image_7621e22c77.png"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Conceptualised and executed by Schbang, the","x":20,"y":1527,"w":304,"h":42,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"brand film","x":47,"y":1553,"w":70,"h":17,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(17, 85, 204)","lines":1,"href":"https://www.youtube.com/watch?v=gIS7DKaf1tI"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"centres on the Festive Plum cake and captures how a small celebration, when sha…","x":20,"y":1552,"w":307,"h":342,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":14},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Speaking about the campaign, Shekhar Agarwal, General Manager – Marketing for C…","x":20,"y":1899,"w":320,"h":400,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":16},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ria Shah, Associate Vice President – Integrated Solutions, Schbang, said, “The …","x":20,"y":2299,"w":320,"h":400,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":16},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The new range is now available nationwide across retail stores and on E-commerc…","x":20,"y":2699,"w":320,"h":100,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"So this festive season, come together, strengthen bonds, and rediscover a sense…","x":20,"y":2799,"w":320,"h":75,"fontFamily":"Verdana","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"justify","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Share this page","x":40,"y":3050,"w":280,"h":24,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":50,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2720%27%20height=%2720%27/%3e","href":"https://www.facebook.com/sharer.php?u=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Facebook","x":50,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[57,57],"src":"https://www.britannia.co.in/svg/social_icons/facebook.svg","href":"https://www.facebook.com/sharer.php?u=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":106,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2720%27%20height=%2720%27/%3e","href":"https://twitter.com/intent/tweet?url=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Twitter","x":106,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[57,57],"src":"https://www.britannia.co.in/svg/social_icons/twitter.svg","href":"https://twitter.com/intent/tweet?url=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":162,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2720%27%20height=%2720%27/%3e","href":"https://www.linkedin.com/sharing/share-offsite/?url=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Linkedin","x":162,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://www.britannia.co.in/svg/social_icons/linkedin.svg","href":"https://www.linkedin.com/sharing/share-offsite/?url=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":218,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2720%27%20height=%2720%27/%3e","href":"https://api.whatsapp.com/send?text=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"WhatsApp","x":218,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[57,57],"src":"https://www.britannia.co.in/svg/social_icons/whatsapp.svg","href":"https://api.whatsapp.com/send?text=https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":274,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2720%27%20height=%2720%27/%3e","href":"/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable#"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Copy Link","x":274,"y":3100,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"https://www.britannia.co.in/svg/social_icons/link.svg","href":"/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable#"}
+ ]
+}

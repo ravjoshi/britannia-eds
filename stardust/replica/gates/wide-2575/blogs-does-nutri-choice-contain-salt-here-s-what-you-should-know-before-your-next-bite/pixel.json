@@ -1,0 +1,254 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 4802,
+    "mode": "overlap"
+  },
+  "heightDelta": -10,
+  "differingPixels": 337573,
+  "pct": 2.73,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.4
+    },
+    {
+      "y0": 4500,
+      "y1": 4802,
+      "pct": 4.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.87,
+    "differingPixels": 108129,
+    "compared": {
+      "width": 2575,
+      "height": 4814,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 863,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1092,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 1272,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1811,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 2189,
+        "shift": 6,
+        "cumulative": 6
+      },
+      {
+        "y": 3146,
+        "shift": 3,
+        "cumulative": 9
+      },
+      {
+        "y": 3526,
+        "shift": 1,
+        "cumulative": 10
+      }
+    ],
+    "maxOffset": 10,
+    "totalShift": 14,
+    "insertedRows": 12,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.3,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.7,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.1,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.1,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 4500,
+        "y1": 4802,
+        "pct": 0.2,
+        "unaligned": 4.7
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 14,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "source": "https://www.britannia.co.in/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "b1d2ee445f456a47",
+      "reference": "16e099cf4d958a79",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "8b5d8488e9d7de6f",
+      "instruments": "19645e9845285b49",
+      "page content": "de136b20211abb7e",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3",
+      "block table": "19f6d23134d65912"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 115,
+          "controls": 60,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 6,
+          "within": 17,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T18:51:26.556Z"
+  }
+}

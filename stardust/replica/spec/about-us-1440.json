@@ -1,0 +1,485 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:16:22.296Z",
+  "url": "https://www.britannia.co.in/about-us",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/about-us",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 6363,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 43
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 12
+   },
+   {
+    "stack": "WorkSans-SemiBold",
+    "n": 5
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal",
+   "slick 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "18.76/28.14 600 WorkSans-Regular uppercase",
+    "fontSize": 18.76,
+    "lineHeight": 28.14,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 12,
+    "roles": {
+     "div": 12
+    },
+    "sample": "Mr. Nusli N. Wadia"
+   },
+   {
+    "key": "13.38/20.07 400 WorkSans-Regular uppercase",
+    "fontSize": 13.38,
+    "lineHeight": 20.07,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 12,
+    "roles": {
+     "div": 12
+    },
+    "sample": "CHAIRMAN"
+   },
+   {
+    "key": "21.51/32.27 400 WorkSans-Regular",
+    "fontSize": 21.51,
+    "lineHeight": 32.27,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 5
+    },
+    "sample": "We demand the best of ingredients and package their natural goodness in our pro…"
+   },
+   {
+    "key": "51.3/76.95 400 TankerComplete uppercase",
+    "fontSize": 51.3,
+    "lineHeight": 76.95,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "Leadership"
+   },
+   {
+    "key": "40.89/44.89 400 TankerComplete uppercase",
+    "fontSize": 40.89,
+    "lineHeight": 44.89,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "SUSTAINABILITY"
+   },
+   {
+    "key": "21.51/32.27 400 WorkSans-SemiBold",
+    "fontSize": 21.51,
+    "lineHeight": 32.27,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Britannia was established in Kolkata with an investment of Rs 295."
+   },
+   {
+    "key": "16/24 600 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Read More"
+   },
+   {
+    "key": "51.3/51.3 400 TankerComplete uppercase",
+    "fontSize": 51.3,
+    "lineHeight": 51.3,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "ABOUT US"
+   },
+   {
+    "key": "37.51/56.27 400 TankerComplete uppercase",
+    "fontSize": 37.51,
+    "lineHeight": 56.27,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "BRITCHIP FOODS LIMITED"
+   },
+   {
+    "key": "16/15 400 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 15,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Executive Leadership"
+   },
+   {
+    "key": "16/24 700 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Read More"
+   },
+   {
+    "key": "14.76/22.14 400 WorkSans-Regular",
+    "fontSize": 14.76,
+    "lineHeight": 22.14,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "1892"
+   },
+   {
+    "key": "48.82/73.22 400 TankerComplete uppercase",
+    "fontSize": 48.82,
+    "lineHeight": 73.22,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "WE ARE A RESPONSIBLE GLOBAL TOTAL FOODS COMPANY"
+   },
+   {
+    "key": "36.54/43.3 400 WorkSans-SemiBold",
+    "fontSize": 36.54,
+    "lineHeight": 43.3,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "130+ Years"
+   },
+   {
+    "key": "20/30 400 WorkSans-SemiBold uppercase",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "START"
+   },
+   {
+    "key": "16/15 600 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 15,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Board of Directors"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "label": 1
+    },
+    "sample": "Year"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "2026"
+   },
+   {
+    "key": "16/24 600 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "2026"
+   },
+   {
+    "key": "14.76/22.14 400 WorkSans-Regular uppercase",
+    "fontSize": 14.76,
+    "lineHeight": 22.14,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Read More"
+   },
+   {
+    "key": "14/21 400 WorkSans-Regular",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Honoured with the Water Sustainability Award 2025–26, presented by TERI, in rec…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 27
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 18
+   },
+   {
+    "color": "rgb(160, 14, 21)",
+    "n": 12
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 4
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 1440,
+   "leftCommon": {
+    "x": 94,
+    "n": 4
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":100,"h":368,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.about-us-hero.Hero_parent-wrapper___GBwu","firstText":""},
+  {"i":1,"region":"main","y":468,"h":225,"background":"rgb(255, 255, 255)","paddingTop":43.79,"paddingBottom":43.79,"selectorHint":"div#vision.AboutUs_whoweare__6EerU.AboutUs_scrollOffSet__PY_SV","firstText":"WE ARE A RESPONSIBLE GLOBAL TOTAL FOODS COMPANY"},
+  {"i":2,"region":"main","y":693,"h":742,"background":"rgb(248, 241, 201)","paddingTop":38.76,"paddingBottom":0,"selectorHint":"div.MilestonesCards_milestones-card__hiBcA","firstText":"ABOUT US"},
+  {"i":3,"region":"main","y":1466,"h":1373,"background":"none","paddingTop":0,"paddingBottom":20,"selectorHint":"div#leadership.Leadership_leadership__Q4XcX.Leadership_scrollOffSet__9434e","firstText":"Leadership"},
+  {"i":4,"region":"main","y":2871,"h":716,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Pillars_pillars__CFL1Q","firstText":"INITIATIVES"},
+  {"i":5,"region":"main","y":3655,"h":698,"background":"rgb(0, 0, 0)","paddingTop":72,"paddingBottom":72,"selectorHint":"div.WadiaGroup_wadia-group__Ge7vw","firstText":"THE WADIA GROUP"},
+  {"i":6,"region":"main","y":4373,"h":679,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.mt-16.sm:mt-0","firstText":"AWARDS & RECOGNITION"},
+  {"i":7,"region":"main","y":5082,"h":576,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.JointVenture_joint-venture__Cdw4c","firstText":"Joint Venture(s)"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":-6,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271000%27%20height=%271000%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"Cakes_Category_1000x1000_17-08-2022.jpg","x":-6,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FCakes_Category_1000x1000_17_08_2022_8b5cba6a2d.jpg&w=1080&q=75"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":354,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271000%27%20height=%271000%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"LittleHeart (1).jpg","x":354,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FLittle_Heart_1_8343782808.jpg&w=1080&q=75"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":714,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271000%27%20height=%271000%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"Milk_Bikis_1000x1000_22-08-2022_2 (3).jpg","x":714,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FMilk_Bikis_1000x1000_22_08_2022_2_3_188c7b799f.jpg&w=1080&q=75"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1074,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271000%27%20height=%271000%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"Premium_rusk (1).jpg","x":1074,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FPremium_rusk_1_3780f8189a.jpg&w=1080&q=75"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1434,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271000%27%20height=%271000%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"Wafers_1000x1000_16-08-2022.jpg","x":1434,"y":100,"w":360,"h":360,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,1000],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FWafers_1000x1000_16_08_2022_564bbe9a4a.jpg&w=1080&q=75"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"WE ARE A RESPONSIBLE GLOBAL TOTAL FOODS COMPANY","x":10,"y":512,"w":1420,"h":73,"fontFamily":"TankerComplete","fontSize":48.82,"lineHeight":73.22,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We demand the best of ingredients and package their natural goodness in our pro…","x":294,"y":585,"w":852,"h":65,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"ABOUT US","x":37,"y":732,"w":1383,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Established in Kolkata in 1892, Britannia is a household name in India, and one…","x":329,"y":816,"w":800,"h":129,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":665,"y":962,"w":127,"h":42,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/about-us#!"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":37,"y":1029,"w":491,"h":396,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[620,500],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27620%27%20height=%27500%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"milestone-1892.png","x":37,"y":1029,"w":491,"h":407,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,569],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fmilestone_1892_6146c39442.png&w=640&q=100"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Britannia was established in Kolkata with an investment of Rs 295.","x":70,"y":1319,"w":426,"h":65,"fontFamily":"WorkSans-SemiBold","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"1892","x":70,"y":1386,"w":426,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Company Milestones","x":619,"y":1137,"w":220,"h":32,"fontFamily":"WorkSans-SemiBold","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"130+ Years","x":619,"y":1189,"w":210,"h":43,"fontFamily":"WorkSans-SemiBold","fontSize":36.54,"lineHeight":43.3,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"START","x":618,"y":1266,"w":222,"h":62,"fontFamily":"WorkSans-SemiBold","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1,"href":"/about-us/milestones"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":929,"y":1029,"w":491,"h":396,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[620,500],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27620%27%20height=%27500%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Winkin_ Cow Thick Shake Clubbed Shot-min.jpeg","x":929,"y":1029,"w":491,"h":407,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,640],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FWinkin_Cow_Thick_Shake_Clubbed_Shot_min_b9aabab177.jpeg&w=640&q=100"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Winkin' Cow crosses 100 Cr","x":961,"y":1351,"w":290,"h":32,"fontFamily":"WorkSans-SemiBold","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"2021","x":961,"y":1386,"w":290,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Leadership","x":29,"y":1466,"w":1382,"h":77,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":76.95,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Board of Directors","x":367,"y":1543,"w":197,"h":60,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":15,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(225, 20, 30)","lines":1,"href":"#"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Executive Leadership","x":596,"y":1543,"w":212,"h":60,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Management Committee","x":840,"y":1543,"w":233,"h":60,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":75,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Mr. Nusli N. Wadia","x":75,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FDistinguished_Executive_at_the_Desk_fc4ee0218d.webp&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Nusli N. Wadia","x":94,"y":1884,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"CHAIRMAN","x":94,"y":1912,"w":217,"h":20,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":334,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Mr. Rakshit Hargave","x":334,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FProfessional_Portrait_in_Navy_Suit_76fa10cbf0.png&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Rakshit Hargave","x":353,"y":1884,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Chief Executive Officer & Managing Director","x":353,"y":1912,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":593,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Venkat_black_bg.jpg","x":593,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FVenkat_black_bg_751a7445e8.jpg&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. N. Venkataraman","x":612,"y":1884,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Deputy Managing Director","x":612,"y":1912,"w":217,"h":20,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":852,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Mr. Ness N. Wadia","x":852,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FExecutive_Portrait_at_a_Polished_Desk_627f8c2b54.webp&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Ness N. Wadia","x":871,"y":1884,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Non—Executive Non—Independent Director","x":871,"y":1912,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1111,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1111,"y":1624,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,218],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FMr_Jeh_Wadia_1_67460a5db8.jpg&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Jehangir N. Wadia","x":1130,"y":1884,"w":217,"h":56,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Non—Executive Non—Independent Director","x":1130,"y":1940,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":75,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Mr-Ajay-Shah.jpeg","x":75,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FMr_Ajay_Shah_9070eb70a5.jpeg&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"DR. AJAY SHAH","x":94,"y":2286,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"NON— EXECUTIVE INDEPENDENT DIRECTOR","x":94,"y":2314,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":334,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"DrYSPThorat.jpeg","x":334,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FDr_YSP_Thorat_de56393ebf.jpeg&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Dr. Y.S.P. Thorat","x":353,"y":2286,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"NON— EXECUTIVE INDEPENDENT DIRECTOR","x":353,"y":2314,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":593,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Ms. Tanya Dubash","x":593,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FWarm_Professional_Portrait_at_White_Table_d1093a0290.png&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Ms. Tanya Dubash","x":612,"y":2286,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"NON— EXECUTIVE INDEPENDENT DIRECTOR","x":612,"y":2314,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":852,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":852,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2F250x250_5d37dbf927.png&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Pradip Kanakia","x":871,"y":2286,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Non—Executive Independent Director","x":871,"y":2314,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1111,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1111,"y":2026,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FUntitled_design_2_ee1b93b49f.webp&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Sunil S. Lalbhai","x":1130,"y":2286,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Non-Executive- Independent Director","x":1130,"y":2314,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":463,"y":2400,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":463,"y":2400,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,260],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fcropped_director_95b3000b41.jpg&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Rajesh Kumar Batra","x":482,"y":2660,"w":217,"h":56,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Non—Executive Independent Director","x":482,"y":2717,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":722,"y":2400,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[250,250],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27250%27%20height=%27250%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":722,"y":2400,"w":250,"h":250,"fit":"fill","shape":{"pos":"50% 50%","r":"10px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FIMG_20260804_WA_0013_8b7a9af91f.jpg&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Mr. Sonny Iqbal","x":741,"y":2660,"w":217,"h":28,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Non—Executive Independent Director","x":741,"y":2688,"w":217,"h":40,"fontFamily":"WorkSans-Regular","fontSize":13.38,"lineHeight":20.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(160, 14, 21)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"INITIATIVES","x":20,"y":2871,"w":1400,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":2971,"w":413,"h":849,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"shutterstock_600903620 (1) (1).jpg","x":20,"y":2971,"w":467,"h":616,"fit":"cover","shape":{"pos":"50% 0%","r":"30px","by":[1400,616]},"natural":[640,474],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_600903620_1_1_b572426612.jpg&w=640&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"SUSTAINABILITY","x":57,"y":3411,"w":217,"h":45,"fontFamily":"TankerComplete","fontSize":40.89,"lineHeight":44.89,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":57,"y":3480,"w":170,"h":56,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/impact"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":487,"y":2971,"w":413,"h":849,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"shutterstock_383183104 (1) (1).jpg","x":487,"y":2971,"w":467,"h":616,"fit":"cover","shape":{"pos":"50% 0%","r":"30px","by":[1400,616]},"natural":[640,474],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_383183104_1_1_956b4d99a4.jpg&w=640&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"RESEARCH & DEVELOPMENT","x":524,"y":3411,"w":371,"h":45,"fontFamily":"TankerComplete","fontSize":40.89,"lineHeight":44.89,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":524,"y":3480,"w":170,"h":56,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/article/research-and-development"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":953,"y":2971,"w":413,"h":849,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"shutterstock_2136544011 (1).jpg","x":953,"y":2971,"w":467,"h":616,"fit":"cover","shape":{"pos":"50% 0%","r":"30px","by":[1400,616]},"natural":[640,426],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_2136544011_1_434d3aefde.jpg&w=640&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"BRITANNIA NUTRITION FOUNDATION","x":990,"y":3367,"w":380,"h":90,"fontFamily":"TankerComplete","fontSize":40.89,"lineHeight":44.89,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":990,"y":3480,"w":170,"h":56,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/article/britannia-nutrition-foundation"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":640,"y":3727,"w":160,"h":268,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[160,268],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27160%27%20height=%27268%27/%3e"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Wadia Group","x":640,"y":3727,"w":160,"h":268,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[160,268],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FImage_394_978c80d830.png&w=256&q=100"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"THE WADIA GROUP","x":0,"y":4023,"w":1440,"h":77,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":76.95,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Wadia Group is one of the oldest conglomerates in India with presence in severa…","x":382,"y":4120,"w":677,"h":161,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":5},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"AWARDS & RECOGNITION","x":0,"y":4373,"w":1440,"h":77,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":76.95,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"label","role":null,"text":"Year","x":635,"y":4493,"w":40,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":6,"region":"main","kind":"control","tag":"select","role":"field","text":"2026","x":691,"y":4480,"w":114,"h":50,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"2026","x":538,"y":4572,"w":364,"h":300,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1000,824],"src":"https://media.britannia.co.in/Untitled_design_55_9715f45325.png"},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Honoured with the Water Sustainability Award 2025–26, presented by TERI, in rec…","x":202,"y":4888,"w":1036,"h":21,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":689,"y":4988,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[24,24],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2724%27%20height=%2724%27/%3e"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"cup","x":689,"y":4988,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[24,24],"src":"https://www.britannia.co.in/svg/cup.svg"},
+  {"section":6,"region":"main","kind":"text","tag":"span","role":null,"text":"2026","x":713,"y":4992,"w":38,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Joint Venture(s)","x":20,"y":5082,"w":1400,"h":77,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":76.95,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":312,"y":5277,"w":196,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[273,97],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27273%27%20height=%2797%27/%3e"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Britannia","x":312,"y":5277,"w":196,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[87,31],"src":"https://media.britannia.co.in/logo_1984fa7e51.svg"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":524,"y":5255,"w":152,"h":114,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[211,158],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27211%27%20height=%27158%27/%3e"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Chipita","x":524,"y":5255,"w":152,"h":114,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[211,158],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FImage_422_dd5681eb2b.png&w=256&q=75"},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"BRITCHIP FOODS LIMITED","x":340,"y":5387,"w":309,"h":56,"fontFamily":"TankerComplete","fontSize":37.51,"lineHeight":56.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Britannia forms joint venture with Chipita of Greece","x":312,"y":5453,"w":364,"h":65,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":410,"y":5548,"w":169,"h":54,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://economictimes.indiatimes.com/industry/cons-products/fmcg/britannia-forms-joint-venture-with-chipita-of-greece/articleshow/57873174.cms"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":764,"y":5249,"w":196,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[273,97],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27273%27%20height=%2797%27/%3e"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Britannia","x":764,"y":5249,"w":196,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[175,62],"src":"https://media.britannia.co.in/logo_1984fa7e51.svg"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":976,"y":5227,"w":152,"h":114,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[211,158],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27211%27%20height=%27158%27/%3e"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Chipita","x":976,"y":5227,"w":152,"h":114,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FNouveau_Logo_Bel_5e4133186c.jpeg&w=256&q=75"},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Bel Foods Private Limited","x":764,"y":5358,"w":364,"h":113,"fontFamily":"TankerComplete","fontSize":37.51,"lineHeight":56.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Britannia enters JV with Bel SA to manufacture and sell cheese products in Indi…","x":764,"y":5481,"w":364,"h":65,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":4},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":862,"y":5576,"w":169,"h":54,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://economictimes.indiatimes.com/industry/cons-products/fmcg/britannia-enters-jv-with-bel-sa-to-sell-49-stake-in-britannia-diary/articleshow/95859979.cms?from=mdr)"}
+ ]
+}

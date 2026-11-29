@@ -1,0 +1,125 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-paneer/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-paneer/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 2830,
+    "mode": "overlap"
+  },
+  "heightDelta": -113,
+  "differingPixels": 1775869,
+  "pct": 24.37,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/product-paneer/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 25.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 40.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 26
+    },
+    {
+      "y0": 2500,
+      "y1": 2830,
+      "pct": 20.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.34,
+    "differingPixels": 404683,
+    "compared": {
+      "width": 2575,
+      "height": 2943,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 152,
+        "shift": 57,
+        "cumulative": 57
+      },
+      {
+        "y": 820,
+        "shift": 56,
+        "cumulative": 113
+      }
+    ],
+    "maxOffset": 113,
+    "totalShift": 113,
+    "insertedRows": 113,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 13.6,
+        "unaligned": 25.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.6,
+        "unaligned": 40.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 21.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.1,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.7,
+        "unaligned": 26
+      },
+      {
+        "y0": 2500,
+        "y1": 2830,
+        "pct": 0.9,
+        "unaligned": 20.5
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/product-paneer/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 28,
+    "totalShift": 113,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 113px total — +57px at y=152, +56px at y=820 (bound 28px)"
+}

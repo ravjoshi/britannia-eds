@@ -1,0 +1,141 @@
+{
+  "a": "stardust/replica/gates/wide-2575/campaign-personalized-diet-charts-by-nutri-choice/origin.png",
+  "b": "stardust/replica/gates/wide-2575/campaign-personalized-diet-charts-by-nutri-choice/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 1608,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 16045,
+  "pct": 0.39,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/campaign-personalized-diet-charts-by-nutri-choice/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.7
+    },
+    {
+      "y0": 1500,
+      "y1": 1608,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.39,
+    "differingPixels": 16045,
+    "compared": {
+      "width": 2575,
+      "height": 1608,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1500,
+        "y1": 1608,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.39,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/personalized-diet-charts-by-nutri-choice",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/campaign/personalized-diet-charts-by-nutri-choice",
+      "source": "https://www.britannia.co.in/campaign/personalized-diet-charts-by-nutri-choice",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "b1d2ee445f456a47",
+      "reference": "a9d82b25f05064e4",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d451e6d18ea395a1",
+      "instruments": "19645e9845285b49",
+      "page content": "f6496e7b8373e827",
+      "shared code": "e320954b41e01340",
+      "block campaign-banner": "5e3b3128255f2dc2"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 45,
+          "controls": 44,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-11-27T19:33:32.424Z"
+  }
+}

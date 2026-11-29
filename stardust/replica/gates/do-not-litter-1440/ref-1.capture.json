@@ -1,0 +1,30 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.britannia.co.in/do-not-litter",
+  "width": 1440,
+  "vh": 900,
+  "height": 3121,
+  "chunks": 4,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 9,
+    "intervals": 4,
+    "chains": 5,
+    "delays": [
+      3800,
+      5000,
+      10000,
+      86400000
+    ]
+  },
+  "at": "2026-11-27T09:46:37.878Z"
+}

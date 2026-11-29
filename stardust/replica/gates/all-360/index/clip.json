@@ -1,0 +1,57 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/",
+ "at": "2026-11-27T18:05:39.160Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 1,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 3,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 60,
+  "textNodes": 105,
+  "controls": 82,
+  "total": 1
+ },
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 1,
+   "clipper": "div.news-card-copy",
+   "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.home-hero.block",
+   "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+   "text": "1",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 3,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 97,
+   "textNodes": 117,
+   "controls": 97,
+   "total": 4
+  }
+ }
+}

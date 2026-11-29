@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/blogs
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  2 sections: capped 650 ×1, 567 ×1 · full-bleed ×0
+  contentMaxWidth 650px (module) · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/blogs-proposed.html
+  modules  5 sections: capped 650 ×1, 260 ×1 · full-bleed ×3
+  contentMaxWidth 650px (module) · shellMaxWidth fluid · root body
+rows
+  ✓ content cap: live 650px = build 650px (±20, shared module cap)
+  ⚠ sections: live 2 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/2: live 650px (div.hero-bg.relative > div.relative.flex > div.pl-6.pr-8 > div.mt-2) → build full-bleed (body > header.site-header)
+  ⚠ module 2/2: live 567px (div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto > div.flex.w-full) → build full-bleed (body > div.blog-subnav)
+cap-probe: PASS at 2575 — 0 of 4 rows failed (evidence stardust/replica/gates/blogs-2575/cap-iter.json)

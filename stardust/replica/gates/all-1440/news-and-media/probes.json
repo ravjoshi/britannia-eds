@@ -1,0 +1,142 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T18:03:18.123Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 0,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 7,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 6,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 69,
+   "controls": 62,
+   "total": 7
+  },
+  "groups": [
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 7,
+    "clipper": "p",
+    "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+    "text": "the limited-period collaboration brings the croissant blockb",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+    "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+    "text": "two indulgences. one delicious bite: britannia treat croissa",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "h3#britannia-treat-croissant--havmor-blockbuster-team-up-for-ice-cream-sandwich",
+    "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-treat-croissant--havmor-blockbuster-team-up-for-ice-cream-sandwich",
+    "text": "britannia treat croissant & havmor blockbuster team up for i",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+    "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+    "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+    "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+    "text": "from the planner to the foodie, 7 road trip personalities & ",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "h3#britannia-bourbon--bombay-sweet-shop-bring-back-bourbon-chocolate-modak",
+    "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-bourbon--bombay-sweet-shop-bring-back-bourbon-chocolate-modak",
+    "text": "britannia bourbon & bombay sweet shop bring back bourbon cho",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "h3#britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery",
+    "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery",
+    "text": "britannia milk bikis and talented set out to solve tamil nad",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 7,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 6,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 69,
+   "controls": 61,
+   "total": 7
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 8,
+   "within": 88,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

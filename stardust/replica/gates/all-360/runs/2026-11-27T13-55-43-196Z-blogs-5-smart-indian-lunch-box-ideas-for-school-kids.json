@@ -1,0 +1,942 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-27T13:55:43.196Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.britannia.co.in",
+    "eds": "https://main--ca56cd07--aemcoder.aem.page",
+    "edsHostOverride": "https://main--ca56cd07--aemcoder.aem.page",
+    "only": [
+      "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "blogs-cheese-vs-paneer-what-s-the-difference",
+      "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "blogs-is-cheese-gluten-free"
+    ]
+  },
+  "totals": {
+    "pages": 9,
+    "pass": 6,
+    "pixelOnlyPass": 6,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 3,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 8,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 4,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 4,
+    "referenceUnstable": 0,
+    "passWithOverrides": 6
+  },
+  "rows": [
+    {
+      "slug": "blogs-is-cheese-gluten-free",
+      "path": "/blogs/is-cheese-gluten-free",
+      "template": "blogs-is-cheese-gluten-free",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.99,
+      "textPct": 16.17,
+      "heightDelta": 18,
+      "originH": 6399,
+      "edsH": 6381,
+      "alignedPct": 1.9,
+      "alignedUsed": true,
+      "totalShift": 30,
+      "steps": [
+        {
+          "y": 860,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1226,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 2542,
+          "shift": -23,
+          "cumulative": -23
+        },
+        {
+          "y": 3499,
+          "shift": 2,
+          "cumulative": -21
+        },
+        {
+          "y": 3715,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 4096,
+          "shift": 2,
+          "cumulative": -18
+        }
+      ],
+      "offsetBound": 64,
+      "offsetTolerance": 319,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 22,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/blogs-is-cheese-gluten-free-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:18.2%",
+        "4500-5000:15.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "path": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 28.42,
+      "textPct": 25.69,
+      "heightDelta": 147,
+      "originH": 6545,
+      "edsH": 6398,
+      "alignedPct": 3.72,
+      "alignedUsed": true,
+      "totalShift": 147,
+      "steps": [
+        {
+          "y": 980,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 1593,
+          "shift": -27,
+          "cumulative": -31
+        },
+        {
+          "y": 1983,
+          "shift": -23,
+          "cumulative": -54
+        },
+        {
+          "y": 2196,
+          "shift": -2,
+          "cumulative": -56
+        },
+        {
+          "y": 2585,
+          "shift": -15,
+          "cumulative": -71
+        },
+        {
+          "y": 3160,
+          "shift": -23,
+          "cumulative": -94
+        },
+        {
+          "y": 3342,
+          "shift": -2,
+          "cumulative": -96
+        },
+        {
+          "y": 3725,
+          "shift": -23,
+          "cumulative": -119
+        },
+        {
+          "y": 4168,
+          "shift": -28,
+          "cumulative": -147
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 327,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 147px total, largest step 28px (strict bound 65px, tolerance 327px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:15.8%",
+        "1500-2000:46.4%",
+        "2000-2500:37.8%",
+        "2500-3000:48.3%",
+        "3000-3500:48.8%",
+        "3500-4000:41.3%",
+        "4500-5000:31.9%",
+        "5000-5500:41%",
+        "6000-6398:39.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "path": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 36.02,
+      "textPct": 33.11,
+      "heightDelta": -496,
+      "originH": 5040,
+      "edsH": 5536,
+      "alignedPct": 33.45,
+      "alignedUsed": true,
+      "totalShift": 496,
+      "steps": [
+        {
+          "y": 2712,
+          "shift": 18,
+          "cumulative": 18
+        },
+        {
+          "y": 3402,
+          "shift": 346,
+          "cumulative": 364
+        },
+        {
+          "y": 4032,
+          "shift": 36,
+          "cumulative": 400
+        },
+        {
+          "y": 5040,
+          "shift": 96,
+          "cumulative": 496
+        }
+      ],
+      "offsetBound": 50,
+      "offsetTolerance": 252,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 33.45% (unaligned 36.02%) > 10%",
+        "Δh -496px > 5% of 5040"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:54.4%",
+        "1500-2000:26.9%",
+        "2000-2500:52.9%",
+        "2500-3000:47.5%",
+        "3000-3500:24.5%",
+        "3500-4000:44.4%",
+        "4000-4500:77.7%",
+        "4500-5000:24.2%",
+        "5000-5040:94.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "path": "/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.65,
+      "textPct": 16.99,
+      "heightDelta": -33,
+      "originH": 5764,
+      "edsH": 5797,
+      "alignedPct": 11.22,
+      "alignedUsed": true,
+      "totalShift": 47,
+      "steps": [
+        {
+          "y": 2970,
+          "shift": 40,
+          "cumulative": 40
+        },
+        {
+          "y": 3374,
+          "shift": -7,
+          "cumulative": 33
+        }
+      ],
+      "offsetBound": 58,
+      "offsetTolerance": 288,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 11.22% (unaligned 17.65%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:37%",
+        "1500-2000:18.1%",
+        "2000-2500:44.6%",
+        "3500-4000:29.4%",
+        "4500-5000:17.2%",
+        "5500-5764:26.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "path": "/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.2,
+      "textPct": 20.26,
+      "heightDelta": -93,
+      "originH": 4990,
+      "edsH": 5083,
+      "alignedPct": 4.69,
+      "alignedUsed": true,
+      "totalShift": 109,
+      "steps": [
+        {
+          "y": 1073,
+          "shift": -6,
+          "cumulative": -6
+        },
+        {
+          "y": 1147,
+          "shift": -2,
+          "cumulative": -8
+        },
+        {
+          "y": 2462,
+          "shift": 101,
+          "cumulative": 93
+        }
+      ],
+      "offsetBound": 50,
+      "offsetTolerance": 249,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 109px total, largest step 101px (strict bound 50px, tolerance 249px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:21.9%",
+        "2500-3000:15.8%",
+        "3000-3500:34.1%",
+        "3500-4000:38.5%",
+        "4500-4990:25%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "path": "/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.59,
+      "textPct": 18.42,
+      "heightDelta": 59,
+      "originH": 5764,
+      "edsH": 5705,
+      "alignedPct": 2.3,
+      "alignedUsed": true,
+      "totalShift": 59,
+      "steps": [
+        {
+          "y": 1862,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 2465,
+          "shift": -1,
+          "cumulative": -5
+        },
+        {
+          "y": 3281,
+          "shift": -54,
+          "cumulative": -59
+        }
+      ],
+      "offsetBound": 58,
+      "offsetTolerance": 288,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 59px total, largest step 54px (strict bound 58px, tolerance 288px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:17.7%",
+        "3500-4000:30.3%",
+        "4000-4500:19.4%",
+        "4500-5000:20.7%",
+        "5500-5705:40.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+      "path": "/blogs/cheese-vs-paneer-what-s-the-difference",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.06,
+      "textPct": 12.42,
+      "heightDelta": -59,
+      "originH": 6670,
+      "edsH": 6729,
+      "alignedPct": 11.09,
+      "alignedUsed": true,
+      "totalShift": 59,
+      "steps": [
+        {
+          "y": 3464,
+          "shift": 59,
+          "cumulative": 59
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 333,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 11.09% (unaligned 18.06%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-cheese-vs-paneer-what-s-the-difference",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:43%",
+        "2000-2500:36.6%",
+        "3500-4000:33%",
+        "4500-5000:34%",
+        "5000-5500:23.9%",
+        "5500-6000:15.2%",
+        "6500-6670:43.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "path": "/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.37,
+      "textPct": 18.98,
+      "heightDelta": -89,
+      "originH": 6242,
+      "edsH": 6331,
+      "alignedPct": 2.96,
+      "alignedUsed": true,
+      "totalShift": 93,
+      "steps": [
+        {
+          "y": 1401,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1951,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 3096,
+          "shift": 77,
+          "cumulative": 75
+        },
+        {
+          "y": 3798,
+          "shift": 14,
+          "cumulative": 89
+        }
+      ],
+      "offsetBound": 62,
+      "offsetTolerance": 312,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 93px total, largest step 77px (strict bound 62px, tolerance 312px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:18.2%",
+        "4000-4500:28.5%",
+        "4500-5000:24.8%",
+        "5000-5500:30%",
+        "6000-6242:45%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "path": "/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.3,
+      "textPct": 16.61,
+      "heightDelta": 16,
+      "originH": 4581,
+      "edsH": 4565,
+      "alignedPct": 2.18,
+      "alignedUsed": true,
+      "totalShift": 20,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1227,
+          "shift": 1,
+          "cumulative": 2
+        },
+        {
+          "y": 2430,
+          "shift": -18,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 46,
+      "offsetTolerance": 229,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:16.7%",
+        "3000-3500:16.3%"
+      ],
+      "error": null
+    }
+  ]
+}

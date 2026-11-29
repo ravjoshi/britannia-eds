@@ -1,0 +1,547 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T10:01:36.110Z",
+  "tol": 4,
+  "n": 12,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/about-us",
+  "at": "2026-11-27T10:01:18.700Z",
+  "docH": 6335
+ },
+ "eds": {
+  "url": "http://localhost:8791/about-us-proposed.html",
+  "at": "2026-11-27T10:01:36.039Z",
+  "docH": 6335
+ },
+ "results": [
+  {
+   "sel": ".Leadership_content-wrapper__fjORw .Card_leader-card__WXDGF=.ld-content-wrapper .lc-leader-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".ExpandablePillar_pillars-item__G0HqY=.xp-pillars-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.pl-container > div.xp-expandable-pillar > div.xp-pillars-item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 658
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 658,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_600903620 (1) (1).jpg",
+       "role": "image",
+       "text": "shutterstock_600903620 (1) (1).jpg",
+       "edsText": "shutterstock_600903620 (1) (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 320
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 320,
+        "sel": "img.nimg__img.tw-object-cover",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:sustainability",
+       "role": "heading",
+       "text": "sustainability",
+       "edsText": "sustainability",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 166,
+        "w": 260,
+        "h": 38
+       },
+       "eds": {
+        "x": 30,
+        "y": 166,
+        "w": 260,
+        "h": 38,
+        "sel": "h3#h_SUSTAINABILITY",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "34/38/400",
+        "eds": "34/38/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 234,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 30,
+        "y": 234,
+        "w": 170,
+        "h": 56,
+        "sel": "a#SUSTAINABILITY",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 1845,
+       "w": 320,
+       "h": 320
+      },
+      "eds": {
+       "x": 20,
+       "y": 1845,
+       "w": 320,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.pl-container > div.xp-expandable-pillar > div.xp-pillars-item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 658
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 658,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_383183104 (1) (1).jpg",
+       "role": "image",
+       "text": "shutterstock_383183104 (1) (1).jpg",
+       "edsText": "shutterstock_383183104 (1) (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 320
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 320,
+        "sel": "img.nimg__img.tw-object-cover",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:research & development",
+       "role": "heading",
+       "text": "research & development",
+       "edsText": "research & development",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 128,
+        "w": 260,
+        "h": 76
+       },
+       "eds": {
+        "x": 30,
+        "y": 128,
+        "w": 260,
+        "h": 76,
+        "sel": "h3#h_RESEARCH___DEVELOPMENT",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "34/38/400",
+        "eds": "34/38/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 234,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 30,
+        "y": 234,
+        "w": 170,
+        "h": 56,
+        "sel": "a#RESEARCH___DEVELOPMENT",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2185,
+       "w": 320,
+       "h": 320
+      },
+      "eds": {
+       "x": 20,
+       "y": 2185,
+       "w": 320,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.pl-container > div.xp-expandable-pillar > div.xp-pillars-item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 658
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 658,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_2136544011 (1).jpg",
+       "role": "image",
+       "text": "shutterstock_2136544011 (1).jpg",
+       "edsText": "shutterstock_2136544011 (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 320
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 320,
+        "sel": "img.nimg__img.tw-object-cover",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:britannia nutrition foundation",
+       "role": "heading",
+       "text": "britannia nutrition foundation",
+       "edsText": "britannia nutrition foundation",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 128,
+        "w": 260,
+        "h": 76
+       },
+       "eds": {
+        "x": 30,
+        "y": 128,
+        "w": 260,
+        "h": 76,
+        "sel": "h3#h_BRITANNIA_NUTRITION_FOUNDATION",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "34/38/400",
+        "eds": "34/38/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 234,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 30,
+        "y": 234,
+        "w": 170,
+        "h": 56,
+        "sel": "a#BRITANNIA_NUTRITION_FOUNDATION",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2525,
+       "w": 320,
+       "h": 320
+      },
+      "eds": {
+       "x": 20,
+       "y": 2525,
+       "w": 320,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

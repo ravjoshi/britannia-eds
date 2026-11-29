@@ -1,0 +1,268 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4718,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 138569,
+  "pct": 2.04,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 14.83,
+  "textBoxes": 119,
+  "textPixels": 539424,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3
+    },
+    {
+      "y0": 4500,
+      "y1": 4718,
+      "pct": 1.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.98,
+    "differingPixels": 66272,
+    "compared": {
+      "width": 1440,
+      "height": 4720,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1053,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3251,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 3414,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 3,
+    "insertedRows": 2,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.7,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.5,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.1,
+        "unaligned": 3
+      },
+      {
+        "y0": 4500,
+        "y1": 4718,
+        "pct": 0.1,
+        "unaligned": 1.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "source": "https://www.britannia.co.in/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "8a9d0203c520c6bb",
+      "reference": "ca299f8e0784b838",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "7ed2df8ab0647533",
+      "instruments": "19645e9845285b49",
+      "page content": "0ee824af2087ceba",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 8,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 100,
+          "controls": 61,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 101,
+          "controls": 49,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 23,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:49:22.794Z"
+  }
+}

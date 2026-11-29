@@ -1,0 +1,34 @@
+{
+ "index": {
+  "max": 1,
+  "reason": "designed truncation mirrored from live: NewsCard copy is height 3.9375rem + overflow:hidden (no line-clamp) on www.britannia.co.in — the 4th+ lines of the longer news summaries are hidden on live exactly the same way (lifted CSS, same text; origin probe: textHidden 1)"
+ },
+ "news-and-media": {
+  "max": 8,
+  "reason": "designed truncation mirrored from live: NewsCard copy is height 3.9375rem + overflow:hidden (no line-clamp) on www.britannia.co.in/news-and-media — the 4th+ lines of the longer media-coverage summaries are hidden on live exactly the same way (lifted CSS, same text; prototype gate allowance 8 @360)"
+ },
+ "about-us": {
+  "max": 2,
+  "reason": "glyph/designed clipping mirrored from live: INITIATIVES h2 (TankerComplete, line-height = font-size, ascent-override 95% → glyph box 0.1em above the line box) sits at the top of Pillars_pillars which is overflow:hidden on live (cut 3px@360 / 6px@1440, same lifted CSS); JointVenture_venture-text is height:65px + overflow:hidden on live, the Bel SA copy's 3rd line is cut the same way at 360 (prototype gate allowance 2 @360)"
+ },
+ "impact": {
+  "max": 1,
+  "reason": "glyph clipping mirrored from live: \"4 pillars of Responsible Goodness\" h2 (TankerComplete, line-height = font-size) sits at the top of Pillars_pillars which is overflow:hidden on live (cut 3px@360, same lifted CSS; origin probe textClipped 1). The 4 collapsed mobile sub-nav links are advisory (live Navigation 50px ul, origin controlHidden 4)"
+ },
+ "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese": {
+  "max": 2,
+  "reason": "designed truncation mirrored from live: the CMS <p> holding an inline <img> plus copy (\"Convenient dairy option:\" paragraph) is the 320px overflow:hidden box (pimg) on www.britannia.co.in — the copy after the image is hidden on live exactly the same way (origin probe: same 2 hidden)"
+ },
+ "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide": {
+  "max": 4,
+  "reason": "designed truncation mirrored from live: the CMS <p> holding an inline <img> plus copy (3 text runs + the \"Britannia Wheat Flour Bread\" link) is the 320px overflow:hidden box (pimg) on www.britannia.co.in — the copy after the image is hidden on live exactly the same way (origin probe: same 4 hidden)"
+ },
+ "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look": {
+  "max": 1,
+  "reason": "mirrored from live: the CMS puts the inline image inside the word \"All\" (<p>…A<img>ll key variants…</p>); the pimg 320px box (live: same overflow-hidden crop) hides the trailing text exactly as on www.britannia.co.in (origin probe: textHidden 1, same paragraph)"
+ },
+ "blogs-tasty-little-bites-simple-kids-tiffin-ideas": {
+  "max": 1,
+  "reason": "designed truncation mirrored from live: the intro CMS <p> holding an inline <img> plus copy (\"sprinkle a little cinnamon and sugar…\") is the 320px overflow:hidden box (pimg) on www.britannia.co.in — the copy after the image is hidden on live exactly the same way (origin probe @360: textHidden 1, same paragraph)"
+ }
+}

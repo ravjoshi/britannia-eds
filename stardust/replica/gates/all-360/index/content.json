@@ -1,0 +1,4799 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T18:05:39.160Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/",
+  "at": "2026-11-27T18:05:38.854Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5733,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.relative.h-auto > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 0,
+    "y": 410,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.md:h-[calc(100vh-100px)].h-[calc(100svh-83px)] > picture > img.absolute.inset-0",
+    "x": 0,
+    "y": 83,
+    "w": 360,
+    "h": 817,
+    "text": "sustainable",
+    "file": "Banner_1_428_x_822_px_8be420efa9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.w-full > div.absolute.md:top-[23vh] > h2.font-TankerComplete.uppercase",
+    "x": 0,
+    "y": 142,
+    "w": 360,
+    "h": 48,
+    "level": 2,
+    "text": "sustainable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.absolute.md:top-[23vh] > div.text-white.md:text-[1.6rem] > p",
+    "x": 14,
+    "y": 217,
+    "w": 331,
+    "h": 42,
+    "text": "We care for and we share"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.w-full > div.absolute.md:top-[23vh] > div.cursor-pointer.md:text-lg",
+    "x": 18,
+    "y": 287,
+    "w": 119,
+    "h": 32,
+    "text": "Know More"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.relative.h-auto > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 316,
+    "y": 410,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li.slick-active > button",
+    "x": 152,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "1"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 174,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "2"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 196,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.text-center.OurBrands_heading-wrapper__kfri_ > p#exciting_goodness",
+    "x": 0,
+    "y": 936,
+    "w": 360,
+    "h": 24,
+    "text": "EXCITING GOODNESS IN EVERY BITE"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.text-center.OurBrands_heading-wrapper__kfri_ > h2#ourbrand",
+    "x": 0,
+    "y": 980,
+    "w": 360,
+    "h": 40,
+    "level": 2,
+    "text": "our brands"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > select.Select_select__gz2g7.Select_dark__DJ_aJ",
+    "x": 20,
+    "y": 1044,
+    "w": 320,
+    "h": 50,
+    "label": "brand",
+    "value": "biscuits",
+    "via": "select"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 0,
+    "y": 1179,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BrandsCard_brands-card__VTtEV.OurBrands_brands-carousel-item__37NqG > div.aspect-square.flex > a",
+    "x": 9,
+    "y": 1114,
+    "w": 162,
+    "h": 162,
+    "text": "jim jam",
+    "href": "/product/jim-jam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 19,
+    "y": 1124,
+    "w": 142,
+    "h": 142,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span > img.object-contain",
+    "x": 19,
+    "y": 1124,
+    "w": 142,
+    "h": 142,
+    "text": "jim jam pops cream filled fun biscuits for kids",
+    "file": "image"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BrandsCard_brands-card__VTtEV.OurBrands_brands-carousel-item__37NqG > div.aspect-square.flex > a",
+    "x": 189,
+    "y": 1114,
+    "w": 162,
+    "h": 162,
+    "text": "britannia bourbon",
+    "href": "/product/bourbon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 199,
+    "y": 1124,
+    "w": 142,
+    "h": 142,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span > img.object-contain",
+    "x": 199,
+    "y": 1124,
+    "w": 142,
+    "h": 142,
+    "text": "bourbon biscuits rich chocolate cream sandwich cookies",
+    "file": "image"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 316,
+    "y": 1179,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Intiavtes_brands-content__3DSBr > div.text-center.Intiavtes_heading-wrapper__Zc43A > h2#ourbrand",
+    "x": 0,
+    "y": 1359,
+    "w": 360,
+    "h": 40,
+    "level": 2,
+    "text": "initiatives"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Intiavtes_brands-content__3DSBr > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 0,
+    "y": 1611,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slide.slick-active > div > a",
+    "x": 10,
+    "y": 1423,
+    "w": 308,
+    "h": 470,
+    "text": "britannia snackinc party-starter alert! we love helping you snack and now we’d l",
+    "href": "/campaign/britannia-snackinc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 10,
+    "y": 1423,
+    "w": 308,
+    "h": 189,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > span > img.object-cover",
+    "x": 10,
+    "y": 1423,
+    "w": 308,
+    "h": 189,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-[100%].flex-col > div.flex.flex-col > h3.font-TankerComplete.uppercase",
+    "x": 30,
+    "y": 1632,
+    "w": 268,
+    "h": 36,
+    "level": 3,
+    "text": "britannia snackinc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 246,
+    "y": 1825,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ml-auto > span > img",
+    "x": 246,
+    "y": 1825,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaignButton"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slide.slick-active > div > a",
+    "x": 338,
+    "y": 1423,
+    "w": 308,
+    "h": 470,
+    "text": "cheese it up! it’s not easy being really cheesy. but we tried, just for you! dis",
+    "href": "/campaign/cheese-it-up"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 338,
+    "y": 1423,
+    "w": 308,
+    "h": 189,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > span > img.object-cover",
+    "x": 338,
+    "y": 1423,
+    "w": 308,
+    "h": 189,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-[100%].flex-col > div.flex.flex-col > h3.font-TankerComplete.uppercase",
+    "x": 358,
+    "y": 1632,
+    "w": 268,
+    "h": 36,
+    "level": 3,
+    "text": "cheese it up!"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Intiavtes_brands-content__3DSBr > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 316,
+    "y": 1611,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 90,
+    "y": 1954,
+    "w": 180,
+    "h": 187,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_heading-image__5Mvyt > span > img.object-cover",
+    "x": 90,
+    "y": 1954,
+    "w": 180,
+    "h": 187,
+    "text": "cookies",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_container__V2_qb > div.text-center.CulturePillars_heading-wrapper__D3PkB > p.CulturePillars_sub-heading__Hxc9C",
+    "x": 20,
+    "y": 2141,
+    "w": 320,
+    "h": 24,
+    "text": "OUR EXCITING LIFE AT BRITANNIA"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_container__V2_qb > div.text-center.CulturePillars_heading-wrapper__D3PkB > h2.font-TankerComplete.uppercase",
+    "x": 20,
+    "y": 2185,
+    "w": 320,
+    "h": 41,
+    "level": 2,
+    "text": "we make t i )ngs happen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-center.CulturePillars_heading-wrapper__D3PkB > h2.font-TankerComplete.uppercase > span",
+    "x": 46,
+    "y": 2186,
+    "w": 268,
+    "h": 38,
+    "text": "WE MAKE T )NGS HAPPEN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_container__V2_qb > div.text-center.CulturePillars_heading-wrapper__D3PkB > p.CulturePillars_description__yqwDg",
+    "x": 20,
+    "y": 2250,
+    "w": 320,
+    "h": 240,
+    "text": "If there were a soundtrack for life, whenever something cool happens, the backgr"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 2520,
+    "w": 320,
+    "h": 422,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 20,
+    "y": 2520,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 44,
+    "y": 2792,
+    "w": 46,
+    "h": 24,
+    "level": 3,
+    "text": "invi ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 66,
+    "y": 2794,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 2850,
+    "w": 320,
+    "h": 422,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 20,
+    "y": 2850,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 44,
+    "y": 3122,
+    "w": 47,
+    "h": 24,
+    "level": 3,
+    "text": "igni ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 66,
+    "y": 3124,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 3180,
+    "w": 320,
+    "h": 422,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 20,
+    "y": 3180,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 44,
+    "y": 3452,
+    "w": 52,
+    "h": 24,
+    "level": 3,
+    "text": "crea ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 71,
+    "y": 3454,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 3510,
+    "w": 320,
+    "h": 422,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 20,
+    "y": 3510,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 44,
+    "y": 3782,
+    "w": 65,
+    "h": 24,
+    "level": 3,
+    "text": "respec ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 85,
+    "y": 3784,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_heading-image__sPK2R > span > img.object-cover",
+    "x": 105,
+    "y": 3865,
+    "w": 150,
+    "h": 111,
+    "text": "cheese",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.text-center.NewsAndMedia_heading-wrapper__KRKWP > h2.font-TankerComplete.uppercase",
+    "x": 0,
+    "y": 4008,
+    "w": 360,
+    "h": 40,
+    "level": 2,
+    "text": "britannia in the news"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 0,
+    "y": 4216,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > a.NewsCard_link-overlay__LKmOf",
+    "x": 40,
+    "y": 4092,
+    "w": 280,
+    "h": 319,
+    "text": "culture, not code: britannia's puneet das on what really builds brand love",
+    "href": "/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > span > img.object-cover.rounded-[25px_25px_0_0]",
+    "x": 40,
+    "y": 4092,
+    "w": 280,
+    "h": 142,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > h3.font-TankerComplete.uppercase",
+    "x": 55,
+    "y": 4243,
+    "w": 250,
+    "h": 50,
+    "level": 3,
+    "text": "culture, not code: britannia's puneet das on what really builds brand love"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > p.NewsCard_copy__v7WR5",
+    "x": 55,
+    "y": 4299,
+    "w": 250,
+    "h": 63,
+    "text": "At the Pitch CMO Summit 2026, the Britannia CMO emphasised that technology may e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid.NewsCard_content__40Lh8 > div.flex.items-center > a.NewsCard_link__3E7xi",
+    "x": 55,
+    "y": 4370,
+    "w": 32,
+    "h": 26,
+    "text": "culture, not code: britannia's puneet das on what really builds brand love",
+    "href": "/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > div.flex.items-center > p.uppercase.mr-3",
+    "x": 235,
+    "y": 4376,
+    "w": 58,
+    "h": 14,
+    "text": "09-Sep-2026"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 316,
+    "y": 4216,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.text-center.mt-8 > a.uppercase.Cta_cta__rlphv",
+    "x": 30,
+    "y": 4463,
+    "w": 300,
+    "h": 60,
+    "text": "view all news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 4562,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 4562,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 4562,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 4707,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 4755,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 4803,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 4851,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 4899,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 4947,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 4995,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 4707,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4755,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4803,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4851,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4899,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4947,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5055,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5103,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5103,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5175,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5175,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5223,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5223,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5271,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5311,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5351,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 5394,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 5459,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 5507,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 5507,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 5507,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 5615,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 5676,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 5676,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 5676,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 5676,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 1,
+    "controlHidden": 3,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 3,
+    "offPage": 97,
+    "textNodes": 117,
+    "controls": 97,
+    "total": 4
+   },
+   "groups": [
+    {
+     "kind": "CONTROL HIDDEN",
+     "advisory": false,
+     "n": 3,
+     "clipper": "section.relative.h-auto",
+     "path": "div.slick-slider.CarouselSlick_carousel__CZnDi > ul.slick-dots > li.slick-active > button",
+     "text": "1",
+     "cutMin": 12,
+     "cutMax": 12
+    },
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "p.NewsCard_copy__v7WR5",
+     "path": "div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > p.NewsCard_copy__v7WR5",
+     "text": "at the pitch cmo summit 2026, the britannia cmo emphasised t",
+     "cutMin": 15,
+     "cutMax": 15
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.Intiavtes_our-brands__L0g1u",
+     "path": "div.slick-track > div.slick-slide.slick-active > div > a",
+     "text": "<img alt=\"\" srcset=\"/_next/image?url=https%3a%2f%2fmedia.bri",
+     "cutMin": 286,
+     "cutMax": 286
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.CampaignCard_brands-card__0tuU9.Intiavtes_brands-carousel-item__ofDHB",
+     "path": "div.CampaignCard_brands-card__0tuU9.Intiavtes_brands-carousel-item__ofDHB > div.h-[100%].flex-col > div.flex.flex-col > h3.font-TankerComplete.uppercase",
+     "text": "cheese it up!",
+     "cutMin": 108,
+     "cutMax": 108
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.CampaignCard_brands-card__0tuU9.Intiavtes_brands-carousel-item__ofDHB",
+     "path": "div.h-[100%].flex-col > div.flex.flex-col > p.text-[#2b2b2b].text-base > p",
+     "text": "it’s not easy being really cheesy. but we tried, just for yo",
+     "cutMin": 254,
+     "cutMax": 254
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/",
+  "at": "2026-11-27T18:05:38.988Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5733,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero.block > div.home-hero-carousel > button.home-hero-arrow.home-hero-arrow-prev",
+    "x": 0,
+    "y": 410,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-mobile > picture > img",
+    "x": 0,
+    "y": 83,
+    "w": 360,
+    "h": 817,
+    "text": "sustainable",
+    "file": "media_16795358b8047861bb3c80ea5a6f2d85a4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-title > h1#sustainable",
+    "x": 18,
+    "y": 150,
+    "w": 157,
+    "h": 32,
+    "level": 1,
+    "text": "sustainable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-text > p",
+    "x": 14,
+    "y": 217,
+    "w": 331,
+    "h": 42,
+    "text": "We care for and we share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-slide > div.home-hero-caption > div.home-hero-cta",
+    "x": 18,
+    "y": 287,
+    "w": 119,
+    "h": 32,
+    "text": "know more"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-mobile > picture > img",
+    "x": 0,
+    "y": 83,
+    "w": 360,
+    "h": 817,
+    "text": "wholesome",
+    "file": "media_1128a214afd53f1cbf1805eb45c013ed97"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-title > h2#wholesome",
+    "x": 18,
+    "y": 150,
+    "w": 149,
+    "h": 32,
+    "level": 2,
+    "text": "wholesome"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-text > p",
+    "x": 14,
+    "y": 217,
+    "w": 331,
+    "h": 42,
+    "text": "Every recipe is designed to make your and"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-slide.is-active > div.home-hero-caption > div.home-hero-cta",
+    "x": 18,
+    "y": 287,
+    "w": 119,
+    "h": 32,
+    "text": "know more"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero.block > div.home-hero-carousel > button.home-hero-arrow.home-hero-arrow-next",
+    "x": 316,
+    "y": 410,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.home-hero-dots > li > button",
+    "x": 152,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "1"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.home-hero-dots > li.is-active > button",
+    "x": 174,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "2"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.home-hero-dots > li > button",
+    "x": 196,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-sec-head > div.brands-eyebrow > p",
+    "x": 0,
+    "y": 936,
+    "w": 360,
+    "h": 24,
+    "text": "EXCITING GOODNESS IN EVERY BITE"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-sec-head > div.brands-title > h2#our-brands",
+    "x": 0,
+    "y": 980,
+    "w": 360,
+    "h": 40,
+    "level": 2,
+    "text": "our brands"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > select.brands-select",
+    "x": 20,
+    "y": 1044,
+    "w": 320,
+    "h": 50,
+    "label": "brand",
+    "value": "biscuits",
+    "via": "select"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-carousel > button.brands-arrow.brands-arrow-prev",
+    "x": 0,
+    "y": 1179,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-slide > div.brand-card > a",
+    "x": 10,
+    "y": 1114,
+    "w": 162,
+    "h": 162,
+    "text": "jim jam pops cream filled fun biscuits for kids",
+    "href": "/product/jim-jam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brand-card-media > picture > img",
+    "x": 20,
+    "y": 1124,
+    "w": 142,
+    "h": 142,
+    "text": "jim jam pops cream filled fun biscuits for kids",
+    "file": "media_1b4fd91402027be284817506289c891775"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-slide > div.brand-card > a",
+    "x": 190,
+    "y": 1114,
+    "w": 162,
+    "h": 162,
+    "text": "bourbon biscuits rich chocolate cream sandwich cookies",
+    "href": "/product/bourbon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brand-card-media > picture > img",
+    "x": 200,
+    "y": 1124,
+    "w": 142,
+    "h": 142,
+    "text": "bourbon biscuits rich chocolate cream sandwich cookies",
+    "file": "media_12812a70752c3b5ca90d65bb4999ddd3e2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-carousel > button.brands-arrow.brands-arrow-next",
+    "x": 316,
+    "y": 1179,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-sec-head > div.initiatives-title > h2#initiatives",
+    "x": 0,
+    "y": 1359,
+    "w": 360,
+    "h": 40,
+    "level": 2,
+    "text": "initiatives"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-content > div.initiatives-carousel > button.initiatives-arrow.initiatives-arrow-prev",
+    "x": 0,
+    "y": 1611,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-track > div.initiatives-slide > a.campaign-card",
+    "x": 10,
+    "y": 1423,
+    "w": 307,
+    "h": 470,
+    "text": "cheese it up! it’s not easy being really cheesy. but we tried, just for you! dis",
+    "href": "/campaign/cheese-it-up"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-frame > picture > img",
+    "x": 10,
+    "y": 1423,
+    "w": 307,
+    "h": 189,
+    "text": "",
+    "file": "media_11c993e534ccf57bd0842574a0e5bff12f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-text > div.campaign-card-title > h3#cheese-it-up",
+    "x": 30,
+    "y": 1632,
+    "w": 267,
+    "h": 36,
+    "level": 3,
+    "text": "cheese it up!"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-foot > div.campaign-card-go > img",
+    "x": 245,
+    "y": 1825,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaign-button"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-content > div.initiatives-carousel > button.initiatives-arrow.initiatives-arrow-next",
+    "x": 316,
+    "y": 1611,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-cookie > picture > img",
+    "x": 90,
+    "y": 1954,
+    "w": 180,
+    "h": 187,
+    "text": "cookies",
+    "file": "media_15f972ce0383cce7ff2b9e4d53bda1da11"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-head > div.pillars-eyebrow > p",
+    "x": 20,
+    "y": 2141,
+    "w": 320,
+    "h": 24,
+    "text": "OUR EXCITING LIFE AT BRITANNIA"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-head > div.pillars-title > h2#we-make-tings-happen",
+    "x": 20,
+    "y": 2185,
+    "w": 320,
+    "h": 41,
+    "level": 2,
+    "text": "we make t i )ngs happen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-title > h2#we-make-tings-happen > span",
+    "x": 46,
+    "y": 2186,
+    "w": 268,
+    "h": 38,
+    "text": "WE MAKE T )NGS HAPPEN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-head > div.pillars-desc > p",
+    "x": 20,
+    "y": 2250,
+    "w": 320,
+    "h": 240,
+    "text": "If there were a soundtrack for life, whenever something cool happens, the backgr"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 20,
+    "y": 2520,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "media_1ffc338a0f12c4cc649262947c963bb545"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#inviting",
+    "x": 44,
+    "y": 2792,
+    "w": 46,
+    "h": 24,
+    "level": 3,
+    "text": "invi ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#inviting > strong",
+    "x": 66,
+    "y": 2794,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 20,
+    "y": 2850,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "media_1e0b522fedf7653d836a9dc1abe72cdfa3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#igniting",
+    "x": 44,
+    "y": 3122,
+    "w": 47,
+    "h": 24,
+    "level": 3,
+    "text": "igni ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#igniting > strong",
+    "x": 66,
+    "y": 3124,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 20,
+    "y": 3180,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "media_18f7483986b2ef329c0aea46499a3f89c8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#creating",
+    "x": 44,
+    "y": 3452,
+    "w": 52,
+    "h": 24,
+    "level": 3,
+    "text": "crea ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#creating > strong",
+    "x": 71,
+    "y": 3454,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 20,
+    "y": 3510,
+    "w": 320,
+    "h": 320,
+    "text": "",
+    "file": "media_1fa13258f93876f0731b74458c4242b4ad"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#respecting",
+    "x": 44,
+    "y": 3782,
+    "w": 65,
+    "h": 24,
+    "level": 3,
+    "text": "respec ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#respecting > strong",
+    "x": 85,
+    "y": 3784,
+    "w": 25,
+    "h": 19,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-deco > picture > img",
+    "x": 105,
+    "y": 3865,
+    "w": 150,
+    "h": 111,
+    "text": "cheese",
+    "file": "media_1c2c86cdc996de820212b44528a3eea3ea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-head > div.news-carousel-title > h2#britannia-in-the-news",
+    "x": 0,
+    "y": 4008,
+    "w": 360,
+    "h": 40,
+    "level": 2,
+    "text": "britannia in the news"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel.block > div.news-carousel-carousel > button.news-carousel-arrow.news-carousel-arrow-prev",
+    "x": 0,
+    "y": 4216,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-slide > article.news-card > a.news-card-overlay",
+    "x": 40,
+    "y": 4092,
+    "w": 280,
+    "h": 319,
+    "text": "britannia treat croissant and havmor blockbuster come together",
+    "href": "/industry-briefing-news/britannia-treat-croissant-and-havmor-blockbuster-come-together-158437.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-img > picture > img",
+    "x": 40,
+    "y": 4092,
+    "w": 280,
+    "h": 142,
+    "text": "",
+    "file": "media_10ee54253b549392db5dc29b6b44a588cf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-title > h3#britannia-treat-croissant-and-havmor-blockbuster-come-together",
+    "x": 55,
+    "y": 4245,
+    "w": 228,
+    "h": 43,
+    "level": 3,
+    "text": "britannia treat croissant and havmor blockbuster come together"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-copy > p",
+    "x": 55,
+    "y": 4299,
+    "w": 250,
+    "h": 126,
+    "text": "The limited-period collaboration brings the Croissant Blockbuster ice cream sand"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-details > a.news-card-link",
+    "x": 55,
+    "y": 4370,
+    "w": 32,
+    "h": 26,
+    "text": "read more about britannia treat croissant and havmor blockbuster come together",
+    "href": "/industry-briefing-news/britannia-treat-croissant-and-havmor-blockbuster-come-together-158437.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-details > div.news-card-date > p",
+    "x": 237,
+    "y": 4376,
+    "w": 56,
+    "h": 14,
+    "text": "21-Sep-2026"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel.block > div.news-carousel-carousel > button.news-carousel-arrow.news-carousel-arrow-next",
+    "x": 316,
+    "y": 4216,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-cta > p.button-wrapper > a.button.primary",
+    "x": 30,
+    "y": 4463,
+    "w": 300,
+    "h": 60,
+    "text": "view all news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 4562,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 4562,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 4707,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 4755,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 4803,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 4851,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 4899,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 4947,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 4995,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 4707,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4755,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4803,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4851,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4899,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4947,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 5055,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5103,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5103,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5175,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5175,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5223,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5223,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5271,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5311,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5351,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5394,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 5459,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 5507,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 5507,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 5615,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 5676,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 5676,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 5676,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 5676,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 3,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 60,
+    "textNodes": 105,
+    "controls": 82,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.news-card-copy",
+     "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+     "text": "the limited-period collaboration brings the croissant blockb",
+     "cutMin": 15,
+     "cutMax": 15
+    },
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "n": 3,
+     "clipper": "div.home-hero.block",
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+     "text": "1",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+     "text": "1",
+     "clipper": "div.home-hero.block",
+     "rect": {
+      "l": 152,
+      "t": 936,
+      "r": 164,
+      "b": 948,
+      "w": 12,
+      "h": 12
+     },
+     "clip": {
+      "l": 0,
+      "t": 83,
+      "r": 360,
+      "b": 900,
+      "w": 360,
+      "h": 817
+     }
+    },
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li.is-active > button",
+     "text": "2",
+     "clipper": "div.home-hero.block",
+     "rect": {
+      "l": 174,
+      "t": 936,
+      "r": 186,
+      "b": 948,
+      "w": 12,
+      "h": 12
+     },
+     "clip": {
+      "l": 0,
+      "t": 83,
+      "r": 360,
+      "b": 900,
+      "w": 360,
+      "h": 817
+     }
+    },
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+     "text": "3",
+     "clipper": "div.home-hero.block",
+     "rect": {
+      "l": 196,
+      "t": 936,
+      "r": 208,
+      "b": 948,
+      "w": 12,
+      "h": 12
+     },
+     "clip": {
+      "l": 0,
+      "t": 83,
+      "r": 360,
+      "b": 900,
+      "w": 360,
+      "h": 817
+     }
+    },
+    {
+     "kind": "TEXT HIDDEN",
+     "hiddenLines": 3,
+     "cut": 15,
+     "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+     "text": "the limited-period collaboration brings the croissant blockb",
+     "clipper": "div.news-card-copy",
+     "rect": {
+      "l": 55,
+      "t": 4302,
+      "r": 278,
+      "b": 4317,
+      "w": 223,
+      "h": 15
+     },
+     "clip": {
+      "l": 55,
+      "t": 4299,
+      "r": 305,
+      "b": 4362,
+      "w": 250,
+      "h": 63
+     },
+     "lines": 6
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "sustainable",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 3,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "our brands",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 2,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING LINK",
+    "MISSING LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "initiatives",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 2,
+    "text": 1,
+    "image": 6
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING HEADING",
+    "MISSING LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "we make t i )ngs happen",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "invi ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "igni ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "crea ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "respec ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "britannia in the news",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 2,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h3 \"britannia snackinc\" (origin y 1632) has no served heading",
+   "band": 3,
+   "text": "britannia snackinc"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h3 \"culture, not code: britannia's puneet das on what really builds brand love\" (origin y 4243) has no served heading",
+   "band": 10,
+   "text": "culture, not code: britannia's puneet das on what really builds brand love"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"jim jam\" → /product/jim-jam in band \"our brands\" (origin y 1114) not on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "jim jam",
+   "href": "/product/jim-jam"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"britannia bourbon\" → /product/bourbon in band \"our brands\" (origin y 1114) not on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "britannia bourbon",
+   "href": "/product/bourbon"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"britannia snackinc party-starter alert! we love helping you snack and now we’d l\" → /campaign/britannia-snackinc in band \"initiatives\" (origin y 1423) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "britannia snackinc party-starter alert! we love helping you snack and now we’d l",
+   "href": "/campaign/britannia-snackinc"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "×2 \"culture, not code: britannia's puneet das on what really builds brand love\" → /pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html in band \"britannia in the news\" (origin y 4092) not on the served page",
+   "band": 9,
+   "n": 2,
+   "text": "culture, not code: britannia's puneet das on what really builds brand love",
+   "href": "/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"wholesome\" (y 150) has no origin heading",
+   "text": "wholesome"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"cheese it up!\" (y 1632) has no origin heading",
+   "text": "cheese it up!"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"britannia treat croissant and havmor blockbuster come together\" (y 4245) has no origin heading",
+   "text": "britannia treat croissant and havmor blockbuster come together"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×2 \"know more\" served in band \"sustainable\", no origin link or button",
+   "band": 1,
+   "n": 2,
+   "text": "know more"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"jim jam pops cream filled fun biscuits for kids\" served in band \"our brands\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "jim jam pops cream filled fun biscuits for kids"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"bourbon biscuits rich chocolate cream sandwich cookies\" served in band \"our brands\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "bourbon biscuits rich chocolate cream sandwich cookies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"cheese it up! it’s not easy being really cheesy. but we tried, just for you! dis\" served in band \"initiatives\", no origin link or button",
+   "band": 3,
+   "n": 1,
+   "text": "cheese it up! it’s not easy being really cheesy. but we tried, just for you! dis"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"initiatives\": 6 origin → 3 served visible",
+   "band": 3,
+   "origin": 6,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"britannia treat croissant and havmor blockbuster come together\" served in band \"britannia in the news\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "britannia treat croissant and havmor blockbuster come together"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"read more about britannia treat croissant and havmor blockbuster come together\" served in band \"britannia in the news\", no origin link or button",
+   "band": 9,
+   "n": 1,
+   "text": "read more about britannia treat croissant and havmor blockbuster come together"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 2,
+  "hiddenHeadings": 0,
+  "extraHeadings": 3,
+  "missingLinks": 5,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 7,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 16,
+  "structural": 6,
+  "missing": 7,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 18,
+    "y": 144,
+    "w": 157,
+    "h": 42
+   },
+   {
+    "x": 14,
+    "y": 217,
+    "w": 115,
+    "h": 20
+   },
+   {
+    "x": 129,
+    "y": 217,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 301,
+    "y": 217,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 14,
+    "y": 238,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 111,
+    "y": 238,
+    "w": 91,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 294,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 37,
+    "y": 939,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 111,
+    "y": 981,
+    "w": 137,
+    "h": 38
+   },
+   {
+    "x": 120,
+    "y": 1360,
+    "w": 120,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 1635,
+    "w": 172,
+    "h": 29
+   },
+   {
+    "x": 30,
+    "y": 1669,
+    "w": 212,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1689,
+    "w": 253,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1708,
+    "w": 239,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1727,
+    "w": 234,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1746,
+    "w": 212,
+    "h": 17
+   },
+   {
+    "x": 358,
+    "y": 1635,
+    "w": 110,
+    "h": 29
+   },
+   {
+    "x": 358,
+    "y": 1669,
+    "w": 251,
+    "h": 17
+   },
+   {
+    "x": 358,
+    "y": 1689,
+    "w": 199,
+    "h": 17
+   },
+   {
+    "x": 358,
+    "y": 1708,
+    "w": 256,
+    "h": 17
+   },
+   {
+    "x": 358,
+    "y": 1727,
+    "w": 189,
+    "h": 17
+   },
+   {
+    "x": 358,
+    "y": 1746,
+    "w": 175,
+    "h": 17
+   },
+   {
+    "x": 47,
+    "y": 2144,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 46,
+    "y": 2186,
+    "w": 117,
+    "h": 38
+   },
+   {
+    "x": 163,
+    "y": 2189,
+    "w": 9,
+    "h": 34
+   },
+   {
+    "x": 172,
+    "y": 2186,
+    "w": 142,
+    "h": 38
+   },
+   {
+    "x": 46,
+    "y": 2253,
+    "w": 268,
+    "h": 17
+   },
+   {
+    "x": 26,
+    "y": 2277,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2301,
+    "w": 270,
+    "h": 17
+   },
+   {
+    "x": 35,
+    "y": 2325,
+    "w": 290,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2349,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 29,
+    "y": 2373,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 35,
+    "y": 2397,
+    "w": 290,
+    "h": 17
+   },
+   {
+    "x": 23,
+    "y": 2421,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 28,
+    "y": 2445,
+    "w": 305,
+    "h": 17
+   },
+   {
+    "x": 158,
+    "y": 2469,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 44,
+    "y": 2794,
+    "w": 22,
+    "h": 19
+   },
+   {
+    "x": 66,
+    "y": 2794,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 44,
+    "y": 3124,
+    "w": 22,
+    "h": 19
+   },
+   {
+    "x": 66,
+    "y": 3124,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 44,
+    "y": 3454,
+    "w": 27,
+    "h": 19
+   },
+   {
+    "x": 71,
+    "y": 3454,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 44,
+    "y": 3784,
+    "w": 41,
+    "h": 19
+   },
+   {
+    "x": 85,
+    "y": 3784,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 52,
+    "y": 4009,
+    "w": 256,
+    "h": 38
+   },
+   {
+    "x": 55,
+    "y": 4245,
+    "w": 243,
+    "h": 19
+   },
+   {
+    "x": 55,
+    "y": 4269,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 55,
+    "y": 4302,
+    "w": 246,
+    "h": 15
+   },
+   {
+    "x": 55,
+    "y": 4323,
+    "w": 217,
+    "h": 15
+   },
+   {
+    "x": 55,
+    "y": 4344,
+    "w": 241,
+    "h": 15
+   },
+   {
+    "x": 235,
+    "y": 4378,
+    "w": 58,
+    "h": 9
+   },
+   {
+    "x": 80,
+    "y": 4484,
+    "w": 199,
+    "h": 17
+   },
+   {
+    "x": 159,
+    "y": 4570,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 4583,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 4710,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4758,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4806,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4854,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4902,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4950,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4998,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4710,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4758,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4806,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4854,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4902,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4950,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5058,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5106,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5130,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5106,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5130,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5178,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5178,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5226,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5226,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5274,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5314,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5354,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5394,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 5462,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5617,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 5636,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 5676,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 5676,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 5695,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 5676,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 5695,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 5676,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 5695,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 18,
+    "y": 144,
+    "w": 149,
+    "h": 42
+   },
+   {
+    "x": 14,
+    "y": 217,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 14,
+    "y": 238,
+    "w": 47,
+    "h": 20
+   },
+   {
+    "x": 62,
+    "y": 238,
+    "w": 120,
+    "h": 20
+   },
+   {
+    "x": 182,
+    "y": 238,
+    "w": 48,
+    "h": 20
+   },
+   {
+    "x": 230,
+    "y": 238,
+    "w": 83,
+    "h": 20
+   },
+   {
+    "x": 34,
+    "y": 294,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 37,
+    "y": 939,
+    "w": 286,
+    "h": 17
+   },
+   {
+    "x": 111,
+    "y": 981,
+    "w": 137,
+    "h": 38
+   },
+   {
+    "x": 120,
+    "y": 1360,
+    "w": 120,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 1635,
+    "w": 110,
+    "h": 29
+   },
+   {
+    "x": 30,
+    "y": 1669,
+    "w": 251,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1688,
+    "w": 199,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1707,
+    "w": 256,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1726,
+    "w": 189,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1746,
+    "w": 175,
+    "h": 17
+   },
+   {
+    "x": 47,
+    "y": 2144,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 46,
+    "y": 2186,
+    "w": 117,
+    "h": 38
+   },
+   {
+    "x": 163,
+    "y": 2189,
+    "w": 9,
+    "h": 34
+   },
+   {
+    "x": 172,
+    "y": 2186,
+    "w": 142,
+    "h": 38
+   },
+   {
+    "x": 46,
+    "y": 2253,
+    "w": 268,
+    "h": 17
+   },
+   {
+    "x": 26,
+    "y": 2277,
+    "w": 307,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2301,
+    "w": 270,
+    "h": 17
+   },
+   {
+    "x": 35,
+    "y": 2325,
+    "w": 290,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2349,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 29,
+    "y": 2373,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 35,
+    "y": 2397,
+    "w": 290,
+    "h": 17
+   },
+   {
+    "x": 23,
+    "y": 2421,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 28,
+    "y": 2445,
+    "w": 305,
+    "h": 17
+   },
+   {
+    "x": 158,
+    "y": 2469,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 44,
+    "y": 2794,
+    "w": 22,
+    "h": 19
+   },
+   {
+    "x": 66,
+    "y": 2794,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 44,
+    "y": 3124,
+    "w": 22,
+    "h": 19
+   },
+   {
+    "x": 66,
+    "y": 3124,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 44,
+    "y": 3454,
+    "w": 27,
+    "h": 19
+   },
+   {
+    "x": 71,
+    "y": 3454,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 44,
+    "y": 3784,
+    "w": 41,
+    "h": 19
+   },
+   {
+    "x": 85,
+    "y": 3784,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 52,
+    "y": 4009,
+    "w": 256,
+    "h": 38
+   },
+   {
+    "x": 55,
+    "y": 4245,
+    "w": 228,
+    "h": 19
+   },
+   {
+    "x": 55,
+    "y": 4269,
+    "w": 165,
+    "h": 19
+   },
+   {
+    "x": 55,
+    "y": 4302,
+    "w": 223,
+    "h": 15
+   },
+   {
+    "x": 55,
+    "y": 4323,
+    "w": 249,
+    "h": 15
+   },
+   {
+    "x": 55,
+    "y": 4344,
+    "w": 211,
+    "h": 15
+   },
+   {
+    "x": 237,
+    "y": 4378,
+    "w": 56,
+    "h": 9
+   },
+   {
+    "x": 80,
+    "y": 4484,
+    "w": 199,
+    "h": 17
+   },
+   {
+    "x": 159,
+    "y": 4570,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 4583,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 4710,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4758,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4806,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4854,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4902,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4950,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 4998,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4710,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4758,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4806,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4854,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4902,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4950,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5058,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5106,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5130,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5106,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5130,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5178,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5178,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5226,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5226,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5274,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5314,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5354,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5394,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 5462,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5617,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 5636,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 5676,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 5676,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 5695,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 5676,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 5695,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 5676,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 5695,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

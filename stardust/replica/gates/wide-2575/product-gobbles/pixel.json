@@ -1,0 +1,197 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-gobbles/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-gobbles/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 3185,
+    "mode": "overlap"
+  },
+  "heightDelta": -113,
+  "differingPixels": 1910897,
+  "pct": 23.3,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/product-gobbles/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 31.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 41.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 13.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 13.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 25.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3185,
+      "pct": 34.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.14,
+    "differingPixels": 521377,
+    "compared": {
+      "width": 2575,
+      "height": 3298,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 152,
+        "shift": 57,
+        "cumulative": 57
+      },
+      {
+        "y": 820,
+        "shift": 56,
+        "cumulative": 113
+      }
+    ],
+    "maxOffset": 113,
+    "totalShift": 113,
+    "insertedRows": 113,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.6,
+        "unaligned": 31.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 12.8,
+        "unaligned": 41.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.9,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.6,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.1,
+        "unaligned": 25.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3185,
+        "pct": 0.1,
+        "unaligned": 34.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/product-gobbles/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 32,
+    "totalShift": 113,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 113px total — +57px at y=152, +56px at y=820 (bound 32px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/gobbles",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/gobbles",
+      "source": "https://www.britannia.co.in/product/gobbles",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "b1d2ee445f456a47",
+      "reference": "608f57e00d6b959d",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "bcf51ce4562ada1f",
+      "instruments": "19645e9845285b49",
+      "page content": "5465b0934040eddf",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 9,
+          "textNodes": 74,
+          "controls": 60,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 6,
+          "off": 3,
+          "hidden": 0,
+          "missing": 3,
+          "errors": 1,
+          "requiredOff": 6
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T19:57:00.474Z"
+  }
+}

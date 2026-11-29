@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/product/good-day
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  4 sections: capped 699 ×1, 446 ×1, 250 ×1 · full-bleed ×1
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/product-good-day-proposed.html
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div.site-footer > div.ftr-illus
+  modules  4 sections: capped 699 ×1, 446 ×1, 250 ×1 · full-bleed ×1
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > main.main-wrapper.pdp
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✓ module 1/4: full-bleed on both
+  ✓ module 2/4: 699px = 699px
+  ✓ module 3/4: 446px = 446px
+  ✓ module 4/4: 250px = 250px
+cap-probe: PASS at 2575 — 0 of 5 rows failed (evidence stardust/replica/gates/product-good-day-2575/cap-iter.json)

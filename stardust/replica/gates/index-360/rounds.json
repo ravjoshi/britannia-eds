@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-27T08:09:51.766Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-27T08:16:24.167Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-27T08:20:17.757Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.23% Δh 0 (post-iter3 mobile-logo margin fix, verified stitch stardust/.work/index/shots/build-360-final.png), iter3 content-diff 4 red = ICON DIFF next/image sizer pairing (accepted.json, instrument), chrome parity quiet, header crop 100% footer 99.98%. Residuals: clip-probe TEXT HIDDEN x1 = NewsCard copy overflow mirrored from live; header contract classed instrument.",
+          "at": "2026-11-27T08:33:29.555Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-27T11-00-06-018Z",
+          "at": "2026-11-27T11:01:30.842Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-27T11-03-40-668Z",
+          "at": "2026-11-27T11:05:06.123Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-27T11-09-01-371Z",
+          "at": "2026-11-27T11:10:25.627Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-11-27T17-39-03-822Z",
+          "at": "2026-11-27T18:19:48.961Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

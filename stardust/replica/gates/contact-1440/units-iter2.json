@@ -1,0 +1,1523 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T09:53:46.436Z",
+  "tol": 4,
+  "n": 8,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/contact",
+  "at": "2026-11-27T09:53:35.295Z",
+  "docH": 1934
+ },
+ "eds": {
+  "url": "http://localhost:8791/contact-proposed.html",
+  "at": "2026-11-27T09:53:46.384Z",
+  "docH": 1934
+ },
+ "results": [
+  {
+   "sel": ".OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item",
+   "family": "contact-office-card",
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:registered office",
+       "role": "text",
+       "text": "registered office",
+       "edsText": "registered office",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:5/1a hungerford street, kolkata -700 017",
+       "role": "text",
+       "text": "5/1a hungerford street, kolkata -700 017 west bengal",
+       "edsText": "5/1a hungerford street, kolkata -700 017 west bengal",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66
+       },
+       "eds": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 033 - 2287 2439 / 2287 2057",
+       "role": "text",
+       "text": "ph: 033 - 2287 2439 / 2287 2057",
+       "edsText": "ph: 033 - 2287 2439 / 2287 2057",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 169,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 169,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 175,
+       "y": 406,
+       "w": 350,
+       "h": 201
+      },
+      "eds": {
+       "x": 175,
+       "y": 406,
+       "w": 350,
+       "h": 201
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:executive office",
+       "role": "text",
+       "text": "executive office",
+       "edsText": "executive office",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:britannia industries limited prestige sh",
+       "role": "text",
+       "text": "britannia industries limited prestige shantiniketan, tower c",
+       "edsText": "britannia industries limited prestige shantiniketan, tower c",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 111
+       },
+       "eds": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 111,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 080-37687100",
+       "role": "text",
+       "text": "ph: 080-37687100",
+       "edsText": "ph: 080-37687100",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 169,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 169,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 406,
+       "w": 350,
+       "h": 201
+      },
+      "eds": {
+       "x": 545,
+       "y": 406,
+       "w": 350,
+       "h": 201
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:research & development centre",
+       "role": "text",
+       "text": "research & development centre",
+       "edsText": "research & development centre",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 54
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 54,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:plot # 23 bidadi industrial area, bidadi",
+       "role": "text",
+       "text": "plot # 23 bidadi industrial area, bidadi ramanagara district",
+       "edsText": "plot # 23 bidadi industrial area, bidadi ramanagara district",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 64,
+        "w": 330,
+        "h": 89
+       },
+       "eds": {
+        "x": 10,
+        "y": 64,
+        "w": 330,
+        "h": 89,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 080-37688200/8300",
+       "role": "text",
+       "text": "ph: 080-37688200/8300",
+       "edsText": "ph: 080-37688200/8300",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 169,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 169,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 915,
+       "y": 406,
+       "w": 350,
+       "h": 201
+      },
+      "eds": {
+       "x": 915,
+       "y": 406,
+       "w": 350,
+       "h": 201
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:international business",
+       "role": "text",
+       "text": "international business",
+       "edsText": "international business",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:strategic foods international co llc, al",
+       "role": "text",
+       "text": "strategic foods international co llc, al quoz industrial are",
+       "edsText": "strategic foods international co llc, al quoz industrial are",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66
+       },
+       "eds": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 0097143389009",
+       "role": "text",
+       "text": "ph: 0097143389009",
+       "edsText": "ph: 0097143389009",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 186,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 186,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 175,
+       "y": 627,
+       "w": 350,
+       "h": 218
+      },
+      "eds": {
+       "x": 175,
+       "y": 627,
+       "w": 350,
+       "h": 218
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:chennai",
+       "role": "text",
+       "text": "chennai",
+       "edsText": "chennai",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:britannia industries limited 3rd floor, ",
+       "role": "text",
+       "text": "britannia industries limited 3rd floor, no. 126, bnt towers,",
+       "edsText": "britannia industries limited 3rd floor, no. 126, bnt towers,",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 133
+       },
+       "eds": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 133,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 044-71536000",
+       "role": "text",
+       "text": "ph: 044-71536000",
+       "edsText": "ph: 044-71536000",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 186,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 186,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 627,
+       "w": 350,
+       "h": 218
+      },
+      "eds": {
+       "x": 545,
+       "y": 627,
+       "w": 350,
+       "h": 218
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:delhi",
+       "role": "text",
+       "text": "delhi",
+       "edsText": "delhi",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:33, lawrence road, britannia chowk new d",
+       "role": "text",
+       "text": "33, lawrence road, britannia chowk new delhi - 110 035",
+       "edsText": "33, lawrence road, britannia chowk new delhi - 110 035",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 44
+       },
+       "eds": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 44,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 011-71568000",
+       "role": "text",
+       "text": "ph: 011-71568000",
+       "edsText": "ph: 011-71568000",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 186,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 186,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 915,
+       "y": 627,
+       "w": 350,
+       "h": 218
+      },
+      "eds": {
+       "x": 915,
+       "y": 627,
+       "w": 350,
+       "h": 218
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:kolkata",
+       "role": "text",
+       "text": "kolkata",
+       "edsText": "kolkata",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:15, taratola road, kolkata - 700 088 wes",
+       "role": "text",
+       "text": "15, taratola road, kolkata - 700 088 west bengal",
+       "edsText": "15, taratola road, kolkata - 700 088 west bengal",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66
+       },
+       "eds": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 033-71157041/7069",
+       "role": "text",
+       "text": "ph: 033-71157041/7069",
+       "edsText": "ph: 033-71157041/7069",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 120,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 120,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 360,
+       "y": 865,
+       "w": 350,
+       "h": 152
+      },
+      "eds": {
+       "x": 360,
+       "y": 865,
+       "w": 350,
+       "h": 152
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+     },
+     "eds": {
+      "path": "div > ul.offices__list > li.offices__item"
+     },
+     "rows": [
+      {
+       "key": "text:mumbai",
+       "role": "text",
+       "text": "mumbai",
+       "edsText": "mumbai",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 330,
+        "h": 27,
+        "sel": "div.offices__name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/27/700",
+        "eds": "18/27/700"
+       }
+      },
+      {
+       "key": "text:reay road east, mazgaon mumbai - 400 010",
+       "role": "text",
+       "text": "reay road east, mazgaon mumbai - 400 010 maharashtra",
+       "edsText": "reay road east, mazgaon mumbai - 400 010 maharashtra",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66
+       },
+       "eds": {
+        "x": 10,
+        "y": 37,
+        "w": 330,
+        "h": 66,
+        "sel": "div.offices__address",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      },
+      {
+       "key": "text:ph: 022-71848500/8585",
+       "role": "text",
+       "text": "ph: 022-71848500/8585",
+       "edsText": "ph: 022-71848500/8585",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 120,
+        "w": 330,
+        "h": 22
+       },
+       "eds": {
+        "x": 10,
+        "y": 120,
+        "w": 330,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "15/22/400",
+        "eds": "15/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 865,
+       "w": 350,
+       "h": 152
+      },
+      "eds": {
+       "x": 730,
+       "y": 865,
+       "w": 350,
+       "h": 152
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".Contact_tab-header__g8Sgc > a=.contact__tabs > .contact__tab",
+   "family": "contact-tab",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div.Tabs_tab-header-nav__ideKf.Contact_tab-header__g8Sgc > a.Tabs_tab-nav-item__xGwPu.Tabs_active__mQPum"
+     },
+     "eds": {
+      "path": "div > div.contact__tabs > a.contact__tab.is-active"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 11,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 138,
+        "y": 11,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/31/400",
+        "eds": "21/31/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 11,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 138,
+        "y": 11,
+        "w": 48,
+        "h": 48,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/31/400",
+        "eds": "21/31/400"
+       }
+      },
+      {
+       "key": "text:our offices",
+       "role": "text",
+       "text": "our offices",
+       "edsText": "our offices",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 87,
+        "w": 87,
+        "h": 15
+       },
+       "eds": {
+        "x": 118,
+        "y": 87,
+        "w": 87,
+        "h": 15,
+        "sel": "span.contact__tab-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/15/400",
+        "eds": "21/15/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 234,
+       "y": 239,
+       "w": 324,
+       "h": 117
+      },
+      "eds": {
+       "x": 234,
+       "y": 239,
+       "w": 324,
+       "h": 117
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div.Tabs_tab-header-nav__ideKf.Contact_tab-header__g8Sgc > a.Tabs_tab-nav-item__xGwPu.Tabs_border-green__I6H7e"
+     },
+     "eds": {
+      "path": "div > div.contact__tabs > a.contact__tab"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/31/400",
+        "eds": "21/31/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/31/400",
+        "eds": "21/31/400"
+       }
+      },
+      {
+       "key": "text:consumer feedback",
+       "role": "text",
+       "text": "consumer feedback",
+       "edsText": "consumer feedback",
+       "byPosition": false,
+       "origin": {
+        "x": 86,
+        "y": 87,
+        "w": 151,
+        "h": 15
+       },
+       "eds": {
+        "x": 86,
+        "y": 87,
+        "w": 151,
+        "h": 15,
+        "sel": "span.contact__tab-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/15/400",
+        "eds": "21/15/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 558,
+       "y": 239,
+       "w": 324,
+       "h": 117
+      },
+      "eds": {
+       "x": 558,
+       "y": 239,
+       "w": 324,
+       "h": 117
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div.Tabs_tab-header-nav__ideKf.Contact_tab-header__g8Sgc > a.Tabs_tab-nav-item__xGwPu.Tabs_border-green__I6H7e"
+     },
+     "eds": {
+      "path": "div > div.contact__tabs > a.contact__tab"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/31/400",
+        "eds": "21/31/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48
+       },
+       "eds": {
+        "x": 138,
+        "y": 10,
+        "w": 48,
+        "h": 48,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/31/400",
+        "eds": "21/31/400"
+       }
+      },
+      {
+       "key": "text:international business",
+       "role": "text",
+       "text": "international business",
+       "edsText": "international business",
+       "byPosition": false,
+       "origin": {
+        "x": 73,
+        "y": 87,
+        "w": 178,
+        "h": 15
+       },
+       "eds": {
+        "x": 73,
+        "y": 87,
+        "w": 178,
+        "h": 15,
+        "sel": "span.contact__tab-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "21/15/400",
+        "eds": "21/15/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 882,
+       "y": 239,
+       "w": 324,
+       "h": 117
+      },
+      "eds": {
+       "x": 882,
+       "y": 239,
+       "w": 324,
+       "h": 117
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 33,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

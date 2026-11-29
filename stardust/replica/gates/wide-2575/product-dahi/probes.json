@@ -1,0 +1,38 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T19:54:09.058Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 56,
+   "controls": 48,
+   "total": 0
+  },
+  "groups": [],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 2,
+   "within": 4,
+   "off": 2,
+   "hidden": 0,
+   "missing": 2,
+   "errors": 1,
+   "requiredOff": 4
+  },
+  "required": false,
+  "errors": [
+   ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+  ]
+ }
+}
