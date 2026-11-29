@@ -1,0 +1,358 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T07:48:36.603Z",
+  "url": "https://www.britannia.co.in/",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 5012,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 20
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 16
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 3
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal",
+   "slick 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 7,
+    "roles": {
+     "button": 7
+    },
+    "sample": "Biscuits"
+   },
+   {
+    "key": "51.3/67.57 400 TankerComplete uppercase",
+    "fontSize": 51.3,
+    "lineHeight": 67.57,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "OUR BRANDS"
+   },
+   {
+    "key": "27.03/40.54 400 TankerComplete uppercase",
+    "fontSize": 27.03,
+    "lineHeight": 40.54,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "INVITING"
+   },
+   {
+    "key": "24/36 400 TankerComplete uppercase",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "NutriPlus"
+   },
+   {
+    "key": "16/19.2 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Get fit and get rewarded for it. Only with the NutriPlus app by Britannia Nutri…"
+   },
+   {
+    "key": "21.51/32.27 400 TankerComplete uppercase",
+    "fontSize": 21.51,
+    "lineHeight": 32.27,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "Britannia Bourbon & Bombay Sweet Shop bring back Bourbon Chocolate Modak"
+   },
+   {
+    "key": "14/21 400 WorkSans-Regular",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "After winning over chocolate and mithai lovers last Ganesh Chaturthi, Britannia…"
+   },
+   {
+    "key": "11.07/16.6 600 WorkSans-Regular uppercase",
+    "fontSize": 11.07,
+    "lineHeight": 16.6,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "14-Sep-2026"
+   },
+   {
+    "key": "20.14/30.2 400 WorkSans-Medium uppercase",
+    "fontSize": 20.14,
+    "lineHeight": 30.2,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "EXCITING GOODNESS IN EVERY BITE"
+   },
+   {
+    "key": "43.2/38.88 400 TankerComplete uppercase",
+    "fontSize": 43.2,
+    "lineHeight": 38.88,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Exciting"
+   },
+   {
+    "key": "25.6/28.16 400 WorkSans-Regular",
+    "fontSize": 25.6,
+    "lineHeight": 28.16,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "We craft experiences that excite, nourish, and inspire"
+   },
+   {
+    "key": "21.51/32.27 400 WorkSans-Regular",
+    "fontSize": 21.51,
+    "lineHeight": 32.27,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "If there were a soundtrack for life, whenever something cool happens, the backg…"
+   },
+   {
+    "key": "18/28 400 WorkSans-Regular",
+    "fontSize": 18,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Know More"
+   },
+   {
+    "key": "17.38/26.07 400 WorkSans-Medium uppercase",
+    "fontSize": 17.38,
+    "lineHeight": 26.07,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "VIEW ALL NEWS & MEDIA"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 15
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 12
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 7
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 5
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 1440,
+   "leftCommon": {
+    "x": 0,
+    "n": 5
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":100,"h":800,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"section.relative.h-auto","firstText":"Exciting"},
+  {"i":1,"region":"main","y":900,"h":688,"background":"rgb(248, 241, 201)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.OurBrands_our-brands__Be6_7","firstText":"EXCITING GOODNESS IN EVERY BITE"},
+  {"i":2,"region":"main","y":1588,"h":836,"background":"rgb(248, 241, 201)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Intiavtes_our-brands__L0g1u","firstText":"INITIATIVES"},
+  {"i":3,"region":"main","y":2424,"h":1040,"background":"rgb(255, 255, 255)","paddingTop":141.01,"paddingBottom":141.01,"selectorHint":"div.CulturePillars_culture-pillars__hn1Yc","firstText":"OUR EXCITING LIFE AT BRITANNIA"},
+  {"i":4,"region":"main","y":3463,"h":844,"background":"rgb(248, 241, 201)","paddingTop":116.95,"paddingBottom":41.92,"selectorHint":"div.NewsAndMedia_news-and-media__IPcim","firstText":"BRITANNIA IN THE NEWS"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"Exciting","x":0,"y":100,"w":1440,"h":800,"fit":"cover","shape":{"pos":"50% 15%"},"natural":[1440,768],"src":"https://media.britannia.co.in/Banner_3_1440_x_768_px_eb2824f90c.webp"},
+  {"section":0,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Exciting","x":0,"y":307,"w":265,"h":55,"fontFamily":"TankerComplete","fontSize":43.2,"lineHeight":38.88,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(225, 20, 30)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"We craft experiences that excite, nourish, and inspire","x":86,"y":410,"w":467,"h":56,"fontFamily":"WorkSans-Regular","fontSize":25.6,"lineHeight":28.16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":0,"region":"main","kind":"text","tag":"div","role":null,"text":"Know More","x":86,"y":514,"w":146,"h":52,"fontFamily":"WorkSans-Regular","fontSize":18,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"EXCITING GOODNESS IN EVERY BITE","x":0,"y":980,"w":1440,"h":30,"fontFamily":"WorkSans-Medium","fontSize":20.14,"lineHeight":30.2,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"OUR BRANDS","x":0,"y":1032,"w":1440,"h":68,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":67.57,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Biscuits","x":238,"y":1124,"w":128,"h":53,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Dairy","x":376,"y":1124,"w":102,"h":53,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Snacking","x":488,"y":1124,"w":138,"h":53,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Cakes","x":636,"y":1124,"w":109,"h":53,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Rusk","x":754,"y":1124,"w":99,"h":53,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Breads","x":863,"y":1124,"w":120,"h":53,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"NUTRITIOUS BARS","x":993,"y":1124,"w":199,"h":53,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":46,"y":1231,"w":196,"h":196,"fit":"fill","shape":{"pos":"50% 50%","r":"25px"},"natural":[240,240],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27240%27%20height=%27240%27/%3e","href":"/product/jim-jam"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Jim Jam Pops Cream Filled Fun Biscuits for Kids","x":46,"y":1231,"w":196,"h":196,"fit":"contain","shape":{"pos":"50% 50%","r":"25px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FJim_Jam_Pops_Style_0fc1226ec6.png&w=256&q=100","href":"/product/jim-jam"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":334,"y":1231,"w":196,"h":196,"fit":"fill","shape":{"pos":"50% 50%","r":"25px"},"natural":[240,240],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27240%27%20height=%27240%27/%3e","href":"/product/bourbon"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Bourbon Biscuits Rich Chocolate Cream Sandwich Cookies","x":334,"y":1231,"w":196,"h":196,"fit":"contain","shape":{"pos":"50% 50%","r":"25px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBourbon_Drool_77a99aa3e6.jpg&w=256&q=100","href":"/product/bourbon"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":622,"y":1231,"w":196,"h":196,"fit":"fill","shape":{"pos":"50% 50%","r":"25px"},"natural":[240,240],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27240%27%20height=%27240%27/%3e","href":"/product/treat"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Treat Orange Crème Biscuits Fruity Cream Filled Cookies","x":622,"y":1231,"w":196,"h":196,"fit":"contain","shape":{"pos":"50% 50%","r":"25px"},"natural":[256,257],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FTreat_Orange_Creme_Drool_972fcfeb3e.jpg&w=256&q=100","href":"/product/treat"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":910,"y":1231,"w":196,"h":196,"fit":"fill","shape":{"pos":"50% 50%","r":"25px"},"natural":[240,240],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27240%27%20height=%27240%27/%3e","href":"/product/little-hearts"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Britannia Little Hearts Biscuits Heart-Shaped Buttery Snack Cookies","x":910,"y":1231,"w":196,"h":196,"fit":"contain","shape":{"pos":"50% 50%","r":"25px"},"natural":[256,311],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FLH_New_Pack_60c4fd2645.jpg&w=256&q=100","href":"/product/little-hearts"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1198,"y":1231,"w":196,"h":196,"fit":"fill","shape":{"pos":"50% 50%","r":"25px"},"natural":[240,240],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27240%27%20height=%27240%27/%3e","href":"/product/pure-magic"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Britannia Pure Magic Choco Lush Cookies","x":1198,"y":1231,"w":196,"h":196,"fit":"contain","shape":{"pos":"50% 50%","r":"25px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FPure_Magic_PM_Chocolush_1_185b324a62.jpg&w=256&q=100","href":"/product/pure-magic"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"INITIATIVES","x":0,"y":1597,"w":1440,"h":68,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":67.57,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":10,"y":1688,"w":340,"h":209,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[410,252],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27410%27%20height=%27252%27/%3e","href":"/campaign/nutri-plus"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":10,"y":1688,"w":340,"h":209,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[640,356],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FNutrichoice_Nutriplus_50e5a1f291.webp&w=640&q=100","href":"/campaign/nutri-plus"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"NutriPlus","x":42,"y":1929,"w":276,"h":36,"fontFamily":"TankerComplete","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/campaign/nutri-plus"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Get fit and get rewarded for it. Only with the NutriPlus app by Britannia Nutri…","x":42,"y":1965,"w":276,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5,"href":"/campaign/nutri-plus"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":266,"y":2098,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"/campaign/nutri-plus"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Back to top","x":266,"y":2098,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.britannia.co.in/images/campaignButton.svg","href":"/campaign/nutri-plus"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":370,"y":1688,"w":340,"h":209,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[410,252],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27410%27%20height=%27252%27/%3e","href":"/campaign/personalized-diet-charts-by-nutri-choice"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":370,"y":1688,"w":340,"h":209,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[640,403],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FContainer_3_9f34171493.webp&w=640&q=100","href":"/campaign/personalized-diet-charts-by-nutri-choice"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"NutriChoice's Diet Planning Chatbot","x":402,"y":1929,"w":276,"h":72,"fontFamily":"TankerComplete","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/campaign/personalized-diet-charts-by-nutri-choice"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Get a free, personalised diet plan from celebrity nutritionist Ryan Fernando, a…","x":402,"y":2001,"w":276,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5,"href":"/campaign/personalized-diet-charts-by-nutri-choice"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":626,"y":2102,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"/campaign/personalized-diet-charts-by-nutri-choice"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Back to top","x":626,"y":2102,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://www.britannia.co.in/images/campaignButton.svg","href":"/campaign/personalized-diet-charts-by-nutri-choice"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":730,"y":1688,"w":340,"h":209,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[410,252],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27410%27%20height=%27252%27/%3e","href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":730,"y":1688,"w":340,"h":209,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[401,246],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_Image_401_246_px_981182e80a.png&w=640&q=100","href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Snackinc","x":762,"y":1929,"w":276,"h":36,"fontFamily":"TankerComplete","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Party-starter alert! We love helping you snack and now we’d love for you to go …","x":762,"y":1965,"w":276,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5,"href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":986,"y":2098,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Back to top","x":986,"y":2098,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"https://www.britannia.co.in/images/campaignButton.svg","href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1090,"y":1688,"w":340,"h":209,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[410,252],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27410%27%20height=%27252%27/%3e","href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1090,"y":1688,"w":340,"h":209,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[340,490]},"natural":[640,356],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBTLC_Initiatives_1_1_251eec76e2_e2a2f92705.webp&w=640&q=100","href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Cheese It Up!","x":1122,"y":1929,"w":276,"h":36,"fontFamily":"TankerComplete","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"It’s not easy being really cheesy. But we tried, just for you! Discover everyth…","x":1122,"y":1965,"w":276,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5,"href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1346,"y":2098,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Back to top","x":1346,"y":2098,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"https://www.britannia.co.in/images/campaignButton.svg","href":"/campaign/cheese-it-up"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":589,"y":2274,"w":263,"h":273,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1500,1558],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271500%27%20height=%271558%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Cookies","x":589,"y":2274,"w":263,"h":273,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1500,1558],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FGood_Day_Chocochip_509caec02a_converted_e32ee4f9f1.webp&w=1920&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"OUR EXCITING LIFE AT BRITANNIA","x":20,"y":2565,"w":1400,"h":30,"fontFamily":"WorkSans-Medium","fontSize":20.14,"lineHeight":30.2,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"WE MAKE Ti)NGS HAPPEN","x":20,"y":2617,"w":1400,"h":70,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":67.57,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"If there were a soundtrack for life, whenever something cool happens, the backg…","x":120,"y":2711,"w":1200,"h":129,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":4},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":2883,"w":327,"h":431,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":2883,"w":327,"h":431,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[640,597],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FInviting_1_1_0fdc1d6247_converted_187fbb0064.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"INVITING","x":52,"y":3249,"w":78,"h":41,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":378,"y":2883,"w":327,"h":431,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":378,"y":2883,"w":327,"h":431,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[640,531],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FIgniting_1_1_acd4e7afb3_converted_ba5d9fb1f8.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"IGNITING","x":410,"y":3249,"w":79,"h":41,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":735,"y":2883,"w":327,"h":431,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":735,"y":2883,"w":327,"h":431,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[640,504],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FCreating_1_1_e905504728_converted_0e63a70a92.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"CREATING","x":768,"y":3249,"w":87,"h":41,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1093,"y":2883,"w":327,"h":431,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1093,"y":2883,"w":327,"h":431,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[327,439]},"natural":[640,451],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FRespecting_1_2e2db62bcc_converted_63ae89bd4d.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"RESPECTING","x":1125,"y":3249,"w":110,"h":41,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"BRITANNIA IN THE NEWS","x":0,"y":3580,"w":1440,"h":68,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":67.57,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":48,"y":3692,"w":385,"h":195,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[395,222],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fdf0abfdf5f6b0a166b558e9f8917d1e8_7d9d173230.jpeg&w=640&q=75"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Bourbon & Bombay Sweet Shop bring back Bourbon Chocolate Modak","x":66,"y":3899,"w":348,"h":67,"fontFamily":"TankerComplete","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"After winning over chocolate and mithai lovers last Ganesh Chaturthi, Britannia…","x":66,"y":3975,"w":348,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":4},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":75,"y":4056,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.adgully.com/post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Bourbon & Bombay Sweet Shop bring back Bourbon Chocol…","x":75,"y":4056,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[13,11],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.adgully.com/post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"14-Sep-2026","x":333,"y":4053,"w":69,"h":17,"fontFamily":"WorkSans-Regular","fontSize":11.07,"lineHeight":16.6,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":528,"y":3692,"w":385,"h":195,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[395,223],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2F40728_pitch1_4ba67c5eea.jpg&w=640&q=75"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Culture, not code: Britannia's Puneet Das on what really builds brand love","x":546,"y":3899,"w":348,"h":67,"fontFamily":"TankerComplete","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"At the Pitch CMO Summit 2026, the Britannia CMO emphasised that technology may …","x":546,"y":3975,"w":348,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":4},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":555,"y":4056,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.pitchonnet.com/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Culture, not code: Britannia's Puneet Das on what really builds…","x":555,"y":4056,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.pitchonnet.com/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"09-Sep-2026","x":811,"y":4053,"w":71,"h":17,"fontFamily":"WorkSans-Regular","fontSize":11.07,"lineHeight":16.6,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1008,"y":3692,"w":385,"h":195,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[395,222],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fbritannia_2026_09_09_15_47_16_2707be8e02.webp&w=640&q=75"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Milk Bikis explores Tamil Nadu’s ‘Poo Potta’ biscuit ritual","x":1026,"y":3899,"w":348,"h":67,"fontFamily":"TankerComplete","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"The ritual has led consumers to call it ‘Poo Potta Border Biscuit’. Talented’s …","x":1026,"y":3975,"w":348,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":4},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1035,"y":4056,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.afaqs.com/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Milk Bikis explores Tamil Nadu’s ‘Poo Potta’ biscuit …","x":1035,"y":4056,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.afaqs.com/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"09-Sep-2026","x":1291,"y":4053,"w":71,"h":17,"fontFamily":"WorkSans-Regular","fontSize":11.07,"lineHeight":16.6,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"VIEW ALL NEWS & MEDIA","x":542,"y":4195,"w":355,"h":70,"fontFamily":"WorkSans-Medium","fontSize":17.38,"lineHeight":26.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/news-and-media"}
+ ]
+}

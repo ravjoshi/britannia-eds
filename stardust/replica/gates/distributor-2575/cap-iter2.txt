@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/distributor
+  shell      960px  fixed     div > div.main-wrapper > div > div  (tier 2, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  4 sections: capped 442 ×1 · full-bleed ×3
+  contentMaxWidth 960px (shell) · shellMaxWidth 960px · root body > div > div.main-wrapper
+build  http://localhost:8791/distributor-proposed.html
+  shell      960px  fixed     body > div.main-wrapper > div > div.partner-form  (tier 2, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div.site-footer > div.ftr-illus
+  modules  4 sections: capped 442 ×1 · full-bleed ×3
+  contentMaxWidth 960px (shell) · shellMaxWidth 960px · root body > div.main-wrapper
+rows
+  ✓ wrapper cap: live 960px = build 960px (±20)
+  ✓ module 1/4: full-bleed on both
+  ✓ module 2/4: full-bleed on both
+  ✓ module 3/4: full-bleed on both
+  ✓ module 4/4: 442px = 442px
+cap-probe: PASS at 2575 — 0 of 5 rows failed (evidence stardust/replica/gates/distributor-2575/cap-iter2.json)

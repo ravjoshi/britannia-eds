@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/news-and-media-proposed.html @ 360px — docH 4561, 58 text nodes, 52 controls (HTTP 200, chrome)
+  🔴 TEXT HIDDEN            ×8     in p.nm-card__copy  div.nm-grid > article.nm-card > div.nm-card__content > p.nm-card__copy  "the limited-period collaboration brings the croissant blockb"  cut 15px
+Clipped: 8 (text clipped 0, text hidden 8, controls hidden 0, controls clipped 0; advisory: clamped 2, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/news-and-media-360/clip-iter2.json

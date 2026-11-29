@@ -1,0 +1,296 @@
+{
+  "slug": "product-dairy-cheese",
+  "type": "product",
+  "renderBranch": "A'",
+  "template": "product-good-day",
+  "modules": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Cheese Cubes &amp; Cheese Blocks by Britannia Dairy Products",
+    "description": "Explore our tempting selection of Cheese Cubes and Cheese Blocks. Elevate your culinary experience with quality dairy delights from Britannia. Try now!",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cheese Cubes &amp; Cheese Blocks by Britannia Dairy Products",
+    "description": "Explore our tempting selection of Cheese Cubes and Cheese Blocks. Elevate your culinary experience with quality dairy delights from Britannia. Try now!",
+    "url": "https://www.britannia.co.in/product/dairy-cheese"
+  },
+  "migratedAt": "2026-11-27T13:12:49Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "6bfc7871dff6",
+  "sourceProposedSha": "eb54996cd275",
+  "fidelityTier": "sibling",
+  "archetypeSource": "product-good-day",
+  "archetypeSha": "982dc2aef608",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 1 P0 · 1 P1 · 1 P2 (delivery-lint --path /product/dairy-cheese)",
+    "content-fidelity": "published gate PASS 1440 2.06% Δh12 / 360 2.28% Δh-27 (r2 still frame); MISSING 0"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 79,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "product/dairy-cheese/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "product/dairy-cheese/_meta.json",
+  "driverVersion": "1"
+}

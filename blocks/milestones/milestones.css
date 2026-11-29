@@ -1,0 +1,269 @@
+/* milestones — lifted from stardust/prototypes/about-us.css (MilestonesCards + Cta), scoped under
+   the block class (.ms-milestones-card on live). Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.milestones {
+  padding: clamp(36px, calc(36px + ((1vw - 3.75px) * 0.2588996764)), 40px) 20px 0 clamp(20px, calc(20px + ((1vw - 3.75px) * 1.6181229773)), 45px);
+  background-color: #f8f1c9;
+}
+
+.milestones .ms-container {
+  max-width: 102.5rem;
+  margin: auto;
+}
+
+/* next/image layout=intrinsic frame */
+.milestones .nimg {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.milestones .nimg-sz,
+.milestones .nimg-sz img {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.milestones .nimg img:not(.nimg-sz img) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  height: 0;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  padding: 0;
+  object-fit: cover;
+}
+
+/* ---- head ---- */
+.milestones .ms-heading {
+  margin-bottom: clamp(15px, calc(15px + ((1vw - 3.75px) * 0.9708737864)), 30px);
+  text-align: center;
+  scroll-margin-top: 100px;
+}
+
+.milestones .ms-title {
+  margin-bottom: clamp(15px, calc(15px + ((1vw - 3.75px) * 1.6181229773)), 40px);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  line-height: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.milestones .ms-sub-title {
+  max-width: 50rem;
+  margin: 0 auto clamp(10px, calc(10px + ((1vw - 3.75px) * 0.6472491909)), 20px);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5177993528)), 24px);
+}
+
+/* the red pill (live Cta_cta Cta_red Cta_size-medium + MilestonesCards_about-more) */
+.milestones .ms-about-more a:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9.375rem;
+  padding: 10px 20px;
+  background-color: #e1141e;
+  color: #fff;
+  font-family: inherit;
+  font-size: clamp(12px, calc(12px + ((1vw - 3.75px) * 0.2588996764)), 16px);
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+
+/* ---- the card strip ---- */
+.milestones .ms-cards-wrapper {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.875rem;
+  overflow: hidden;
+  cursor: pointer;
+  scroll-margin-top: 100px;
+}
+
+.milestones .ms-cards-item {
+  color: #fff;
+}
+
+.milestones .ms-image-item {
+  width: 100%;
+  height: clamp(200px, calc(200px + ((1vw - 3.75px) * 12.9449838188)), 400px);
+}
+
+.milestones .ms-image-card {
+  display: flex;
+  position: relative;
+  align-items: flex-end;
+  width: 100%;
+  height: 100%;
+  padding: clamp(10px, calc(10px + ((1vw - 3.75px) * 1.6828478964)), 36px) clamp(16px, calc(16px + ((1vw - 3.75px) * 1.5533980583)), 40px);
+}
+
+.milestones .ms-image-card::before {
+  content: "";
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 70%;
+  background: transparent linear-gradient(180deg, transparent, #000) 0 0 no-repeat padding-box;
+}
+
+.milestones .ms-item-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.milestones .ms-item-image .nimg {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.milestones .ms-item-heading {
+  position: relative;
+  z-index: 2;
+}
+
+.milestones .ms-item-title {
+  margin-bottom: 0.125rem;
+  font-family: var(--f-semibold);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5177993528)), 24px);
+}
+
+.milestones .ms-item-sub-title {
+  font-size: clamp(12px, calc(12px + ((1vw - 3.75px) * 0.2588996764)), 16px);
+}
+
+/* the last photo card: copy at the top under 1024px, gradient flipped */
+.milestones .ms-cards-item:last-child.ms-image-item .ms-image-card {
+  align-items: flex-start;
+}
+
+.milestones .ms-cards-item:last-child.ms-image-item .ms-image-card::before {
+  top: 0;
+  background: transparent linear-gradient(1turn, transparent, #000) 0 0 no-repeat padding-box;
+}
+
+/* the red button card */
+.milestones .ms-button-item {
+  width: 100%;
+  height: clamp(118px, calc(118px + ((1vw - 3.75px) * 5.3074433657)), 200px);
+}
+
+.milestones .ms-button-card {
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.1294498382)), 20px);
+  background-color: #e1141e;
+}
+
+.milestones .ms-button-item-sub-title {
+  margin-bottom: clamp(4px, calc(4px + ((1vw - 3.75px) * 1.4239482201)), 26px);
+  font-family: var(--f-semibold);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5177993528)), 24px);
+}
+
+.milestones .ms-button-item-title {
+  margin: 0 0.625rem 0 0;
+  font-family: var(--f-semibold);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 1.5533980583)), 44px);
+  line-height: clamp(24px, calc(24px + ((1vw - 3.75px) * 1.8122977346)), 52px);
+}
+
+/* the white pill (live Cta_white Cta_size-medium + MilestonesCards_item-cta) */
+.milestones .ms-item-cta {
+  width: 100%;
+  max-width: clamp(160px, calc(160px + ((1vw - 3.75px) * 5.8252427184)), 250px);
+}
+
+.milestones .ms-item-cta a:any-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: none;
+  border-radius: 9.375rem;
+  padding: 1rem;
+  background-color: #fff;
+  color: #e1141e;
+  font-family: var(--f-semibold);
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+
+.milestones .ms-about-more a:any-link:hover,
+.milestones .ms-item-cta a:any-link:hover {
+  box-shadow: 0 0.5em 0.5em -0.4em #fc7c9a;
+  opacity: 1;
+  transform: translateY(-0.25em);
+}
+
+@media (width >= 1024px) {
+  .milestones .ms-cards-wrapper {
+    flex-direction: row;
+    height: clamp(200px, calc(200px + ((1vw - 3.75px) * 19.4174757282)), 500px);
+  }
+
+  .milestones .ms-image-item {
+    max-width: 620px;
+    height: 100%;
+  }
+
+  .milestones .ms-image-card::before {
+    height: 90%;
+  }
+
+  .milestones .ms-item-image {
+    max-width: 38.75rem;
+  }
+
+  .milestones .ms-cards-item:last-child.ms-image-item .ms-image-card {
+    align-items: flex-end;
+  }
+
+  .milestones .ms-cards-item:last-child.ms-image-item .ms-image-card::before {
+    top: unset;
+    bottom: 0;
+    background: transparent linear-gradient(180deg, transparent, #000) 0 0 no-repeat padding-box;
+  }
+
+  .milestones .ms-button-item {
+    max-width: 400px;
+    height: 100%;
+  }
+
+  .milestones .ms-button-card {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .milestones .ms-button-item-title {
+    margin-bottom: clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2944983819)), 40px);
+  }
+}

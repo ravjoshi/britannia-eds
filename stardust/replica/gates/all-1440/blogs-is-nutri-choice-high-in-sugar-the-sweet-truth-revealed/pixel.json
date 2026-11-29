@@ -1,0 +1,256 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3937,
+    "mode": "overlap"
+  },
+  "heightDelta": 29,
+  "differingPixels": 569886,
+  "pct": 10.05,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 14.14,
+  "textBoxes": 111,
+  "textPixels": 434744,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 20.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 21.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.5
+    },
+    {
+      "y0": 3500,
+      "y1": 3937,
+      "pct": 9.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.39,
+    "differingPixels": 79356,
+    "compared": {
+      "width": 1440,
+      "height": 3969,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 914,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1410,
+        "shift": -16,
+        "cumulative": -15
+      },
+      {
+        "y": 1878,
+        "shift": -16,
+        "cumulative": -31
+      },
+      {
+        "y": 2437,
+        "shift": 1,
+        "cumulative": -30
+      },
+      {
+        "y": 2705,
+        "shift": 1,
+        "cumulative": -29
+      }
+    ],
+    "maxOffset": 31,
+    "totalShift": 35,
+    "insertedRows": 3,
+    "deletedRows": 32,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.8,
+        "unaligned": 20.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.6,
+        "unaligned": 21.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.8,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 3500,
+        "y1": 3966,
+        "pct": 0.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 35,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "source": "https://www.britannia.co.in/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "8a9d0203c520c6bb",
+      "reference": "d21c53087be05cee",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "638c6e81537dab58",
+      "instruments": "19645e9845285b49",
+      "page content": "0e2089382ecab754",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 8,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 95,
+          "controls": 61,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 95,
+          "controls": 48,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 27,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:55:08.209Z"
+  }
+}

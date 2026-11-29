@@ -1,0 +1,327 @@
+{
+  "slug": "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+  "type": "blog-post",
+  "renderBranch": "A'",
+  "template": "blogs-is-cheese-gluten-free",
+  "modules": [
+    "blog-progress",
+    "blog-post-hero",
+    "blog-more"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "blog-progress",
+    "blog-hero",
+    "blog-body",
+    "blog-more"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Is Britannia Bread Vegetarian?",
+    "description": "Yes, Britannia breads are 100% vegetarian, made with simple ingredients. Each pack carries a green veg logo, making it easy to identify while shopping",
+    "canonical": "https://www.britannia.co.in/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Is Britannia Bread Vegetarian?",
+    "description": "Yes, Britannia breads are 100% vegetarian, made with simple ingredients. Each pack carries a green veg logo, making it easy to identify while shopping",
+    "url": "https://www.britannia.co.in/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look"
+  },
+  "migratedAt": "2026-11-27T14:14:30Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "8d7a1feec7bd",
+  "sourceProposedSha": "93733e166b16",
+  "fidelityTier": "sibling",
+  "archetypeSource": "blogs-is-cheese-gluten-free",
+  "archetypeSha": "172b30839fd3",
+  "variants": [
+    "section.blog-body.pimg"
+  ],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile",
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look)",
+    "media-reconcile": "7 hosted (media-reconcile --file content/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look.html, ledger stardust/deploy/media-ledger.json)",
+    "variance-probe": "stardust/.work/rollout/blog-post/variance.json (cluster blog-post-1 probe, reused per brief): CMS-shape deltas → section styles [blog-body, pimg]",
+    "content-count": "blog.mjs check vs capture: texts 38/38, links 8/8, imgs 8/8; gate content-presence MISSING 0/HIDDEN 0 at 1440+360",
+    "content-fidelity": "verbatim CMS record (__NEXT_DATA__ blog entry): h1/date/deck, every content section, picks (CMS chip alts), related posts, CTAs; texts 38/38, links 8/8, imgs 8/8; inline spans → section style, deviation recorded"
+  },
+  "contentDeviations": [
+    {
+      "kind": "styling",
+      "source": "CMS inline <span style=font-family/color…>, <p style=…>, link colour #1155cc",
+      "target": "plain DA text; the post's dominant CMS face painted by section style (blog-body, pimg)",
+      "reason": "DA drops inline styles; mixed per-span faces collapse to the dominant one (residual in gate text %)"
+    }
+  ],
+  "assetsBundled": 65,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look/_meta.json",
+  "driverVersion": "1"
+}

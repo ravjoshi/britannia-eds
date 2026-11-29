@@ -1,0 +1,389 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T09:10:37.644Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/india-love-snacking",
+      "http://localhost:8791/india-love-snacking-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/india-love-snacking",
+    "http://localhost:8791/india-love-snacking-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 5,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 275,
+        "via": "fixed",
+        "selector": "div.main-wrapper > div.p-0.m-0 > div.w-full.bg-white > div.bg-white.relative",
+        "tier": 3,
+        "share": 0,
+        "section": 2,
+        "w1": 275,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "div.bg-white.relative > div.absolute.top-6 > div.relative > div.absolute.top-0",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 264,
+        "via": "fixed",
+        "selector": "div.bg-white.relative > div.absolute.top-6 > div.relative > div.absolute.top-0",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 275,
+        "via": "fixed",
+        "selector": "div.main-wrapper > div.p-0.m-0 > div.w-full.bg-white > div.bg-white.relative",
+        "tier": 3,
+        "share": 0,
+        "section": 2,
+        "w1": 275,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "div.bg-white.relative > div.absolute.top-6 > div.relative > div.absolute.top-0",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 264,
+        "via": "fixed",
+        "selector": "div.bg-white.relative > div.absolute.top-6 > div.relative > div.absolute.top-0",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 275,
+        "via": "fixed",
+        "selector": "div.main-wrapper > div.p-0.m-0 > div.w-full.bg-white > div.bg-white.relative",
+        "tier": 3,
+        "share": 0,
+        "section": 2,
+        "w1": 275,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "div.bg-white.relative > div.absolute.top-6 > div.relative > div.absolute.top-0",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 264,
+        "via": "fixed",
+        "selector": "div.bg-white.relative > div.absolute.top-6 > div.relative > div.absolute.top-0",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div > div.main-wrapper > div.p-0.m-0 > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div > div.main-wrapper > div.p-0.m-0 > div.px-mTobo.py-mTobo",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div > div.main-wrapper > div.p-0.m-0 > div.w-full.bg-white",
+        "px": 275,
+        "capSelector": "div.main-wrapper > div.p-0.m-0 > div.w-full.bg-white > div.bg-white.relative"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 275,
+    "contentFrom": "module",
+    "maxCap": 275,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 49
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 51,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 275,
+        "via": "fixed",
+        "selector": "body > div.main-wrapper > div.wb-cards.wb-cards--desk > div.wb-card",
+        "tier": 3,
+        "share": 0,
+        "section": 2,
+        "w1": 275,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "div.wb-card > div.wb-card__frame > div.wb-card__rel > div.wb-card__shadow",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 264,
+        "via": "fixed",
+        "selector": "div.wb-card > div.wb-card__frame > div.wb-card__rel > div.wb-card__box",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 275,
+        "via": "fixed",
+        "selector": "body > div.main-wrapper > div.wb-cards.wb-cards--desk > div.wb-card",
+        "tier": 3,
+        "share": 0,
+        "section": 2,
+        "w1": 275,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "div.wb-card > div.wb-card__frame > div.wb-card__rel > div.wb-card__shadow",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 264,
+        "via": "fixed",
+        "selector": "div.wb-card > div.wb-card__frame > div.wb-card__rel > div.wb-card__box",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 275,
+        "via": "fixed",
+        "selector": "body > div.main-wrapper > div.wb-cards.wb-cards--desk > div.wb-card",
+        "tier": 3,
+        "share": 0,
+        "section": 2,
+        "w1": 275,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 266,
+        "via": "fixed",
+        "selector": "div.wb-card > div.wb-card__frame > div.wb-card__rel > div.wb-card__shadow",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 266,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 264,
+        "via": "fixed",
+        "selector": "div.wb-card > div.wb-card__frame > div.wb-card__rel > div.wb-card__box",
+        "tier": 6,
+        "share": 0,
+        "section": 2,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 2,
+        "share": 0,
+        "section": 3,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 4,
+        "share": 0.08,
+        "section": 3,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > header.site-header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div.wb-subnav",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body > div.main-wrapper",
+        "px": 275,
+        "capSelector": "body > div.main-wrapper > div.wb-cards.wb-cards--desk > div.wb-card"
+      },
+      {
+        "index": 3,
+        "selector": "body > div.site-footer",
+        "px": 260,
+        "capSelector": "body > div.site-footer > div.ftr-illus"
+      },
+      {
+        "index": 4,
+        "selector": "body > div.site-copyright",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 275,
+    "contentFrom": "module",
+    "maxCap": 275,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 44
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 275px = build 275px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 3 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "275px = 275px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/india-love-snacking-2575/cap-iter.json"
+}

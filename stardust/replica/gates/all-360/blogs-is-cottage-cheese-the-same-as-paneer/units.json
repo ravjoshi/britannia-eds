@@ -1,0 +1,1191 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T17:56:02.823Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/is-cottage-cheese-the-same-as-paneer",
+  "at": "2026-11-27T16:18:47.760Z",
+  "docH": 5249
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-cottage-cheese-the-same-as-paneer",
+  "at": "2026-11-27T17:56:02.717Z",
+  "docH": 5269
+ },
+ "results": [
+  {
+   "sel": "div.bg-white:has(a[class*=\"shopNowLink\"])=.blog-picks__list > .pick-card:has(.pick-card__shop), .bm-picks-list > .pick-card:has(.pc-shop a)",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:cheese block",
+       "role": "image",
+       "text": "cheese block",
+       "edsText": "cheese block",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:cheese block",
+       "role": "heading",
+       "text": "cheese block",
+       "edsText": "cheese block",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22,
+        "sel": "h3#cheese-block",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/500",
+        "eds": "16/22/500"
+       }
+      },
+      {
+       "key": "image:goodness of milk",
+       "role": "image",
+       "text": "goodness of milk",
+       "edsText": "goodness of milk",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:source of protein",
+       "role": "image",
+       "text": "source of protein",
+       "edsText": "source of protein",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 54,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 54,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:creamy richness",
+       "role": "image",
+       "text": "creamy richness",
+       "edsText": "creamy richness",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 73,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 73,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 96,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 96,
+        "w": 182,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/500",
+        "eds": "14/22/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 8,
+       "y": 8,
+       "w": 110,
+       "h": 110,
+       "absY": 3097,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 35,
+       "w": 14,
+       "h": 14,
+       "absY": 3124,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 54,
+       "w": 14,
+       "h": 14,
+       "absY": 3143,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 73,
+       "w": 14,
+       "h": 14,
+       "absY": 3162,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3069,
+       "w": 320,
+       "h": 126
+      },
+      "eds": {
+       "x": 20,
+       "y": 3089,
+       "w": 320,
+       "h": 126
+      },
+      "dx": 0,
+      "dy": 20,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 4,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:paneer_pack.png",
+       "role": "image",
+       "text": "paneer_pack.png",
+       "edsText": "paneer_pack.png",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:come alive paneer",
+       "role": "heading",
+       "text": "come alive paneer",
+       "edsText": "come alive paneer",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22,
+        "sel": "h3#come-alive-paneer",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/500",
+        "eds": "16/22/500"
+       }
+      },
+      {
+       "key": "text:vegetarian",
+       "role": "text",
+       "text": "vegetarian",
+       "edsText": "vegetarian",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 34,
+        "w": 68,
+        "h": 15
+       },
+       "eds": {
+        "x": 148,
+        "y": 34,
+        "w": 68,
+        "h": 15,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/500",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:veg.png",
+       "role": "image",
+       "text": "veg.png",
+       "edsText": "veg.png",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "text:goodness of milk",
+       "role": "text",
+       "text": "goodness of milk",
+       "edsText": "goodness of milk",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 53,
+        "w": 110,
+        "h": 15
+       },
+       "eds": {
+        "x": 148,
+        "y": 53,
+        "w": 110,
+        "h": 15,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/500",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:m_britannia_milk.png",
+       "role": "image",
+       "text": "m_britannia_milk.png",
+       "edsText": "m_britannia_milk.png",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 54,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 54,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 96,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 96,
+        "w": 182,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/500",
+        "eds": "14/22/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 8,
+       "y": 8,
+       "w": 110,
+       "h": 110,
+       "absY": 3239,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 35,
+       "w": 14,
+       "h": 14,
+       "absY": 3266,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 54,
+       "w": 14,
+       "h": 14,
+       "absY": 3285,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3211,
+       "w": 320,
+       "h": 126
+      },
+      "eds": {
+       "x": 20,
+       "y": 3231,
+       "w": 320,
+       "h": 126
+      },
+      "dx": 0,
+      "dy": 20,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 3,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div:has(> h3[class*=\"blogLink\"])=.blog-munch__list > .munch-item, .bm-munch-list > .munch-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:cheese vs paneer: what’s the difference?",
+       "role": "heading",
+       "text": "cheese vs paneer: what’s the difference?",
+       "edsText": "cheese vs paneer: what’s the difference?",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48,
+        "sel": "h3#cheese-vs-paneer-whats-the-difference",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:01",
+       "role": "text",
+       "text": "01",
+       "edsText": "01",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3523,
+       "w": 320,
+       "h": 48
+      },
+      "eds": {
+       "x": 20,
+       "y": 3543,
+       "w": 320,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": 20,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:are britannia the laughing cow cheese sl",
+       "role": "heading",
+       "text": "are britannia the laughing cow cheese slices cheddar cheese?",
+       "edsText": "are britannia the laughing cow cheese slices cheddar cheese?",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-lets-slice-into-the-truth",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:02",
+       "role": "text",
+       "text": "02",
+       "edsText": "02",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3595,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 3615,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": 20,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:does cheese have protein? the truth abou",
+       "role": "heading",
+       "text": "does cheese have protein? the truth about how protein works ",
+       "edsText": "does cheese have protein? the truth about how protein works ",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:03",
+       "role": "text",
+       "text": "03",
+       "edsText": "03",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3691,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 3711,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": 20,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:how much protein is in cheese? a look at",
+       "role": "heading",
+       "text": "how much protein is in cheese? a look at britannia the laugh",
+       "edsText": "how much protein is in cheese? a look at britannia the laugh",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:04",
+       "role": "text",
+       "text": "04",
+       "edsText": "04",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3787,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 3807,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": 20,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:is britannia the laughing cow cheese veg",
+       "role": "heading",
+       "text": "is britannia the laughing cow cheese vegetarian? here’s what",
+       "edsText": "is britannia the laughing cow cheese vegetarian? here’s what",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#is-britannia-the-laughing-cow-cheese-vegetarian-heres-what-you-should-know",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:05",
+       "role": "text",
+       "text": "05",
+       "edsText": "05",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3883,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 3903,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": 20,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 7,
+  "within": 23,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

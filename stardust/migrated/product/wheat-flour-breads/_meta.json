@@ -1,0 +1,117 @@
+{
+  "slug": "product-wheat-flour-breads",
+  "type": "product",
+  "renderBranch": "A'",
+  "template": "product-good-day",
+  "modules": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Britannia Wheat Flour Bread for a Nutritious Meal",
+    "description": "Enjoy the wholesome taste of Britannia Wheat Flour Bread, made with quality ingredients. A nutritious addition to your daily meals.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Britannia Wheat Flour Bread for a Nutritious Meal",
+    "description": "Enjoy the wholesome taste of Britannia Wheat Flour Bread, made with quality ingredients. A nutritious addition to your daily meals.",
+    "url": "https://www.britannia.co.in/product/wheat-flour-breads"
+  },
+  "migratedAt": "2026-11-27T16:43:07Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "343f52108cd9",
+  "sourceProposedSha": "51c0d302e5ff",
+  "fidelityTier": "sibling",
+  "archetypeSource": "product-good-day",
+  "archetypeSha": "982dc2aef608",
+  "variants": [
+    "framed"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 1 P0 · 1 P1 · 1 P2 (delivery-lint --path /product/wheat-flour-breads)",
+    "content-fidelity": "published gate PASS 1440 1.04% Δh8 / 360 0.66% Δh8 (GIF→mp4 framed variant; self-varying rows masked) (aligned); MISSING 0 / HIDDEN 0, clipped 0"
+  },
+  "contentDeviations": [
+    {
+      "kind": "media-format",
+      "source": "banner Breads2_b23a364384.gif (53.8 MB animated GIF 1280x720, 1296:660 object-cover frame)",
+      "target": "/media/product/breads2-b23a364384.mp4 (H.264 1280x652 crop, 0.8 MB, muted loop)",
+      "reason": "54 MB GIF exceeds the EDS media-bus image limit; re-encoded as the banner cinemagraph video the block already supports, cropped to the live frame (pdp-banner framed variant)"
+    }
+  ],
+  "assetsBundled": 72,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "product/wheat-flour-breads/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "product/wheat-flour-breads/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,278 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-what-are-smart-snacks-and-why-your-choice-matters/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-what-are-smart-snacks-and-why-your-choice-matters/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4781,
+    "mode": "overlap"
+  },
+  "heightDelta": 120,
+  "differingPixels": 1228322,
+  "pct": 17.84,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/blogs-what-are-smart-snacks-and-why-your-choice-matters/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.76,
+  "textBoxes": 120,
+  "textPixels": 512397,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 16
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 33.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 46.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 9.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 35.2
+    },
+    {
+      "y0": 4500,
+      "y1": 4781,
+      "pct": 25.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.62,
+    "differingPixels": 255680,
+    "compared": {
+      "width": 1440,
+      "height": 4902,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1263,
+        "shift": -14,
+        "cumulative": -14
+      },
+      {
+        "y": 2128,
+        "shift": -58,
+        "cumulative": -72
+      },
+      {
+        "y": 2612,
+        "shift": -41,
+        "cumulative": -113
+      },
+      {
+        "y": 3047,
+        "shift": -8,
+        "cumulative": -121
+      },
+      {
+        "y": 3656,
+        "shift": 1,
+        "cumulative": -120
+      }
+    ],
+    "maxOffset": 121,
+    "totalShift": 122,
+    "insertedRows": 1,
+    "deletedRows": 121,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.8,
+        "unaligned": 2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2,
+        "unaligned": 16
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 13.2,
+        "unaligned": 33.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8.3,
+        "unaligned": 46.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.2,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.8,
+        "unaligned": 35.2
+      },
+      {
+        "y0": 4500,
+        "y1": 4901,
+        "pct": 0.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-what-are-smart-snacks-and-why-your-choice-matters/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 122,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 122px total — −14px at y=1263, −58px at y=2128, −41px at y=2612, −8px at y=3047, +1px at y=3656 (bound 49px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "source": "https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "8a9d0203c520c6bb",
+      "reference": "67baea9ab5623fe4",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "bdba0b232b20d473",
+      "instruments": "19645e9845285b49",
+      "page content": "e17d2696eca8cc23",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 8,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 102,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 103,
+          "controls": 52,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 25,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:56:58.471Z"
+  }
+}

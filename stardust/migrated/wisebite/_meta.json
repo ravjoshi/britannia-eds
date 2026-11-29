@@ -1,0 +1,388 @@
+{
+  "slug": "wisebite",
+  "type": "wisebite",
+  "renderBranch": "A'",
+  "template": "india-love-snacking",
+  "modules": [
+    "wisebite-banner",
+    "wisebite-cards"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "ils-banner",
+    "ils-intro",
+    "wb-cards",
+    "wb-cards-mob"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Britannia",
+    "description": null,
+    "canonical": "https://www.britannia.co.in/wisebite",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Britannia",
+    "url": "https://www.britannia.co.in/wisebite"
+  },
+  "migratedAt": "2026-11-27T12:08:14Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "4331fca2be2b",
+  "sourceProposedSha": "756b4e5e0c9c",
+  "fidelityTier": "sibling",
+  "archetypeSource": "india-love-snacking",
+  "archetypeSha": "14a04da25c49",
+  "variants": [
+    "wisebite-banner.yellow wisebite-cards.tall"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 1 P0 · 1 P1 · 1 P2 (delivery-lint --path /wisebite)",
+    "content-fidelity": "gate-all preview 1440 0.85% Δh -7px / 360 0.79% Δh -8px, MISSING 0 HIDDEN 0, clipped 0 PASS (all-1440, all-360)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "metadata",
+      "source": "no <title> (live page has none)",
+      "target": "<title>Britannia</title>",
+      "reason": "strict metadata refuses an empty title; brand name as on the archetype"
+    },
+    {
+      "kind": "typography",
+      "source": "Gotham-Book/Bold/XLight (live /fonts/gotham/)",
+      "target": "Gotham named first, Work Sans fallback",
+      "reason": "Gotham faces are not in the frozen foundation fonts/; foundation request filed"
+    },
+    {
+      "kind": "accessibility",
+      "source": "snack-ride cards are art-only next/link divs (no text)",
+      "target": "card <a> with a visually hidden label = the subnav label of its destination",
+      "reason": "authored card link needs an accessible name (archetype model)"
+    },
+    {
+      "kind": "heading",
+      "source": "no heading on the page",
+      "target": "<h1> = first intro block; <h2> = 'So don't just snack happy…' statement line (live: bold span)",
+      "reason": "one h1 per page (archetype precedent); a bold run with two source links fails one-cta-per-p, a heading paints identically"
+    },
+    {
+      "kind": "markup",
+      "source": "<sup>[<a>1</a></sup><sup>,</sup><sup><a>2</a>]</sup>",
+      "target": "<sup>[<a>1</a>,<a>2</a>]</sup>",
+      "reason": "DA merges adjacent <sup> runs; text and links identical"
+    }
+  ],
+  "assetsBundled": 62,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "wisebite/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "wisebite/_meta.json",
+  "driverVersion": "1"
+}

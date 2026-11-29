@@ -1,0 +1,330 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "blog-listing",
+        "impact",
+        "about",
+        "careers",
+        "contact",
+        "pledge",
+        "wisebite",
+        "news-listing",
+        "legal",
+        "partner-form",
+        "product",
+        "blog-post",
+        "campaign",
+        "news-article"
+      ],
+      "pages": 100,
+      "startedAt": "2026-11-27T10:10:12.227Z",
+      "endedAt": "2026-11-27T10:10:12.227Z",
+      "verdict": "plan: 15 Path A archetypes, 85 Path A′ siblings across 15 templates, 0 Path B; all 15 archetypes gated at 1440+360"
+    },
+    "archetypes": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "landing",
+        "blog-listing",
+        "impact",
+        "about",
+        "careers",
+        "contact",
+        "pledge",
+        "wisebite",
+        "news-listing",
+        "legal",
+        "partner-form",
+        "product",
+        "blog-post",
+        "campaign",
+        "news-article"
+      ],
+      "pages": 15,
+      "startedAt": "2026-11-27T10:10:30.261Z",
+      "endedAt": "2026-11-27T10:11:32.236Z",
+      "verdict": "rendered 15, unchanged 0, refused 0, passthrough 0 (9 prototypes retagged div.main-wrapper→main; 2 empty live titles → Britannia, logged deviations)"
+    },
+    "wisebite": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "wisebite"
+      ],
+      "pages": 3,
+      "slugs": [
+        "the-snack-trap",
+        "what-is-it",
+        "wisebite"
+      ],
+      "startedAt": "2026-11-27T12:01:14.483Z",
+      "endedAt": "2026-11-27T12:44:20.727Z",
+      "verdict": "rendered 3, unchanged 0, refused 0, passthrough 0"
+    },
+    "legal": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "legal"
+      ],
+      "pages": 2,
+      "slugs": [
+        "terms-of-use",
+        "disclaimer"
+      ],
+      "startedAt": "2026-11-27T11:33:59.431Z",
+      "endedAt": "2026-11-27T11:51:29.311Z",
+      "verdict": "rendered 2, unchanged 0, refused 0, passthrough 0"
+    },
+    "partner-form": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "partner-form"
+      ],
+      "pages": 1,
+      "slugs": [
+        "suppliers"
+      ],
+      "startedAt": "2026-11-27T11:43:08.344Z",
+      "endedAt": "2026-11-27T11:50:55.954Z",
+      "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0"
+    },
+    "product-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "product"
+      ],
+      "pages": 8,
+      "slugs": [
+        "product-50-50",
+        "product-biscafe",
+        "product-bourbon",
+        "product-cakes-fudge-it",
+        "product-cakes-layerz",
+        "product-dahi",
+        "product-dairy-cheese",
+        "product-dairy-whitener"
+      ],
+      "startedAt": "2026-11-27T13:02:53.955Z",
+      "endedAt": "2026-11-27T14:15:12.605Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0; 8/8 live, gate worst 2.91%/2.35% PASS"
+    },
+    "product-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "product"
+      ],
+      "pages": 8,
+      "slugs": [
+        "product-gobbles",
+        "product-gourmet-breads",
+        "product-jim-jam",
+        "product-little-hearts",
+        "product-marie",
+        "product-milk-bikis",
+        "product-muffils",
+        "product-nice-time"
+      ],
+      "startedAt": "2026-11-27T14:15:23.433Z",
+      "endedAt": "2026-11-27T15:09:22.509Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0; 8/8 live, gate worst 1.91%/1.82% PASS"
+    },
+    "product-3": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "product"
+      ],
+      "pages": 8,
+      "slugs": [
+        "product-nutrichoice",
+        "product-nuts-and-raisin",
+        "product-paneer",
+        "product-pure-magic",
+        "product-roll-yo",
+        "product-tiffin-fun",
+        "product-tiger",
+        "product-toastearusk"
+      ],
+      "startedAt": "2026-11-27T15:43:34.939Z",
+      "endedAt": "2026-11-27T16:41:56.263Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0; 8/8 live, gate worst 3.25%/1.93% PASS"
+    },
+    "product-4": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "product"
+      ],
+      "pages": 7,
+      "slugs": [
+        "product-treat",
+        "product-treat-creme-wafers",
+        "product-treat-croissant",
+        "product-veg-cake",
+        "product-wheat-flour-breads",
+        "product-white-bread",
+        "product-winkin-cow"
+      ],
+      "startedAt": "2026-11-27T16:39:24.235Z",
+      "endedAt": "2026-11-27T17:33:50.806Z",
+      "verdict": "rendered 7, unchanged 0, refused 0, passthrough 0; 7/7 live, gate worst 1.7%/2.9% PASS"
+    },
+    "blog-post-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "blog-post"
+      ],
+      "pages": 8,
+      "slugs": [
+        "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+        "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+        "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+        "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+        "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+        "blogs-cheese-vs-paneer-what-s-the-difference",
+        "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+        "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know"
+      ],
+      "startedAt": "2026-11-27T13:02:53.955Z",
+      "endedAt": "2026-11-27T14:10:08.449Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0; 8/8 live, gate worst 3.54%/8.7% PASS"
+    },
+    "blog-post-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "blog-post"
+      ],
+      "pages": 8,
+      "slugs": [
+        "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+        "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+        "blogs-does-cheese-have-lactose-what-you-should-know",
+        "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+        "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+        "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+        "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+        "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian"
+      ],
+      "startedAt": "2026-11-27T14:10:19.501Z",
+      "endedAt": "2026-11-27T15:30:52.142Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0; 8/8 live, gate worst 3.55%/2.07% PASS"
+    },
+    "blog-post-3": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "blog-post"
+      ],
+      "pages": 8,
+      "slugs": [
+        "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+        "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+        "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+        "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+        "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+        "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+        "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+        "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents"
+      ],
+      "startedAt": "2026-11-27T14:10:19.540Z",
+      "endedAt": "2026-11-27T15:42:16.822Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0; 8/8 live, gate worst 1.91%/1.73% PASS"
+    },
+    "blog-post-4": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "blog-post"
+      ],
+      "pages": 8,
+      "slugs": [
+        "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+        "blogs-is-cottage-cheese-the-same-as-paneer",
+        "blogs-is-good-day-biscuit-vegetarian",
+        "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+        "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+        "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+        "blogs-is-nutri-choice-made-without-all-purpose-flour",
+        "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite"
+      ],
+      "startedAt": "2026-11-27T15:43:34.986Z",
+      "endedAt": "2026-11-27T16:39:04.371Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0; 8/8 live, gate worst 3.6%/2.51% PASS"
+    },
+    "blog-post-5": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "blog-post"
+      ],
+      "pages": 6,
+      "slugs": [
+        "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+        "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+        "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+        "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+        "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+        "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite"
+      ],
+      "startedAt": "2026-11-27T15:43:35.031Z",
+      "endedAt": "2026-11-27T16:41:08.362Z",
+      "verdict": "rendered 6, unchanged 0, refused 0, passthrough 0; 6/6 live, gate worst 4.55%/9.26% PASS"
+    },
+    "campaign": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "campaign"
+      ],
+      "pages": 8,
+      "slugs": [
+        "campaign-bourbon-it-season-2",
+        "campaign-britannia-a-eye",
+        "campaign-britannia-snackinc",
+        "campaign-har-pocket-ab-dustbin",
+        "campaign-her-store",
+        "campaign-nutri-plus",
+        "campaign-personalized-diet-charts-by-nutri-choice",
+        "campaign-wise-bite"
+      ],
+      "startedAt": "2026-11-27T10:51:39.487Z",
+      "endedAt": "2026-11-27T11:32:56.239Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "news-article": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "news-article"
+      ],
+      "pages": 2,
+      "slugs": [
+        "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment"
+      ],
+      "startedAt": "2026-11-27T11:47:15.119Z",
+      "endedAt": "2026-11-27T12:12:29.169Z",
+      "verdict": "rendered 2, unchanged 0, refused 0, passthrough 0"
+    },
+    "report": {
+      "status": "done",
+      "kind": "report",
+      "templates": [],
+      "pages": 100,
+      "startedAt": "2026-11-27T17:43:06.604Z",
+      "endedAt": "2026-11-27T17:43:06.604Z",
+      "verdict": "report: 100 migrated (15 Path A, 85 Path A′), 0 failed, 0 stale; state.json advanced to migrated"
+    }
+  }
+}

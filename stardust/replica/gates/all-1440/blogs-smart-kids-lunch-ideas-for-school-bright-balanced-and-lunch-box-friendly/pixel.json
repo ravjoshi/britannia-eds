@@ -1,0 +1,278 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4696,
+    "mode": "overlap"
+  },
+  "heightDelta": 83,
+  "differingPixels": 1249115,
+  "pct": 18.47,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.13,
+  "textBoxes": 128,
+  "textPixels": 544375,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 27.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 29.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 39.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 24.4
+    },
+    {
+      "y0": 4500,
+      "y1": 4696,
+      "pct": 32.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.55,
+    "differingPixels": 314663,
+    "compared": {
+      "width": 1440,
+      "height": 4801,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 906,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 1495,
+        "shift": -19,
+        "cumulative": -23
+      },
+      {
+        "y": 2019,
+        "shift": -41,
+        "cumulative": -64
+      },
+      {
+        "y": 2561,
+        "shift": -41,
+        "cumulative": -105
+      },
+      {
+        "y": 3387,
+        "shift": 22,
+        "cumulative": -83
+      }
+    ],
+    "maxOffset": 105,
+    "totalShift": 127,
+    "insertedRows": 22,
+    "deletedRows": 105,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.7,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4,
+        "unaligned": 27.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 8.4,
+        "unaligned": 29.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 9.2,
+        "unaligned": 39.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 8.7,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.2,
+        "unaligned": 24.4
+      },
+      {
+        "y0": 4500,
+        "y1": 4779,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 127,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 127px total — −4px at y=906, −19px at y=1495, −41px at y=2019, −41px at y=2561, +22px at y=3387 (bound 48px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "source": "https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "8a9d0203c520c6bb",
+      "reference": "747c66ea774dfe9b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "643aa6a15b3d0d8b",
+      "instruments": "19645e9845285b49",
+      "page content": "dc3dbf3edc043f12",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 9,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 110,
+          "controls": 65,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 111,
+          "controls": 53,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 28,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:56:11.899Z"
+  }
+}

@@ -1,0 +1,1300 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.britannia.co.in/",
+ "at": "2026-11-27T07:21:48.091Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "360": {
+   "root": "body>div>div:nth-of-type(1)",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>div>div:nth-of-type(1)>div:nth-of-type(2)>ul>li:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      20,
+      24,
+      36,
+      44
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://britannia-international.com/"
+         }
+        ],
+        "headings": [],
+        "images": 6,
+        "inputs": [],
+        "buttons": [
+         "About",
+         "Products",
+         "Impact",
+         "Investor Relations",
+         "WiseBite",
+         "Careers",
+         "News & Media",
+         "Contact"
+        ],
+        "options": 0,
+        "rect": [
+         15,
+         24,
+         345,
+         300
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.slick-track"
+        }
+       ],
+       "shot": "360-001-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://britannia-international.com/"
+         }
+        ],
+        "headings": [],
+        "images": 6,
+        "inputs": [],
+        "buttons": [
+         "About",
+         "Products",
+         "Impact",
+         "Investor Relations",
+         "WiseBite",
+         "Careers",
+         "News & Media",
+         "Contact"
+        ],
+        "options": 0,
+        "rect": [
+         15,
+         24,
+         345,
+         300
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-002-toggle-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "About",
+       "key": "about",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "body>div>div:nth-of-type(1)>div:nth-of-type(2)>ul>li:nth-of-type(1)>div>div>ul>li:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        20,
+        79,
+        59,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 65,
+         "panel": {
+          "links": [
+           {
+            "text": "1-800-4254449",
+            "href": "tel:1-800-4254449"
+           },
+           {
+            "text": "1-800-30004530",
+            "href": "tel:1-800-30004530"
+           },
+           {
+            "text": "feedback@britindia.com",
+            "href": "mailto:feedback@britindia.com"
+           },
+           {
+            "text": "Disclaimers",
+            "href": "https://www.britannia.co.in/disclaimer"
+           },
+           {
+            "text": "Privacy Policy",
+            "href": "https://www.britannia.co.in/privacy-policy"
+           },
+           {
+            "text": "Terms of use",
+            "href": "https://www.britannia.co.in/terms-of-use"
+           },
+           {
+            "text": "Cookie Policy",
+            "href": "https://www.britannia.co.in/privacy-policy"
+           }
+          ],
+          "headings": [],
+          "images": 18,
+          "inputs": [],
+          "buttons": [
+           "back to Top",
+           "Biscuits",
+           "Dairy",
+           "Breads",
+           "Rusk",
+           "Cakes",
+           "Snacking",
+           "About",
+           "Impact",
+           "Careers",
+           "Investor Center",
+           "News & Media",
+           "Consumer Feedback",
+           "Link to Smart ODR",
+           "Link to Scores 2.0",
+           "Complaints Policy",
+           "Suppliers",
+           "Distributors",
+           "Our Offices"
+          ],
+          "options": 0,
+          "rect": [
+           14,
+           0,
+           318,
+           844
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.slick-arrow"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 500,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.slick-track"
+          }
+         ],
+         "shot": "360-003-About-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 65,
+         "panel": {
+          "links": [
+           {
+            "text": "1-800-4254449",
+            "href": "tel:1-800-4254449"
+           },
+           {
+            "text": "1-800-30004530",
+            "href": "tel:1-800-30004530"
+           },
+           {
+            "text": "feedback@britindia.com",
+            "href": "mailto:feedback@britindia.com"
+           },
+           {
+            "text": "Disclaimers",
+            "href": "https://www.britannia.co.in/disclaimer"
+           },
+           {
+            "text": "Privacy Policy",
+            "href": "https://www.britannia.co.in/privacy-policy"
+           },
+           {
+            "text": "Terms of use",
+            "href": "https://www.britannia.co.in/terms-of-use"
+           },
+           {
+            "text": "Cookie Policy",
+            "href": "https://www.britannia.co.in/privacy-policy"
+           }
+          ],
+          "headings": [],
+          "images": 18,
+          "inputs": [],
+          "buttons": [
+           "back to Top",
+           "Biscuits",
+           "Dairy",
+           "Breads",
+           "Rusk",
+           "Cakes",
+           "Snacking",
+           "About",
+           "Impact",
+           "Careers",
+           "Investor Center",
+           "News & Media",
+           "Consumer Feedback",
+           "Link to Smart ODR",
+           "Link to Scores 2.0",
+           "Complaints Policy",
+           "Suppliers",
+           "Distributors",
+           "Our Offices"
+          ],
+          "options": 0,
+          "rect": [
+           14,
+           0,
+           318,
+           844
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 5000,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.slick-track"
+          }
+         ],
+         "shot": "360-004-About-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "back to Top",
+         "key": "back to top",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          143,
+          5164,
+          74,
+          70
+         ],
+         "actions": {
+          "click": null,
+          "key": null
+         }
+        },
+        {
+         "name": "Biscuits",
+         "key": "biscuits",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(3)>div>div:nth-of-type(1)>div>ul>li:nth-of-type(1)>button",
+         "expanded": null,
+         "rect": [
+          30,
+          5357,
+          61,
+          24
+         ],
+         "actions": {
+          "click": null,
+          "key": {
+           "opened": true,
+           "hidden": 52,
+           "panel": {
+            "links": [
+             {
+              "text": "1-800-4254449",
+              "href": "tel:1-800-4254449"
+             },
+             {
+              "text": "1-800-30004530",
+              "href": "tel:1-800-30004530"
+             },
+             {
+              "text": "feedback@britindia.com",
+              "href": "mailto:feedback@britindia.com"
+             },
+             {
+              "text": "Disclaimers",
+              "href": "https://www.britannia.co.in/disclaimer"
+             },
+             {
+              "text": "Privacy Policy",
+              "href": "https://www.britannia.co.in/privacy-policy"
+             },
+             {
+              "text": "Terms of use",
+              "href": "https://www.britannia.co.in/terms-of-use"
+             },
+             {
+              "text": "Cookie Policy",
+              "href": "https://www.britannia.co.in/privacy-policy"
+             }
+            ],
+            "headings": [],
+            "images": 18,
+            "inputs": [],
+            "buttons": [
+             "back to Top",
+             "Biscuits",
+             "Dairy",
+             "Breads",
+             "Rusk",
+             "Cakes",
+             "Snacking",
+             "About",
+             "Impact",
+             "Careers",
+             "Investor Center",
+             "News & Media",
+             "Consumer Feedback",
+             "Link to Smart ODR",
+             "Link to Scores 2.0",
+             "Complaints Policy",
+             "Suppliers",
+             "Distributors",
+             "Our Offices"
+            ],
+            "options": 0,
+            "rect": [
+             14,
+             0,
+             318,
+             844
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.slick-arrow"
+            }
+           ],
+           "shot": "360-005-Biscuits-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "returns": true
+        },
+        {
+         "name": "Dairy",
+         "key": "dairy",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(3)>div>div:nth-of-type(1)>div>ul>li:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          30,
+          5405,
+          40,
+          24
+         ],
+         "actions": {
+          "click": null,
+          "key": {
+           "opened": true,
+           "hidden": 52,
+           "panel": {
+            "links": [
+             {
+              "text": "1-800-4254449",
+              "href": "tel:1-800-4254449"
+             },
+             {
+              "text": "1-800-30004530",
+              "href": "tel:1-800-30004530"
+             },
+             {
+              "text": "feedback@britindia.com",
+              "href": "mailto:feedback@britindia.com"
+             },
+             {
+              "text": "Disclaimers",
+              "href": "https://www.britannia.co.in/disclaimer"
+             },
+             {
+              "text": "Privacy Policy",
+              "href": "https://www.britannia.co.in/privacy-policy"
+             },
+             {
+              "text": "Terms of use",
+              "href": "https://www.britannia.co.in/terms-of-use"
+             },
+             {
+              "text": "Cookie Policy",
+              "href": "https://www.britannia.co.in/privacy-policy"
+             }
+            ],
+            "headings": [],
+            "images": 18,
+            "inputs": [],
+            "buttons": [
+             "back to Top",
+             "Biscuits",
+             "Dairy",
+             "Breads",
+             "Rusk",
+             "Cakes",
+             "Snacking",
+             "About",
+             "Impact",
+             "Careers",
+             "Investor Center",
+             "News & Media",
+             "Consumer Feedback",
+             "Link to Smart ODR",
+             "Link to Scores 2.0",
+             "Complaints Policy",
+             "Suppliers",
+             "Distributors",
+             "Our Offices"
+            ],
+            "options": 0,
+            "rect": [
+             14,
+             0,
+             318,
+             844
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.slick-arrow"
+            }
+           ],
+           "shot": "360-006-Dairy-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "returns": true
+        },
+        {
+         "name": "Breads",
+         "key": "breads",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(3)>div>div:nth-of-type(1)>div>ul>li:nth-of-type(3)>button",
+         "expanded": null,
+         "rect": [
+          30,
+          5453,
+          53,
+          24
+         ],
+         "actions": {
+          "click": null,
+          "key": {
+           "opened": true,
+           "hidden": 52,
+           "panel": {
+            "links": [
+             {
+              "text": "1-800-4254449",
+              "href": "tel:1-800-4254449"
+             },
+             {
+              "text": "1-800-30004530",
+              "href": "tel:1-800-30004530"
+             },
+             {
+              "text": "feedback@britindia.com",
+              "href": "mailto:feedback@britindia.com"
+             },
+             {
+              "text": "Disclaimers",
+              "href": "https://www.britannia.co.in/disclaimer"
+             },
+             {
+              "text": "Privacy Policy",
+              "href": "https://www.britannia.co.in/privacy-policy"
+             },
+             {
+              "text": "Terms of use",
+              "href": "https://www.britannia.co.in/terms-of-use"
+             },
+             {
+              "text": "Cookie Policy",
+              "href": "https://www.britannia.co.in/privacy-policy"
+             }
+            ],
+            "headings": [],
+            "images": 18,
+            "inputs": [],
+            "buttons": [
+             "back to Top",
+             "Biscuits",
+             "Dairy",
+             "Breads",
+             "Rusk",
+             "Cakes",
+             "Snacking",
+             "About",
+             "Impact",
+             "Careers",
+             "Investor Center",
+             "News & Media",
+             "Consumer Feedback",
+             "Link to Smart ODR",
+             "Link to Scores 2.0",
+             "Complaints Policy",
+             "Suppliers",
+             "Distributors",
+             "Our Offices"
+            ],
+            "options": 0,
+            "rect": [
+             14,
+             0,
+             318,
+             844
+            ]
+           },
+           "expanded": null,
+           "focus": "body",
+           "scrollLock": false,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.slick-arrow"
+            }
+           ],
+           "shot": "360-007-Breads-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "returns": true
+        },
+        {
+         "name": "Rusk",
+         "key": "rusk",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(3)>div>div:nth-of-type(1)>div>ul>li:nth-of-type(4)>button",
+         "expanded": null,
+         "rect": [
+          30,
+          5501,
+          38,
+          24
+         ],
+         "actions": {
+          "click": null,
+          "key": {
+           "opened": true,
+           "hidden": 16,
+           "panel": {
+            "links": [],
+            "headings": [],
+            "images": 16,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             20,
+             0,
+             312,
+             844
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 5000,
+             "delay": 0,
+             "easing": "linear",
+             "target": "div.slick-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-top-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "div.Awards_awards-card__PaMX8"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "div.Awards_awards-card__PaMX8"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "div.Awards_awards-card__PaMX8"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-left-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "div.Awards_awards-card__PaMX8"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-right-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "div.Awards_awards-card__PaMX8"
+            }
+           ],
+           "shot": "360-008-Rusk-key.png",
+           "tabReachesPanel": false
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": false
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 8,
+   "truncated": "request-budget",
+   "loads": 27,
+   "requests": 3194,
+   "maxRequests": 3000,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8157,
+    "samples": 19,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "body>div>div:nth-of-type(2)",
+      "rect": [
+       0,
+       0,
+       360,
+       4491
+      ]
+     }
+    ]
+   }
+  },
+  "1440": {
+   "root": "body>div>div:nth-of-type(1)",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>div>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li>button",
+     "expanded": null,
+     "rect": [
+      28,
+      23,
+      160,
+      61
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 12,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 12,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         28,
+         23,
+         1232,
+         877
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 12,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 12,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         28,
+         23,
+         1232,
+         877
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-toggle-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": []
+    },
+    {
+     "name": "About",
+     "key": "about",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>div>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(2)>li:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      298,
+      0,
+      69,
+      100
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 64,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://britannia-international.com/"
+         },
+         {
+          "text": "Shop Now",
+          "href": "https://www.britannia.co.in/about-us#"
+         },
+         {
+          "text": "1-800-4254449",
+          "href": "tel:1-800-4254449"
+         },
+         {
+          "text": "1-800-30004530",
+          "href": "tel:1-800-30004530"
+         },
+         {
+          "text": "feedback@britindia.com",
+          "href": "mailto:feedback@britindia.com"
+         },
+         {
+          "text": "Disclaimers",
+          "href": "https://www.britannia.co.in/disclaimer"
+         },
+         {
+          "text": "Privacy Policy",
+          "href": "https://www.britannia.co.in/privacy-policy"
+         },
+         {
+          "text": "Terms of use",
+          "href": "https://www.britannia.co.in/terms-of-use"
+         },
+         {
+          "text": "Cookie Policy",
+          "href": "https://www.britannia.co.in/privacy-policy"
+         }
+        ],
+        "headings": [],
+        "images": 22,
+        "inputs": [],
+        "buttons": [
+         "About",
+         "Products",
+         "Impact",
+         "Investor Relations",
+         "WiseBite",
+         "Careers",
+         "News & Media",
+         "Contact",
+         "back to Top",
+         "Biscuits",
+         "Dairy",
+         "Breads",
+         "Rusk",
+         "Cakes",
+         "Snacking",
+         "About",
+         "Impact",
+         "Careers",
+         "Investor Center",
+         "News & Media",
+         "Consumer Feedback",
+         "Link to Smart ODR",
+         "Link to Scores 2.0",
+         "Complaints Policy",
+         "Suppliers",
+         "Distributors",
+         "Our Offices"
+        ],
+        "options": 0,
+        "rect": [
+         28,
+         0,
+         1412,
+         900
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 5000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.slick-track"
+        }
+       ],
+       "shot": "1440-003-About-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 64,
+       "panel": {
+        "links": [
+         {
+          "text": "",
+          "href": "https://britannia-international.com/"
+         },
+         {
+          "text": "Shop Now",
+          "href": "https://www.britannia.co.in/about-us#"
+         },
+         {
+          "text": "1-800-4254449",
+          "href": "tel:1-800-4254449"
+         },
+         {
+          "text": "1-800-30004530",
+          "href": "tel:1-800-30004530"
+         },
+         {
+          "text": "feedback@britindia.com",
+          "href": "mailto:feedback@britindia.com"
+         },
+         {
+          "text": "Disclaimers",
+          "href": "https://www.britannia.co.in/disclaimer"
+         },
+         {
+          "text": "Privacy Policy",
+          "href": "https://www.britannia.co.in/privacy-policy"
+         },
+         {
+          "text": "Terms of use",
+          "href": "https://www.britannia.co.in/terms-of-use"
+         },
+         {
+          "text": "Cookie Policy",
+          "href": "https://www.britannia.co.in/privacy-policy"
+         }
+        ],
+        "headings": [],
+        "images": 22,
+        "inputs": [],
+        "buttons": [
+         "About",
+         "Products",
+         "Impact",
+         "Investor Relations",
+         "WiseBite",
+         "Careers",
+         "News & Media",
+         "Contact",
+         "back to Top",
+         "Biscuits",
+         "Dairy",
+         "Breads",
+         "Rusk",
+         "Cakes",
+         "Snacking",
+         "About",
+         "Impact",
+         "Careers",
+         "Investor Center",
+         "News & Media",
+         "Consumer Feedback",
+         "Link to Smart ODR",
+         "Link to Scores 2.0",
+         "Complaints Policy",
+         "Suppliers",
+         "Distributors",
+         "Our Offices"
+        ],
+        "options": 0,
+        "rect": [
+         28,
+         0,
+         1412,
+         900
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 5000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.slick-track"
+        }
+       ],
+       "shot": "1440-004-About-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "back to Top",
+       "key": "back to top",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        1222,
+        5777,
+        74,
+        70
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Biscuits",
+       "key": "biscuits",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(3)>div>div:nth-of-type(1)>div>ul>li:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        180,
+        5935,
+        61,
+        24
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 64,
+         "panel": {
+          "links": [
+           {
+            "text": "",
+            "href": "https://britannia-international.com/"
+           },
+           {
+            "text": "Shop Now",
+            "href": "https://www.britannia.co.in/#"
+           },
+           {
+            "text": "1-800-4254449",
+            "href": "tel:1-800-4254449"
+           },
+           {
+            "text": "1-800-30004530",
+            "href": "tel:1-800-30004530"
+           },
+           {
+            "text": "feedback@britindia.com",
+            "href": "mailto:feedback@britindia.com"
+           },
+           {
+            "text": "Disclaimers",
+            "href": "https://www.britannia.co.in/disclaimer"
+           },
+           {
+            "text": "Privacy Policy",
+            "href": "https://www.britannia.co.in/privacy-policy"
+           },
+           {
+            "text": "Terms of use",
+            "href": "https://www.britannia.co.in/terms-of-use"
+           },
+           {
+            "text": "Cookie Policy",
+            "href": "https://www.britannia.co.in/privacy-policy"
+           }
+          ],
+          "headings": [],
+          "images": 22,
+          "inputs": [],
+          "buttons": [
+           "About",
+           "Products",
+           "Impact",
+           "Investor Relations",
+           "WiseBite",
+           "Careers",
+           "News & Media",
+           "Contact",
+           "back to Top",
+           "Biscuits",
+           "Dairy",
+           "Breads",
+           "Rusk",
+           "Cakes",
+           "Snacking",
+           "About",
+           "Impact",
+           "Careers",
+           "Investor Center",
+           "News & Media",
+           "Consumer Feedback",
+           "Link to Smart ODR",
+           "Link to Scores 2.0",
+           "Complaints Policy",
+           "Suppliers",
+           "Distributors",
+           "Our Offices"
+          ],
+          "options": 0,
+          "rect": [
+           28,
+           0,
+           1412,
+           900
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.slick-arrow"
+          }
+         ],
+         "shot": "1440-005-Biscuits-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false
+       },
+       "children": []
+      },
+      {
+       "name": "Dairy",
+       "key": "dairy",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "body>div>div:nth-of-type(3)>div:nth-of-type(3)>div>div:nth-of-type(1)>div>ul>li:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        180,
+        5983,
+        40,
+        24
+       ],
+       "actions": {
+        "hover": null
+       },
+       "partial": "request-budget"
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 5,
+   "truncated": "request-budget",
+   "loads": 24,
+   "requests": 3135,
+   "maxRequests": 3000,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8261,
+    "samples": 19,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "body>div>div:nth-of-type(2)",
+      "rect": [
+       0,
+       0,
+       1440,
+       4307
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "probe": null
+}

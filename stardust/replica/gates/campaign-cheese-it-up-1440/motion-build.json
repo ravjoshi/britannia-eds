@@ -1,0 +1,215 @@
+{
+  "url": "http://localhost:8791/campaign-cheese-it-up-proposed.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 436,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 436,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 436,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 436,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "fixed",
+      "height": "100px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "100px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [],
+  "hoverSamples": [
+    {
+      "sel": ".main-wrapper a",
+      "changed": [
+        "self.transform",
+        "self.boxShadow"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(225, 20, 30)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1, 0, 0, 1, 0, -4)",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(225, 20, 30)",
+          "boxShadow": "rgb(252, 124, 154) 0px 8px 8px -6.4px",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "main.main-wrapper > div.campaign-banner > div.campaign-banner__content > div.campaign-banner__cta > a.btn-cta.btn-cta--red.btn-cta--medium",
+        "y": 108,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "main.main-wrapper > div.campaign-banner > div.campaign-banner__content > div.campaign-banner__cta > a.btn-cta.btn-cta--red.btn-cta--medium",
+        "y": 108,
+        "dur": "0.3s"
+      }
+    ],
+    "classMutations": []
+  }
+}

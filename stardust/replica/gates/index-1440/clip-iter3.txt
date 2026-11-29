@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/index-proposed.html @ 1440px — docH 5012, 114 text nodes, 98 controls (HTTP 200, chrome)
+  🔴 TEXT HIDDEN            ×2     in p.news-card__copy  div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy  "the collaboration builds on the trending croissant-and-ice-c"  cut 15px
+Clipped: 2 (text clipped 0, text hidden 2, controls hidden 0, controls clipped 0; advisory: clamped 2, collapsed 3, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/index-1440/clip-iter3.json

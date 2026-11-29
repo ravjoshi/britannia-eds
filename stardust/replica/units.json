@@ -1,0 +1,252 @@
+{
+ "home-campaign-card": {
+  "origin": ".Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9",
+  "build": ".initiatives__carousel .campaign-card",
+  "n": 4,
+  "required": false,
+  "pages": [
+   "index"
+  ],
+  "templates": [
+   "landing"
+  ],
+  "note": "advisory: unit boxes measured Δ0 at 1440 and 360 (gate iter2/iter3); the instrument runs unheld, so the live carousel shows another slide set than the frozen reference, and live next/image sizer <img>s pair against real images"
+ },
+ "home-culture-pillar": {
+  "origin": ".CulturePillars_card-wrapper__omzf2 > div",
+  "build": ".pillars__grid > .pillar",
+  "n": 4,
+  "required": false,
+  "pages": [
+   "index"
+  ],
+  "templates": [
+   "landing"
+  ],
+  "note": "advisory: unit boxes Δ0 at both widths; the remaining element rows are the live next/image sizer <img> and its Card_card wrapper span, which paint nothing"
+ },
+ "home-news-card": {
+  "origin": ".NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_news-card__CteZF",
+  "build": ".news__carousel .news-card",
+  "n": 3,
+  "required": false,
+  "pages": [
+   "index"
+  ],
+  "templates": [
+   "landing"
+  ],
+  "note": "advisory: autoplaying carousel on both sides, measured unheld — slide position is timing; card box 385×403 / 280 wide matches"
+ },
+ "blog-pick-card": {
+  "origin": "div.bg-white:has(a[class*=\"shopNowLink\"])",
+  "build": ".blog-picks__list > .pick-card:has(.pick-card__shop), .bm-picks-list > .pick-card:has(.pc-shop a)",
+  "buildNote": "symmetric with the origin selector: only pick cards that carry a shop link (a CMS product without MarketPlace has none on either side)",
+  "n": 2,
+  "required": true,
+  "pages": [
+   "blogs-is-cheese-gluten-free"
+  ],
+  "templates": [
+   "blog-post"
+  ],
+  "note": "Britannia Picks product card (image, name, 3 claim chips, SHOP NOW)"
+ },
+ "blog-munch-item": {
+  "origin": "div:has(> h3[class*=\"blogLink\"])",
+  "build": ".blog-munch__list > .munch-item, .bm-munch-list > .munch-item",
+  "n": 5,
+  "required": true,
+  "pages": [
+   "blogs-is-cheese-gluten-free"
+  ],
+  "templates": [
+   "blog-post"
+  ],
+  "note": "More to Munch On numbered related-blog row"
+ },
+ "product-tale-card": {
+  "origin": ".BrandCampaigns_card-item__7cXVj",
+  "build": ".pdp-tale",
+  "n": 3,
+  "required": false,
+  "pages": [
+   "product-good-day"
+  ],
+  "templates": [
+   "product"
+  ],
+  "note": "Brand-campaign video cards (3 per view at 1440, 1 at 360) — advisory: unit boxes measure within 1px at 1440 and 0px at 360 (gate iter2/iter3); the element rows fail only on next/image sizer+real <img> twins the live side carries per image (same class as home-news-card / accepted.json)"
+ },
+ "product-related-brand": {
+  "origin": ".RelatedBrand_brand-item__FIBmH",
+  "build": ".pdp-brand",
+  "n": 3,
+  "required": false,
+  "pages": [
+   "product-good-day"
+  ],
+  "templates": [
+   "product"
+  ],
+  "note": "Related-brand cards (3 per view at 1440, 1 at 360) — advisory: unit boxes measure within 1px at 1440 and 0px at 360 (gate iter2/iter3); the element rows fail only on next/image sizer+real <img> twins the live side carries per image (same class as home-news-card / accepted.json)"
+ },
+ "article-share-icon": {
+  "origin": ".Article_social-share-icons____KZC .SocialShare_share-icon__m9Ckp",
+  "build": ".article-share__icons .share-icon",
+  "n": 5,
+  "required": false,
+  "pages": [
+   "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable"
+  ],
+  "templates": [
+   "news-article"
+  ],
+  "note": "advisory: 40×40 yellow share circles, 56px pitch (gap 1rem); source-spec 0 nodes off at 1440 and 360"
+ },
+ "blog-list-card": {
+  "origin": "a[aria-label^=\"Read \"][href^=\"/blogs/\"]",
+  "build": ".bl-list__grid > .blog-card, .bll-grid > .bll-card:not([hidden])",
+  "n": 5,
+  "required": true,
+  "pages": [
+   "blogs"
+  ],
+  "templates": [
+   "blog-listing"
+  ],
+  "note": "Browse All Blogs grid card (image, date, title, 4-line clamp, green arrow); 15 per page desktop, 5 at mobile — n=5 so both gate widths compare the same visible set"
+ },
+ "wisebite-snack-card": {
+  "origin": ".main-wrapper div.pt-tobo > div",
+  "build": ".wb-cards--desk > .wb-card",
+  "n": 3,
+  "required": false,
+  "pages": [
+   "india-love-snacking"
+  ],
+  "templates": [
+   "wisebite"
+  ],
+  "note": "advisory: 275x475 snack-ride card, gap 40, centred row at >=1024; same card is the single slide of the <768 slider"
+ },
+ "news-listing-card": {
+  "origin": ".Tabs_grid-layout__SBgt_ > .NewsCard_news-card__CteZF",
+  "build": ".nm-grid > .nm-card:not([hidden])",
+  "n": 8,
+  "required": true,
+  "pages": [
+   "news-and-media"
+  ],
+  "templates": [
+   "news-listing"
+  ],
+  "note": "news-and-media media-coverage grid: 8 cards per page (Load More pages of 8); 350px at >=1280, 300px below, 370px at >=1536"
+ },
+ "careers-rail-card": {
+  "origin": "#panel-inviting .Card_card-inner__fzCiP",
+  "build": "#panel-inviting .cr-card",
+  "n": 3,
+  "required": true,
+  "pages": [
+   "careers"
+  ],
+  "templates": [
+   "careers"
+  ],
+  "note": "careers Culture panel slick rail: slide = ceil(list/4) at >=1024, 1 per view below 640",
+  "eds": ".careers-culture .cr-item:first-child .cr-card"
+ },
+ "careers-philosophy-card": {
+  "origin": ".Policies_policies-card-wrapper__qFhrl > .ColorfulCard_colorful-card__Yudwz",
+  "build": ".cr-policies__grid > .cc-card",
+  "n": 3,
+  "required": true,
+  "pages": [
+   "careers"
+  ],
+  "templates": [
+   "careers"
+  ],
+  "note": "careers Our Philosophy ColorfulCard 288px wide",
+  "eds": ".careers-policies-grid > .cc-card"
+ },
+ "about-leader-card": {
+  "origin": ".Leadership_content-wrapper__fjORw .Card_leader-card__WXDGF",
+  "build": ".ld-content-wrapper .lc-leader-card",
+  "n": 12,
+  "required": false,
+  "pages": [
+   "about-us"
+  ],
+  "templates": [
+   "about"
+  ],
+  "note": "Board of Directors grid (desktop; under 768 the same 12 cards render one per view in the slick slider). Card max-width 255, image 250x250 r10."
+ },
+ "about-initiative-pillar": {
+  "origin": ".ExpandablePillar_pillars-item__G0HqY",
+  "build": ".xp-pillars-item",
+  "n": 3,
+  "required": false,
+  "pages": [
+   "about-us"
+  ],
+  "templates": [
+   "about"
+  ],
+  "note": "ExpandablePillar items: 466.67x616 at 1440 (3 across), 320x320 at 360 (stacked)."
+ },
+ "impact-pillar": {
+  "origin": ".ExpandablePillar_expandable-pillar__A_IKb > .ExpandablePillar_pillars-item__G0HqY",
+  "build": ".imp-ep > .imp-ep__item",
+  "n": 4,
+  "required": false,
+  "pages": [
+   "impact"
+  ],
+  "templates": [
+   "impact"
+  ],
+  "note": "advisory: declared after the gate rounds; source-spec compare at 1440 and 360 paired every unit node Δ0 (0 nodes off, tol 2px)"
+ },
+ "impact-highlight-card": {
+  "origin": ".Highlights_highlights-wrapper__e0nJx > .Highlights_highlights-item__amMIf",
+  "build": ".imp-hl__grid > .imp-hl__item",
+  "n": 4,
+  "required": false,
+  "pages": [
+   "impact"
+  ],
+  "templates": [
+   "impact"
+  ],
+  "note": "advisory: declared after the gate rounds; source-spec compare at 1440 and 360 paired every unit node Δ0 (0 nodes off, tol 2px)"
+ },
+ "pledge-counter-digit": {
+  "origin": ".EarthDay_right__8R3qL div.relative",
+  "build": ".pledge__counter .pledge__digit, .pledge-counter .pledge-digit",
+  "n": 8,
+  "required": true,
+  "pages": [
+   "do-not-litter"
+  ],
+  "templates": [
+   "pledge"
+  ],
+  "note": "8 counter digit tiles (36x69 svg + digit); value is a frozen snapshot of the live count (dynamic-features #12)"
+ },
+ "contact-office-card": {
+  "origin": ".OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb",
+  "build": ".offices__list > .offices__item, .contact-offices-list > .contact-office",
+  "n": 8,
+  "required": true,
+  "pages": [
+   "contact"
+  ],
+  "templates": [
+   "contact"
+  ],
+  "note": "contact Our Offices cards: 350px (>=1280) / 320px (>=768) / 100% below, rows stretch to the tallest card"
+ }
+}

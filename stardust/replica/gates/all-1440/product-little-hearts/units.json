@@ -1,0 +1,608 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T18:07:32.971Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/product/little-hearts",
+  "at": "2026-11-27T14:39:04.513Z",
+  "docH": 2886
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/product/little-hearts",
+  "at": "2026-11-27T18:07:32.774Z",
+  "docH": 2886
+ },
+ "results": [
+  {
+   "sel": ".BrandCampaigns_card-item__7cXVj=.pdp-tale",
+   "family": null,
+   "required": true,
+   "originMatches": 1,
+   "edsMatches": 1,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 299
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -69,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 189,
+        "y": 101,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -170,
+       "dy": -81,
+       "dw": 339,
+       "dh": 170,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:little hearts | english",
+       "role": "text",
+       "text": "little hearts | english",
+       "edsText": "little hearts | english",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30
+       },
+       "eds": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1396,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img#4"
+      }
+     ],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "div",
+       "sel": "div.pdp-tale-thumb",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1396,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:div.pdp-tale-thumb#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 501,
+       "y": 1376,
+       "w": 439,
+       "h": 320
+      },
+      "eds": {
+       "x": 501,
+       "y": 1376,
+       "w": 439,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".RelatedBrand_brand-item__FIBmH=.pdp-brand",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:50-50",
+       "role": "heading",
+       "text": "50-50",
+       "edsText": "50-50",
+       "byPosition": false,
+       "origin": {
+        "x": 93,
+        "y": 18,
+        "w": 64,
+        "h": 42
+       },
+       "eds": {
+        "x": 93,
+        "y": 18,
+        "w": 64,
+        "h": 34,
+        "sel": "h3#50",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -8,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:britannia 50-50 potazos biscuits",
+       "role": "image",
+       "text": "britannia 50-50 potazos biscuits",
+       "edsText": "britannia 50-50 potazos biscuits",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 1953,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "50-50",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 1953,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:50-50"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 365,
+       "y": 1951,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 365,
+       "y": 1951,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:biscafe",
+       "role": "heading",
+       "text": "biscafe",
+       "edsText": "biscafe",
+       "byPosition": false,
+       "origin": {
+        "x": 83,
+        "y": 18,
+        "w": 83,
+        "h": 42
+       },
+       "eds": {
+        "x": 83,
+        "y": 18,
+        "w": 83,
+        "h": 34,
+        "sel": "h3#biscafe",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -8,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:biscafe_pack.png",
+       "role": "image",
+       "text": "biscafe_pack.png",
+       "edsText": "biscafe_pack.png",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 1953,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "biscafe",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 1953,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:biscafe"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 825,
+       "y": 1951,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 825,
+       "y": 1951,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 6,
+  "off": 4,
+  "hidden": 0,
+  "missing": 3,
+  "errors": 0,
+  "requiredOff": 7
+ }
+}

@@ -1,0 +1,228 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 4406,
+    "mode": "overlap"
+  },
+  "heightDelta": 41,
+  "differingPixels": 626728,
+  "pct": 5.52,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 14.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4406,
+      "pct": 11.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.79,
+    "differingPixels": 205591,
+    "compared": {
+      "width": 2575,
+      "height": 4452,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1814,
+        "shift": -22,
+        "cumulative": -22
+      },
+      {
+        "y": 2272,
+        "shift": -23,
+        "cumulative": -45
+      },
+      {
+        "y": 2824,
+        "shift": 5,
+        "cumulative": -40
+      },
+      {
+        "y": 3193,
+        "shift": -1,
+        "cumulative": -41
+      }
+    ],
+    "maxOffset": 45,
+    "totalShift": 51,
+    "insertedRows": 5,
+    "deletedRows": 46,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.6,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.8,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1,
+        "unaligned": 14.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4447,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 44,
+    "totalShift": 51,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 51px total — −22px at y=1814, −23px at y=2272, +5px at y=2824, −1px at y=3193 (bound 44px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "source": "https://www.britannia.co.in/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "b1d2ee445f456a47",
+      "reference": "d9bb5aa1fd6163f3",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9649cf4da3dc38f4",
+      "instruments": "19645e9845285b49",
+      "page content": "d12e336de7a68427",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3",
+      "block columns": "09c02a062223d6fa"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 89,
+          "controls": 61,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 24,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T18:48:05.901Z"
+  }
+}

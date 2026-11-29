@@ -1,0 +1,5096 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T17:39:31.551Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/about-us",
+  "at": "2026-11-27T17:39:28.753Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6335,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": -175,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > span > img",
+    "x": -175,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "biscafe1 (1).jpg",
+    "file": "image"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 5,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > span > img",
+    "x": 5,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "cakes_category_1000x1000_17-08-2022.jpg",
+    "file": "image"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 185,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > span > img",
+    "x": 185,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "littleheart (1).jpg",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div#vision > h1.font-TankerComplete.uppercase",
+    "x": 10,
+    "y": 301,
+    "w": 340,
+    "h": 72,
+    "level": 1,
+    "text": "we are a responsible global total foods company"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#vision > div.AboutUs_woweare-description__qLivE > p",
+    "x": 10,
+    "y": 373,
+    "w": 340,
+    "h": 72,
+    "text": "We demand the best of ingredients and package their natural goodness in our prod"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_container__XOYd6 > div#our-history > h2.font-TankerComplete.uppercase",
+    "x": 20,
+    "y": 511,
+    "w": 320,
+    "h": 32,
+    "level": 2,
+    "text": "about us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_container__XOYd6 > div#our-history > p#milestones",
+    "x": 20,
+    "y": 558,
+    "w": 320,
+    "h": 168,
+    "text": "Established in Kolkata in 1892, Britannia is a household name in India, and one "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_container__XOYd6 > div#our-history > a.uppercase.Cta_cta__rlphv",
+    "x": 124,
+    "y": 736,
+    "w": 111,
+    "h": 38,
+    "text": "read more",
+    "href": "/about-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 789,
+    "w": 320,
+    "h": 258,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_item-image__YQeUA > span > img.object-cover",
+    "x": 20,
+    "y": 789,
+    "w": 320,
+    "h": 200,
+    "text": "milestone-1892.png",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_image-card__y__Yc > div.MilestonesCards_item-heading__72R2E > p.MilestonesCards_item-title__X4hqV",
+    "x": 36,
+    "y": 911,
+    "w": 288,
+    "h": 48,
+    "text": "Britannia was established in Kolkata with an investment of Rs 295."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_image-card__y__Yc > div.MilestonesCards_item-heading__72R2E > p.MilestonesCards_item-sub-title__S6WnK",
+    "x": 36,
+    "y": 961,
+    "w": 288,
+    "h": 18,
+    "text": "1892"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-row > div > p.MilestonesCards_button-item-sub-title__YGDQj",
+    "x": 38,
+    "y": 1010,
+    "w": 124,
+    "h": 48,
+    "text": "Company Milestones"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-row > div > p.MilestonesCards_button-item-title__Tfury",
+    "x": 38,
+    "y": 1062,
+    "w": 114,
+    "h": 24,
+    "text": "130+ Years"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_cards-item__DkPrd.MilestonesCards_button-item__NYB4r > div.flex.flex-row > a.uppercase.Cta_cta__rlphv",
+    "x": 162,
+    "y": 1017,
+    "w": 160,
+    "h": 62,
+    "text": "start",
+    "href": "/about-us/milestones"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 1107,
+    "w": 320,
+    "h": 258,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_item-image__YQeUA > span > img.object-cover",
+    "x": 20,
+    "y": 1107,
+    "w": 320,
+    "h": 200,
+    "text": "winkin_ cow thick shake clubbed shot-min.jpeg",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_image-card__y__Yc > div.MilestonesCards_item-heading__72R2E > p.MilestonesCards_item-title__X4hqV",
+    "x": 36,
+    "y": 1117,
+    "w": 216,
+    "h": 24,
+    "text": "Winkin' Cow crosses 100 Cr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MilestonesCards_image-card__y__Yc > div.MilestonesCards_item-heading__72R2E > p.MilestonesCards_item-sub-title__S6WnK",
+    "x": 36,
+    "y": 1143,
+    "w": 216,
+    "h": 18,
+    "text": "2021"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#leadership > div.w-full.cursor-pointer > h2.font-TankerComplete.uppercase",
+    "x": 7,
+    "y": 1337,
+    "w": 346,
+    "h": 48,
+    "level": 2,
+    "text": "leadership"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#leadership > div.flex.md:hidden > select.Select_select__gz2g7.Select_dark__DJ_aJ",
+    "x": 7,
+    "y": 1385,
+    "w": 346,
+    "h": 50,
+    "label": "tabfilter",
+    "value": "board of directors",
+    "via": "select"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Leadership_content-wrapper-mobile__ZrTjo > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 17,
+    "y": 1568,
+    "w": 40,
+    "h": 40,
+    "text": "previous slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 53,
+    "y": 1455,
+    "w": 250,
+    "h": 250,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Card_leader-image__NVIR5 > span > img",
+    "x": 53,
+    "y": 1455,
+    "w": 250,
+    "h": 250,
+    "text": "mr. nusli n. wadia",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Card_leader-card__WXDGF > div.Card_leader-info__8Q2MS > div.Card_leader-name__0yKRa",
+    "x": 93,
+    "y": 1643,
+    "w": 175,
+    "h": 24,
+    "text": "Mr. Nusli N. Wadia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Card_leader-card__WXDGF > div.Card_leader-info__8Q2MS > div.Card_leader-title__vsoIr",
+    "x": 93,
+    "y": 1667,
+    "w": 175,
+    "h": 18,
+    "text": "CHAIRMAN"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Leadership_content-wrapper-mobile__ZrTjo > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 303,
+    "y": 1568,
+    "w": 40,
+    "h": 40,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Pillars_container__JSYGA > div.Pillars_heading__aTyS9 > h2.font-TankerComplete.uppercase",
+    "x": 20,
+    "y": 1789,
+    "w": 320,
+    "h": 32,
+    "level": 2,
+    "text": "initiatives"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 1845,
+    "w": 320,
+    "h": 658,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ExpandablePillar_item-image__JNADT > span > img.object-cover.object-top",
+    "x": 20,
+    "y": 1845,
+    "w": 320,
+    "h": 320,
+    "text": "shutterstock_600903620 (1) (1).jpg",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.ExpandablePillar_item-content__4Kymj > h3#h_SUSTAINABILITY",
+    "x": 50,
+    "y": 2011,
+    "w": 260,
+    "h": 38,
+    "level": 3,
+    "text": "sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.flex.flex-col > a#SUSTAINABILITY",
+    "x": 50,
+    "y": 2079,
+    "w": 170,
+    "h": 56,
+    "text": "read more",
+    "href": "/impact"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 2185,
+    "w": 320,
+    "h": 658,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ExpandablePillar_item-image__JNADT > span > img.object-cover.object-top",
+    "x": 20,
+    "y": 2185,
+    "w": 320,
+    "h": 320,
+    "text": "shutterstock_383183104 (1) (1).jpg",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.ExpandablePillar_item-content__4Kymj > h3#h_RESEARCH___DEVELOPMENT",
+    "x": 50,
+    "y": 2313,
+    "w": 260,
+    "h": 76,
+    "level": 3,
+    "text": "research & development"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.flex.flex-col > a#RESEARCH___DEVELOPMENT",
+    "x": 50,
+    "y": 2419,
+    "w": 170,
+    "h": 56,
+    "text": "read more",
+    "href": "/article/research-and-development"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 2525,
+    "w": 320,
+    "h": 658,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ExpandablePillar_item-image__JNADT > span > img.object-cover.object-top",
+    "x": 20,
+    "y": 2525,
+    "w": 320,
+    "h": 320,
+    "text": "shutterstock_2136544011 (1).jpg",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col > div.ExpandablePillar_item-content__4Kymj > h3#h_BRITANNIA_NUTRITION_FOUNDATION",
+    "x": 50,
+    "y": 2653,
+    "w": 260,
+    "h": 76,
+    "level": 3,
+    "text": "britannia nutrition foundation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.flex.flex-col > a#BRITANNIA_NUTRITION_FOUNDATION",
+    "x": 50,
+    "y": 2759,
+    "w": 170,
+    "h": 56,
+    "text": "read more",
+    "href": "/article/britannia-nutrition-foundation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div.WadiaGroup_wadia-group__Ge7vw > a.WadiaGroup_link-overlay__psVq5",
+    "x": 0,
+    "y": 2885,
+    "w": 360,
+    "h": 628,
+    "text": "the wadia group",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 100,
+    "y": 2921,
+    "w": 160,
+    "h": 268,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.WadiaGroup_logo__ZQCeT > span > img",
+    "x": 100,
+    "y": 2921,
+    "w": 160,
+    "h": 268,
+    "text": "wadia group",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div.WadiaGroup_wadia-group__Ge7vw > h2.font-TankerComplete.uppercase",
+    "x": 0,
+    "y": 3217,
+    "w": 360,
+    "h": 48,
+    "level": 2,
+    "text": "the wadia group"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.WadiaGroup_wadia-group__Ge7vw > div.WadiaGroup_description__7qO2k > p",
+    "x": 18,
+    "y": 3285,
+    "w": 324,
+    "h": 192,
+    "text": "Wadia Group is one of the oldest conglomerates in India with presence in several"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div.mt-16.sm:mt-0 > h2.font-TankerComplete.uppercase",
+    "x": 0,
+    "y": 3577,
+    "w": 360,
+    "h": 48,
+    "level": 2,
+    "text": "awards & recognition"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mt-16.sm:mt-0 > div.flex.justify-center > label.uppercase",
+    "x": 89,
+    "y": 3645,
+    "w": 181,
+    "h": 24,
+    "text": "Year"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.mt-16.sm:mt-0 > div.flex.justify-center > select#award-years",
+    "x": 89,
+    "y": 3679,
+    "w": 181,
+    "h": 50,
+    "label": "year",
+    "value": "2026",
+    "via": "select"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Awards_awards-card-sec__aYtvA > div.Awards_award-image__N6rVc > img",
+    "x": 28,
+    "y": 3796,
+    "w": 304,
+    "h": 250,
+    "text": "2026",
+    "file": "Untitled_design_55_9715f45325"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.p-4 > div.Awards_award-description__A57fp > p",
+    "x": 34,
+    "y": 4087,
+    "w": 292,
+    "h": 84,
+    "text": "Honoured with the Water Sustainability Award 2025–26, presented by TERI, in reco"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 149,
+    "y": 4187,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 149,
+    "y": 4187,
+    "w": 24,
+    "h": 24,
+    "text": "cup",
+    "file": "cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.p-4 > div.Awards_award-year-sec__jjdTA > span.Awards_year__180ej",
+    "x": 173,
+    "y": 4191,
+    "w": 38,
+    "h": 24,
+    "text": "2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div.JointVenture_joint-venture__Cdw4c > h2.font-TankerComplete.uppercase",
+    "x": 20,
+    "y": 4281,
+    "w": 320,
+    "h": 48,
+    "level": 2,
+    "text": "joint venture(s)"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 39,
+    "y": 4405,
+    "w": 150,
+    "h": 53,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 39,
+    "y": 4405,
+    "w": 150,
+    "h": 53,
+    "text": "britannia",
+    "file": "logo_1984fa7e51"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 205,
+    "y": 4388,
+    "w": 116,
+    "h": 87,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 205,
+    "y": 4388,
+    "w": 116,
+    "h": 87,
+    "text": "chipita",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.JointVenture_joint-venture-box__UAHs3 > h3.font-TankerComplete.uppercase",
+    "x": 48,
+    "y": 4493,
+    "w": 263,
+    "h": 48,
+    "level": 3,
+    "text": "britchip foods limited"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.JointVenture_joint-venture-box__UAHs3 > p.JointVenture_venture-text__IK_BS",
+    "x": 39,
+    "y": 4551,
+    "w": 282,
+    "h": 65,
+    "text": "Britannia forms joint venture with Chipita of Greece"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.JointVenture_joint-venture-box__UAHs3 > a.uppercase.Cta_cta__rlphv",
+    "x": 96,
+    "y": 4646,
+    "w": 169,
+    "h": 54,
+    "text": "read more",
+    "href": "/industry/cons-products/fmcg/britannia-forms-joint-venture-with-chipita-of-greece/articleshow/57873174.cms"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 39,
+    "y": 4787,
+    "w": 150,
+    "h": 53,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 39,
+    "y": 4787,
+    "w": 150,
+    "h": 53,
+    "text": "britannia",
+    "file": "logo_1984fa7e51"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 205,
+    "y": 4770,
+    "w": 116,
+    "h": 87,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 205,
+    "y": 4770,
+    "w": 116,
+    "h": 87,
+    "text": "chipita",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.JointVenture_joint-venture-box__UAHs3 > h3.font-TankerComplete.uppercase",
+    "x": 39,
+    "y": 4875,
+    "w": 282,
+    "h": 96,
+    "level": 3,
+    "text": "britannia bel foods private limited"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.JointVenture_joint-venture-box__UAHs3 > p.JointVenture_venture-text__IK_BS",
+    "x": 39,
+    "y": 4981,
+    "w": 282,
+    "h": 65,
+    "text": "Britannia enters JV with Bel SA to manufacture and sell cheese products in India"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-wrap > div.JointVenture_joint-venture-box__UAHs3 > a.uppercase.Cta_cta__rlphv",
+    "x": 96,
+    "y": 5076,
+    "w": 169,
+    "h": 54,
+    "text": "read more",
+    "href": "/industry/cons-products/fmcg/britannia-enters-jv-with-bel-sa-to-sell-49-stake-in-britannia-diary/articleshow/95859979.cms"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 5164,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 5164,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 5164,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5309,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5357,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5405,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5453,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5501,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5549,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5597,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 5309,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5357,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5405,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5453,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5501,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 5549,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 5657,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5705,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5705,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5777,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5777,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5825,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 5825,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 5873,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5913,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 5953,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 5996,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 6061,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 6109,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 6109,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 6109,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 6217,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6278,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6278,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6278,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6278,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 2,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 22,
+    "textNodes": 89,
+    "controls": 46,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.Pillars_pillars__CFL1Q",
+     "path": "div.Pillars_pillars__CFL1Q > div.Pillars_container__JSYGA > div.Pillars_heading__aTyS9 > h2.font-TankerComplete.uppercase",
+     "text": "initiatives",
+     "cutMin": 3,
+     "cutMax": 3
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "p.JointVenture_venture-text__IK_BS",
+     "path": "div.JointVenture_joint-venture__Cdw4c > div.flex.flex-wrap > div.JointVenture_joint-venture-box__UAHs3 > p.JointVenture_venture-text__IK_BS",
+     "text": "britannia enters jv with bel sa to manufacture and sell chee",
+     "cutMin": 3,
+     "cutMax": 3
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/about-us",
+  "at": "2026-11-27T17:39:31.488Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6335,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": -88,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": -88,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "littleheart (1).jpg",
+    "file": "media_164a7f2b814b44b0da9766ab2d93a260cc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 92,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 92,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "milk_bikis_1000x1000_22-08-2022_2 (3).jpg",
+    "file": "media_1c582b6e320233035fbb5f5267dc49af5c"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 272,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 272,
+    "y": 83,
+    "w": 180,
+    "h": 180,
+    "text": "premium_rusk (1).jpg",
+    "file": "media_11295485c8f6e1c71ddb9740d99ceb2c06"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#vision > div.au-whoweare-heading > h1#we-are-a-responsible-global-total-foods-company",
+    "x": 10,
+    "y": 301,
+    "w": 340,
+    "h": 72,
+    "level": 1,
+    "text": "we are a responsible global total foods company"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#vision > div.au-whoweare-description > p",
+    "x": 10,
+    "y": 373,
+    "w": 340,
+    "h": 72,
+    "text": "We demand the best of ingredients and package their natural goodness in our prod"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#our-history > div.ms-title > h2#about-us",
+    "x": 20,
+    "y": 511,
+    "w": 320,
+    "h": 32,
+    "level": 2,
+    "text": "about us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#our-history > div#milestones > p",
+    "x": 20,
+    "y": 558,
+    "w": 320,
+    "h": 168,
+    "text": "Established in Kolkata in 1892, Britannia is a household name in India, and one "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ms-about-more > p.button-wrapper > a.button.primary",
+    "x": 124,
+    "y": 736,
+    "w": 111,
+    "h": 38,
+    "text": "read more",
+    "href": "/about-us"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 20,
+    "y": 789,
+    "w": 320,
+    "h": 258,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 20,
+    "y": 789,
+    "w": 320,
+    "h": 200,
+    "text": "milestone-1892.png",
+    "file": "media_10a0ce70b78c76cfda2405174466055243"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ms-item-heading > div.ms-item-title > p",
+    "x": 36,
+    "y": 911,
+    "w": 288,
+    "h": 48,
+    "text": "Britannia was established in Kolkata with an investment of Rs 295."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ms-item-heading > div.ms-item-sub-title > p",
+    "x": 36,
+    "y": 961,
+    "w": 288,
+    "h": 18,
+    "text": "1892"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.ms-button-item-sub-title > p",
+    "x": 38,
+    "y": 1010,
+    "w": 124,
+    "h": 48,
+    "text": "Company Milestones"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.ms-button-item-title > p",
+    "x": 38,
+    "y": 1062,
+    "w": 114,
+    "h": 24,
+    "text": "130+ Years"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ms-item-cta > p.button-wrapper > a.button.primary",
+    "x": 162,
+    "y": 1017,
+    "w": 160,
+    "h": 62,
+    "text": "start",
+    "href": "/about-us/milestones"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 20,
+    "y": 1107,
+    "w": 320,
+    "h": 258,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 20,
+    "y": 1107,
+    "w": 320,
+    "h": 200,
+    "text": "winkin_ cow thick shake clubbed shot-min.jpeg",
+    "file": "media_1a569a998a00f1570526fe0d86a19dca3e"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ms-item-heading > div.ms-item-title > p",
+    "x": 36,
+    "y": 1117,
+    "w": 216,
+    "h": 24,
+    "text": "Winkin' Cow crosses 100 Cr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ms-item-heading > div.ms-item-sub-title > p",
+    "x": 36,
+    "y": 1143,
+    "w": 216,
+    "h": 18,
+    "text": "2021"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.tw-w-full.tw-pointer > div.ld-heading > h2#leadership",
+    "x": 7,
+    "y": 1337,
+    "w": 346,
+    "h": 48,
+    "level": 2,
+    "text": "leadership"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#leadership > div.ld-select-wrap > select.sel-select.sel-dark",
+    "x": 7,
+    "y": 1385,
+    "w": 346,
+    "h": 50,
+    "label": "filter by",
+    "value": "board of directors",
+    "via": "select"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ld-content-wrapper-mobile > div.cs-carousel.ld-slider-wrapper > button.cs-slick-arrows.cs-prev-button",
+    "x": 17,
+    "y": 1568,
+    "w": 40,
+    "h": 40,
+    "text": "previous slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 53,
+    "y": 1455,
+    "w": 250,
+    "h": 250,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 53,
+    "y": 1455,
+    "w": 250,
+    "h": 250,
+    "text": "mr. nusli n. wadia",
+    "file": "media_1f52203613fa8afef1435eff2528c41273"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lc-leader-info > div.lc-leader-name > p",
+    "x": 93,
+    "y": 1643,
+    "w": 175,
+    "h": 24,
+    "text": "Mr. Nusli N. Wadia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.lc-leader-info > div.lc-leader-title > p",
+    "x": 93,
+    "y": 1667,
+    "w": 175,
+    "h": 18,
+    "text": "CHAIRMAN"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ld-content-wrapper-mobile > div.cs-carousel.ld-slider-wrapper > button.cs-slick-arrows.cs-next-button",
+    "x": 303,
+    "y": 1568,
+    "w": 40,
+    "h": 40,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pl-heading > div.pl-title > h2#initiatives",
+    "x": 20,
+    "y": 1789,
+    "w": 320,
+    "h": 32,
+    "level": 2,
+    "text": "initiatives"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 20,
+    "y": 1845,
+    "w": 320,
+    "h": 658,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 20,
+    "y": 1845,
+    "w": 320,
+    "h": 320,
+    "text": "shutterstock_600903620 (1) (1).jpg",
+    "file": "media_170db7af2c40f80fb23bf6b61f9a5ff8b6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.xp-item-content > div.xp-item-title > h3#sustainability",
+    "x": 50,
+    "y": 2011,
+    "w": 260,
+    "h": 38,
+    "level": 3,
+    "text": "sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.xp-item-cta > p.button-wrapper > a.button.primary",
+    "x": 50,
+    "y": 2079,
+    "w": 170,
+    "h": 56,
+    "text": "read more",
+    "href": "/impact"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 20,
+    "y": 2185,
+    "w": 320,
+    "h": 658,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 20,
+    "y": 2185,
+    "w": 320,
+    "h": 320,
+    "text": "shutterstock_383183104 (1) (1).jpg",
+    "file": "media_111e16a60de6f1082729b8c39291d63534"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.xp-item-content > div.xp-item-title > h3#research--development",
+    "x": 50,
+    "y": 2313,
+    "w": 260,
+    "h": 76,
+    "level": 3,
+    "text": "research & development"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.xp-item-cta > p.button-wrapper > a.button.primary",
+    "x": 50,
+    "y": 2419,
+    "w": 170,
+    "h": 56,
+    "text": "read more",
+    "href": "/article/research-and-development"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 20,
+    "y": 2525,
+    "w": 320,
+    "h": 658,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 20,
+    "y": 2525,
+    "w": 320,
+    "h": 320,
+    "text": "shutterstock_2136544011 (1).jpg",
+    "file": "media_1365ed638332e55a998ede6491577e56be"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.xp-item-content > div.xp-item-title > h3#britannia-nutrition-foundation",
+    "x": 50,
+    "y": 2653,
+    "w": 260,
+    "h": 76,
+    "level": 3,
+    "text": "britannia nutrition foundation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.xp-item-cta > p.button-wrapper > a.button.primary",
+    "x": 50,
+    "y": 2759,
+    "w": 170,
+    "h": 56,
+    "text": "read more",
+    "href": "/article/britannia-nutrition-foundation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wadia-group-wrapper > div.wadia-group.block > a.wg-link-overlay",
+    "x": 0,
+    "y": 2885,
+    "w": 360,
+    "h": 628,
+    "text": "the wadia group",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 100,
+    "y": 2921,
+    "w": 160,
+    "h": 268,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 100,
+    "y": 2921,
+    "w": 160,
+    "h": 268,
+    "text": "wadia group",
+    "file": "media_14174b0f971400bfb59341cb1069d37259"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wadia-group.block > div.wg-heading > h2#the-wadia-group",
+    "x": 0,
+    "y": 3217,
+    "w": 360,
+    "h": 48,
+    "level": 2,
+    "text": "the wadia group"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wadia-group.block > div.wg-description > p",
+    "x": 18,
+    "y": 3285,
+    "w": 324,
+    "h": 192,
+    "text": "Wadia Group is one of the oldest conglomerates in India with presence in several"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.awards.block > div.aw-heading > h2#awards--recognition",
+    "x": 0,
+    "y": 3577,
+    "w": 360,
+    "h": 48,
+    "level": 2,
+    "text": "awards & recognition"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aw-awards-filter > div.aw-label.tw-upper > p",
+    "x": 89,
+    "y": 3645,
+    "w": 181,
+    "h": 24,
+    "text": "Year"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.awards.block > div.aw-awards-filter > select#award-years",
+    "x": 89,
+    "y": 3679,
+    "w": 181,
+    "h": 50,
+    "label": "year",
+    "value": "2026",
+    "via": "select"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aw-award-image > picture > img",
+    "x": 28,
+    "y": 3796,
+    "w": 304,
+    "h": 250,
+    "text": "2026",
+    "file": "media_176eb232e5940256cbcad740a9d73b1054"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aw-body > div.aw-award-description > p",
+    "x": 34,
+    "y": 4087,
+    "w": 292,
+    "h": 84,
+    "text": "Honoured with the Water Sustainability Award 2025–26, presented by TERI, in reco"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 149,
+    "y": 4187,
+    "w": 24,
+    "h": 24,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span.nimg > img.cup",
+    "x": 149,
+    "y": 4187,
+    "w": 24,
+    "h": 24,
+    "text": "cup",
+    "file": "cup"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aw-award-year-sec > div.aw-year > p",
+    "x": 173,
+    "y": 4191,
+    "w": 38,
+    "h": 24,
+    "text": "2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.joint-venture.block > div.jv-heading > h2#joint-ventures",
+    "x": 20,
+    "y": 4281,
+    "w": 320,
+    "h": 48,
+    "level": 2,
+    "text": "joint venture(s)"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 39,
+    "y": 4405,
+    "w": 150,
+    "h": 53,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 39,
+    "y": 4405,
+    "w": 150,
+    "h": 53,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 205,
+    "y": 4388,
+    "w": 116,
+    "h": 87,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 205,
+    "y": 4388,
+    "w": 116,
+    "h": 87,
+    "text": "chipita",
+    "file": "media_1de84202b62318311ffd6d26c6a279f5ae"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jv-joint-venture-box > div.jv-venture-title > h3#britchip-foods-limited",
+    "x": 48,
+    "y": 4493,
+    "w": 263,
+    "h": 48,
+    "level": 3,
+    "text": "britchip foods limited"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jv-joint-venture-box > div.jv-venture-text > p",
+    "x": 39,
+    "y": 4551,
+    "w": 282,
+    "h": 48,
+    "text": "Britannia forms joint venture with Chipita of Greece"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jv-read-more > p.button-wrapper > a.button.primary",
+    "x": 96,
+    "y": 4646,
+    "w": 169,
+    "h": 54,
+    "text": "read more",
+    "href": "/industry/cons-products/fmcg/britannia-forms-joint-venture-with-chipita-of-greece/articleshow/57873174.cms"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 39,
+    "y": 4787,
+    "w": 150,
+    "h": 53,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 39,
+    "y": 4787,
+    "w": 150,
+    "h": 53,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > span.nimg-sz > img",
+    "x": 205,
+    "y": 4770,
+    "w": 116,
+    "h": 87,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.nimg > picture > img",
+    "x": 205,
+    "y": 4770,
+    "w": 116,
+    "h": 87,
+    "text": "chipita",
+    "file": "media_10d1858518c1b27bdd8ea805f4ef046bbc"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jv-joint-venture-box > div.jv-venture-title > h3#britannia-bel-foods-private-limited",
+    "x": 39,
+    "y": 4875,
+    "w": 282,
+    "h": 96,
+    "level": 3,
+    "text": "britannia bel foods private limited"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jv-joint-venture-box > div.jv-venture-text > p",
+    "x": 39,
+    "y": 4981,
+    "w": 282,
+    "h": 96,
+    "text": "Britannia enters JV with Bel SA to manufacture and sell cheese products in India"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.jv-read-more > p.button-wrapper > a.button.primary",
+    "x": 96,
+    "y": 5076,
+    "w": 169,
+    "h": 54,
+    "text": "read more",
+    "href": "/industry/cons-products/fmcg/britannia-enters-jv-with-bel-sa-to-sell-49-stake-in-britannia-diary/articleshow/95859979.cms"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 5164,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 5164,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 5309,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5357,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5405,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5453,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5501,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5549,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5597,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 5309,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5357,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5405,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5453,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5501,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 5549,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 5657,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5705,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5705,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5777,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5777,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5825,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 5825,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 5873,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5913,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5953,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 5996,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 6061,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 6109,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 6109,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 6217,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 6278,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 6278,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 6278,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 6278,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 2,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 22,
+    "textNodes": 89,
+    "controls": 46,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.about-pillars.block",
+     "path": "div.pl-container > div.pl-heading > div.pl-title > h2#initiatives",
+     "text": "initiatives",
+     "cutMin": 3,
+     "cutMax": 3
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.jv-venture-text",
+     "path": "div.jv-row > div.jv-joint-venture-box > div.jv-venture-text > p",
+     "text": "britannia enters jv with bel sa to manufacture and sell chee",
+     "cutMin": 3,
+     "cutMax": 3
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT CLIPPED",
+     "cut": 3,
+     "hiddenLines": 0,
+     "path": "div.pl-container > div.pl-heading > div.pl-title > h2#initiatives",
+     "text": "initiatives",
+     "clipper": "div.about-pillars.block",
+     "rect": {
+      "l": 120,
+      "t": 1786,
+      "r": 240,
+      "b": 1824,
+      "w": 120,
+      "h": 38
+     },
+     "clip": {
+      "l": 0,
+      "t": 1789,
+      "r": 360,
+      "b": 2845,
+      "w": 360,
+      "h": 1056
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "cut": 3,
+     "hiddenLines": 1,
+     "path": "div.jv-row > div.jv-joint-venture-box > div.jv-venture-text > p",
+     "text": "britannia enters jv with bel sa to manufacture and sell chee",
+     "clipper": "div.jv-venture-text",
+     "rect": {
+      "l": 48,
+      "t": 4984,
+      "r": 312,
+      "b": 5001,
+      "w": 264,
+      "h": 17
+     },
+     "clip": {
+      "l": 39,
+      "t": 4981,
+      "r": 321,
+      "b": 5046,
+      "w": 282,
+      "h": 65
+     },
+     "lines": 4
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 2
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "we are a responsible global total foods company",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "about us",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 7,
+    "image": 4
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "leadership",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 2,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "initiatives",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "sustainability",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "research & development",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "britannia nutrition foundation",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the wadia group",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "awards & recognition",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 3
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "joint venture(s)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "britchip foods limited",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 4
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "britannia bel foods private limited",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "tabfilter = \"board of directors\" (band \"leadership\") has no served counterpart",
+   "band": 3,
+   "label": "tabfilter",
+   "value": "board of directors"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 29,
+    "y": 304,
+    "w": 302,
+    "h": 29
+   },
+   {
+    "x": 112,
+    "y": 340,
+    "w": 135,
+    "h": 29
+   },
+   {
+    "x": 25,
+    "y": 376,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 32,
+    "y": 400,
+    "w": 296,
+    "h": 17
+   },
+   {
+    "x": 54,
+    "y": 424,
+    "w": 252,
+    "h": 17
+   },
+   {
+    "x": 128,
+    "y": 508,
+    "w": 104,
+    "h": 38
+   },
+   {
+    "x": 23,
+    "y": 561,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 585,
+    "w": 320,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 609,
+    "w": 280,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 633,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 39,
+    "y": 657,
+    "w": 282,
+    "h": 17
+   },
+   {
+    "x": 22,
+    "y": 681,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 79,
+    "y": 705,
+    "w": 203,
+    "h": 17
+   },
+   {
+    "x": 144,
+    "y": 748,
+    "w": 71,
+    "h": 13
+   },
+   {
+    "x": 36,
+    "y": 914,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 938,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 963,
+    "w": 26,
+    "h": 13
+   },
+   {
+    "x": 38,
+    "y": 1013,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 1037,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 1063,
+    "w": 103,
+    "h": 21
+   },
+   {
+    "x": 211,
+    "y": 1037,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 36,
+    "y": 1120,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 1145,
+    "w": 26,
+    "h": 13
+   },
+   {
+    "x": 115,
+    "y": 1342,
+    "w": 131,
+    "h": 38
+   },
+   {
+    "x": 100,
+    "y": 1646,
+    "w": 160,
+    "h": 17
+   },
+   {
+    "x": 148,
+    "y": 1669,
+    "w": 63,
+    "h": 13
+   },
+   {
+    "x": 120,
+    "y": 1786,
+    "w": 120,
+    "h": 38
+   },
+   {
+    "x": 50,
+    "y": 2009,
+    "w": 180,
+    "h": 41
+   },
+   {
+    "x": 88,
+    "y": 2098,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 2311,
+    "w": 141,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2349,
+    "w": 163,
+    "h": 41
+   },
+   {
+    "x": 88,
+    "y": 2438,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 2651,
+    "w": 247,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2689,
+    "w": 143,
+    "h": 41
+   },
+   {
+    "x": 88,
+    "y": 2778,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 3222,
+    "w": 194,
+    "h": 38
+   },
+   {
+    "x": 51,
+    "y": 3288,
+    "w": 258,
+    "h": 17
+   },
+   {
+    "x": 23,
+    "y": 3312,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 28,
+    "y": 3336,
+    "w": 304,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 3360,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3384,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 21,
+    "y": 3408,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 29,
+    "y": 3432,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 3456,
+    "w": 136,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 3582,
+    "w": 261,
+    "h": 38
+   },
+   {
+    "x": 89,
+    "y": 3648,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 4090,
+    "w": 270,
+    "h": 15
+   },
+   {
+    "x": 50,
+    "y": 4111,
+    "w": 260,
+    "h": 15
+   },
+   {
+    "x": 42,
+    "y": 4132,
+    "w": 277,
+    "h": 15
+   },
+   {
+    "x": 72,
+    "y": 4153,
+    "w": 216,
+    "h": 15
+   },
+   {
+    "x": 173,
+    "y": 4194,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 85,
+    "y": 4286,
+    "w": 189,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 4498,
+    "w": 263,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 4554,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 4578,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 4664,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 63,
+    "y": 4880,
+    "w": 234,
+    "h": 38
+   },
+   {
+    "x": 92,
+    "y": 4928,
+    "w": 176,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 4984,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 5008,
+    "w": 227,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 5032,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 5094,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 159,
+    "y": 5172,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5185,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5312,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5360,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5408,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5456,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5504,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5552,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5600,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5312,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5360,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5408,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5456,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5504,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5552,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5660,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5708,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5732,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5708,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5732,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5780,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5780,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5828,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5828,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5876,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5916,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5956,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5996,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 6064,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6219,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6239,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6278,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6278,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6298,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6278,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6298,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6278,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6298,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 29,
+    "y": 304,
+    "w": 302,
+    "h": 29
+   },
+   {
+    "x": 112,
+    "y": 340,
+    "w": 135,
+    "h": 29
+   },
+   {
+    "x": 25,
+    "y": 376,
+    "w": 311,
+    "h": 17
+   },
+   {
+    "x": 32,
+    "y": 400,
+    "w": 296,
+    "h": 17
+   },
+   {
+    "x": 57,
+    "y": 424,
+    "w": 246,
+    "h": 17
+   },
+   {
+    "x": 128,
+    "y": 508,
+    "w": 104,
+    "h": 38
+   },
+   {
+    "x": 23,
+    "y": 561,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 585,
+    "w": 320,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 609,
+    "w": 280,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 633,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 39,
+    "y": 657,
+    "w": 282,
+    "h": 17
+   },
+   {
+    "x": 22,
+    "y": 681,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 79,
+    "y": 705,
+    "w": 203,
+    "h": 17
+   },
+   {
+    "x": 144,
+    "y": 748,
+    "w": 71,
+    "h": 13
+   },
+   {
+    "x": 36,
+    "y": 914,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 938,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 963,
+    "w": 26,
+    "h": 13
+   },
+   {
+    "x": 38,
+    "y": 1013,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 1037,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 1063,
+    "w": 103,
+    "h": 21
+   },
+   {
+    "x": 211,
+    "y": 1037,
+    "w": 63,
+    "h": 21
+   },
+   {
+    "x": 36,
+    "y": 1120,
+    "w": 216,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 1145,
+    "w": 26,
+    "h": 13
+   },
+   {
+    "x": 115,
+    "y": 1342,
+    "w": 131,
+    "h": 38
+   },
+   {
+    "x": 100,
+    "y": 1646,
+    "w": 160,
+    "h": 17
+   },
+   {
+    "x": 148,
+    "y": 1669,
+    "w": 63,
+    "h": 13
+   },
+   {
+    "x": 120,
+    "y": 1786,
+    "w": 120,
+    "h": 38
+   },
+   {
+    "x": 50,
+    "y": 2009,
+    "w": 180,
+    "h": 41
+   },
+   {
+    "x": 88,
+    "y": 2098,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 2311,
+    "w": 141,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2349,
+    "w": 163,
+    "h": 41
+   },
+   {
+    "x": 88,
+    "y": 2438,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 2651,
+    "w": 247,
+    "h": 41
+   },
+   {
+    "x": 50,
+    "y": 2689,
+    "w": 143,
+    "h": 41
+   },
+   {
+    "x": 88,
+    "y": 2778,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 3222,
+    "w": 194,
+    "h": 38
+   },
+   {
+    "x": 51,
+    "y": 3288,
+    "w": 258,
+    "h": 17
+   },
+   {
+    "x": 23,
+    "y": 3312,
+    "w": 314,
+    "h": 17
+   },
+   {
+    "x": 28,
+    "y": 3336,
+    "w": 304,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 3360,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3384,
+    "w": 313,
+    "h": 17
+   },
+   {
+    "x": 21,
+    "y": 3408,
+    "w": 318,
+    "h": 17
+   },
+   {
+    "x": 29,
+    "y": 3432,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 3456,
+    "w": 136,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 3582,
+    "w": 261,
+    "h": 38
+   },
+   {
+    "x": 89,
+    "y": 3648,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 4090,
+    "w": 270,
+    "h": 15
+   },
+   {
+    "x": 50,
+    "y": 4111,
+    "w": 260,
+    "h": 15
+   },
+   {
+    "x": 42,
+    "y": 4132,
+    "w": 277,
+    "h": 15
+   },
+   {
+    "x": 72,
+    "y": 4153,
+    "w": 216,
+    "h": 15
+   },
+   {
+    "x": 173,
+    "y": 4194,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 85,
+    "y": 4286,
+    "w": 189,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 4498,
+    "w": 263,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 4554,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 4578,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 4664,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 63,
+    "y": 4880,
+    "w": 234,
+    "h": 38
+   },
+   {
+    "x": 92,
+    "y": 4928,
+    "w": 176,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 4984,
+    "w": 264,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 5008,
+    "w": 227,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 5032,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 5094,
+    "w": 95,
+    "h": 17
+   },
+   {
+    "x": 159,
+    "y": 5172,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 5185,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 5312,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5360,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5408,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5456,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5504,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5552,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5600,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5312,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5360,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5408,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5456,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5504,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 5552,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5660,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5708,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5732,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5708,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5732,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5780,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5780,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5828,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5828,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5876,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5916,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5956,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 5996,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 6064,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 6219,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 6239,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 6278,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6278,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 6298,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6278,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 6298,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6278,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 6298,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

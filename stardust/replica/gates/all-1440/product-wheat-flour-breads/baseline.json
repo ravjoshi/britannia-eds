@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-27T16:58:09.447Z",
+  "url": "https://www.britannia.co.in/product/wheat-flour-breads",
+  "width": 1440,
+  "vh": 900,
+  "height": 2668,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 8,
+    "intervals": 2,
+    "chains": 6,
+    "delays": [
+      3800,
+      5000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2668,
+    "pct": 0.97,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2668,
+    2668
+  ],
+  "noiseFloor": 1.36,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 152,
+      "h": 356,
+      "pct": 24.1
+    }
+  ],
+  "variableShare": 13.34,
+  "maskArg": "152:356",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-27T16:58:38.800Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

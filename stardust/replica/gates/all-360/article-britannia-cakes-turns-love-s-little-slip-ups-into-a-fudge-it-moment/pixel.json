@@ -1,0 +1,289 @@
+{
+  "a": "stardust/replica/gates/all-360/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/origin.png",
+  "b": "stardust/replica/gates/all-360/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5365,
+    "mode": "overlap"
+  },
+  "heightDelta": -44,
+  "differingPixels": 198320,
+  "pct": 10.27,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.28,
+  "textBoxes": 156,
+  "textPixels": 632902,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 20.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 12.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 16
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5365,
+      "pct": 25.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.7,
+    "differingPixels": 72721,
+    "compared": {
+      "width": 360,
+      "height": 5460,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 744,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1092,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 1459,
+        "shift": -26,
+        "cumulative": -26
+      },
+      {
+        "y": 2342,
+        "shift": -24,
+        "cumulative": -50
+      },
+      {
+        "y": 3784,
+        "shift": 94,
+        "cumulative": 44
+      }
+    ],
+    "maxOffset": 50,
+    "totalShift": 146,
+    "insertedRows": 95,
+    "deletedRows": 51,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.4,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.2,
+        "unaligned": 20.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.9,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.5,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 12.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 17.2,
+        "unaligned": 9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 16
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5365,
+        "pct": 0.1,
+        "unaligned": 25.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 146,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 146px total — +1px at y=744, −1px at y=1092, −26px at y=1459, −24px at y=2342, +94px at y=3784 (bound 54px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "source": "https://www.britannia.co.in/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "masks": "74234e98afe7498f",
+      "presence": "f4d98406cb3b15ad",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1aab7d1d1ff0fdf6",
+      "options": "bf5047b0a5c65691",
+      "reference": "4d58e32d3488dee2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "ebc9dc19a060d960",
+      "instruments": "19645e9845285b49",
+      "page content": "a55c045a94366a78",
+      "shared code": "e320954b41e01340",
+      "block news-article": "85494f42d827c2cf"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper as on the news-article archetype): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 56,
+          "controls": 42,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 56,
+          "controls": 41,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 0,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 1,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": [
+          ".Article_social-share-icons____KZC .SocialShare_share-icon__m9Ckp=.article-share — no visible unit on the served side (6 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T17:41:41.626Z"
+  }
+}

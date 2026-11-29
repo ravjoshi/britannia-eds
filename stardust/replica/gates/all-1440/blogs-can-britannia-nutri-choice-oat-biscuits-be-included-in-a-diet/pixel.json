@@ -1,0 +1,147 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3458,
+    "mode": "overlap"
+  },
+  "heightDelta": 47,
+  "differingPixels": 395610,
+  "pct": 7.94,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.6,
+  "textBoxes": 118,
+  "textPixels": 474145,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 23.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3458,
+      "pct": 13.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.35,
+    "differingPixels": 118792,
+    "compared": {
+      "width": 1440,
+      "height": 3505,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 822,
+        "shift": -3,
+        "cumulative": -3
+      },
+      {
+        "y": 1492,
+        "shift": -43,
+        "cumulative": -46
+      },
+      {
+        "y": 2238,
+        "shift": -1,
+        "cumulative": -47
+      }
+    ],
+    "maxOffset": 47,
+    "totalShift": 47,
+    "insertedRows": 0,
+    "deletedRows": 47,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.3,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.7,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.6,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.9,
+        "unaligned": 23.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.7,
+        "unaligned": null
+      },
+      {
+        "y0": 3500,
+        "y1": 3505,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 35,
+    "totalShift": 47,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 47px total — −3px at y=822, −43px at y=1492, −1px at y=2238 (bound 35px)"
+}

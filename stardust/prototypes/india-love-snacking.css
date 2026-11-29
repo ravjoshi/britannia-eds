@@ -1,0 +1,66 @@
+/* wisebite archetype (india-love-snacking) — values lifted from the live Tailwind utilities
+   (bfeb409a8a3eaec7.css) + the page chunk's arbitrary values (snack-ride card) + react-slick
+   globals. Imports canon/canon.css. */
+
+/* ---------- Wisebite sub-navigation — same markup/values as the blog-post archetype's .blog-subnav
+   (in flow 60px, painted offset by top:100 / top:88) ---------- */
+.wb-subnav__bar{position:relative;height:60px;align-items:center;justify-content:center;font-weight:700;text-transform:uppercase}
+.wb-subnav__bar--desk{display:none;top:100px;gap:80px;background:#ededed}
+.wb-subnav__bar--mob{display:flex;top:88px;background:#fff}
+@media (min-width:768px){
+  .wb-subnav__bar--desk{display:flex}
+  .wb-subnav__bar--mob{display:none}
+}
+.wb-subnav__item{cursor:pointer;transition-duration:.3s}
+.wb-subnav__item:hover,.wb-subnav__item.is-active{color:#ef4444}
+.wb-subnav__dd{position:relative;z-index:1;display:flex;flex-direction:row}
+.wb-subnav__dd--trap{gap:44px}
+.wb-subnav__dd--wb{gap:16px}
+.wb-subnav__arrow{height:8px;width:auto;margin-top:8px;cursor:pointer}
+.wb-subnav__mcur{position:relative;z-index:4;display:flex;flex-direction:row;width:100%;justify-content:center;gap:8px;background:#fff}
+
+/* ---------- Tailwind preflight sup (live) ---------- */
+.main-wrapper sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline;top:-.5em}
+
+/* ---------- banner: next/image intrinsic 5000x2800 frame inside an inline-block (baseline gap kept) ---------- */
+.ils-banner{background-color:#e12726}
+.ils-banner__frame{position:relative;display:inline-block;overflow:hidden;box-sizing:border-box;max-width:100%}
+.ils-banner__sizer{box-sizing:border-box;display:block;max-width:100%}
+.ils-banner__sizer img{display:block;max-width:100%;width:initial;height:initial}
+.ils-banner__img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;margin:0;padding:0;object-fit:fill}
+
+/* ---------- intro copy (px/py-mTobo, pt-6, text-xs → lg: px/py-tobo, text-xl; font-medium, white) ---------- */
+.ils-intro{background-color:#e12726;padding:24px 35px 35px;font-size:.75rem;line-height:1rem;font-weight:500;color:#fff}
+@media (min-width:1024px){
+  .ils-intro{padding:75px;font-size:1.25rem;line-height:1.75rem}
+}
+
+/* ---------- snack-ride card (live component 41306) ---------- */
+.wb-card{position:relative;flex:none;height:475px;width:275px;background:#fff;transition-duration:.5s;cursor:pointer}
+.wb-card:hover{transform:scale(1.005)}
+.wb-card__pill{position:absolute;left:28px;top:8px;height:40px;width:211px;border-radius:9999px;background:#80c242}
+.wb-card__frame{position:absolute;top:24px;right:0;height:371.33px;width:275.05px}
+.wb-card__rel{position:relative}
+.wb-card__shadow{position:absolute;top:0;right:0;height:371.33px;width:266.05px}
+.wb-card__shadow img{position:absolute;right:0;height:100%;width:100%;object-fit:scale-down}
+.wb-card__box{position:absolute;top:0;height:352.11px;width:263.7px}
+.wb-card__box img{height:100%;width:100%;object-fit:cover}
+.wb-card__dot{position:absolute;bottom:44px;left:64px;height:129.96px;width:129.96px;border-radius:9999px;background:#80c242}
+.wb-card__btn{position:absolute;bottom:0;left:56px;height:160px;width:183.59px}
+.wb-card__btn img{object-fit:cover}
+
+/* desktop row: hidden lg:flex items-center justify-center gap-10 pt-tobo */
+.wb-cards--desk{display:none;width:100%;background:#fff;align-items:center;justify-content:center;gap:2.5rem;padding-top:75px}
+@media (min-width:1024px){.wb-cards--desk{display:flex}}
+
+/* mobile slider: lg:hidden md:hidden bg-white py-[2rem] relative; react-slick, 1 per view, infinite, speed 500 */
+.wb-cards-mob{position:relative;background:#fff;padding:2rem 0;overflow-x:clip} /* live: slick-next at right:-25px pushes the live document to 385px; clipped here (overflow hard assert), the arrow is off-screen on both */
+@media (min-width:768px){.wb-cards-mob{display:none}}
+.wb-slider{position:relative;width:100vw;user-select:none;touch-action:pan-y}
+.wb-slider__list{position:relative;overflow:hidden}
+.wb-slider__track{display:flex}
+.wb-slider__slide{display:flex;flex:0 0 100%;justify-content:center;padding:0 10px;box-sizing:border-box}
+/* live: slick-prev/next (left/right -25px, 20x20) win over the w-6 h-6 left-3/right-3 utilities */
+.wb-slider__arrow{position:absolute;top:50%;z-index:10;display:block;width:20px;height:20px;padding:0;transform:translateY(-50%);cursor:pointer}
+.wb-slider__arrow--prev{left:-25px}
+.wb-slider__arrow--next{right:-25px}

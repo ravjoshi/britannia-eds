@@ -1,0 +1,561 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [],
+      "pages": 0,
+      "startedAt": "2026-11-27T10:16:28.861Z",
+      "endedAt": "2026-11-27T10:40:29.435Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "shell": "privacy-policy",
+          "pixel": 0.84,
+          "dh": -3,
+          "content": "0/0"
+        },
+        "1440": {
+          "shell": "privacy-policy",
+          "pixel": 0.77,
+          "dh": -3,
+          "content": "0/0"
+        },
+        "crop": "header 99.65/99.84 footer 98.45/99.98 (1440/360)",
+        "chrome": "header behaviours driven ok, 0 pageerror"
+      },
+      "verdict": "foundation: nav/footer live, shell /privacy-policy live, lint ok, header crop 99.65%/99.84% (1440/360), footer crop 98.45%/99.98%, requests 0"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "archetype": "index",
+      "pages": 1,
+      "startedAt": "2026-11-27T10:41:10.811Z",
+      "endedAt": "2026-11-27T11:11:09.892Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "archetype": 2.35,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 2.77,
+          "dh": 0,
+          "content": "override: carousel slide timing, live news newer than capture, brand-card labels"
+        }
+      },
+      "verdict": "archetype-landing: index live, blocks 5, gate 1440 2.77% Δh 0 / 360 2.35% Δh 0 pixel PASS; content waived by documented override (moving carousels, live news drift), requests 0"
+    },
+    "archetype-product": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "product"
+      ],
+      "archetype": "product-good-day",
+      "pages": 1,
+      "startedAt": "2026-11-27T10:41:10.811Z",
+      "endedAt": "2026-11-27T11:03:52.770Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "archetype": 0.29,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.65,
+          "dh": 0
+        }
+      },
+      "verdict": "archetype-product: product-good-day live, blocks 4, gate 1440 0.65% Δh 0 / 360 0.29% Δh 0 PASS, requests 0"
+    },
+    "archetype-blog-post": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "blog-post"
+      ],
+      "archetype": "blogs-is-cheese-gluten-free",
+      "pages": 1,
+      "startedAt": "2026-11-27T10:41:10.811Z",
+      "endedAt": "2026-11-27T11:11:22.137Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "archetype": 1.9,
+          "dh": "0.4%"
+        },
+        "1440": {
+          "archetype": 1.56,
+          "dh": "0.8%"
+        }
+      },
+      "verdict": "archetype-blog-post: blogs-is-cheese-gluten-free live, blocks 4, gate 1440 1.56% Δh 0.8% / 360 1.9% Δh ~0.4% PASS, requests 1"
+    },
+    "archetype-campaign": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "campaign"
+      ],
+      "archetype": "campaign-cheese-it-up",
+      "pages": 1,
+      "startedAt": "2026-11-27T10:41:10.811Z",
+      "endedAt": "2026-11-27T10:51:13.177Z",
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "archetype": 0.16,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.9,
+          "dh": 0
+        }
+      },
+      "verdict": "archetype-campaign: campaign-cheese-it-up live, blocks 1, gate 1440 0.9% Δh 0 / 360 0.16% Δh 0 PASS, requests 0"
+    },
+    "archetype-news-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "news-article"
+      ],
+      "archetype": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "pages": 1,
+      "startedAt": "2026-11-27T11:33:59.324Z",
+      "endedAt": "2026-11-27T11:47:04.574Z",
+      "verdict": "archetype-news-article: live, blocks 1, gate 1440 2.08% Δh 24 / 360 1.69% Δh 24 PASS, requests 0",
+      "gates": {
+        "360": {
+          "archetype": 1.69,
+          "dh": 24
+        },
+        "1440": {
+          "archetype": 2.08,
+          "dh": 24
+        }
+      }
+    },
+    "archetype-legal": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "legal"
+      ],
+      "archetype": "privacy-policy",
+      "pages": 1,
+      "startedAt": "2026-11-27T10:16:28.861Z",
+      "endedAt": "2026-11-27T10:40:39.573Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "archetype": 0.84,
+          "dh": -3
+        },
+        "1440": {
+          "archetype": 0.77,
+          "dh": -3
+        }
+      },
+      "verdict": "archetype-legal: privacy-policy live, gate 1440 0.77% / 360 0.84% PASS (delivered as the foundation shell)"
+    },
+    "archetype-partner-form": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "partner-form"
+      ],
+      "archetype": "distributor",
+      "pages": 1,
+      "startedAt": "2026-11-27T11:33:59.362Z",
+      "endedAt": "2026-11-27T11:43:01.043Z",
+      "verdict": "archetype-partner-form: distributor live, blocks 1, gate 1440 0.74% Δh 0 / 360 0.32% Δh 0 PASS, requests 0",
+      "gates": {
+        "360": {
+          "archetype": 0.32,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.74,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-wisebite": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "wisebite"
+      ],
+      "archetype": "india-love-snacking",
+      "pages": 1,
+      "startedAt": "2026-11-27T11:51:01.087Z",
+      "endedAt": "2026-11-27T12:01:03.685Z",
+      "verdict": "archetype-wisebite: india-love-snacking live, blocks 2, gate 1440 0.48% Δh 0 / 360 0.26% Δh 0 PASS, requests 0",
+      "gates": {
+        "360": {
+          "archetype": 0.26,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.48,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-blog-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "blog-listing"
+      ],
+      "archetype": "blogs",
+      "pages": 1,
+      "startedAt": "2026-11-27T11:51:34.294Z",
+      "endedAt": "2026-11-27T12:07:02.122Z",
+      "verdict": "archetype-blog-listing: blogs live, blocks 2, gate 1440 0.33% Δh 0 / 360 0.37% Δh 0 PASS, requests 0; open: 17 listed posts outside roster link to 404 (C-final: point to source host or redirect)",
+      "gates": {
+        "360": {
+          "archetype": 0.37,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.33,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-news-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "news-listing"
+      ],
+      "archetype": "news-and-media",
+      "pages": 1,
+      "startedAt": "2026-11-27T12:07:07.297Z",
+      "endedAt": "2026-11-27T12:25:34.828Z",
+      "verdict": "archetype-news-listing: news-and-media live, blocks 1, gate 1440 0.42% Δh 0 / 360 0.07% Δh 0 PASS, requests 1",
+      "gates": {
+        "360": {
+          "archetype": 0.07,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.42,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-about": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "about"
+      ],
+      "archetype": "about-us",
+      "pages": 1,
+      "startedAt": "2026-11-27T12:12:36.157Z",
+      "endedAt": "2026-11-27T12:32:40.345Z",
+      "verdict": "archetype-about: about-us live, blocks 8, gate 1440 2.04% Δh 0 / 360 0.11% Δh 0 PASS, requests 0; C-final: re-localize /impact link once impact ships",
+      "gates": {
+        "360": {
+          "archetype": 0.11,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 2.04,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-careers": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "careers"
+      ],
+      "archetype": "careers",
+      "pages": 1,
+      "startedAt": "2026-11-27T12:25:39.872Z",
+      "endedAt": "2026-11-27T12:49:24.213Z",
+      "verdict": "archetype-careers: careers live, blocks 4, gate 1440 0.54% Δh 0 / 360 0.01% Δh 0 PASS, requests 0",
+      "gates": {
+        "360": {
+          "archetype": 0.01,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.54,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-impact": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "impact"
+      ],
+      "archetype": "impact",
+      "pages": 1,
+      "startedAt": "2026-11-27T12:32:47.808Z",
+      "endedAt": "2026-11-27T12:49:45.284Z",
+      "verdict": "archetype-impact: impact live, blocks 5, gate 1440 2.28% Δh 0 / 360 0.55% Δh 0 PASS, requests 0; pending: re-PUT+publish /about-us and /campaign/wise-bite (localized links committed, not yet in DA)",
+      "gates": {
+        "360": {
+          "archetype": 0.55,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 2.28,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-contact": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "contact"
+      ],
+      "archetype": "contact",
+      "pages": 1,
+      "startedAt": "2026-11-27T12:49:51.485Z",
+      "endedAt": "2026-11-27T13:01:56.089Z",
+      "verdict": "archetype-contact: contact live, blocks 1, gate 1440 0.62% Δh 0 / 360 0.02% Δh 0 PASS, requests 0; /about-us + /campaign/wise-bite re-deployed with localized links",
+      "gates": {
+        "360": {
+          "archetype": 0.02,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.62,
+          "dh": 0
+        }
+      }
+    },
+    "archetype-pledge": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "pledge"
+      ],
+      "archetype": "do-not-litter",
+      "pages": 1,
+      "startedAt": "2026-11-27T13:02:53.955Z",
+      "endedAt": "2026-11-27T13:16:36.618Z",
+      "verdict": "archetype-pledge: do-not-litter live, blocks 3, gate 1440 0.58% Δh 0 / 360 0.26% Δh 0 PASS, requests 1",
+      "gates": {
+        "360": {
+          "archetype": 0.26,
+          "dh": 0
+        },
+        "1440": {
+          "archetype": 0.58,
+          "dh": 0
+        }
+      }
+    },
+    "cluster-product": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "product"
+      ],
+      "archetype": "product-good-day",
+      "pages": 31,
+      "startedAt": "2026-11-27T13:02:53.955Z",
+      "endedAt": "2026-11-27T17:33:50.844Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "worst": 2.9
+        },
+        "1440": {
+          "worst": 3.25
+        }
+      },
+      "verdict": "product: pages 31/31 live, blocks 4, gate 1440 3.25% / 360 2.9%, requests 0"
+    },
+    "cluster-blog-post": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "blog-post"
+      ],
+      "archetype": "blogs-is-cheese-gluten-free",
+      "pages": 38,
+      "startedAt": "2026-11-27T13:02:53.955Z",
+      "endedAt": "2026-11-27T16:41:08.413Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "worst": 9.26
+        },
+        "1440": {
+          "worst": 4.55
+        }
+      },
+      "verdict": "blog-post: pages 38/38 live, blocks 4, gate 1440 4.55% / 360 9.26%, requests 0"
+    },
+    "cluster-campaign": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "campaign"
+      ],
+      "archetype": "campaign-cheese-it-up",
+      "pages": 8,
+      "startedAt": "2026-11-27T10:51:39.487Z",
+      "endedAt": "2026-11-27T11:32:56.239Z",
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "worst": 1.87
+        },
+        "1440": {
+          "worst": 1.16
+        }
+      },
+      "verdict": "campaign: pages 8/8 live, blocks 1, gate 1440 1.16% / 360 1.87%, requests 0"
+    },
+    "cluster-news-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "news-article"
+      ],
+      "archetype": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "pages": 2,
+      "startedAt": "2026-11-27T11:47:15.082Z",
+      "endedAt": "2026-11-27T12:12:29.132Z",
+      "verdict": "news-article: pages 2/2 live, blocks 1, gate 1440 4.23% / 360 3.7%, requests 0",
+      "gates": {
+        "360": {
+          "worst": 3.7
+        },
+        "1440": {
+          "worst": 4.23
+        }
+      }
+    },
+    "cluster-legal": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "legal"
+      ],
+      "archetype": "privacy-policy",
+      "pages": 2,
+      "startedAt": "2026-11-27T11:33:59.398Z",
+      "endedAt": "2026-11-27T11:51:29.272Z",
+      "verdict": "legal: pages 2/2 live, blocks 0, gate 1440 12.16% / 360 17.44%, requests 1 — terms-of-use, disclaimer wait on foundation request (legal plain) applied at C-final, then re-gate",
+      "gates": {
+        "360": {
+          "worst": 17.44,
+          "pendingFoundation": true
+        },
+        "1440": {
+          "worst": 12.16,
+          "pendingFoundation": true
+        }
+      }
+    },
+    "cluster-partner-form": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "partner-form"
+      ],
+      "archetype": "distributor",
+      "pages": 1,
+      "startedAt": "2026-11-27T11:43:08.308Z",
+      "endedAt": "2026-11-27T11:50:55.913Z",
+      "verdict": "partner-form: pages 1/1 live, blocks 1, gate 1440 0.74% / 360 0.33%, requests 0",
+      "gates": {
+        "360": {
+          "worst": 0.33
+        },
+        "1440": {
+          "worst": 0.74
+        }
+      }
+    },
+    "cluster-wisebite": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "wisebite"
+      ],
+      "archetype": "india-love-snacking",
+      "pages": 3,
+      "startedAt": "2026-11-27T12:01:14.439Z",
+      "endedAt": "2026-11-27T12:44:20.693Z",
+      "verdict": "wisebite: pages 3/3 live, blocks 3, gate 1440 1.44% / 360 1.23%, requests 1 (Gotham faces)",
+      "gates": {
+        "360": {
+          "worst": 1.23
+        },
+        "1440": {
+          "worst": 1.44
+        }
+      }
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 100,
+      "startedAt": "2026-11-27T17:37:54.856Z",
+      "endedAt": "2026-11-27T18:20:32.390Z",
+      "gates": {
+        "1440": {
+          "pass": 92,
+          "overrides": 8,
+          "delivered": 100,
+          "pixelOnlyPass": 100
+        }
+      },
+      "verdict": "gate-all 1440: 92 PASS / 8 FAIL (+8 documented overrides → 100 delivered); pixel-only 100/100; overrides: index content (carousel/live drift), 7 blog posts units (claim-chip alt keying)"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 100,
+      "startedAt": "2026-11-27T17:39:03.146Z",
+      "endedAt": "2026-11-27T18:20:44.297Z",
+      "gates": {
+        "360": {
+          "pass": 92,
+          "overrides": 8,
+          "delivered": 100,
+          "pixelOnlyPass": 100
+        }
+      },
+      "verdict": "gate-all 360: 92 PASS / 8 FAIL (+8 documented overrides → 100 delivered); pixel-only 100/100; same 8 overrides as 1440"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 100,
+      "startedAt": "2026-11-27T18:20:52.165Z",
+      "endedAt": "2026-11-27T20:29:20.049Z",
+      "gates": {
+        "2575": {
+          "pass": 80,
+          "pixelOnlyPass": 97,
+          "overThreshold": 3
+        }
+      },
+      "verdict": "wide 2575px: 3 page(s) over 10% or off in height — product-wheat-flour-breads 10.78% Δh -113px, blogs 32.14% Δh 82px, product-nutrichoice 13.36% Δh 0px (report; 80 full PASS, pixel-only 97/100)"
+    }
+  }
+}

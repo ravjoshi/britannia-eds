@@ -1,0 +1,558 @@
+{
+  "url": "https://www.britannia.co.in/careers",
+  "width": 1440,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [
+    {
+      "sel": "#tab-igniting",
+      "frames": [
+        {
+          "t": 22826,
+          "trackTransform": "none",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 23030.39999999851,
+          "trackTransform": "none",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 23233.89999999851,
+          "trackTransform": "none",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 23436.20000000298,
+          "trackTransform": "none",
+          "trackTransition": "all",
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".Card_card__CPZd3",
+      "changed": [
+        "self.transform",
+        "h3.font-TankerComplete.uppercase.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(43, 43, 43)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "rgba(0, 0, 0, 0.1) 0px 5px 7px 0px",
+          "opacity": "1",
+          "transition": "0.1s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.object-cover",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h3.font-TankerComplete.uppercase",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1.04, 0, 0, 1.04, 0, 0)",
+          "color": "rgb(43, 43, 43)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "rgba(0, 0, 0, 0.1) 0px 5px 7px 0px",
+          "opacity": "1",
+          "transition": "0.1s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.object-cover",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h3.font-TankerComplete.uppercase",
+            "transform": "none",
+            "color": "rgb(225, 20, 30)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".Card_card-inner__fzCiP",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(43, 43, 43)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "a.flex.flex-col",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgb(43, 43, 43)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.Card_card-launch__3dJZ_",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgb(253, 215, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(43, 43, 43)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "a.flex.flex-col",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgb(43, 43, 43)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.Card_card-launch__3dJZ_",
+            "transform": "none",
+            "color": "rgb(43, 43, 43)",
+            "background": "rgb(253, 215, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".ColorfulCard_colorful-card__Yudwz",
+      "changed": [
+        "self.transform"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "rgba(0, 0, 0, 0.1) 0px 5px 7px 0px",
+          "opacity": "1",
+          "transition": "0.1s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.object-cover",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h4.font-TankerComplete.uppercase",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h4.font-TankerComplete.uppercase",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1.04, 0, 0, 1.04, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "rgba(0, 0, 0, 0.1) 0px 5px 7px 0px",
+          "opacity": "1",
+          "transition": "0.1s ease-in-out"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.object-cover",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h4.font-TankerComplete.uppercase",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h4.font-TankerComplete.uppercase",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".Hero_hero-cta__SMK6A",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(225, 20, 30)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(225, 20, 30)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [
+      {
+        "src": "https://media.britannia.co.in/Britannia_Video_Finnal_v3_1_1_8574a27a77.mp4?updated_at=2025-08-29T10:02:34.247Z",
+        "autoplay": true,
+        "loop": false,
+        "muted": true,
+        "paused": false,
+        "currentTime": 8.281453,
+        "readyState": 4,
+        "inViewport": true,
+        "currentTimeAfter": 9.786077,
+        "playing": true
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "border-top-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined.Culture_active__k69N4",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined.Culture_active__k69N4",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined.Culture_active__k69N4",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined.Culture_active__k69N4",
+        "y": 1197,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined",
+        "y": 1190,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.flex.flex-wrap.justify-center > div.flex.flex-col.ColorfulCard_colorful-card__Yudwz",
+        "y": 2477,
+        "dur": "0.1s"
+      },
+      {
+        "prop": "transform",
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.flex.flex-wrap.justify-center > div.flex.flex-col.ColorfulCard_colorful-card__Yudwz",
+        "y": 2524,
+        "dur": "0.1s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "Culture_active__k69N4"
+        ],
+        "el": "div.sm:flex.mx-auto.justify-between > button.undefined.Culture_active__k69N4 > div > a.Card_link__9Q8yE > span.Card_card__CPZd3.undefined.Culture_active__k69N4",
+        "y": 1197
+      },
+      {
+        "added": [
+          "Culture_active__k69N4"
+        ],
+        "el": "div > div.main-wrapper > div.flex.flex-col.mx-auto > div.sm:flex.mx-auto.justify-between > button.undefined.Culture_active__k69N4",
+        "y": 1197
+      },
+      {
+        "added": [
+          "hidden"
+        ],
+        "el": "div.main-wrapper > div.flex.flex-col.mx-auto > div.Culture_tab-content__2kHlF > div > div.hidden.sm:text-center.mx-auto",
+        "y": 1197
+      },
+      {
+        "added": [
+          "Culture_active__k69N4"
+        ],
+        "el": "div.main-wrapper > div.flex.flex-col.mx-auto > div.Culture_tab-content__2kHlF > div > div.Culture_active__k69N4.sm:hidden.block",
+        "y": 1197
+      },
+      {
+        "added": [
+          "block"
+        ],
+        "el": "div.main-wrapper > div.flex.flex-col.mx-auto > div.Culture_tab-content__2kHlF > div > div.block.sm:text-center.mx-auto",
+        "y": 1197
+      }
+    ]
+  }
+}

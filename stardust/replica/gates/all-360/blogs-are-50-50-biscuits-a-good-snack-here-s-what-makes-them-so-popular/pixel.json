@@ -1,0 +1,215 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5019,
+    "mode": "overlap"
+  },
+  "heightDelta": 21,
+  "differingPixels": 345250,
+  "pct": 19.11,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.39,
+  "textBoxes": 121,
+  "textPixels": 342019,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 54.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 24.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 44
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 12.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 19
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 18
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 13
+    },
+    {
+      "y0": 5000,
+      "y1": 5019,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.15,
+    "differingPixels": 149349,
+    "compared": {
+      "width": 360,
+      "height": 5088,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 924,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1486,
+        "shift": 44,
+        "cumulative": 45
+      },
+      {
+        "y": 1623,
+        "shift": -4,
+        "cumulative": 41
+      },
+      {
+        "y": 1807,
+        "shift": -1,
+        "cumulative": 40
+      },
+      {
+        "y": 2195,
+        "shift": -22,
+        "cumulative": 18
+      },
+      {
+        "y": 2312,
+        "shift": 1,
+        "cumulative": 19
+      },
+      {
+        "y": 2386,
+        "shift": 1,
+        "cumulative": 20
+      },
+      {
+        "y": 2452,
+        "shift": 1,
+        "cumulative": 21
+      },
+      {
+        "y": 2715,
+        "shift": -42,
+        "cumulative": -21
+      }
+    ],
+    "maxOffset": 45,
+    "totalShift": 117,
+    "insertedRows": 48,
+    "deletedRows": 69,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 58.7,
+        "unaligned": 54.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.4,
+        "unaligned": 24.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5,
+        "unaligned": 44
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 9.5,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 19
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 18
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 13
+      },
+      {
+        "y0": 5000,
+        "y1": 5040,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 50,
+    "totalShift": 117,
+    "pass": false
+  },
+  "reason": "offsets: 9 step(s), 117px total — +1px at y=924, +44px at y=1486, −4px at y=1623, −1px at y=1807, −22px at y=2195, +1px at y=2312, … 3 more (bound 50px)"
+}

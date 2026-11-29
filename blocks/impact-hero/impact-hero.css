@@ -1,0 +1,179 @@
+/* impact-hero — lifted from stardust/prototypes/impact.css (live Hero_hero, Hero_hero-footer,
+   Hero_dropdown), scoped under the block class. Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.impact-hero {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: clamp(300px, calc(300px + ((1vw - 3.75px) * 28.0906148867)), 734px);
+  padding: 0 1.25rem;
+  color: #fff;
+}
+
+.impact-hero::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 0 0 / 50%);
+  backdrop-filter: blur(3px);
+}
+
+.impact-hero .impact-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+}
+
+/* next/image frame */
+.impact-hero .nimg {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.impact-hero .nimg-sizer,
+.impact-hero .nimg-sizer img {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.impact-hero .nimg img:not(.nimg-sizer img) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  height: 0;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  padding: 0;
+}
+
+.impact-hero .impact-hero-bg .nimg {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.impact-hero .impact-hero-bg .nimg img:not(.nimg-sizer img) {
+  object-fit: cover;
+}
+
+.impact-hero .impact-hero-title {
+  margin: 0 0 clamp(14px, calc(14px + ((1vw - 3.75px) * 1.0355987055)), 30px);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  line-height: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.impact-hero .impact-hero-title :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.impact-hero .impact-hero-sub {
+  max-width: clamp(374px, calc(374px + ((1vw - 3.75px) * 27.572815534)), 800px);
+  margin: 0 0 clamp(16px, calc(16px + ((1vw - 3.75px) * 1.0355987055)), 32px);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 1.0355987055)), 32px);
+  text-align: center;
+}
+
+/* the dropdown (live Hero_dropdown-wrapper / Cta red small / Hero_dropdown) */
+.impact-hero .impact-hero-dd-wrap {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.impact-hero .impact-hero-dd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9.375rem;
+  padding: 0.625rem 1.25rem;
+  background-color: #e1141e;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.impact-hero .impact-hero-dd-btn p {
+  display: inline;
+}
+
+.impact-hero .impact-hero-dd {
+  display: none;
+  position: absolute;
+  z-index: 1000;
+  width: 100%;
+  margin-top: 0;
+  border: 1px solid rgb(0 0 0 / 7.8%);
+  border-radius: 20px;
+  background-color: #fff;
+}
+
+.impact-hero .impact-hero-dd-wrap.is-open .impact-hero-dd {
+  display: block;
+}
+
+.impact-hero .impact-hero-dd a:any-link {
+  display: block;
+  border-bottom: 1px solid rgb(0 0 0 / 16.1%);
+  padding: 10px 20px;
+  color: #041332;
+  text-align: center;
+}
+
+.impact-hero .impact-hero-dd a:any-link:hover {
+  color: #e1141e;
+}
+
+/* closing band (live Hero_hero-footer) */
+.impact-hero.footer {
+  height: clamp(490px, calc(490px + ((1vw - 3.75px) * 15.7928802589)), 734px);
+  margin-bottom: clamp(-370px, calc(-278px + ((1vw - 3.75px) * -5.9546925566)), -278px);
+  padding: 0 1.25rem 11.875rem;
+}
+
+.impact-hero.footer::before {
+  backdrop-filter: blur(0);
+}
+
+.impact-hero.footer .impact-hero-title {
+  max-width: 85%;
+  margin: 0 0 clamp(22px, calc(22px + ((1vw - 3.75px) * 0.6472491909)), 32px);
+}
+
+@media (width >= 640px) {
+  .impact-hero.footer .impact-hero-title {
+    max-width: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .impact-hero {
+    margin-top: 3.75rem;
+  }
+}

@@ -1,0 +1,2400 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T09:59:40.807Z",
+  "tol": 4,
+  "n": 12,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/about-us",
+  "at": "2026-11-27T09:59:23.297Z",
+  "docH": 6363
+ },
+ "eds": {
+  "url": "http://localhost:8791/about-us-proposed.html",
+  "at": "2026-11-27T09:59:40.739Z",
+  "docH": 6363
+ },
+ "results": [
+  {
+   "sel": ".Leadership_content-wrapper__fjORw .Card_leader-card__WXDGF=.ld-content-wrapper .lc-leader-card",
+   "family": null,
+   "required": true,
+   "originMatches": 12,
+   "edsMatches": 12,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:mr. nusli n. wadia",
+       "role": "image",
+       "text": "mr. nusli n. wadia",
+       "edsText": "mr. nusli n. wadia",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:chairman",
+       "role": "text",
+       "text": "chairman",
+       "edsText": "chairman",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 20
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 20,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 75,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "eds": {
+       "x": 75,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:mr. rakshit hargave",
+       "role": "image",
+       "text": "mr. rakshit hargave",
+       "edsText": "mr. rakshit hargave",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:chief executive officer & managing direc",
+       "role": "text",
+       "text": "chief executive officer & managing director",
+       "edsText": "chief executive officer & managing director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 334,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "eds": {
+       "x": 334,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:venkat_black_bg.jpg",
+       "role": "image",
+       "text": "venkat_black_bg.jpg",
+       "edsText": "venkat_black_bg.jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mr. n. venkataraman",
+       "role": "text",
+       "text": "mr. n. venkataraman",
+       "edsText": "mr. n. venkataraman",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:deputy managing director",
+       "role": "text",
+       "text": "deputy managing director",
+       "edsText": "deputy managing director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 20
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 20,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 593,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "eds": {
+       "x": 593,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:mr. ness n. wadia",
+       "role": "image",
+       "text": "mr. ness n. wadia",
+       "edsText": "mr. ness n. wadia",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:non—executive non—independent director",
+       "role": "text",
+       "text": "non—executive non—independent director",
+       "edsText": "non—executive non—independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 852,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "eds": {
+       "x": 852,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mr. jehangir n. wadia",
+       "role": "text",
+       "text": "mr. jehangir n. wadia",
+       "edsText": "mr. jehangir n. wadia",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 56
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 56,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:non—executive non—independent director",
+       "role": "text",
+       "text": "non—executive non—independent director",
+       "edsText": "non—executive non—independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 316,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 316,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1111,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "eds": {
+       "x": 1111,
+       "y": 1624,
+       "w": 255,
+       "h": 366
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:mr-ajay-shah.jpeg",
+       "role": "image",
+       "text": "mr-ajay-shah.jpeg",
+       "edsText": "mr-ajay-shah.jpeg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:dr. ajay shah",
+       "role": "text",
+       "text": "dr. ajay shah",
+       "edsText": "dr. ajay shah",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:non— executive independent director",
+       "role": "text",
+       "text": "non— executive independent director",
+       "edsText": "non— executive independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 75,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "eds": {
+       "x": 75,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:dryspthorat.jpeg",
+       "role": "image",
+       "text": "dryspthorat.jpeg",
+       "edsText": "dryspthorat.jpeg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:dr. y.s.p. thorat",
+       "role": "text",
+       "text": "dr. y.s.p. thorat",
+       "edsText": "dr. y.s.p. thorat",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:non— executive independent director",
+       "role": "text",
+       "text": "non— executive independent director",
+       "edsText": "non— executive independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 334,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "eds": {
+       "x": 334,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:ms. tanya dubash",
+       "role": "image",
+       "text": "ms. tanya dubash",
+       "edsText": "ms. tanya dubash",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:non— executive independent director",
+       "role": "text",
+       "text": "non— executive independent director",
+       "edsText": "non— executive independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 593,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "eds": {
+       "x": 593,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mr. pradip kanakia",
+       "role": "text",
+       "text": "mr. pradip kanakia",
+       "edsText": "mr. pradip kanakia",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:non—executive independent director",
+       "role": "text",
+       "text": "non—executive independent director",
+       "edsText": "non—executive independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 852,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "eds": {
+       "x": 852,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mr. sunil s. lalbhai",
+       "role": "text",
+       "text": "mr. sunil s. lalbhai",
+       "edsText": "mr. sunil s. lalbhai",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:non-executive- independent director",
+       "role": "text",
+       "text": "non-executive- independent director",
+       "edsText": "non-executive- independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1111,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "eds": {
+       "x": 1111,
+       "y": 2026,
+       "w": 255,
+       "h": 338
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 10,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mr. rajesh kumar batra",
+       "role": "text",
+       "text": "mr. rajesh kumar batra",
+       "edsText": "mr. rajesh kumar batra",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 56
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 56,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:non—executive independent director",
+       "role": "text",
+       "text": "non—executive independent director",
+       "edsText": "non—executive independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 316,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 316,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 463,
+       "y": 2400,
+       "w": 255,
+       "h": 366
+      },
+      "eds": {
+       "x": 463,
+       "y": 2400,
+       "w": 255,
+       "h": 366
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 11,
+     "origin": {
+      "path": "div#panel > div.Leadership_content-wrapper__fjORw > div.Card_leader-card__WXDGF"
+     },
+     "eds": {
+      "path": "div#panel > div.ld-content-wrapper > div.lc-leader-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 250,
+        "sel": "img.nimg__img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:mr. sonny iqbal",
+       "role": "text",
+       "text": "mr. sonny iqbal",
+       "edsText": "mr. sonny iqbal",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28
+       },
+       "eds": {
+        "x": 19,
+        "y": 260,
+        "w": 217,
+        "h": 28,
+        "sel": "div.lc-leader-name",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/28/600",
+        "eds": "19/28/600"
+       }
+      },
+      {
+       "key": "text:non—executive independent director",
+       "role": "text",
+       "text": "non—executive independent director",
+       "edsText": "non—executive independent director",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40
+       },
+       "eds": {
+        "x": 19,
+        "y": 288,
+        "w": 217,
+        "h": 40,
+        "sel": "div.lc-leader-title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 722,
+       "y": 2400,
+       "w": 255,
+       "h": 366
+      },
+      "eds": {
+       "x": 722,
+       "y": 2400,
+       "w": 255,
+       "h": 366
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".ExpandablePillar_pillars-item__G0HqY=.xp-pillars-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.pl-container > div.xp-expandable-pillar > div.xp-pillars-item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 413,
+        "h": 849
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 413,
+        "h": 849,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_600903620 (1) (1).jpg",
+       "role": "image",
+       "text": "shutterstock_600903620 (1) (1).jpg",
+       "edsText": "shutterstock_600903620 (1) (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 467,
+        "h": 616
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 467,
+        "h": 616,
+        "sel": "img.nimg__img.tw-object-cover",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:sustainability",
+       "role": "heading",
+       "text": "sustainability",
+       "edsText": "sustainability",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 441,
+        "w": 217,
+        "h": 45
+       },
+       "eds": {
+        "x": 37,
+        "y": 441,
+        "w": 217,
+        "h": 45,
+        "sel": "h3#h_SUSTAINABILITY",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "41/45/400",
+        "eds": "41/45/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56,
+        "sel": "a#SUSTAINABILITY",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2971,
+       "w": 467,
+       "h": 616
+      },
+      "eds": {
+       "x": 20,
+       "y": 2971,
+       "w": 467,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.pl-container > div.xp-expandable-pillar > div.xp-pillars-item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 413,
+        "h": 849
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 413,
+        "h": 849,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_383183104 (1) (1).jpg",
+       "role": "image",
+       "text": "shutterstock_383183104 (1) (1).jpg",
+       "edsText": "shutterstock_383183104 (1) (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 467,
+        "h": 616
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 467,
+        "h": 616,
+        "sel": "img.nimg__img.tw-object-cover",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:research & development",
+       "role": "heading",
+       "text": "research & development",
+       "edsText": "research & development",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 441,
+        "w": 371,
+        "h": 45
+       },
+       "eds": {
+        "x": 37,
+        "y": 441,
+        "w": 371,
+        "h": 45,
+        "sel": "h3#h_RESEARCH___DEVELOPMENT",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "41/45/400",
+        "eds": "41/45/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56,
+        "sel": "a#RESEARCH___DEVELOPMENT",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 487,
+       "y": 2971,
+       "w": 467,
+       "h": 616
+      },
+      "eds": {
+       "x": 487,
+       "y": 2971,
+       "w": 467,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.Pillars_container__JSYGA > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.pl-container > div.xp-expandable-pillar > div.xp-pillars-item"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 413,
+        "h": 849
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 413,
+        "h": 849,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:shutterstock_2136544011 (1).jpg",
+       "role": "image",
+       "text": "shutterstock_2136544011 (1).jpg",
+       "edsText": "shutterstock_2136544011 (1).jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 467,
+        "h": 616
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 467,
+        "h": 616,
+        "sel": "img.nimg__img.tw-object-cover",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:britannia nutrition foundation",
+       "role": "heading",
+       "text": "britannia nutrition foundation",
+       "edsText": "britannia nutrition foundation",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 396,
+        "w": 380,
+        "h": 90
+       },
+       "eds": {
+        "x": 37,
+        "y": 396,
+        "w": 380,
+        "h": 90,
+        "sel": "h3#h_BRITANNIA_NUTRITION_FOUNDATION",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "41/45/400",
+        "eds": "41/45/400"
+       }
+      },
+      {
+       "key": "link:read more",
+       "role": "link",
+       "text": "read more",
+       "edsText": "read more",
+       "byPosition": false,
+       "origin": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56
+       },
+       "eds": {
+        "x": 37,
+        "y": 510,
+        "w": 170,
+        "h": 56,
+        "sel": "a#BRITANNIA_NUTRITION_FOUNDATION",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 953,
+       "y": 2971,
+       "w": 467,
+       "h": 616
+      },
+      "eds": {
+       "x": 953,
+       "y": 2971,
+       "w": 467,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 15,
+  "within": 56,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-eval' www.google.com; font-src 'unsafe-inline' 'self' snackercrackercontest.com fonts.googleapis.com fonts.gstatic.com data:; style-src 'unsafe-inline' 'self' www.gstatic.com fonts.googleapis.com snackercrackercontest.com; img-src https://media.britannia.co.in 'self' https://media.britannia.co.in https://media-britannia.letschbang.com data: w3.org/svg/2000 snackercrackercontest.com www.google.co.in; media-src https://media.britannia.co.in 'self' https://media.britannia.co.in https://media-britannia.letschbang.com; connect-src 'self' https://www.britannia.co.in/admin/api/ https://www.britannia.co.in https://analytics.google.com; script-src-elem 'self' 'unsafe-inline' www.googletagmanager.com www.gstatic.com code.jquery.com cdnjs.cloudflare.com snackercrackercontest.com cdn.jsdelivr.net www.google.com https://static.hotjar.com; frame-src www.youtube.com www.google.com;",
+ "referrer-policy": "strict-origin-when-cross-origin",
+ "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+ "via": "1.1 102b84cd60f4fa6e88ba6aa2243458ba.cloudfront.net (CloudFront)",
+ "x-amz-cf-pop": "LAX54-P11",
+ "x-cache": "Miss from cloudfront",
+ "x-content-type-options": "nosniff, nosniff",
+ "x-frame-options": "SAMEORIGIN, DENY",
+ "x-nextjs-cache": "STALE",
+ "x-xss-protection": "1; mode=block"
+}

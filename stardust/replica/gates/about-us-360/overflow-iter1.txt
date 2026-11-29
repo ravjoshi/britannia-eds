@@ -1,0 +1,9 @@
+measure: http://localhost:8791/about-us-proposed.html @360: horizontal overflow +3795px (scrollWidth 4155 > viewport 360)
+measure  http://localhost:8791/about-us-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth  4155  viewport 360  scrollHeight   6335  ◄◄ OVERFLOW +3795px
+  html
+       x     0  y      0  w   360  h  6335  vis  "WE ARE A RESPONSIBLE GLOBAL TOTAL FOODS…"
+      display: block

@@ -1,0 +1,2370 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-27T07:32:12.315Z",
+    "readArtifacts": [
+      "stardust/current/DESIGN.md",
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/.work/tmp/modules.json",
+      "stardust/current/pages/*.html (class evidence)"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.46.9",
+    "mode": "offline, descriptive (replica flow)"
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T07:32:12.315Z",
+  "title": "Design System: Britannia",
+  "extensions": {
+    "colorMeta": {
+      "britannia-red": {
+        "role": "primary",
+        "displayName": "Britannia Red",
+        "canonical": "#e1141e",
+        "source": "_computed-styles.json#aggregate.colors[#e1141e]"
+      },
+      "britannia-red-hover": {
+        "role": "primary-state",
+        "displayName": "Britannia Red (hover)",
+        "canonical": "#c8111a",
+        "source": "_computed-styles.json#aggregate.hover[0].to.backgroundColor"
+      },
+      "wisebite-red": {
+        "role": "secondary",
+        "displayName": "WiseBite Red",
+        "canonical": "#e12726",
+        "source": "_computed-styles.json#aggregate.colors[#e12726]"
+      },
+      "sunshine-yellow": {
+        "role": "secondary",
+        "displayName": "Sunshine Yellow",
+        "canonical": "#fdd700",
+        "source": "_computed-styles.json#aggregate.colors[#fdd700]"
+      },
+      "leaf-green": {
+        "role": "tertiary",
+        "displayName": "Leaf Green",
+        "canonical": "#81bc3f",
+        "source": "_computed-styles.json#aggregate.colors[#81bc3f]"
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream (cluster representative)",
+        "canonical": "#fcf5d5",
+        "source": "_computed-styles.json#aggregate.colors[#fcf5d5]"
+      },
+      "cream-ground": {
+        "role": "neutral",
+        "displayName": "Cream Ground (body)",
+        "canonical": "#f8f1c9",
+        "source": "index body background rgb(248,241,201); class bg-[#F8F1C9]"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff"
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "Black",
+        "canonical": "#000000"
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Charcoal",
+        "canonical": "#2b2b2b"
+      },
+      "copyright-charcoal": {
+        "role": "neutral",
+        "displayName": "Copyright bar",
+        "canonical": "#333333",
+        "source": "index :: body > div > div:nth-of-type(4) background"
+      },
+      "muted-grey": {
+        "role": "neutral",
+        "displayName": "Muted Grey",
+        "canonical": "#6b6b6b"
+      },
+      "subnav-grey": {
+        "role": "neutral",
+        "displayName": "Sub-nav Grey",
+        "canonical": "#ededed",
+        "source": "class bg-[#EDEDED] ×45"
+      },
+      "sand-border": {
+        "role": "neutral",
+        "displayName": "Sand Border",
+        "canonical": "#ccc7b7"
+      },
+      "input-border": {
+        "role": "neutral",
+        "displayName": "Input Border",
+        "canonical": "#d5d5d5"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (TankerComplete, uppercase)",
+        "purpose": "Section h2s on non-blog pages"
+      },
+      "display-xl": {
+        "displayName": "Display XL",
+        "purpose": "Article h1 on red title band"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Product name h2, EXPLORE THE RANGE"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Product/brand card h3"
+      },
+      "article-h1": {
+        "displayName": "Article H1",
+        "purpose": "Blog post title (census h1 level)"
+      },
+      "article-h2": {
+        "displayName": "Article H2",
+        "purpose": "Blog section heading"
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "Britannia Picks / More to Munch On (census h2 level)"
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Blog card titles (census h3 level)"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text"
+      },
+      "button": {
+        "displayName": "Button label",
+        "purpose": "Primary pills, uppercase"
+      }
+    },
+    "shadows": [
+      {
+        "name": "site header bar (every page)",
+        "value": "rgba(0, 0, 0, 0.08) 0px 2px 10px 0px",
+        "purpose": "site header bar (every page)",
+        "count": 100
+      },
+      {
+        "name": "circular arrow/CTA chips on home cards",
+        "value": "rgba(0, 0, 0, 0.1) 0px 5px 7px 0px",
+        "purpose": "circular arrow/CTA chips on home cards",
+        "count": 48
+      },
+      {
+        "name": "product \"Tales\"/range cards",
+        "value": "rgba(0, 0, 0, 0.16) 0px 0px 50px 0px",
+        "purpose": "product \"Tales\"/range cards",
+        "count": 30
+      },
+      {
+        "name": "hover-lift",
+        "value": "rgba(225, 20, 30, 0.25) 0px 4px 12px 0px",
+        "purpose": "button hover lift",
+        "count": 78
+      },
+      {
+        "name": "hover-lift",
+        "value": "rgb(252, 124, 154) 0px 8px 8px -6.4px",
+        "purpose": "button hover lift",
+        "count": 28
+      }
+    ],
+    "motion": [],
+    "componentStyle": {
+      "buttons": {
+        "primary": {
+          "background": "#e1141e",
+          "color": "#ffffff",
+          "borderRadius": "150px",
+          "padding": "13px 60px",
+          "fontFamily": "WorkSans-SemiBold",
+          "fontSize": "18px",
+          "fontWeight": 600,
+          "textTransform": "uppercase",
+          "shadow": null,
+          "hover": {
+            "background": "rgb(200, 17, 26)",
+            "shadow": "rgba(225, 20, 30, 0.25) 0px 4px 12px 0px"
+          },
+          "hoverDelta": "darken (#e1141e → #c8111a) + red glow",
+          "occurrences": 78,
+          "pages": 39,
+          "source": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > a (\"View Related Products\")"
+        },
+        "primaryCompact": {
+          "background": "#e1141e",
+          "color": "#ffffff",
+          "borderRadius": "150px",
+          "padding": "11.2px",
+          "fontFamily": "WorkSans-Regular",
+          "fontSize": "16px",
+          "textTransform": "uppercase",
+          "hover": {
+            "shadow": "rgb(252, 124, 154) 0px 8px 8px -6.4px"
+          },
+          "hoverDelta": "pink drop-shadow lift, no colour change",
+          "occurrences": 9,
+          "pages": 9,
+          "source": "/campaign/bourbon-it-season-2 :: body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > a (\"Know more\"); also about-us \"Read More\", index \"VIEW ALL NEWS & MEDIA\""
+        },
+        "secondary": {
+          "background": "#ffffff",
+          "color": "#e1141e",
+          "borderRadius": "150px",
+          "padding": "16px",
+          "fontFamily": "WorkSans-SemiBold",
+          "fontSize": "20px",
+          "textTransform": "uppercase",
+          "hover": {
+            "shadow": "rgb(252, 124, 154) 0px 10px 10px -8px"
+          },
+          "source": "/about-us :: …div:nth-of-type(2) > div > a (\"START\")"
+        },
+        "chip": {
+          "background": "#ffffff",
+          "color": "#2b2b2b",
+          "border": "1px solid #e1141e",
+          "borderRadius": "150px",
+          "padding": "13.5px 27px",
+          "fontSize": "16px",
+          "textTransform": "uppercase",
+          "active": {
+            "background": "#e1141e",
+            "color": "#ffffff"
+          },
+          "hover": {
+            "shadow": "rgb(252, 124, 154) 0px 8px 8px -6.4px"
+          },
+          "source": "/ :: #Biscuits (inactive), #Dairy (active)"
+        },
+        "ghost": {
+          "background": "#ffffff",
+          "color": "#000000",
+          "borderRadius": "24px",
+          "padding": "9px 20px",
+          "fontSize": "16px",
+          "textTransform": "none",
+          "occurrences": 10,
+          "pages": 10,
+          "source": "/blogs/* :: section:nth-of-type(1) … > button (\"Share\")"
+        },
+        "headerShopNow": {
+          "background": "#e1141e",
+          "color": "#ffffff",
+          "borderRadius": "150px 0px 0px 150px",
+          "source": "/ :: body > div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(3) > li:nth-of-type(3) > div (Header_shop-now) — tab flush to the right edge"
+        },
+        "submit": {
+          "background": "#e1141e",
+          "color": "#ffffff",
+          "borderRadius": "35px",
+          "padding": "10px 40px",
+          "fontFamily": "WorkSans-Medium",
+          "fontSize": "15.38px",
+          "textTransform": "uppercase",
+          "source": "/distributor :: form > div:nth-of-type(11) > input"
+        }
+      },
+      "dualCTAPattern": null,
+      "dualCTANote": "blog posts close with two stacked red pills (\"View Related Products\" + \"View All Blogs\"), same style — not a primary/secondary pair",
+      "cards": {
+        "background": "#ffffff",
+        "borderRadius": "30px",
+        "padding": null,
+        "shadow": "rgba(0, 0, 0, 0.16) 0px 0px 50px 0px (product cards only)",
+        "border": null,
+        "source": "radius mode 30px: /about-us :: body > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2); home cards use 25px (index radii)"
+      },
+      "inputs": {
+        "borderRadius": "4px",
+        "padding": null,
+        "border": "1px solid #d5d5d5",
+        "focusRing": null,
+        "source": "/distributor :: #company_name, #annual_turn_over, #state (16 fields)"
+      },
+      "links": {
+        "hover": [
+          {
+            "from": "#3c3c3c",
+            "to": "#e12726",
+            "source": "/blogs pagination"
+          },
+          {
+            "from": "#000000",
+            "to": "#ffffff",
+            "source": "/impact sub-nav"
+          }
+        ],
+        "subNavHover": "hover:text-red-500 (class evidence, wisebite/blog sub-nav)"
+      }
+    },
+    "motifs": {
+      "borderRadius": {
+        "primary": "30px",
+        "secondary": "150px",
+        "pill": "50%",
+        "areaMode": "30px",
+        "pillNote": "150px (×340) and 9999px (×234) are the fully-rounded pill buttons/chips; 50% (×303) is circular icon buttons (carousel arrows, social icons)",
+        "primarySources": [
+          "about-us"
+        ],
+        "occurrences": {
+          "30px": 429,
+          "150px": 340,
+          "50%": 303,
+          "13px": 264,
+          "9999px": 234,
+          "16px": 225,
+          "10px": 165,
+          "19px": 148,
+          "5px": 134,
+          "109px": 100,
+          "150px 0px 0px 150px": 100,
+          "4px": 92,
+          "25px": 88,
+          "20px": 76,
+          "15px": 65,
+          "25px 25px 0px 0px": 40,
+          "12px": 39,
+          "0px 16px 0px 0px": 36,
+          "16px 0px 0px": 36,
+          "15px 15px 0px 0px": 22,
+          "0px 0px 25px 25px": 20,
+          "24px": 19,
+          "30px 30px 0px 0px": 8,
+          "8px": 8,
+          "100%": 6,
+          "10px 10px 0px 0px": 4,
+          "35px": 4,
+          "25.3398px": 3,
+          "26.8932px": 3,
+          "16px 16px 0px 0px": 2,
+          "2px": 2,
+          "6px": 2,
+          "0px 9999px 9999px 0px": 1
+        },
+        "sources": {
+          "30px": [
+            "/about-us :: body > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2)",
+            "/about-us :: body > div > div:nth-of-type(2) > div:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1)"
+          ],
+          "150px": [
+            "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > select",
+            "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(4) > a"
+          ],
+          "50%": [
+            "/ :: body > div > div:nth-of-type(2) > section > div > button:nth-of-type(1)",
+            "/ :: body > div > div:nth-of-type(2) > section > div > button:nth-of-type(2)"
+          ],
+          "13px": [
+            "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > section:nth-of-type(2) > div > article:nth-of-type(1) > div > div > figure > img",
+            "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > section:nth-of-type(2) > div > article:nth-of-type(2) > div > div > figure > img"
+          ],
+          "9999px": [
+            "/ :: div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div:nth-of-type(2)",
+            "/ :: body > div > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(3) > li:nth-of-type(1)"
+          ],
+          "16px": [
+            "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1)",
+            "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > img"
+          ],
+          "10px": [
+            "/about-us :: #panel > div > div > div > div > div:nth-of-type(1) > div > div",
+            "/about-us :: div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span > img"
+          ],
+          "19px": [
+            "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div:nth-of-type(1)",
+            "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: div > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > img"
+          ]
+        }
+      },
+      "shadows": [
+        {
+          "value": "rgba(0, 0, 0, 0.08) 0px 2px 10px 0px",
+          "count": 100,
+          "uses": "site header bar (every page)",
+          "sources": [
+            "/ :: body > div > div:nth-of-type(1) > div:nth-of-type(1)",
+            "/about-us :: body > div > div:nth-of-type(1) > div:nth-of-type(1)"
+          ]
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.1) 0px 5px 7px 0px",
+          "count": 48,
+          "uses": "circular arrow/CTA chips on home cards",
+          "sources": [
+            "/ :: div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(1) > a > span",
+            "/ :: div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2) > a > span"
+          ]
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.16) 0px 0px 50px 0px",
+          "count": 30,
+          "uses": "product \"Tales\"/range cards",
+          "sources": [
+            "/product/biscafe :: div:nth-of-type(3) > div > div > div > div > div:nth-of-type(1) > div > div",
+            "/product/biscafe :: div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > div > div"
+          ]
+        }
+      ],
+      "hoverShadows": [
+        {
+          "value": "rgba(225, 20, 30, 0.25) 0px 4px 12px 0px",
+          "count": 78,
+          "uses": "button hover lift",
+          "sources": [
+            "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids :: body > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > a"
+          ]
+        },
+        {
+          "value": "rgb(252, 124, 154) 0px 8px 8px -6.4px",
+          "count": 28,
+          "uses": "button hover lift",
+          "sources": [
+            "/ :: body > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(4) > a"
+          ]
+        }
+      ],
+      "gradients": [],
+      "patterns": [
+        {
+          "name": "hero-carousel",
+          "evidence": "index: 3-slide slick carousel of 1440×768 banners (SUSTAINABLE / Wholesome / Exciting) with white rounded-right TankerComplete title tab + \"Know More\" white pill (.slick-slide img.object-cover)"
+        },
+        {
+          "name": "pill-filter-chips",
+          "evidence": "index #Biscuits/#Dairy…: 150px-radius chips, red fill when active, white with 1px #e1141e border otherwise"
+        },
+        {
+          "name": "card-grid",
+          "evidence": "blogs: 3-column blog cards; news-and-media: 3-column news cards; contact: office-address grid (layouts.md)"
+        },
+        {
+          "name": "feature-4up",
+          "evidence": "index INITIATIVES 4 cards and \"We Make Tings Happen\" 4 photo cards; careers reuses the latter (layouts.md)"
+        },
+        {
+          "name": "product-range-carousel",
+          "evidence": "product-* (32 pages): \"Explore the Range\" carousel on cream + pack gallery + \"More Goodness for You\" 3 related brands (Tab_/RelatedBrand_ modules)"
+        },
+        {
+          "name": "wave-footer-illustration",
+          "evidence": "every page: yellow (#fdd700) wave footer with heart-biscuit illustration (Footer_background-shape / Footer_footer-illus-image) over a #333 copyright bar"
+        },
+        {
+          "name": "coloured-text-band",
+          "evidence": "WiseBite family: red #e12726 / green #81bc3f / yellow full-width text bands (india-love-snacking, the-snack-trap, what-is-it, wisebite)"
+        },
+        {
+          "name": "image-text-hero",
+          "evidence": "do-not-litter, india-love-snacking, the-snack-trap, what-is-it, wisebite: hero title baked into the image (visionCheck notes)"
+        },
+        {
+          "name": "red-title-band",
+          "evidence": "article-* (3) and blog-post heroes: full-width red band carrying h1 + dek (layouts.md)"
+        }
+      ]
+    },
+    "voice": {
+      "heroHeadline": "Wholesome",
+      "heroHeadlineBasis": "index hero is a 3-slide slick carousel (slide titles \"SUSTAINABLE\", \"Wholesome\", \"Exciting\" — rendered DOM .slick-slide h2.font-TankerComplete); the capture screenshot and visionCheck (\"hero \\\"Wholesome\\\" matches h2\") show \"Wholesome\". pages/index.json headings[0] records \"Exciting\" (another slide).",
+      "heroSubcopy": "Every recipe is designed to make your world tastier and healthier",
+      "heroSlides": [
+        {
+          "title": "SUSTAINABLE",
+          "copy": "We care for people, resources, and the planet we share",
+          "cta": "Know More",
+          "image": "https://media.britannia.co.in/Banner_1_1440_x_768_px_34b5c16b6a.webp"
+        },
+        {
+          "title": "Wholesome",
+          "copy": "Every recipe is designed to make your world tastier and healthier",
+          "cta": "Know More",
+          "image": "https://media.britannia.co.in/Banner_2_1440_x_768_px_07deb839f1.webp"
+        },
+        {
+          "title": "Exciting",
+          "copy": "We craft experiences that excite, nourish, and inspire",
+          "cta": "Know More",
+          "image": "https://media.britannia.co.in/Banner_3_1440_x_768_px_eb2824f90c.webp"
+        }
+      ],
+      "heroImage": {
+        "url": "https://media.britannia.co.in/Banner_2_1440_x_768_px_07deb839f1.webp",
+        "alt": "Wholesome",
+        "source": "img",
+        "domPath": "div.slick-slide[data-index=\"1\"] img.object-cover",
+        "localPath": null,
+        "intrinsic": {
+          "width": 1440,
+          "height": 768
+        },
+        "rect": null,
+        "basis": "pages/index.json media.imgs[5] (1440×768, aspect 1.875) — largest first-viewport image; three slides tie on area, the slide visible at capture wins. rect not captured in the record; image file not downloaded offline."
+      },
+      "heroMedium": null,
+      "heroMediumNote": "no <video>/<iframe>/canvas in pages/index.json media; the hero motion is a slick slide carousel (autoplay not verified offline) — not a § heroMedium kind",
+      "primaryCTALabel": "Know More",
+      "ctaSamples": [
+        "SHOP NOW",
+        "View Related Products",
+        "View All Blogs",
+        "Blinkit",
+        "Big Basket"
+      ],
+      "navItems": [
+        "About",
+        "Products",
+        "Impact",
+        "Investor Relations",
+        "WiseBite",
+        "Careers",
+        "News & Media",
+        "Contact"
+      ],
+      "footerHeadings": [
+        "Products",
+        "Explore",
+        "Contact",
+        "Connect with us"
+      ],
+      "firstParagraph": "Get your hands dirty for the cleanest of causes. Because tackling plastic pollution and keeping our streets tidy, takes little investment. Just one little pocket.",
+      "firstParagraphSource": "pages/index.json body[] — first non-chrome string ≥60 chars",
+      "homeSectionTitles": [
+        "EXCITING GOODNESS IN EVERY BITE",
+        "OUR BRANDS",
+        "INITIATIVES",
+        "WE MAKE Ti)NGS HAPPEN",
+        "BRITANNIA IN THE NEWS"
+      ],
+      "tone": {
+        "guess": "playful-bright",
+        "evidence": "uppercase TankerComplete shouts (\"EXCITING GOODNESS IN EVERY BITE\", \"WE MAKE Ti)NGS HAPPEN\"), short benefit lines (\"Snack smart\"), first-person plural brand voice (\"We care for people…\"), Hinglish campaign names (\"Har Pocket Ab Dustbin\"); blog posts switch to a calm explanatory register"
+      }
+    },
+    "systemComponents": [
+      {
+        "name": "site-header",
+        "kind": "header",
+        "occurrences": 100,
+        "headingSequence": [
+          "About",
+          "Products",
+          "Impact",
+          "Investor Relations",
+          "WiseBite",
+          "Careers",
+          "News & Media",
+          "Contact"
+        ],
+        "ctaLabels": [
+          "Shop Now"
+        ],
+        "navItems": [
+          "About",
+          "Products",
+          "Impact",
+          "Investor Relations",
+          "WiseBite",
+          "Careers",
+          "News & Media",
+          "Contact"
+        ],
+        "utilities": [
+          "search (img alt=\"Search\", /svg/search-white.svg, black circle)",
+          "globe (img alt=\"Global Icon\" → https://britannia-international.com)",
+          "Shop Now (red tab, radius 150px 0 0 150px)"
+        ],
+        "logo": "img alt=\"britannia\" (Britannia_Logo_fcce3225c0.png) at left",
+        "shadow": "rgba(0, 0, 0, 0.08) 0px 2px 10px 0px",
+        "exampleSlug": "index",
+        "exampleSelector": "div.Header_header__1mdCC",
+        "examplePages": [
+          "about-us",
+          "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+          "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids"
+        ],
+        "cssModule": "Header_* (header, nav-wrap, nav, logo, navitem-active, search, shop-now, mobile-menu)",
+        "breakpointEvidence": "Header_nav-wrap: \"hidden lg:flex\"; Header_mobile-menu: \"flex lg:hidden\" — desktop nav from lg, burger below",
+        "exampleBlockBytes": 12168,
+        "exampleBlockRef": "_brand-extraction.json#systemComponents[name=site-header].exampleBlock"
+      },
+      {
+        "name": "site-footer",
+        "kind": "footer",
+        "occurrences": 100,
+        "headingSequence": [
+          "Products",
+          "Explore",
+          "Contact",
+          "Connect with us"
+        ],
+        "ctaLabels": [
+          "back toTop",
+          "Biscuits",
+          "Dairy",
+          "Breads",
+          "Rusk",
+          "Cakes",
+          "Snacking",
+          "About",
+          "Impact",
+          "Careers",
+          "Investor Center",
+          "News & Media",
+          "Consumer Feedback",
+          "Link to Smart ODR",
+          "Link to Scores 2.0",
+          "Complaints Policy",
+          "Suppliers",
+          "Distributors",
+          "Our Offices",
+          "1-800-4254449",
+          "1-800-30004530",
+          "feedback@britindia.com",
+          "Disclaimers",
+          "Privacy Policy",
+          "Terms of use",
+          "Cookie Policy"
+        ],
+        "columns": {
+          "Products": [
+            "Biscuits",
+            "Dairy",
+            "Breads",
+            "Rusk",
+            "Cakes",
+            "Snacking"
+          ],
+          "Explore": [
+            "About",
+            "Impact",
+            "Careers",
+            "Investor Center",
+            "News & Media"
+          ],
+          "Contact": [
+            "Consumer Feedback",
+            "Link to Smart ODR",
+            "Link to Scores 2.0",
+            "Complaints Policy",
+            "Suppliers",
+            "Distributors",
+            "Our Offices"
+          ]
+        },
+        "contact": [
+          "1-800-4254449",
+          "1-800-30004530",
+          "feedback@britindia.com"
+        ],
+        "copyright": "©Copyright 2026 Britannia Industries, All rights reserved.",
+        "legalLinks": [
+          "Disclaimers",
+          "Privacy Policy",
+          "Terms of use",
+          "Cookie Policy"
+        ],
+        "columnsSource": "index.html __NEXT_DATA__ globalData.attributes.Footer[].text + rendered footer text",
+        "background": "#fdd700 wave (index :: body > div > div:nth-of-type(3) > div:nth-of-type(3)) + #333333 copyright bar (body > div > div:nth-of-type(4)); class bg-color-footerbg",
+        "exampleSlug": "index",
+        "exampleSelector": "div.Footer_footer-wrapper__vPZ0E[data-section=\"footer\"]",
+        "examplePages": [
+          "about-us",
+          "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+          "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids"
+        ],
+        "cssModule": "Footer_* (footer-wrapper, footer, background-shape, footer-illus-image, back-to-top, footer-links-set, contact-links, social, copyright)",
+        "exampleBlockBytes": 14964,
+        "exampleBlockRef": "_brand-extraction.json#systemComponents[name=site-footer].exampleBlock"
+      },
+      {
+        "name": "wisebite-blog-subnav",
+        "kind": "nav-secondary",
+        "occurrences": 44,
+        "headingSequence": [
+          "About",
+          "Blogs",
+          "India Loves Snacking",
+          "The Snack Trap",
+          "The Wisebite Program"
+        ],
+        "ctaLabels": [],
+        "note": "One component serves both the blog family (blogs + 39 blogs-* posts) and the WiseBite microsite (india-love-snacking, the-snack-trap, what-is-it, wisebite); \"The Snack Trap\" and \"The Wisebite Program\" carry dropdown arrows (/images/snack-ride/dropDown-arrow.webp); active item gets !text-red-500. Grey #EDEDED bar, 60px tall, bold uppercase, gap-20; \"hidden md:flex\" (desktop from md).",
+        "pageTypes": [
+          "blog-post",
+          "blog-listing",
+          "wisebite"
+        ],
+        "exampleSlug": "blogs",
+        "exampleSelector": "div.h-\\[60px\\].bg-\\[\\#EDEDED\\] (no CSS-module class)",
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know"
+        ],
+        "exampleBlockBytes": 895,
+        "exampleBlockRef": "_brand-extraction.json#systemComponents[name=wisebite-blog-subnav].exampleBlock"
+      },
+      {
+        "name": "background-motif:bg_texture.svg",
+        "kind": "background-motif",
+        "occurrences": 40,
+        "url": "https://www.britannia.co.in/images/wisebite/bg_texture.svg",
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know"
+        ],
+        "pageTypes": [
+          "blog-post",
+          "blog-listing"
+        ],
+        "exampleBlockRef": "_brand-extraction.json#systemComponents[name=background-motif:bg_texture.svg].exampleBlock"
+      },
+      {
+        "name": "background-motif:Creamy_Blended_Greek_Yogurt_BG.svg",
+        "kind": "background-motif",
+        "occurrences": 11,
+        "url": "https://www.britannia.co.in/svg/Creamy_Blended_Greek_Yogurt_BG.svg",
+        "examplePages": [
+          "product-biscafe",
+          "product-bourbon",
+          "product-good-day",
+          "product-jim-jam",
+          "product-little-hearts"
+        ],
+        "pageTypes": [
+          "product"
+        ],
+        "exampleBlockRef": "_brand-extraction.json#systemComponents[name=background-motif:Creamy_Blended_Greek_Yogurt_BG.svg].exampleBlock"
+      }
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "sizes": [
+        "48px",
+        "28.27px",
+        "24px",
+        "16px"
+      ],
+      "ratios": [
+        1.698,
+        1.178,
+        1.5
+      ],
+      "matchedScale": null
+    },
+    "sourceBreakpoints": {
+      "framework": "tailwind",
+      "note": "Layout breakpoints of the source, read from responsive class prefixes in the rendered HTML (pages/*.html). The linked CSS bundle (/_next/static/css/*.css) was not captured, so pixel values are Tailwind defaults — unverified; no custom screens (min-[…]/max-[…]) appear in class names.",
+      "evidence": {
+        "sm:": 961,
+        "md:": 816,
+        "lg:": 4299,
+        "xl:": 16,
+        "2xl:": 100
+      },
+      "breakpoints": [
+        {
+          "name": "sm",
+          "value": "640px",
+          "verified": false,
+          "uses": "sm:flex-row (Navigation_, impact), sm:mr-2.5 ×300"
+        },
+        {
+          "name": "md",
+          "value": "768px",
+          "verified": false,
+          "uses": "WiseBite/blog sub-nav \"hidden md:flex\"; Footer_container md:flex-row; md:text-2xl ×203"
+        },
+        {
+          "name": "lg",
+          "value": "1024px",
+          "verified": false,
+          "uses": "Header_nav-wrap \"hidden lg:flex\" / Header_mobile-menu \"flex lg:hidden\" (desktop nav switch); blog hero lg:flex-row"
+        },
+        {
+          "name": "xl",
+          "value": "1280px",
+          "verified": false,
+          "uses": "16 class uses"
+        },
+        {
+          "name": "2xl",
+          "value": "1536px",
+          "verified": false,
+          "uses": "100 class uses"
+        }
+      ],
+      "fluidUnits": "hero uses vh/svh heights (md:h-[calc(100vh-100px)] h-[calc(100svh-83px)]) and many fractional px sizes (51.301px, 37.5146px) that indicate viewport-scaled type between breakpoints"
+    },
+    "modules": [
+      {
+        "id": "candidate-cta",
+        "name": "Cta",
+        "status": "candidate",
+        "signal": "css-module Cta_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 45,
+        "pageTypes": [
+          "about",
+          "campaign",
+          "careers",
+          "impact",
+          "landing",
+          "news-listing",
+          "product"
+        ],
+        "examplePages": [
+          "about-us",
+          "campaign-bourbon-it-season-2",
+          "campaign-britannia-a-eye",
+          "campaign-britannia-snackinc",
+          "campaign-cheese-it-up"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-product-banner",
+        "name": "ProductBanner",
+        "status": "candidate",
+        "signal": "css-module ProductBanner_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 41,
+        "pageTypes": [
+          "campaign",
+          "product"
+        ],
+        "examplePages": [
+          "campaign-bourbon-it-season-2",
+          "campaign-britannia-a-eye",
+          "campaign-britannia-snackinc",
+          "campaign-cheese-it-up",
+          "campaign-har-pocket-ab-dustbin"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-blog-content-section",
+        "name": "BlogContentSection",
+        "status": "candidate",
+        "signal": "css-module BlogContentSection_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 39,
+        "pageTypes": [
+          "blog-post"
+        ],
+        "examplePages": [
+          "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+          "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+          "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+          "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+          "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-carousel-slick",
+        "name": "CarouselSlick",
+        "status": "candidate",
+        "signal": "css-module CarouselSlick_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 35,
+        "pageTypes": [
+          "about",
+          "careers",
+          "landing",
+          "product"
+        ],
+        "examplePages": [
+          "about-us",
+          "careers",
+          "index",
+          "product-50-50",
+          "product-biscafe"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-tab",
+        "name": "Tab",
+        "status": "candidate",
+        "signal": "css-module Tab_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 32,
+        "pageTypes": [
+          "product"
+        ],
+        "examplePages": [
+          "product-50-50",
+          "product-biscafe",
+          "product-bourbon",
+          "product-cakes-fudge-it",
+          "product-cakes-layerz"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-related-brand",
+        "name": "RelatedBrand",
+        "status": "candidate",
+        "signal": "css-module RelatedBrand_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 32,
+        "pageTypes": [
+          "product"
+        ],
+        "examplePages": [
+          "product-50-50",
+          "product-biscafe",
+          "product-bourbon",
+          "product-cakes-fudge-it",
+          "product-cakes-layerz"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-select",
+        "name": "Select",
+        "status": "candidate",
+        "signal": "css-module Select_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 26,
+        "pageTypes": [
+          "about",
+          "contact",
+          "landing",
+          "news-listing",
+          "product"
+        ],
+        "examplePages": [
+          "about-us",
+          "contact",
+          "index",
+          "news-and-media",
+          "product-50-50"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-brand-campaigns",
+        "name": "BrandCampaigns",
+        "status": "candidate",
+        "signal": "css-module BrandCampaigns_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 11,
+        "pageTypes": [
+          "product"
+        ],
+        "examplePages": [
+          "product-biscafe",
+          "product-bourbon",
+          "product-good-day",
+          "product-jim-jam",
+          "product-little-hearts"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-news-and-media",
+        "name": "NewsAndMedia",
+        "status": "candidate",
+        "signal": "css-module NewsAndMedia_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 5,
+        "pageTypes": [
+          "landing",
+          "legal",
+          "news-listing"
+        ],
+        "examplePages": [
+          "disclaimer",
+          "index",
+          "news-and-media",
+          "privacy-policy",
+          "terms-of-use"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-hero",
+        "name": "Hero",
+        "status": "candidate",
+        "signal": "css-module Hero_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 3,
+        "pageTypes": [
+          "about",
+          "careers",
+          "impact"
+        ],
+        "examplePages": [
+          "about-us",
+          "careers",
+          "impact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-tabs",
+        "name": "Tabs",
+        "status": "candidate",
+        "signal": "css-module Tabs_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 3,
+        "pageTypes": [
+          "about",
+          "contact",
+          "news-listing"
+        ],
+        "examplePages": [
+          "about-us",
+          "contact",
+          "news-and-media"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-card",
+        "name": "Card",
+        "status": "candidate",
+        "signal": "css-module Card_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 3,
+        "pageTypes": [
+          "about",
+          "careers",
+          "landing"
+        ],
+        "examplePages": [
+          "about-us",
+          "careers",
+          "index"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-article",
+        "name": "Article",
+        "status": "candidate",
+        "signal": "css-module Article_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 3,
+        "pageTypes": [
+          "news-article"
+        ],
+        "examplePages": [
+          "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+          "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-social-share",
+        "name": "SocialShare",
+        "status": "candidate",
+        "signal": "css-module SocialShare_*",
+        "confidence": "css-module repeat (structured signal)",
+        "instances": 3,
+        "pageTypes": [
+          "news-article"
+        ],
+        "examplePages": [
+          "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+          "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-pillars",
+        "name": "Pillars",
+        "status": "candidate",
+        "signal": "css-module Pillars_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 2,
+        "pageTypes": [
+          "about",
+          "impact"
+        ],
+        "examplePages": [
+          "about-us",
+          "impact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-expandable-pillar",
+        "name": "ExpandablePillar",
+        "status": "candidate",
+        "signal": "css-module ExpandablePillar_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 2,
+        "pageTypes": [
+          "about",
+          "impact"
+        ],
+        "examplePages": [
+          "about-us",
+          "impact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-comapny-form",
+        "name": "ComapnyForm",
+        "status": "candidate",
+        "signal": "css-module ComapnyForm_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 2,
+        "pageTypes": [
+          "partner-form"
+        ],
+        "examplePages": [
+          "distributor",
+          "suppliers"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-news-card",
+        "name": "NewsCard",
+        "status": "candidate",
+        "signal": "css-module NewsCard_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 2,
+        "pageTypes": [
+          "landing",
+          "news-listing"
+        ],
+        "examplePages": [
+          "index",
+          "news-and-media"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-right-arrow-icon",
+        "name": "RightArrowIcon",
+        "status": "candidate",
+        "signal": "css-module RightArrowIcon_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 2,
+        "pageTypes": [
+          "landing",
+          "news-listing"
+        ],
+        "examplePages": [
+          "index",
+          "news-and-media"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-about-us",
+        "name": "AboutUs",
+        "status": "candidate",
+        "signal": "css-module AboutUs_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "about"
+        ],
+        "examplePages": [
+          "about-us"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-milestones-cards",
+        "name": "MilestonesCards",
+        "status": "candidate",
+        "signal": "css-module MilestonesCards_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "about"
+        ],
+        "examplePages": [
+          "about-us"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-leadership",
+        "name": "Leadership",
+        "status": "candidate",
+        "signal": "css-module Leadership_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "about"
+        ],
+        "examplePages": [
+          "about-us"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-wadia-group",
+        "name": "WadiaGroup",
+        "status": "candidate",
+        "signal": "css-module WadiaGroup_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "about"
+        ],
+        "examplePages": [
+          "about-us"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-awards",
+        "name": "Awards",
+        "status": "candidate",
+        "signal": "css-module Awards_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "about"
+        ],
+        "examplePages": [
+          "about-us"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-joint-venture",
+        "name": "JointVenture",
+        "status": "candidate",
+        "signal": "css-module JointVenture_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "about"
+        ],
+        "examplePages": [
+          "about-us"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-career",
+        "name": "Career",
+        "status": "candidate",
+        "signal": "css-module Career_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "careers"
+        ],
+        "examplePages": [
+          "careers"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-culture",
+        "name": "Culture",
+        "status": "candidate",
+        "signal": "css-module Culture_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "careers"
+        ],
+        "examplePages": [
+          "careers"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-policies",
+        "name": "Policies",
+        "status": "candidate",
+        "signal": "css-module Policies_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "careers"
+        ],
+        "examplePages": [
+          "careers"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-colorful-card",
+        "name": "ColorfulCard",
+        "status": "candidate",
+        "signal": "css-module ColorfulCard_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "careers"
+        ],
+        "examplePages": [
+          "careers"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-contact",
+        "name": "Contact",
+        "status": "candidate",
+        "signal": "css-module Contact_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "contact"
+        ],
+        "examplePages": [
+          "contact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-our-offices",
+        "name": "OurOffices",
+        "status": "candidate",
+        "signal": "css-module OurOffices_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "contact"
+        ],
+        "examplePages": [
+          "contact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-earth-day",
+        "name": "EarthDay",
+        "status": "candidate",
+        "signal": "css-module EarthDay_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "pledge"
+        ],
+        "examplePages": [
+          "do-not-litter"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-navigation",
+        "name": "Navigation",
+        "status": "candidate",
+        "signal": "css-module Navigation_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "impact"
+        ],
+        "examplePages": [
+          "impact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-rich-text-container",
+        "name": "RichTextContainer",
+        "status": "candidate",
+        "signal": "css-module RichTextContainer_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "impact"
+        ],
+        "examplePages": [
+          "impact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-highlights",
+        "name": "Highlights",
+        "status": "candidate",
+        "signal": "css-module Highlights_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "impact"
+        ],
+        "examplePages": [
+          "impact"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-our-brands",
+        "name": "OurBrands",
+        "status": "candidate",
+        "signal": "css-module OurBrands_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "landing"
+        ],
+        "examplePages": [
+          "index"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-brands-card",
+        "name": "BrandsCard",
+        "status": "candidate",
+        "signal": "css-module BrandsCard_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "landing"
+        ],
+        "examplePages": [
+          "index"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-intiavtes",
+        "name": "Intiavtes",
+        "status": "candidate",
+        "signal": "css-module Intiavtes_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "landing"
+        ],
+        "examplePages": [
+          "index"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-campaign-card",
+        "name": "CampaignCard",
+        "status": "candidate",
+        "signal": "css-module CampaignCard_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "landing"
+        ],
+        "examplePages": [
+          "index"
+        ],
+        "slots": []
+      },
+      {
+        "id": "candidate-culture-pillars",
+        "name": "CulturePillars",
+        "status": "candidate",
+        "signal": "css-module CulturePillars_*",
+        "confidence": "single-page css-module (speculative as a shared module)",
+        "instances": 1,
+        "pageTypes": [
+          "landing"
+        ],
+        "examplePages": [
+          "index"
+        ],
+        "slots": []
+      }
+    ],
+    "metadata": {
+      "siteName": "Britannia",
+      "originUrl": "https://www.britannia.co.in",
+      "favicon": "stardust/current/assets/favicon.ico",
+      "logo": "stardust/current/assets/logo.png",
+      "defaultDescription": "Britannia has been trusted in India for over a century, offering biscuits, dairy, and snacks across 80+ countries with a commitment to quality and taste."
+    },
+    "breakpoints": {
+      "containerMaxWidth": "821px",
+      "probeWidth": 2575,
+      "shellMaxWidth": null,
+      "caps": [
+        {
+          "kind": "module",
+          "px": 2060,
+          "via": "other",
+          "selector": "div > div > p > span",
+          "pages": [
+            "https://www.britannia.co.in/privacy-policy"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1973,
+          "via": "other",
+          "selector": "div > div > p > span",
+          "pages": [
+            "https://www.britannia.co.in/privacy-policy"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1791,
+          "via": "other",
+          "selector": "div > div > p > span",
+          "pages": [
+            "https://www.britannia.co.in/privacy-policy"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1720,
+          "via": "max-width",
+          "selector": "div > div.main-wrapper > div > div.CulturePillars_container__V2_qb",
+          "pages": [
+            "https://www.britannia.co.in/",
+            "https://www.britannia.co.in/privacy-policy"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1640,
+          "via": "max-width",
+          "selector": "div > div.main-wrapper > div > div",
+          "pages": [
+            "https://www.britannia.co.in/about-us",
+            "https://www.britannia.co.in/careers",
+            "https://www.britannia.co.in/impact"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1600,
+          "via": "other",
+          "selector": "div.main-wrapper > div > div.page-banner > span",
+          "pages": [
+            "https://www.britannia.co.in/news-and-media",
+            "https://www.britannia.co.in/careers"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1546,
+          "via": "other",
+          "selector": "div > div > p > span",
+          "pages": [
+            "https://www.britannia.co.in/privacy-policy"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1459,
+          "via": "other",
+          "selector": "div > div > p > span",
+          "pages": [
+            "https://www.britannia.co.in/privacy-policy"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1408,
+          "via": "fixed",
+          "selector": "div > div.main-wrapper > div.flex.flex-col > div.mx-auto.justify-between",
+          "pages": [
+            "https://www.britannia.co.in/careers"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1200,
+          "via": "max-width",
+          "selector": "div > div.CulturePillars_container__V2_qb > div.text-center > p",
+          "pages": [
+            "https://www.britannia.co.in/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1068,
+          "via": "other",
+          "selector": "div > div > p > span",
+          "pages": [
+            "https://www.britannia.co.in/privacy-policy",
+            "https://www.britannia.co.in/about-us"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 960,
+          "via": "fixed",
+          "selector": "div > div.main-wrapper > div > div",
+          "pages": [
+            "https://www.britannia.co.in/distributor",
+            "https://www.britannia.co.in/careers",
+            "https://www.britannia.co.in/impact"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 939,
+          "via": "other",
+          "selector": "div > div.main-wrapper > div.flex.justify-center > p.Hero_sub-title__3jIt1",
+          "pages": [
+            "https://www.britannia.co.in/careers"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 910,
+          "via": "other",
+          "selector": "div > div > p > span",
+          "pages": [
+            "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 885,
+          "via": "other",
+          "selector": "div > div.main-wrapper > div.flex.justify-center > h2.font-TankerComplete.uppercase",
+          "pages": [
+            "https://www.britannia.co.in/impact"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 850,
+          "via": "max-width",
+          "selector": "div > div.main-wrapper > div.py-10 > div.w-full.h-auto",
+          "pages": [
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+            "https://www.britannia.co.in/impact"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 821,
+          "via": "fixed",
+          "selector": "div > div.Header_header__1mdCC > div.Header_nav-wrap___hXp8.hidden > ul.Header_nav__w1xkI.flex",
+          "pages": [
+            "https://www.britannia.co.in/",
+            "https://www.britannia.co.in/product/good-day",
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+            "https://www.britannia.co.in/campaign/cheese-it-up",
+            "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+            "https://www.britannia.co.in/privacy-policy",
+            "https://www.britannia.co.in/distributor",
+            "https://www.britannia.co.in/india-love-snacking",
+            "https://www.britannia.co.in/blogs",
+            "https://www.britannia.co.in/news-and-media",
+            "https://www.britannia.co.in/about-us",
+            "https://www.britannia.co.in/careers",
+            "https://www.britannia.co.in/impact",
+            "https://www.britannia.co.in/contact",
+            "https://www.britannia.co.in/do-not-litter"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 800,
+          "via": "max-width",
+          "selector": "#milestones",
+          "pages": [
+            "https://www.britannia.co.in/about-us",
+            "https://www.britannia.co.in/impact"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 779,
+          "via": "fixed",
+          "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+          "pages": [
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 699,
+          "via": "other",
+          "selector": "div.flex.flex-col > div.flex.flex-col-reverse > div.flex.justify-center > span",
+          "pages": [
+            "https://www.britannia.co.in/product/good-day"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 650,
+          "via": "max-width",
+          "selector": "div.hero-bg.relative > div.relative.flex > div.pl-6.pr-8 > div.mt-2",
+          "pages": [
+            "https://www.britannia.co.in/blogs"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 620,
+          "via": "max-width",
+          "selector": "div > div > div.flex.flex-col > div",
+          "pages": [
+            "https://www.britannia.co.in/about-us"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 596,
+          "via": "fixed",
+          "selector": "div.pl-6.pr-8 > div.mt-2 > div.flex.items-start > h1.font-semibold.text-white",
+          "pages": [
+            "https://www.britannia.co.in/blogs"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 567,
+          "via": "max-width",
+          "selector": "div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto > div.flex.w-full",
+          "pages": [
+            "https://www.britannia.co.in/blogs",
+            "https://www.britannia.co.in/careers"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 518,
+          "via": "other",
+          "selector": "div > div.flex.flex-wrap > div > h3.font-TankerComplete.uppercase",
+          "pages": [
+            "https://www.britannia.co.in/about-us"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 446,
+          "via": "other",
+          "selector": "div.slick-list > div.slick-track > div.slick-slide.slick-active > div",
+          "pages": [
+            "https://www.britannia.co.in/product/good-day",
+            "https://www.britannia.co.in/distributor",
+            "https://www.britannia.co.in/do-not-litter"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 410,
+          "via": "other",
+          "selector": "a > div.CampaignCard_brands-card__0tuU9 > div.flex.items-center > span",
+          "pages": [
+            "https://www.britannia.co.in/",
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+            "https://www.britannia.co.in/about-us",
+            "https://www.britannia.co.in/careers"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 385,
+          "via": "fixed",
+          "selector": "div.slick-list > div.slick-track > div.slick-slide > div",
+          "pages": [
+            "https://www.britannia.co.in/",
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+            "https://www.britannia.co.in/news-and-media",
+            "https://www.britannia.co.in/careers"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 356,
+          "via": "fixed",
+          "selector": "div.w-full.h-auto > div.w-full.h-auto > div.w-full.flex > a.font-WorkSansSemiBold.font-semibold",
+          "pages": [
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+            "https://www.britannia.co.in/about-us",
+            "https://www.britannia.co.in/careers",
+            "https://www.britannia.co.in/contact"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 331,
+          "via": "fixed",
+          "selector": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2 > h3.cursor-pointer.font-WorkSansMedium",
+          "pages": [
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+            "https://www.britannia.co.in/blogs",
+            "https://www.britannia.co.in/about-us",
+            "https://www.britannia.co.in/do-not-litter"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 288,
+          "via": "fixed",
+          "selector": "div.main-wrapper > div.flex.flex-col > div.flex.flex-wrap > div.flex.flex-col",
+          "pages": [
+            "https://www.britannia.co.in/careers"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 260,
+          "via": "fixed",
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+          "pages": [
+            "https://www.britannia.co.in/",
+            "https://www.britannia.co.in/product/good-day",
+            "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+            "https://www.britannia.co.in/campaign/cheese-it-up",
+            "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+            "https://www.britannia.co.in/privacy-policy",
+            "https://www.britannia.co.in/distributor",
+            "https://www.britannia.co.in/india-love-snacking",
+            "https://www.britannia.co.in/blogs",
+            "https://www.britannia.co.in/news-and-media",
+            "https://www.britannia.co.in/about-us",
+            "https://www.britannia.co.in/careers",
+            "https://www.britannia.co.in/impact",
+            "https://www.britannia.co.in/contact",
+            "https://www.britannia.co.in/do-not-litter"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 199,
+          "via": "other",
+          "selector": "div.absolute.flex > div.text-white.my-6 > p > strong",
+          "pages": [
+            "https://www.britannia.co.in/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://www.britannia.co.in/",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 1720
+        },
+        {
+          "url": "https://www.britannia.co.in/",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/product/good-day",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/product/good-day",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 699
+        },
+        {
+          "url": "https://www.britannia.co.in/product/good-day",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/product/good-day",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+          "section": 1,
+          "selector": "body > div > div",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+          "section": 2,
+          "selector": "body > div > div.main-wrapper",
+          "px": 850
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+          "section": 3,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+          "section": 4,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/campaign/cheese-it-up",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/campaign/cheese-it-up",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/campaign/cheese-it-up",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/campaign/cheese-it-up",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 910
+        },
+        {
+          "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/privacy-policy",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/privacy-policy",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 2060
+        },
+        {
+          "url": "https://www.britannia.co.in/privacy-policy",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/privacy-policy",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/distributor",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/distributor",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 960
+        },
+        {
+          "url": "https://www.britannia.co.in/distributor",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/distributor",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/india-love-snacking",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/india-love-snacking",
+          "section": 1,
+          "selector": "body > div > div",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/india-love-snacking",
+          "section": 2,
+          "selector": "body > div > div.main-wrapper",
+          "px": 275
+        },
+        {
+          "url": "https://www.britannia.co.in/india-love-snacking",
+          "section": 3,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/india-love-snacking",
+          "section": 4,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs",
+          "section": 1,
+          "selector": "body > div > div",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs",
+          "section": 2,
+          "selector": "body > div > div.main-wrapper",
+          "px": 650
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs",
+          "section": 3,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/blogs",
+          "section": 4,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/news-and-media",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/news-and-media",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 1600
+        },
+        {
+          "url": "https://www.britannia.co.in/news-and-media",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/news-and-media",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/about-us",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/about-us",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 1640
+        },
+        {
+          "url": "https://www.britannia.co.in/about-us",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/about-us",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/careers",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/careers",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 1640
+        },
+        {
+          "url": "https://www.britannia.co.in/careers",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/careers",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/impact",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/impact",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 1640
+        },
+        {
+          "url": "https://www.britannia.co.in/impact",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/impact",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/contact",
+          "section": 0,
+          "selector": "body.Contact_contact__xI6wR > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/contact",
+          "section": 1,
+          "selector": "body.Contact_contact__xI6wR > div > div.main-wrapper",
+          "px": 350
+        },
+        {
+          "url": "https://www.britannia.co.in/contact",
+          "section": 2,
+          "selector": "body.Contact_contact__xI6wR > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/contact",
+          "section": 3,
+          "selector": "body.Contact_contact__xI6wR > div > div.Footer_copyright__nZB6a",
+          "px": null
+        },
+        {
+          "url": "https://www.britannia.co.in/do-not-litter",
+          "section": 0,
+          "selector": "body > div > div.Header_header__1mdCC",
+          "px": 821
+        },
+        {
+          "url": "https://www.britannia.co.in/do-not-litter",
+          "section": 1,
+          "selector": "body > div > div.main-wrapper",
+          "px": 448
+        },
+        {
+          "url": "https://www.britannia.co.in/do-not-litter",
+          "section": 2,
+          "selector": "body > div > div.Footer_footer-wrapper__vPZ0E",
+          "px": 260
+        },
+        {
+          "url": "https://www.britannia.co.in/do-not-litter",
+          "section": 3,
+          "selector": "body > div > div.Footer_copyright__nZB6a",
+          "px": null
+        }
+      ],
+      "capRegister": [
+        "contentMaxWidth differs between archetypes: fluid (https://www.britannia.co.in/), fluid (https://www.britannia.co.in/product/good-day), fluid (https://www.britannia.co.in/blogs/is-cheese-gluten-free), 821 (https://www.britannia.co.in/campaign/cheese-it-up), fluid (https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable), fluid (https://www.britannia.co.in/privacy-policy), fluid (https://www.britannia.co.in/distributor), 275 (https://www.britannia.co.in/india-love-snacking), fluid (https://www.britannia.co.in/blogs), fluid (https://www.britannia.co.in/news-and-media), fluid (https://www.britannia.co.in/about-us), fluid (https://www.britannia.co.in/careers), fluid (https://www.britannia.co.in/impact), fluid (https://www.britannia.co.in/contact), fluid (https://www.britannia.co.in/do-not-litter) — decide per template in the inconsistency register",
+        "module cap 2060px on a single section (div > div > p > span, https://www.britannia.co.in/privacy-policy) — intent or mistake? register it",
+        "module cap 910px on a single section (div > div > p > span, https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable) — intent or mistake? register it",
+        "module cap 699px on a single section (div.flex.flex-col > div.flex.flex-col-reverse > div.flex.justify-center > span, https://www.britannia.co.in/product/good-day) — intent or mistake? register it",
+        "module cap 650px on a single section (div.hero-bg.relative > div.relative.flex > div.pl-6.pr-8 > div.mt-2, https://www.britannia.co.in/blogs) — intent or mistake? register it"
+      ],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-11-27T07:34:19.467Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://www.britannia.co.in/",
+          "https://www.britannia.co.in/product/good-day",
+          "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+          "https://www.britannia.co.in/campaign/cheese-it-up",
+          "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+          "https://www.britannia.co.in/privacy-policy",
+          "https://www.britannia.co.in/distributor",
+          "https://www.britannia.co.in/india-love-snacking",
+          "https://www.britannia.co.in/blogs",
+          "https://www.britannia.co.in/news-and-media",
+          "https://www.britannia.co.in/about-us",
+          "https://www.britannia.co.in/careers",
+          "https://www.britannia.co.in/impact",
+          "https://www.britannia.co.in/contact",
+          "https://www.britannia.co.in/do-not-litter"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Red uppercase pill; blog CTAs. Hover darkens + red glow.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">View Related Products</a>",
+      "css": ".ds-btn-primary{display:inline-block;background:#e1141e;color:#fff;padding:13px 60px;border-radius:150px;font-family:WorkSans-SemiBold,\"Work Sans\",Arial,sans-serif;font-weight:600;font-size:18px;text-transform:uppercase;text-decoration:none;transition:background .2s,box-shadow .2s}.ds-btn-primary:hover{background:#c8111a;box-shadow:rgba(225,20,30,.25) 0 4px 12px 0}.ds-btn-primary:focus-visible{outline:2px solid #2b2b2b;outline-offset:2px}"
+    },
+    {
+      "name": "Compact Pill",
+      "kind": "button",
+      "refersTo": "button-pill-compact",
+      "description": "Red pill with pink lift on hover (Know more / Read More).",
+      "html": "<a class=\"ds-btn-pill\" href=\"#\">Know more</a>",
+      "css": ".ds-btn-pill{display:inline-block;background:#e1141e;color:#fff;padding:11.2px 22px;border-radius:150px;font-family:WorkSans-Regular,\"Work Sans\",Arial,sans-serif;font-size:16px;text-transform:uppercase;text-decoration:none;transition:box-shadow .2s}.ds-btn-pill:hover{box-shadow:rgb(252,124,154) 0 8px 8px -6.4px}"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Home \"Our Brands\" category chips; active = red fill.",
+      "html": "<button class=\"ds-chip\">Biscuits</button><button class=\"ds-chip ds-chip-active\">Dairy</button>",
+      "css": ".ds-chip{background:#fff;color:#2b2b2b;border:1px solid #e1141e;border-radius:150px;padding:13.5px 27px;font-family:WorkSans-Regular,\"Work Sans\",Arial,sans-serif;font-size:16px;text-transform:uppercase;margin-right:8px;cursor:pointer}.ds-chip:hover{box-shadow:rgb(252,124,154) 0 8px 8px -6.4px}.ds-chip-active{background:#e1141e;color:#fff}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Distributor / supplier form field.",
+      "html": "<input class=\"ds-input\" placeholder=\"Company Name\">",
+      "css": ".ds-input{border:1px solid #d5d5d5;border-radius:4px;padding:10px 12px;font-family:WorkSans-Regular,\"Work Sans\",Arial,sans-serif;font-size:16px;background:#fff}.ds-input:focus-visible{outline:2px solid #e1141e}"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "30px rounded white card on cream with TankerComplete title.",
+      "html": "<div class=\"ds-card\"><h3>Good Day</h3><p>Spread happiness.</p></div>",
+      "css": ".ds-card{background:#fff;border-radius:30px;padding:24px;max-width:280px}.ds-card h3{font-family:TankerComplete,Impact,sans-serif;font-weight:400;font-size:30.34px;line-height:33.79px;text-transform:uppercase;color:#e1141e;margin:0 0 8px}.ds-card p{font-family:WorkSans-Regular,\"Work Sans\",Arial,sans-serif;margin:0}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "site-header",
+      "description": "White bar, uppercase nav, black round search, red Shop Now tab flush right.",
+      "html": "<div class=\"ds-hdr\"><span class=\"ds-logo\">BRITANNIA</span><nav><a>About</a><a>Products</a><a>Impact</a><a>Careers</a></nav><span class=\"ds-shop\">Shop Now</span></div>",
+      "css": ".ds-hdr{display:flex;align-items:center;justify-content:space-between;background:#fff;box-shadow:rgba(0,0,0,.08) 0 2px 10px 0;padding:0 0 0 24px;height:64px;font-family:WorkSans-Medium,\"Work Sans\",Arial,sans-serif;text-transform:uppercase;font-size:14px}.ds-hdr nav a{margin:0 12px;color:#000}.ds-hdr nav a:hover{color:#e1141e}.ds-logo{color:#e1141e;font-weight:700}.ds-shop{background:#e1141e;color:#fff;border-radius:150px 0 0 150px;padding:12px 24px}"
+    },
+    {
+      "name": "WiseBite Sub-nav",
+      "kind": "nav",
+      "refersTo": "subnav",
+      "description": "Grey 60px bar shared by blog + WiseBite family.",
+      "html": "<div class=\"ds-subnav\"><span>About</span><span class=\"on\">Blogs</span><span>India Loves Snacking</span><span>The Snack Trap</span></div>",
+      "css": ".ds-subnav{display:flex;justify-content:center;align-items:center;gap:80px;height:60px;background:#ededed;font-family:WorkSans-Bold,\"Work Sans\",Arial,sans-serif;font-weight:700;text-transform:uppercase}.ds-subnav span:hover,.ds-subnav .on{color:#ef4444}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Biscuit Tin",
+    "overview": "The current britannia.co.in looks like a festive biscuit tin. A warm cream ground (#f8f1c9) carries Britannia red (#e1141e) for every action and display headline, and every page ends in a sunshine-yellow wave footer (#fdd700) with a heart-shaped biscuit illustration. Display type is TankerComplete, a heavy condensed face set in uppercase and almost always in red. Running text is the Work Sans family, loaded as separate weight-named faces (WorkSans-Regular, -Medium, -SemiBold, -Bold).\n\nMost shapes are soft: 30px cards, fully rounded 150px pill buttons and filter chips, circular icon buttons, and a \"Shop Now\" tab with only its left side rounded. Elevation is light. The header carries a faint 0 2px 10px shadow, product cards carry a 50px ambient glow, and buttons lift on hover with a pink (rgb(252,124,154)) drop shadow. The site has no gradients. The WiseBite sub-brand (blog plus microsite, 44 pages) changes the mood with a grey sub-nav, a texture background, and red, green and yellow colour bands.\n\nThe site runs two typographic registers. Corporate, product and campaign pages use the uppercase TankerComplete display. The 39 blog posts are set entirely in Work Sans, with mixed-case semibold headings on a red hero band.",
+    "keyCharacteristics": [
+      "Red-on-cream with a yellow wave footer on every page",
+      "Uppercase condensed display (TankerComplete) for section titles",
+      "Pills everywhere: buttons, chips and the header \"Shop Now\" tab (150px radius)",
+      "30px rounded cards and 13px rounded inline images",
+      "Hover feedback is a soft pink drop-shadow lift, not a colour change (except the blog primary button, which darkens)",
+      "Photography-led heroes. Several heroes carry their title baked into the image."
+    ],
+    "rules": [
+      {
+        "name": "The Red Means Act Rule",
+        "body": "Every primary affordance in the census is #e1141e: buttons, chips (active), Shop Now and Submit. No other hue fills a button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Registers Rule",
+        "body": "TankerComplete uppercase is used on corporate, product, campaign, legal and form pages. Blog posts never use it. They stay in mixed-case Work Sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-Until-Hover Rule",
+        "body": "Buttons carry no shadow at rest. Depth appears only on hover, as a pink or red glow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** use #e1141e for every primary action and for display titles. Hover by adding the pink lift `rgb(252,124,154) 0 8px 8px -6.4px`, or on blog CTAs by darkening to #c8111a.",
+      "**Do** set section titles in TankerComplete uppercase (51.301px for section h2s, 30.34px for card h3s).",
+      "**Do** keep buttons and chips as full pills (150px) and cards at 30px.",
+      "**Do** end every page with the yellow #fdd700 wave footer and the #333 copyright bar.",
+      "**Do** keep the cream #f8f1c9 body ground between bands."
+    ],
+    "donts": [
+      "**Don't** introduce gradients. The census found none.",
+      "**Don't** set blog-post headings in TankerComplete. That family uses mixed-case Work Sans.",
+      "**Don't** give resting buttons a shadow. Shadow is a hover response.",
+      "**Don't** square off controls. Only form inputs use a 4px radius."
+    ]
+  }
+}

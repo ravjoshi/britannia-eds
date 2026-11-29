@@ -1,0 +1,108 @@
+{
+  "a": "stardust/replica/gates/wide-2575/news-and-media/origin.png",
+  "b": "stardust/replica/gates/wide-2575/news-and-media/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 2405,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 16099,
+  "pct": 0.26,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/news-and-media/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1
+    },
+    {
+      "y0": 2000,
+      "y1": 2405,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.26,
+    "differingPixels": 16099,
+    "compared": {
+      "width": 2575,
+      "height": 2405,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 2000,
+        "y1": 2405,
+        "pct": 0.3,
+        "unaligned": 0.3
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.26,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null
+}

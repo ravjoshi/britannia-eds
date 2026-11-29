@@ -1,0 +1,239 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 4510,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 387933,
+  "pct": 3.34,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 9.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.7
+    },
+    {
+      "y0": 4500,
+      "y1": 4510,
+      "pct": 4.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.42,
+    "differingPixels": 165820,
+    "compared": {
+      "width": 2575,
+      "height": 4538,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 906,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1692,
+        "shift": 7,
+        "cumulative": 8
+      },
+      {
+        "y": 2495,
+        "shift": -2,
+        "cumulative": 6
+      },
+      {
+        "y": 3126,
+        "shift": -26,
+        "cumulative": -20
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 36,
+    "insertedRows": 8,
+    "deletedRows": 28,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.1,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.1,
+        "unaligned": 2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.5,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 4500,
+        "y1": 4530,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 45,
+    "totalShift": 36,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "source": "https://www.britannia.co.in/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "b1d2ee445f456a47",
+      "reference": "9159c7e4cc2cd91e",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2321ab406d78a3c7",
+      "instruments": "19645e9845285b49",
+      "page content": "7e81e591553901de",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3",
+      "block columns": "09c02a062223d6fa"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 101,
+          "controls": 62,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 22,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T18:54:43.878Z"
+  }
+}

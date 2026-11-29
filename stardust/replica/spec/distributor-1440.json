@@ -1,0 +1,190 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:03:46.335Z",
+  "url": "https://www.britannia.co.in/distributor",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/distributor",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 2007,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 17
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 3
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "15.38/23.07 400 WorkSans-Regular",
+    "fontSize": 15.38,
+    "lineHeight": 23.07,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 32,
+    "roles": {
+     "p": 1,
+     "label": 16,
+     "field": 15
+    },
+    "sample": "* Denotes mandatory fields"
+   },
+   {
+    "key": "20/30 400 WorkSans-Medium uppercase",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "div": 3
+    },
+    "sample": "COMPANY INFORMATION"
+   },
+   {
+    "key": "60/90 400 TankerComplete uppercase",
+    "fontSize": 60,
+    "lineHeight": 90,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "distributors"
+   },
+   {
+    "key": "15.38/normal 400 WorkSans-Regular",
+    "fontSize": 15.38,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "Select State"
+   },
+   {
+    "key": "15.38/23.07 400 WorkSans-Medium uppercase",
+    "fontSize": 15.38,
+    "lineHeight": 23.07,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "submit"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 34
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 3
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 260,
+   "right": 260,
+   "content": 920,
+   "leftCommon": {
+    "x": 260,
+    "n": 21
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":120,"h":127,"background":"none","paddingTop":18.39,"paddingBottom":18.39,"selectorHint":"h1.font-TankerComplete.uppercase","firstText":"distributors"},
+  {"i":1,"region":"main","y":247,"h":23,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"p.text-right","firstText":"* Denotes mandatory fields"},
+  {"i":2,"region":"main","y":270,"h":30,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.ComapnyForm_form-sub-heading__hGVml","firstText":"COMPANY INFORMATION"},
+  {"i":3,"region":"main","y":316,"h":950,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"form","firstText":"Company Name*"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"distributors","x":260,"y":120,"w":920,"h":127,"fontFamily":"TankerComplete","fontSize":60,"lineHeight":90,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"* Denotes mandatory fields","x":260,"y":247,"w":920,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"COMPANY INFORMATION","x":260,"y":270,"w":920,"h":30,"fontFamily":"WorkSans-Medium","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(225, 20, 30)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Company Name*","x":260,"y":316,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Company Name","x":260,"y":344,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Annual Turnover In Rs. Crores For Last Financial Year","x":738,"y":316,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Annaul Turn over","x":738,"y":344,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"State*","x":260,"y":404,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"select","role":"field","text":"Select State","x":260,"y":432,"w":331,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Collaboration, Joint Venture, Licensing Etc. Distributer Name, Location And Oth…","x":738,"y":404,"w":442,"h":46,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"textarea","role":"field","text":"Enter the Details","x":738,"y":463,"w":442,"h":100,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"EMPLOYEE DETAILS","x":260,"y":579,"w":920,"h":30,"fontFamily":"WorkSans-Medium","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(225, 20, 30)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Management*","x":260,"y":625,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the management information.","x":260,"y":653,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Operational*","x":738,"y":625,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the operational information.","x":738,"y":653,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Companies worked with before*","x":260,"y":713,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Companies worked with before.","x":260,"y":741,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Have you ever worked with Britannia before If Yes, Kindly provide us the details","x":738,"y":713,"w":442,"h":46,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Britannia work information.","x":738,"y":764,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"GENERAL INFORMATION","x":260,"y":824,"w":920,"h":30,"fontFamily":"WorkSans-Medium","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(225, 20, 30)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Contact Person*","x":260,"y":870,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Contact Person.","x":260,"y":898,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Phone*","x":738,"y":870,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Phone information.","x":738,"y":898,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Fax","x":260,"y":958,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Fax information.","x":260,"y":986,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Mobile*","x":738,"y":958,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Mobile information.","x":738,"y":986,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Email*","x":260,"y":1046,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the email Id.","x":260,"y":1074,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Website","x":738,"y":1046,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Website url","x":738,"y":1074,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Business Type*","x":260,"y":1134,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the Business Type.","x":260,"y":1162,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"label","role":null,"text":"Year of start of business*","x":738,"y":1134,"w":442,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"Enter the year of start of business.","x":738,"y":1162,"w":442,"h":44,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"submit","x":651,"y":1222,"w":138,"h":43,"fontFamily":"WorkSans-Medium","fontSize":15.38,"lineHeight":23.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1}
+ ]
+}

@@ -1,0 +1,140 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/campaign-cheese-it-up/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/campaign-cheese-it-up/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1990,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 84,
+  "pct": 0.01,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/campaign-cheese-it-up/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 1990,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.01,
+    "differingPixels": 84,
+    "compared": {
+      "width": 360,
+      "height": 1990,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 1990,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.01,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/campaign-cheese-it-up-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/campaign-cheese-it-up-proposed.html",
+      "source": "https://www.britannia.co.in/campaign/cheese-it-up",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f8db89973f508ac3",
+      "reference": "afa216ca2016d210",
+      "archetype": "e04b52c3bbffc595",
+      "captures": "f53deb5857afdc9a",
+      "instruments": "19645e9845285b49",
+      "prototype": "6f00c00d484f080e",
+      "page content": "e4f44599ca5e9551"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 36,
+          "controls": 35,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-11-27T10:04:02.227Z"
+  }
+}

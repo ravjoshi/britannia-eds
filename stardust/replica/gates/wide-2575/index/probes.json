@@ -1,0 +1,81 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T19:42:52.039Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 2,
+   "collapsed": 3,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 38,
+   "textNodes": 122,
+   "controls": 97,
+   "total": 2
+  },
+  "groups": [
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 2,
+    "clipper": "div.news-card-copy",
+    "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+    "text": "every friend group has its own road-trip personalities, from",
+    "cutMin": 15,
+    "cutMax": 15
+   },
+   {
+    "kind": "CONTROL COLLAPSED",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.home-hero.block",
+    "path": "div.home-hero-carousel > ul.home-hero-dots > li.is-active > button",
+    "text": "1",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.news-card-title",
+    "path": "article.news-card > div.news-card-content > div.news-card-title > h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+    "text": "from the planner to the foodie, 7 road trip personalities & ",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.news-card-title",
+    "path": "article.news-card > div.news-card-content > div.news-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+    "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 3,
+   "requiredOff": 0
+  },
+  "required": false,
+  "errors": [
+   ".Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives_ — no visible unit on the served side (9 / 0 DOM matches)",
+   ".CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar — no visible unit on the served side (4 / 0 DOM matches)",
+   ".NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_new — no visible unit on the served side (9 / 0 DOM matches)"
+  ]
+ }
+}

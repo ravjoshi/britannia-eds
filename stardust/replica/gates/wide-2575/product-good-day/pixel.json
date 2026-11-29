@@ -1,0 +1,212 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-good-day/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-good-day/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 3904,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 161134,
+  "pct": 1.6,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/product-good-day/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.3
+    },
+    {
+      "y0": 3500,
+      "y1": 3904,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.6,
+    "differingPixels": 161134,
+    "compared": {
+      "width": 2575,
+      "height": 3904,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.4,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.3,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 3500,
+        "y1": 3904,
+        "pct": 0.3,
+        "unaligned": 0.3
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 1.6,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/good-day",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/good-day",
+      "source": "https://www.britannia.co.in/product/good-day",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "b1d2ee445f456a47",
+      "reference": "7ca788ea30bc39ce",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "3aaf4d2397e4e384",
+      "instruments": "19645e9845285b49",
+      "page content": "bda1d683542f907e",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb",
+      "block pdp-tales": "3448170119c2bd5d"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 18,
+          "textNodes": 88,
+          "controls": 74,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 4,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 6,
+          "within": 12,
+          "off": 9,
+          "hidden": 0,
+          "missing": 6,
+          "errors": 0,
+          "requiredOff": 15
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T19:57:57.393Z"
+  }
+}

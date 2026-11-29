@@ -1,0 +1,4257 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-27T10:11:41.891Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-27T21:06:46.308Z",
+  "pages": [
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "title": "Learn About Britannia’s Legacy and Products in India",
+      "templateId": "about-us",
+      "source": {
+        "migratedHtml": "stardust/migrated/about-us/index.html",
+        "metaJson": "stardust/migrated/about-us/_meta.json",
+        "sourceHash": "sha256:798da824e5a6156e13adc27a25c4dd28d2b3afa98da35f759f7e410980242161",
+        "sourceUrl": "https://www.britannia.co.in/about-us"
+      },
+      "blocks": [
+        "about-hero",
+        "about-whoweare",
+        "milestones",
+        "leadership",
+        "about-pillars",
+        "wadia-group",
+        "awards",
+        "joint-venture"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/about-us",
+        "deployedAt": "2026-11-27T12:32:15.870Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.11,
+          "heightDelta": 0,
+          "clipped": 2,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "path": "/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "templateId": "news-article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cd2b524dbc45d2f98aedc41e3f839b4650d6ae0c4669d07b1c7abd9f60e71913",
+        "currentStatePath": "stardust/current/pages/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai.json",
+        "sourceUrl": "https://www.britannia.co.in/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "deployedAt": "2026-11-27T12:06:59.905Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.45,
+          "heightDelta": 26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "path": "/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "templateId": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "source": {
+        "migratedHtml": "stardust/migrated/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable/index.html",
+        "metaJson": "stardust/migrated/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable/_meta.json",
+        "sourceHash": "sha256:72cc282b5abe3f21c3fe9c7f0b980544b75b03c90f0e60ee7aef700a8fb3902b",
+        "sourceUrl": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable"
+      },
+      "blocks": [
+        "news-article"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+        "deployedAt": "2026-11-27T12:06:59.840Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.86,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "path": "/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "templateId": "news-article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8a7e3dbef09a2dd18b97aa999ed27d0fa183e296e3dc02399a281cf40cef40c6",
+        "currentStatePath": "stardust/current/pages/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment.json",
+        "sourceUrl": "https://www.britannia.co.in/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+        "deployedAt": "2026-11-27T12:06:59.963Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.27,
+          "heightDelta": -44,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs",
+      "path": "/blogs",
+      "title": "Britannia",
+      "templateId": "blogs",
+      "source": {
+        "migratedHtml": "stardust/migrated/blogs/index.html",
+        "metaJson": "stardust/migrated/blogs/_meta.json",
+        "sourceHash": "sha256:f216743dae139fea06e2b7ae75f03ce3fc9cc58b9d91dd0621aa5506f9d6d351",
+        "sourceUrl": "https://www.britannia.co.in/blogs"
+      },
+      "blocks": [
+        "blog-listing-hero",
+        "blog-list"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs",
+        "deployedAt": "2026-11-27T12:06:39.072Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.37,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "path": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids",
+      "title": "Healthy Indian Lunch Box Ideas for School",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2ed916ef99094a7124c39531b68449b6cd9cabde93971df2cce49f8a15b61abe",
+        "currentStatePath": "stardust/current/pages/blogs-5-smart-indian-lunch-box-ideas-for-school-kids.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/5-smart-indian-lunch-box-ideas-for-school-kids"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/5-smart-indian-lunch-box-ideas-for-school-kids",
+        "deployedAt": "2026-11-27T14:08:05.700Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 28.42,
+          "heightDelta": 147,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 4 hidden 0 missing 4"
+          ],
+          "override": "delivered (units waived: claim-chip alt keying)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "path": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "title": "Are Britannia 50-50 Biscuits a Good Snack?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:58b9a8f2971ae6d7ee1dcba76f14edb532aef75ac223ba0c80fd65a5616aac94",
+        "currentStatePath": "stardust/current/pages/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+        "deployedAt": "2026-11-27T14:08:05.911Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.11,
+          "heightDelta": 21,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 2 hidden 0 missing 2"
+          ],
+          "override": "delivered (units waived: claim-chip alt keying)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "path": "/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "title": "Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ab09daa3c5c04b5b3210d312e31f95f468e36602e78f7d4a8951b244ac74a0a7",
+        "currentStatePath": "stardust/current/pages/blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+        "deployedAt": "2026-11-27T14:08:06.116Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.65,
+          "heightDelta": 20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "path": "/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "title": "Can Britannia NutriChoice Oat Biscuits Fit Your Diet",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c5d34311830b3542b1283fd86daa07c4fdde4c0cd3e524398048481bb39a6892",
+        "currentStatePath": "stardust/current/pages/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+        "deployedAt": "2026-11-27T14:08:06.307Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.09,
+          "heightDelta": 57,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 6 hidden 0 missing 6"
+          ],
+          "override": "delivered (units waived: claim-chip alt keying)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "path": "/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "title": "Can Good Day Biscuits Be Consumed on a Diet?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8d20be0cba1ccdb56b7bca3921ca1ca584d94cf0fde55d6fdecbfb047bbed2ac",
+        "currentStatePath": "stardust/current/pages/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+        "deployedAt": "2026-11-27T14:08:06.501Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.01,
+          "heightDelta": 27,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 3 hidden 0 missing 3"
+          ],
+          "override": "delivered (units waived: claim-chip alt keying)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+      "path": "/blogs/cheese-vs-paneer-what-s-the-difference",
+      "title": "Cheese vs Paneer: What’s the Difference?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f240632fb0f776e50c72d97ef62a89beaeea95d1ca8a20895573e17d17b3bbe7",
+        "currentStatePath": "stardust/current/pages/blogs-cheese-vs-paneer-what-s-the-difference.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/cheese-vs-paneer-what-s-the-difference"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/cheese-vs-paneer-what-s-the-difference",
+        "deployedAt": "2026-11-27T14:08:06.688Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.6,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 3 hidden 0 missing 3"
+          ],
+          "override": "delivered (units waived: claim-chip alt keying)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "path": "/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+      "title": "Cookies vs Biscuits: What’s the Real Difference?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:437e02e22cb68ddd4bc6c7ca5a664c169e63b74622f79c25a5fb8e325370d2a2",
+        "currentStatePath": "stardust/current/pages/blogs-cookies-vs-biscuits-what-s-the-real-difference.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/cookies-vs-biscuits-what-s-the-real-difference"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+        "deployedAt": "2026-11-27T14:08:06.895Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.15,
+          "heightDelta": -11,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 4 hidden 0 missing 4"
+          ],
+          "override": "delivered (units waived: claim-chip alt keying)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "path": "/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "title": "Do Biscuits Contain Egg?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e9bf090356dab406931b7e85a57d4a255012ad15ab53caa2d058d048ddfd2354",
+        "currentStatePath": "stardust/current/pages/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know",
+        "deployedAt": "2026-11-27T14:08:07.096Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.71,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "units off 3 hidden 0 missing 3"
+          ],
+          "override": "delivered (units waived: claim-chip alt keying)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "path": "/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "title": "Does Britannia Bread Contain Egg?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ca2f9f1bd9edc34bef07aeaf71ddd6e6e8c319653d643060c65a4edeee16cd87",
+        "currentStatePath": "stardust/current/pages/blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know",
+        "deployedAt": "2026-11-27T14:15:52.548Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.92,
+          "heightDelta": -8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "path": "/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "title": "Does Britannia Bread Contain Maida?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c5735f44a23341c0efd40993e11acb1aae3ac2013b9feed3cf7f938e16e17dc0",
+        "currentStatePath": "stardust/current/pages/blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+        "deployedAt": "2026-11-27T14:15:52.880Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.28,
+          "heightDelta": 0,
+          "clipped": 4,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-does-cheese-have-lactose-what-you-should-know",
+      "path": "/blogs/does-cheese-have-lactose-what-you-should-know",
+      "title": "Does Cheese Have Lactose?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9870822c12dcdc2eee777619ada18790067c34f56d31f94d373e2fec4850b1f3",
+        "currentStatePath": "stardust/current/pages/blogs-does-cheese-have-lactose-what-you-should-know.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/does-cheese-have-lactose-what-you-should-know"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-lactose-what-you-should-know",
+        "deployedAt": "2026-11-27T14:15:53.260Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.13,
+          "heightDelta": 33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "path": "/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "title": "Does Cheese Have Protein?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a340f2b238950436cc775ba25d2a95d631ce0f631753e4e60032220933c2aa3a",
+        "currentStatePath": "stardust/current/pages/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+        "deployedAt": "2026-11-27T14:15:53.615Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.8,
+          "heightDelta": -8,
+          "clipped": 2,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "path": "/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "title": "Does Good Day Biscuit Contain Salt",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:30d76e2b65c999115ab0755f141caf9b0ccf13dd241ce2913eb9d99e5b083fef",
+        "currentStatePath": "stardust/current/pages/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+        "deployedAt": "2026-11-27T14:15:53.924Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.2,
+          "heightDelta": 21,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "path": "/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "title": "Does Good Day Biscuits Contain Egg?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:644c41d81570a2d359f198adbc3be467388726bab9f5808b59ee5d2833d94c3a",
+        "currentStatePath": "stardust/current/pages/blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+        "deployedAt": "2026-11-27T14:15:54.279Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.68,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "path": "/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "title": "Iodised salt vs regular salt: The difference",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e12fb876651f1aeaa936d55d0680490f37e988096b10c16d8fb677e33b80e86e",
+        "currentStatePath": "stardust/current/pages/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+        "deployedAt": "2026-11-27T14:15:54.614Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.76,
+          "heightDelta": 11,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "path": "/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "title": "Are Britannia Little Hearts Biscuits Veg?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bfab5f7279e8232b31b0e3702ac05fcdc34142e1f76b0794d2f573e61cdaa4e1",
+        "currentStatePath": "stardust/current/pages/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+        "deployedAt": "2026-11-27T14:15:54.988Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.57,
+          "heightDelta": 102,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "path": "/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "title": "Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b922e0e7cea930155b66e9ccc2b59ae751628595b1dde5553dcfab55599f1949",
+        "currentStatePath": "stardust/current/pages/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+        "deployedAt": "2026-11-27T14:17:05.098Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.65,
+          "heightDelta": 5,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "path": "/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "title": "How Much Protein Is in Cheese?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:124ec34e15362fbe4de4b4e29451da2f4df2c1eda5058d4f8804c2112cd6ab0b",
+        "currentStatePath": "stardust/current/pages/blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+        "deployedAt": "2026-11-27T14:17:05.167Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.47,
+          "heightDelta": -14,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "path": "/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "title": "Easy Bread Snack Ideas for Every Craving at Home",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:46f305fc56be3d937e438432d05abe5f235abf7b2e23c61cc95d208404f8330b",
+        "currentStatePath": "stardust/current/pages/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+        "deployedAt": "2026-11-27T14:17:05.234Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.82,
+          "heightDelta": 20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "path": "/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "title": "How to Use Britannia The Laughing Cow Spread in Everyday Meals",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5a35a990b67910cad0b6f61b4c0b0a3071152a79de189c80a0d3a130c5e7363d",
+        "currentStatePath": "stardust/current/pages/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+        "deployedAt": "2026-11-27T14:17:05.298Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.78,
+          "heightDelta": -11,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "path": "/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "title": "Is Britannia Bread Vegetarian?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:807952b21452f77c79f633965f3486c3d5fdf130b952cd6be687497d31ddf224",
+        "currentStatePath": "stardust/current/pages/blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+        "deployedAt": "2026-11-27T14:17:05.366Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.31,
+          "heightDelta": 0,
+          "clipped": 1,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "path": "/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "title": "Is Britannia Rusk Better Than Bread?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fd69ff3093612239c230aaa0a024cceda189217f09ecf23ad1b579b689ac55b1",
+        "currentStatePath": "stardust/current/pages/blogs-is-britannia-rusk-better-than-bread-here-s-the-truth.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth",
+        "deployedAt": "2026-11-27T14:17:05.430Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.25,
+          "heightDelta": 11,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "path": "/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "title": "Is Britannia The Laughing Cow Cheese Vegetarian?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:116c1b4c1a1e1871b7514b9118113c47d4f8cbc8edb1abc2b0c99d1d75150891",
+        "currentStatePath": "stardust/current/pages/blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+        "deployedAt": "2026-11-27T14:17:05.488Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.33,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-cheese-gluten-free",
+      "path": "/blogs/is-cheese-gluten-free",
+      "title": "Is Cheese Gluten-Free?",
+      "templateId": "blogs-is-cheese-gluten-free",
+      "source": {
+        "migratedHtml": "stardust/migrated/blogs/is-cheese-gluten-free/index.html",
+        "metaJson": "stardust/migrated/blogs/is-cheese-gluten-free/_meta.json",
+        "sourceHash": "sha256:98b07ccdab9a8d4955239ad05f5ffc1685b0240ff6b0ad1ac2ac38757d78eff1",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-cheese-gluten-free"
+      },
+      "blocks": [
+        "blog-progress",
+        "blog-post-hero",
+        "blog-more"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-gluten-free",
+        "deployedAt": "2026-11-27T11:10:58.839Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.99,
+          "heightDelta": 18,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "path": "/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "title": "Is Cheese Good for Kids?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:57cf575805958fa3d72d4b933b1354f5ede589b3823f321beb85d5384208d354",
+        "currentStatePath": "stardust/current/pages/blogs-is-cheese-good-for-kids-a-quick-guide-for-parents.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents",
+        "deployedAt": "2026-11-27T14:17:05.543Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5,
+          "heightDelta": 3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+      "path": "/blogs/is-cheese-protein-or-fat-understanding-its-duality",
+      "title": "Is Cheese Protein Or Fat?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:442fca2622a579a23a7eaf0383d09e6b9e596ffe6b5c1925598f244f7286f21f",
+        "currentStatePath": "stardust/current/pages/blogs-is-cheese-protein-or-fat-understanding-its-duality.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-cheese-protein-or-fat-understanding-its-duality"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-cheese-protein-or-fat-understanding-its-duality",
+        "deployedAt": "2026-11-27T15:47:30.924Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.38,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-cottage-cheese-the-same-as-paneer",
+      "path": "/blogs/is-cottage-cheese-the-same-as-paneer",
+      "title": "Is Cottage Cheese the Same as Paneer?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:20f4a88847aa4340cce13655076e82eceeb0f75a2acdfef01a013d52bf1d0b33",
+        "currentStatePath": "stardust/current/pages/blogs-is-cottage-cheese-the-same-as-paneer.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-cottage-cheese-the-same-as-paneer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-cottage-cheese-the-same-as-paneer",
+        "deployedAt": "2026-11-27T15:47:31.285Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.43,
+          "heightDelta": -20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-good-day-biscuit-vegetarian",
+      "path": "/blogs/is-good-day-biscuit-vegetarian",
+      "title": "Is Britannia Good Day Biscuit Vegetarian or Not",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:783ead50a27c9cc4e58cc1e3be6b240720cb245e12f757fa9fa2eb6739a5959f",
+        "currentStatePath": "stardust/current/pages/blogs-is-good-day-biscuit-vegetarian.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-good-day-biscuit-vegetarian"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-good-day-biscuit-vegetarian",
+        "deployedAt": "2026-11-27T15:47:31.638Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.85,
+          "heightDelta": 54,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "path": "/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "title": "Is Britannia Jim Jam Veg or Non-Veg?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ce6f249a61e3d48a54971882569fcc77bc8a23efd02fde0241f5b39f1418f564",
+        "currentStatePath": "stardust/current/pages/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+        "deployedAt": "2026-11-27T15:47:32.036Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.99,
+          "heightDelta": 135,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "path": "/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "title": "Is NutriChoice Biscuit Made of Maida?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:767caf1f74772fbef15fa1a14b689dfdb1e4fb045188d0a462069d504a257542",
+        "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+        "deployedAt": "2026-11-27T15:47:32.372Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.68,
+          "heightDelta": -28,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "path": "/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "title": "Is Britannia NutriChoice High in Sugar Content",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:035fa468a348ea9c4b79a628b06a8a907b787ea24442f52c203126e0cd81dcaa",
+        "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+        "deployedAt": "2026-11-27T15:47:32.798Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.79,
+          "heightDelta": 26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-nutri-choice-made-without-all-purpose-flour",
+      "path": "/blogs/is-nutri-choice-made-without-all-purpose-flour",
+      "title": "Is Britannia NutriChoice Made Without Maida Flour",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8e0fba21d7048c83fd9747de9571b1ca7ea59b6362d6755b1af0df35d9cd7cde",
+        "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-made-without-all-purpose-flour.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-nutri-choice-made-without-all-purpose-flour"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-made-without-all-purpose-flour",
+        "deployedAt": "2026-11-27T15:47:33.185Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.25,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "path": "/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "title": "Is Britannia NutriChoice Sugar Free or Not?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:351b4adbd9300e7fa47ef157dd6ae8a24214050821976ef834c3eb791bc869cd",
+        "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+        "deployedAt": "2026-11-27T15:47:33.661Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.13,
+          "heightDelta": -12,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "path": "/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "title": "Easy Kids Lunch Ideas They’ll Love |",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aeae7e97facddec52f291482a9b85678a4f3aa41a9ae7ec257f41c304c60ce4f",
+        "currentStatePath": "stardust/current/pages/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+        "deployedAt": "2026-11-27T15:47:00.478Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 28.79,
+          "heightDelta": 130,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "path": "/blogs/tasty-little-bites-simple-kids-tiffin-ideas",
+      "title": "Tasty Little Bites: Simple Kids Tiffin Ideas",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:14f8fd3cd3f777d63a9ec5488ec0381b53ac3632b83134f0752e51221ee7c496",
+        "currentStatePath": "stardust/current/pages/blogs-tasty-little-bites-simple-kids-tiffin-ideas.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/tasty-little-bites-simple-kids-tiffin-ideas"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/tasty-little-bites-simple-kids-tiffin-ideas",
+        "deployedAt": "2026-11-27T15:47:00.911Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.02,
+          "heightDelta": -27,
+          "clipped": 1,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "path": "/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c06e75d58c38fad64b7d5b9bdcee75d1e2b2f72c2e487eadd6cf7c5aababcc8a",
+        "currentStatePath": "stardust/current/pages/blogs-what-are-smart-snacks-and-why-your-choice-matters.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+        "deployedAt": "2026-11-27T15:47:01.292Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.1,
+          "heightDelta": 87,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "path": "/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "title": "What Kind of Cheese Is Britannia The Laughing Cow Cheese?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e6fb2c38793a8b26b1085de392fbcfdb30017e58428b4fdd31478a076433f5b9",
+        "currentStatePath": "stardust/current/pages/blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+        "deployedAt": "2026-11-27T15:47:01.623Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.89,
+          "heightDelta": 70,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "path": "/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "title": "What to Eat for Evening Snacks?",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e92916a1ac77cfe8aa07458876351a1d35008f13b559ab9f7978f6e3672a2ee5",
+        "currentStatePath": "stardust/current/pages/blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+        "deployedAt": "2026-11-27T15:47:01.965Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.71,
+          "heightDelta": 72,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "path": "/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "title": "Best Cheese for Sandwich: Guide to the Perfect Bite",
+      "templateId": "blog-post",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5aa71b581b3b226a745883fe6a88856c168a426919b74784b6ba87724a7242c9",
+        "currentStatePath": "stardust/current/pages/blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite.json",
+        "sourceUrl": "https://www.britannia.co.in/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+        "deployedAt": "2026-11-27T15:47:02.335Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.86,
+          "heightDelta": -50,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-bourbon-it-season-2",
+      "path": "/campaign/bourbon-it-season-2",
+      "title": "BourbonIT Season 2",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:63f2fc4bfff7c063580c0b539af1cf040097e4cfca1fa3b9be16192fbe15eeef",
+        "currentStatePath": "stardust/current/pages/campaign-bourbon-it-season-2.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/bourbon-it-season-2"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/bourbon-it-season-2",
+        "deployedAt": "2026-11-27T10:56:08.006Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-britannia-a-eye",
+      "path": "/campaign/britannia-a-eye",
+      "title": "campaign-britannia-a-eye",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e1bd91afa63e53efa582bee1aa5c82e79b1abafc968f27bfc43897fa7ee3d9e9",
+        "currentStatePath": "stardust/current/pages/campaign-britannia-a-eye.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/britannia-a-eye"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/britannia-a-eye",
+        "deployedAt": "2026-11-27T10:56:08.067Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.07,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-britannia-snackinc",
+      "path": "/campaign/britannia-snackinc",
+      "title": "Britannia Snackinc | Discover Delicious Snacking Innovations",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3c7913fab359926ba85208985f15a73008683e2398657ee55b56b6fe13190248",
+        "currentStatePath": "stardust/current/pages/campaign-britannia-snackinc.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/britannia-snackinc"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/britannia-snackinc",
+        "deployedAt": "2026-11-27T10:56:08.123Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.21,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-cheese-it-up",
+      "path": "/campaign/cheese-it-up",
+      "title": "Britannia's Cheese It Up! Your Hub for Cheesy Recipes and Tips",
+      "templateId": "campaign-cheese-it-up",
+      "source": {
+        "migratedHtml": "stardust/migrated/campaign/cheese-it-up/index.html",
+        "metaJson": "stardust/migrated/campaign/cheese-it-up/_meta.json",
+        "sourceHash": "sha256:d65351ed43f0c09f27f1cc5824d82810a3ca64de0a26394e4f31f0882a122f1c",
+        "sourceUrl": "https://www.britannia.co.in/campaign/cheese-it-up"
+      },
+      "blocks": [
+        "campaign-banner"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/cheese-it-up",
+        "deployedAt": "2026-11-27T10:50:58.948Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.16,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-har-pocket-ab-dustbin",
+      "path": "/campaign/har-pocket-ab-dustbin",
+      "title": "Har Pocket Ab Dustbin | Britannia’s Sustainability Campaign",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:63507b3ccc0aa4a0d1a4181f2dfca1db1eda4c1737d1110ace054e160882f322",
+        "currentStatePath": "stardust/current/pages/campaign-har-pocket-ab-dustbin.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/har-pocket-ab-dustbin"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/har-pocket-ab-dustbin",
+        "deployedAt": "2026-11-27T10:56:08.179Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-her-store",
+      "path": "/campaign/her-store",
+      "title": "Her Store | Empowering Women Entrepreneurs with Britannia",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c9ea2490d6a981b244e6496960f4f17acb679be5d9acc632707aabc5becbc6d4",
+        "currentStatePath": "stardust/current/pages/campaign-her-store.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/her-store"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/her-store",
+        "deployedAt": "2026-11-27T10:56:08.233Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.1,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-nutri-plus",
+      "path": "/campaign/nutri-plus",
+      "title": "Nutri Plus | Health & Wellness by Britannia NutriChoice",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:45596caf688739e298c26f14c57bddc168a85f6ed5c0e3b3937a68a9ca5a9717",
+        "currentStatePath": "stardust/current/pages/campaign-nutri-plus.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/nutri-plus"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/nutri-plus",
+        "deployedAt": "2026-11-27T10:56:08.292Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-personalized-diet-charts-by-nutri-choice",
+      "path": "/campaign/personalized-diet-charts-by-nutri-choice",
+      "title": "Personalized Diet Charts | NutriChoice’s Nutrition Plans",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0c2dc69edb73286c22eb4db6e4276da04b5cf228c64771cc58b47728f34c5554",
+        "currentStatePath": "stardust/current/pages/campaign-personalized-diet-charts-by-nutri-choice.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/personalized-diet-charts-by-nutri-choice"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/personalized-diet-charts-by-nutri-choice",
+        "deployedAt": "2026-11-27T10:56:08.351Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.15,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "campaign-wise-bite",
+      "path": "/campaign/wise-bite",
+      "title": "campaign-wise-bite",
+      "templateId": "campaign",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2da53482100a21d58a0994753973b6ec1fe35f46c6eb6470fd1087cd012981c5",
+        "currentStatePath": "stardust/current/pages/campaign-wise-bite.json",
+        "sourceUrl": "https://www.britannia.co.in/campaign/wise-bite"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/campaign/wise-bite",
+        "deployedAt": "2026-11-27T10:56:08.413Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.69,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "careers",
+      "path": "/careers",
+      "title": "Explore Britannia Careers: Exciting Job Opportunities Await !",
+      "templateId": "careers",
+      "source": {
+        "migratedHtml": "stardust/migrated/careers/index.html",
+        "metaJson": "stardust/migrated/careers/_meta.json",
+        "sourceHash": "sha256:7f6122659a0df5bd44e687b131de49161d98679cdaaa79c1384ef2dc4ba1768e",
+        "sourceUrl": "https://www.britannia.co.in/careers"
+      },
+      "blocks": [
+        "careers-hero",
+        "careers-values",
+        "careers-culture",
+        "careers-policies"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/careers",
+        "deployedAt": "2026-11-27T12:49:04.016Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "contact",
+      "path": "/contact",
+      "title": "Contact Britannia Customer Support For Any Query You have",
+      "templateId": "contact",
+      "source": {
+        "migratedHtml": "stardust/migrated/contact/index.html",
+        "metaJson": "stardust/migrated/contact/_meta.json",
+        "sourceHash": "sha256:fcbeda9f629ca6d9c2e6c148d765a8618562ba112a8fca1eca7468e52405363f",
+        "sourceUrl": "https://www.britannia.co.in/contact"
+      },
+      "blocks": [
+        "contact"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/contact",
+        "deployedAt": "2026-11-27T13:01:05.995Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "disclaimer",
+      "path": "/disclaimer",
+      "title": "Britannia Disclaimer: Know About Britannia Industries",
+      "templateId": "legal",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b68ae0fd809a0414b1391d1ffa7e14126657cf99a53c2bb139e8dbb68a015e59",
+        "currentStatePath": "stardust/current/pages/disclaimer.json",
+        "sourceUrl": "https://www.britannia.co.in/disclaimer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/disclaimer",
+        "deployedAt": "2026-11-27T11:37:57.485Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "distributor",
+      "path": "/distributor",
+      "title": "Join Britannia as a Distributor | Britannia",
+      "templateId": "distributor",
+      "source": {
+        "migratedHtml": "stardust/migrated/distributor/index.html",
+        "metaJson": "stardust/migrated/distributor/_meta.json",
+        "sourceHash": "sha256:8db623cdc91365ccafeac3ef3bb0812ea73aaa5908a3d60fd5175b26ffccddd4",
+        "sourceUrl": "https://www.britannia.co.in/distributor"
+      },
+      "blocks": [
+        "partner-form"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/distributor",
+        "deployedAt": "2026-11-27T11:42:45.721Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.32,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "do-not-litter",
+      "path": "/do-not-litter",
+      "title": "Earth Day",
+      "templateId": "do-not-litter",
+      "source": {
+        "migratedHtml": "stardust/migrated/do-not-litter/index.html",
+        "metaJson": "stardust/migrated/do-not-litter/_meta.json",
+        "sourceHash": "sha256:3c84693fe132c10e6f0aee2872b2cdc361650ff4608d164c97d7a602a73ec6c8",
+        "sourceUrl": "https://www.britannia.co.in/do-not-litter"
+      },
+      "blocks": [
+        "pledge-hero",
+        "pledge",
+        "pledge-video"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/do-not-litter",
+        "deployedAt": "2026-11-27T13:16:07.377Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.26,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "impact",
+      "path": "/impact",
+      "title": "Britannia Impact: About Britannia People, Growth and Expansion",
+      "templateId": "impact",
+      "source": {
+        "migratedHtml": "stardust/migrated/impact/index.html",
+        "metaJson": "stardust/migrated/impact/_meta.json",
+        "sourceHash": "sha256:7f19bf837000138722c4aea0899dbe8f46bf0ae75a34fa0b1df63edb163de5ec",
+        "sourceUrl": "https://www.britannia.co.in/impact"
+      },
+      "blocks": [
+        "impact-nav",
+        "impact-hero",
+        "impact-approach",
+        "impact-pillars",
+        "impact-highlights"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/impact",
+        "deployedAt": "2026-11-27T12:49:09.099Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.55,
+          "heightDelta": 0,
+          "clipped": 1,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Britannia Biscuits and Dairy Trusted in India for 100+ Years",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:d9da9491ef65be1ba9b2bf5d5fe9dd98fc3a2fa6a3ed3938699ed1c6c6483acf",
+        "sourceUrl": "https://www.britannia.co.in/"
+      },
+      "blocks": [
+        "home-hero",
+        "brands",
+        "initiatives",
+        "pillars",
+        "news-carousel"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/",
+        "deployedAt": "2026-11-27T10:53:14.527Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.35,
+          "heightDelta": 0,
+          "clipped": 1,
+          "content": {
+            "missing": 7,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 7 / HIDDEN 0"
+          ],
+          "override": "delivered (content waived: carousel state + live drift)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "india-love-snacking",
+      "path": "/india-love-snacking",
+      "title": "Britannia",
+      "templateId": "india-love-snacking",
+      "source": {
+        "migratedHtml": "stardust/migrated/india-love-snacking/index.html",
+        "metaJson": "stardust/migrated/india-love-snacking/_meta.json",
+        "sourceHash": "sha256:07b80407b83118e7cc3cfe032ef1fb26b36cdb78d02a832ad6391878efdcc728",
+        "sourceUrl": "https://www.britannia.co.in/india-love-snacking"
+      },
+      "blocks": [
+        "wisebite-banner",
+        "wisebite-cards"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/india-love-snacking",
+        "deployedAt": "2026-11-27T12:00:47.804Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.26,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "news-and-media",
+      "path": "/news-and-media",
+      "title": "Britannia Latest Updates: About Blog, News and Media",
+      "templateId": "news-and-media",
+      "source": {
+        "migratedHtml": "stardust/migrated/news-and-media/index.html",
+        "metaJson": "stardust/migrated/news-and-media/_meta.json",
+        "sourceHash": "sha256:048fb1387158583fb0ee2a6f40598d312a0ea8bd6e3669b6b54c975618100866",
+        "sourceUrl": "https://www.britannia.co.in/news-and-media"
+      },
+      "blocks": [
+        "news-media"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/news-and-media",
+        "deployedAt": "2026-11-27T12:25:22.560Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.07,
+          "heightDelta": 0,
+          "clipped": 8,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "privacy-policy",
+      "path": "/privacy-policy",
+      "title": "Your Information Privacy, Is our Safety Policy | Britannia",
+      "templateId": "privacy-policy",
+      "source": {
+        "migratedHtml": "stardust/migrated/privacy-policy/index.html",
+        "metaJson": "stardust/migrated/privacy-policy/_meta.json",
+        "sourceHash": "sha256:9f774205f0190b054fba7fc5c2ddf26a588ae42037614bfcf6f4218708b6870a",
+        "sourceUrl": "https://www.britannia.co.in/privacy-policy"
+      },
+      "blocks": [
+        "legal-body"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/privacy-policy",
+        "deployedAt": "2026-11-27T10:36:24.072Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.7,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-50-50",
+      "path": "/product/50-50",
+      "title": "Britannia 50-50 Biscuits Sweet and Salty Delight",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:06fb5d89f878f05ad6d24798556a6d967965be5b7bb47491cd6ba831b2ccb174",
+        "currentStatePath": "stardust/current/pages/product-50-50.json",
+        "sourceUrl": "https://www.britannia.co.in/product/50-50"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/50-50",
+        "deployedAt": "2026-11-27T13:18:51.582Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.09,
+          "heightDelta": -10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-biscafe",
+      "path": "/product/biscafe",
+      "title": "Buy Britannia Biscafe Biscuits for a Coffee Treat",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4c8edaff84d793af709ad49618314c64e129adb4086d3ee0476a250353cb531a",
+        "currentStatePath": "stardust/current/pages/product-biscafe.json",
+        "sourceUrl": "https://www.britannia.co.in/product/biscafe"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/biscafe",
+        "deployedAt": "2026-11-27T13:18:51.637Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.31,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-bourbon",
+      "path": "/product/bourbon",
+      "title": "Buy Britannia Snacks and Products Online for Every Occasion",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ad12394dc224b5bf9144a22e4651d2d0d9b7a669a7fbed2c6339a9737441e34c",
+        "currentStatePath": "stardust/current/pages/product-bourbon.json",
+        "sourceUrl": "https://www.britannia.co.in/product/bourbon"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/bourbon",
+        "deployedAt": "2026-11-27T13:18:51.695Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.4,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-cakes-fudge-it",
+      "path": "/product/cakes-fudge-it",
+      "title": "Chocolate Loaded Fudge Cake by Britannia Products",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:668472d19bf991b614e0b58b63a7b78086c6b20ad4277daf4ac0d9c540d39626",
+        "currentStatePath": "stardust/current/pages/product-cakes-fudge-it.json",
+        "sourceUrl": "https://www.britannia.co.in/product/cakes-fudge-it"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/cakes-fudge-it",
+        "deployedAt": "2026-11-27T13:18:51.750Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.53,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-cakes-layerz",
+      "path": "/product/cakes-layerz",
+      "title": "Try Delicous Britannia Layerz Cake Britannia Online",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a0dd06d2413f7e278487e9f79855bcc64bce643635dde81a91ba036036a29b28",
+        "currentStatePath": "stardust/current/pages/product-cakes-layerz.json",
+        "sourceUrl": "https://www.britannia.co.in/product/cakes-layerz"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/cakes-layerz",
+        "deployedAt": "2026-11-27T13:18:51.800Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.39,
+          "heightDelta": 56,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-dahi",
+      "path": "/product/dahi",
+      "title": "Enjoy Dahlicious ComeAlive Curd from Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cccc9216fe9e21b2a610f4b1bef76f5c414c827e5e76aff9a2855d7ece59a3b5",
+        "currentStatePath": "stardust/current/pages/product-dahi.json",
+        "sourceUrl": "https://www.britannia.co.in/product/dahi"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/dahi",
+        "deployedAt": "2026-11-27T13:18:51.850Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.07,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-dairy-cheese",
+      "path": "/product/dairy-cheese",
+      "title": "Cheese Cubes & Cheese Blocks by Britannia Dairy Products",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6b3d039b9953f01afe7db111fc6e2694ad8a1a5b847ff9a10d01ae8a86a15d85",
+        "currentStatePath": "stardust/current/pages/product-dairy-cheese.json",
+        "sourceUrl": "https://www.britannia.co.in/product/dairy-cheese"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/dairy-cheese",
+        "deployedAt": "2026-11-27T13:18:51.909Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.05,
+          "heightDelta": -27,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-dairy-whitener",
+      "path": "/product/dairy-whitener",
+      "title": "Try Sweetening Britannia Dairy Whitener from Britannia Online",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d5624162794905708394c302e87ff151f08e7e40d06b6c8c094dba0377a60054",
+        "currentStatePath": "stardust/current/pages/product-dairy-whitener.json",
+        "sourceUrl": "https://www.britannia.co.in/product/dairy-whitener"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/dairy-whitener",
+        "deployedAt": "2026-11-27T13:18:51.964Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.36,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-gobbles",
+      "path": "/product/gobbles",
+      "title": "Britannia Cake Gobbles Choco Chill Online | Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4d6341175599dd28b05723d49175f2d3fdabe796abbd13605a9164f77311f5c2",
+        "currentStatePath": "stardust/current/pages/product-gobbles.json",
+        "sourceUrl": "https://www.britannia.co.in/product/gobbles"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/gobbles",
+        "deployedAt": "2026-11-27T14:23:48.198Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.32,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-good-day",
+      "path": "/product/good-day",
+      "title": "Order Crunchy Britannia Good Day Biscuits Online Now",
+      "templateId": "product-good-day",
+      "source": {
+        "migratedHtml": "stardust/migrated/product/good-day/index.html",
+        "metaJson": "stardust/migrated/product/good-day/_meta.json",
+        "sourceHash": "sha256:38b8d44061162112dfdc374b1d37a5cbdf41d0bb3b9fe2b66ed589005120553a",
+        "sourceUrl": "https://www.britannia.co.in/product/good-day"
+      },
+      "blocks": [
+        "pdp-banner",
+        "pdp-range",
+        "pdp-tales",
+        "pdp-related"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/good-day",
+        "deployedAt": "2026-11-27T11:03:31.591Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.29,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-gourmet-breads",
+      "path": "/product/gourmet-breads",
+      "title": "Britannia Crustworthy Gourmet Breads Online | Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:af14e452865807dc76fc07a7005358660d831683df919088f3b1298cd58f088a",
+        "currentStatePath": "stardust/current/pages/product-gourmet-breads.json",
+        "sourceUrl": "https://www.britannia.co.in/product/gourmet-breads"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/gourmet-breads",
+        "deployedAt": "2026-11-27T14:23:48.680Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.63,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-jim-jam",
+      "path": "/product/jim-jam",
+      "title": "Get Britannia Jim Jam Biscuits at Affordable Prices",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5263e03033ffcf3cb54ab214949e6f7d12457442a1f20000f20e97bbb38efa71",
+        "currentStatePath": "stardust/current/pages/product-jim-jam.json",
+        "sourceUrl": "https://www.britannia.co.in/product/jim-jam"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/jim-jam",
+        "deployedAt": "2026-11-27T14:23:49.128Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.99,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-little-hearts",
+      "path": "/product/little-hearts",
+      "title": "Order Britannia’s Iconic Heart-Shaped Treats",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:01bfe13352aae07818b4ed01dc2d19f6d41d87e525f862cb24d242246b7e2ce3",
+        "currentStatePath": "stardust/current/pages/product-little-hearts.json",
+        "sourceUrl": "https://www.britannia.co.in/product/little-hearts"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/little-hearts",
+        "deployedAt": "2026-11-27T14:23:49.430Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.23,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-marie",
+      "path": "/product/marie",
+      "title": "Buy Britannia's Most Trusted Marie Gold Biscuits at Best Prices",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f192ccb28e3e29a1f490d59ccd6622f52d67f1d4d40dc16c3b8879c4b551fb67",
+        "currentStatePath": "stardust/current/pages/product-marie.json",
+        "sourceUrl": "https://www.britannia.co.in/product/marie"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/marie",
+        "deployedAt": "2026-11-27T14:23:49.790Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.21,
+          "heightDelta": -9,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-milk-bikis",
+      "path": "/product/milk-bikis",
+      "title": "Enjoy Britannia Milk Bikis for a Nutritious Snack Time",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5a7af40a67560bd13d421dd8688657ed03bba18c7865aafac4f93e807ccf78bd",
+        "currentStatePath": "stardust/current/pages/product-milk-bikis.json",
+        "sourceUrl": "https://www.britannia.co.in/product/milk-bikis"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/milk-bikis",
+        "deployedAt": "2026-11-27T14:23:50.165Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.27,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-muffils",
+      "path": "/product/muffils",
+      "title": "Tiny and Sweet Britannia Muffillis Cakes | Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9b8028d9a6dc9dfe9c2624cbba3c874a7e96ca044a8e4fd86199635ea4f85812",
+        "currentStatePath": "stardust/current/pages/product-muffils.json",
+        "sourceUrl": "https://www.britannia.co.in/product/muffils"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/muffils",
+        "deployedAt": "2026-11-27T14:23:50.565Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.05,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-nice-time",
+      "path": "/product/nice-time",
+      "title": "Order Britannia Nice Time Biscuits Online Now",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f3f01dd6dc7e5e1ab84880cd75dbb07e91da22e5ed535a3fd90298375a5ff09a",
+        "currentStatePath": "stardust/current/pages/product-nice-time.json",
+        "sourceUrl": "https://www.britannia.co.in/product/nice-time"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/nice-time",
+        "deployedAt": "2026-11-27T14:23:51.052Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.11,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-nutrichoice",
+      "path": "/product/nutrichoice",
+      "title": "Britannia Presents Nutri Choice Digestive Biscuits for Tea",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f75289f16d420f4e02ad9fe83881e67d304f5fe7eb41b16c95ca78bb4549cd36",
+        "currentStatePath": "stardust/current/pages/product-nutrichoice.json",
+        "sourceUrl": "https://www.britannia.co.in/product/nutrichoice"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/nutrichoice",
+        "deployedAt": "2026-11-27T15:53:51.378Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.32,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-nuts-and-raisin",
+      "path": "/product/nuts-and-raisin",
+      "title": "Britannia Nuts and Raisin Cake Online | Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:827f23f94ed084f7b59a6eb4d62ab16faeefa04078bbbef3d2fc9c15ffdf3fa0",
+        "currentStatePath": "stardust/current/pages/product-nuts-and-raisin.json",
+        "sourceUrl": "https://www.britannia.co.in/product/nuts-and-raisin"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/nuts-and-raisin",
+        "deployedAt": "2026-11-27T15:53:51.696Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.47,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-paneer",
+      "path": "/product/paneer",
+      "title": "Protein Rich Britannia Paneer / Cottage Cheese | Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:71891ee791ee093871a8a22d778a90b5a4782bbd4de721b3cf762849c9f21f30",
+        "currentStatePath": "stardust/current/pages/product-paneer.json",
+        "sourceUrl": "https://www.britannia.co.in/product/paneer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/paneer",
+        "deployedAt": "2026-11-27T15:53:52.037Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.79,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-pure-magic",
+      "path": "/product/pure-magic",
+      "title": "Britannia Pure Magic Biscuit Online | Britannia Store",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d6bf983d35430c300c043713b2491df57045ff45f81b9decf0c3359c71492aec",
+        "currentStatePath": "stardust/current/pages/product-pure-magic.json",
+        "sourceUrl": "https://www.britannia.co.in/product/pure-magic"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/pure-magic",
+        "deployedAt": "2026-11-27T15:53:52.483Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.11,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-roll-yo",
+      "path": "/product/roll-yo",
+      "title": "Britannia Cake Roll Yo Chocolate Flavoured | Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:67fe8ec4846db1bea36e7b9b5da6a93bd60ed848ff3da52f9108680192e64436",
+        "currentStatePath": "stardust/current/pages/product-roll-yo.json",
+        "sourceUrl": "https://www.britannia.co.in/product/roll-yo"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/roll-yo",
+        "deployedAt": "2026-11-27T15:53:52.837Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.84,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-tiffin-fun",
+      "path": "/product/tiffin-fun",
+      "title": "Try Our Britannia Cake Tiffin Fun from Britannia Online",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:81bd91065c3269df61806b6a9c0f3d02b64deeaa401afc917cdf682ea0f2c84b",
+        "currentStatePath": "stardust/current/pages/product-tiffin-fun.json",
+        "sourceUrl": "https://www.britannia.co.in/product/tiffin-fun"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/tiffin-fun",
+        "deployedAt": "2026-11-27T15:53:53.167Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.97,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-tiger",
+      "path": "/product/tiger",
+      "title": "Britannia Tiger Chocolate Biscuit Online For Great Deals",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:56b91c676bf1963081e0832e34a2f0f8e9b58f72709123498d2ff58da9a32e47",
+        "currentStatePath": "stardust/current/pages/product-tiger.json",
+        "sourceUrl": "https://www.britannia.co.in/product/tiger"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/tiger",
+        "deployedAt": "2026-11-27T15:53:53.632Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.44,
+          "heightDelta": 26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-toastearusk",
+      "path": "/product/toastearusk",
+      "title": "Britannia Toastea Rusk Perfect for Tea-Time",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9276d971ba591284806989bcc36d2e3eb0c7599b2fa4a3d5b45e1ca7c3c34389",
+        "currentStatePath": "stardust/current/pages/product-toastearusk.json",
+        "sourceUrl": "https://www.britannia.co.in/product/toastearusk"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/toastearusk",
+        "deployedAt": "2026-11-27T15:53:54.205Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.33,
+          "heightDelta": 56,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-treat",
+      "path": "/product/treat",
+      "title": "Enjoy Britannia Treat Biscuits for a Crunchy Snack",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b6e6164b0175bc798561183fdb5707b7b3df8a7db1ffa0f4595d2148ee52993a",
+        "currentStatePath": "stardust/current/pages/product-treat.json",
+        "sourceUrl": "https://www.britannia.co.in/product/treat"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/treat",
+        "deployedAt": "2026-11-27T16:46:12.117Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.95,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-treat-creme-wafers",
+      "path": "/product/treat-creme-wafers",
+      "title": "Britannia Treat Creme Wafers Choco Online | Britannia",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4d6a7f4b892b684ad0bbed5cc36df8fea1ad9ff837dda762cff0cb4f5e486b87",
+        "currentStatePath": "stardust/current/pages/product-treat-creme-wafers.json",
+        "sourceUrl": "https://www.britannia.co.in/product/treat-creme-wafers"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/treat-creme-wafers",
+        "deployedAt": "2026-11-27T16:46:12.191Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.03,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-treat-croissant",
+      "path": "/product/treat-croissant",
+      "title": "Trick or Treat? Find Happy Treats with Britannia Treat Croissant",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1d1dde11f9d705f7af585b4e88255a8f3162c5afe98f22e66fe590bc465291db",
+        "currentStatePath": "stardust/current/pages/product-treat-croissant.json",
+        "sourceUrl": "https://www.britannia.co.in/product/treat-croissant"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/treat-croissant",
+        "deployedAt": "2026-11-27T16:46:12.260Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.38,
+          "heightDelta": -2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-veg-cake",
+      "path": "/product/veg-cake",
+      "title": "Order Britannia Veg Fruity Cake for a Tasty Treat",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:33332c2c21a55e0ef1198dc9b25cbc643f7739461ffd39069a7a762cd62ecbd7",
+        "currentStatePath": "stardust/current/pages/product-veg-cake.json",
+        "sourceUrl": "https://www.britannia.co.in/product/veg-cake"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/veg-cake",
+        "deployedAt": "2026-11-27T16:46:12.323Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.92,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-wheat-flour-breads",
+      "path": "/product/wheat-flour-breads",
+      "title": "Britannia Wheat Flour Bread for a Nutritious Meal",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9683b6acf658abfc1ec67564a93298b09082c04897a09b973941c965a406cf06",
+        "currentStatePath": "stardust/current/pages/product-wheat-flour-breads.json",
+        "sourceUrl": "https://www.britannia.co.in/product/wheat-flour-breads"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/wheat-flour-breads",
+        "deployedAt": "2026-11-27T16:46:12.385Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.7,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-white-bread",
+      "path": "/product/white-bread",
+      "title": "Buy Britannia White Bread for Soft and Fresh Slices",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:33c179b866d9083cd2c1ed94b6d4ead9ced3b015253de0c07018a235a875a3cf",
+        "currentStatePath": "stardust/current/pages/product-white-bread.json",
+        "sourceUrl": "https://www.britannia.co.in/product/white-bread"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/white-bread",
+        "deployedAt": "2026-11-27T16:46:12.452Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.16,
+          "heightDelta": 14,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "product-winkin-cow",
+      "path": "/product/winkin-cow",
+      "title": "Try Britannia Winkin Cow Milk for Pure Goodness",
+      "templateId": "product",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cb1c19c05f3648ec540c6bf859b00f823f7f8b43c4cdbb24c63d91996a7f86f6",
+        "currentStatePath": "stardust/current/pages/product-winkin-cow.json",
+        "sourceUrl": "https://www.britannia.co.in/product/winkin-cow"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow",
+        "deployedAt": "2026-11-27T16:46:12.512Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.67,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "suppliers",
+      "path": "/suppliers",
+      "title": "Suppliers | Britannia",
+      "templateId": "partner-form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:527a01d63ab6e85a65f647c381cae0e44909426fb5871784000851b386dc1a9d",
+        "currentStatePath": "stardust/current/pages/suppliers.json",
+        "sourceUrl": "https://www.britannia.co.in/suppliers"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/suppliers",
+        "deployedAt": "2026-11-27T11:45:05.719Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.33,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "terms-of-use",
+      "path": "/terms-of-use",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia - page",
+      "templateId": "legal",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e6f2eadfe1198de43a5594cf71fa75ad4cabb76472e0f98de9cdb4c2bf1673af",
+        "currentStatePath": "stardust/current/pages/terms-of-use.json",
+        "sourceUrl": "https://www.britannia.co.in/terms-of-use"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/terms-of-use",
+        "deployedAt": "2026-11-27T11:37:57.432Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.21,
+          "heightDelta": 48,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "the-snack-trap",
+      "path": "/the-snack-trap",
+      "title": "the-snack-trap",
+      "templateId": "wisebite",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f3378fef356e90199a7912922b9d8f166d4257d98e35580677bdfb90c7084eb2",
+        "currentStatePath": "stardust/current/pages/the-snack-trap.json",
+        "sourceUrl": "https://www.britannia.co.in/the-snack-trap"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/the-snack-trap",
+        "deployedAt": "2026-11-27T12:13:59.168Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.23,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "what-is-it",
+      "path": "/what-is-it",
+      "title": "what-is-it",
+      "templateId": "wisebite",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7cf28519c7a32287175da1310e5c13d801535d9bf22a8ed11fa163bb735f41e5",
+        "currentStatePath": "stardust/current/pages/what-is-it.json",
+        "sourceUrl": "https://www.britannia.co.in/what-is-it"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/what-is-it",
+        "deployedAt": "2026-11-27T12:13:59.229Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.04,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    },
+    {
+      "slug": "wisebite",
+      "path": "/wisebite",
+      "title": "wisebite",
+      "templateId": "wisebite",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0189072eb6df378e4a7afd18ac437c14d1228e9b07a50e90476f1c4884e894b3",
+        "currentStatePath": "stardust/current/pages/wisebite.json",
+        "sourceUrl": "https://www.britannia.co.in/wisebite"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--ca56cd07--aemcoder.aem.page/wisebite",
+        "deployedAt": "2026-11-27T12:13:59.291Z",
+        "verifiedAt": "2026-11-27T21:06:46.308Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.21,
+          "heightDelta": -8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-27T20:29:10.730Z"
+        }
+      }
+    }
+  ]
+}

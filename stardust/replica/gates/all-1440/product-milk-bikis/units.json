@@ -1,0 +1,1198 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T18:08:39.378Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/product/milk-bikis",
+  "at": "2026-11-27T14:43:29.660Z",
+  "docH": 3228
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/product/milk-bikis",
+  "at": "2026-11-27T18:08:39.244Z",
+  "docH": 3228
+ },
+ "results": [
+  {
+   "sel": ".BrandCampaigns_card-item__7cXVj=.pdp-tale",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 223
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 7,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 189,
+        "y": 101,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -170,
+       "dy": -81,
+       "dw": 339,
+       "dh": 170,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:milk bikis | tamil",
+       "role": "text",
+       "text": "milk bikis | tamil",
+       "edsText": "milk bikis | tamil",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30
+       },
+       "eds": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1737,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img#4"
+      }
+     ],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "div",
+       "sel": "div.pdp-tale-thumb",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1737,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:div.pdp-tale-thumb#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 42,
+       "y": 1717,
+       "w": 439,
+       "h": 320
+      },
+      "eds": {
+       "x": 42,
+       "y": 1717,
+       "w": 439,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 225
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 5,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 189,
+        "y": 101,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -170,
+       "dy": -81,
+       "dw": 339,
+       "dh": 170,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:milk bikis classic | tamil",
+       "role": "text",
+       "text": "milk bikis classic | tamil",
+       "edsText": "milk bikis classic | tamil",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30
+       },
+       "eds": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1737,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img#4"
+      }
+     ],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "div",
+       "sel": "div.pdp-tale-thumb",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1737,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:div.pdp-tale-thumb#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 501,
+       "y": 1717,
+       "w": 439,
+       "h": 320
+      },
+      "eds": {
+       "x": 501,
+       "y": 1717,
+       "w": 439,
+       "h": 320
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 196
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 34,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 189,
+        "y": 101,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -1,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 190,
+        "y": 101,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 399,
+        "h": 230,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -170,
+       "dy": -81,
+       "dw": 339,
+       "dh": 170,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:milk bikis | tamil",
+       "role": "text",
+       "text": "milk bikis | tamil",
+       "edsText": "milk bikis | tamil",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30
+       },
+       "eds": {
+        "x": 20,
+        "y": 270,
+        "w": 399,
+        "h": 30,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "screenshot 2022-08-10 at 5.51.12 pm.png",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1737,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:screenshot 2022-08-10 at 5.51.12 pm.png"
+      }
+     ],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "div",
+       "sel": "div.pdp-tale-thumb",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 399,
+       "h": 230,
+       "absY": 1737,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:div.pdp-tale-thumb#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 960,
+       "y": 1717,
+       "w": 439,
+       "h": 320
+      },
+      "eds": {
+       "x": 959,
+       "y": 1717,
+       "w": 439,
+       "h": 320
+      },
+      "dx": -1,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".RelatedBrand_brand-item__FIBmH=.pdp-brand",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:tiger",
+       "role": "heading",
+       "text": "tiger",
+       "edsText": "tiger",
+       "byPosition": false,
+       "origin": {
+        "x": 96,
+        "y": 18,
+        "w": 58,
+        "h": 42
+       },
+       "eds": {
+        "x": 96,
+        "y": 18,
+        "w": 58,
+        "h": 34,
+        "sel": "h3#tiger",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -8,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:britannia tiger crunch chocochips",
+       "role": "image",
+       "text": "britannia tiger crunch chocochips",
+       "edsText": "britannia tiger crunch chocochips",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 2294,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "tiger",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 2294,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:tiger"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 135,
+       "y": 2292,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 135,
+       "y": 2292,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:nutrichoice",
+       "role": "heading",
+       "text": "nutrichoice",
+       "edsText": "nutrichoice",
+       "byPosition": false,
+       "origin": {
+        "x": 57,
+        "y": 18,
+        "w": 135,
+        "h": 42
+       },
+       "eds": {
+        "x": 57,
+        "y": 18,
+        "w": 135,
+        "h": 34,
+        "sel": "h3#nutrichoice",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -8,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-contain#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 2294,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "nutrichoice",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 2294,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:nutrichoice"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 595,
+       "y": 2292,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 595,
+       "y": 2292,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:britannia bourbon",
+       "role": "heading",
+       "text": "britannia bourbon",
+       "edsText": "britannia bourbon",
+       "byPosition": false,
+       "origin": {
+        "x": 19,
+        "y": 18,
+        "w": 212,
+        "h": 42
+       },
+       "eds": {
+        "x": 19,
+        "y": 18,
+        "w": 212,
+        "h": 34,
+        "sel": "h3#britannia-bourbon",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -8,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "30/34/400",
+        "eds": "30/34/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-contain#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 72,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 2294,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "britannia bourbon",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 194,
+       "absY": 2294,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:britannia bourbon"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1055,
+       "y": 2292,
+       "w": 250,
+       "h": 198
+      },
+      "eds": {
+       "x": 1055,
+       "y": 2292,
+       "w": 250,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 12,
+  "off": 9,
+  "hidden": 0,
+  "missing": 6,
+  "errors": 0,
+  "requiredOff": 15
+ }
+}

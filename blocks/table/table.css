@@ -1,0 +1,159 @@
+/* table — the CMS data table of the blog body (live: BlogContentSection figure.table) */
+.table {
+  display: flow-root; /* live: the figure keeps the table's 20px top margin inside it */
+  width: 100%;
+  margin: 0;
+}
+
+.table table {
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+  border: 1px solid rgb(0 0 0 / 20%);
+  border-radius: 16px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: visible;
+  text-indent: 0;
+}
+
+.table :is(th, td) {
+  width: 50%;
+  padding: 24px 10px;
+  color: #000;
+  font-family: var(--f-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table :is(th, td) + :is(th, td) {
+  border-left: 1px solid rgb(0 0 0 / 20%);
+}
+
+.table th {
+  padding: 18px 10px;
+  border-bottom: 1px solid rgb(0 0 0 / 20%);
+  font-family: var(--f-semibold);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table :is(th, td) p {
+  margin: 0;
+  font: inherit;
+}
+
+.table :is(th, td) strong {
+  font-family: var(--f-semibold);
+  font-weight: 600;
+}
+
+/* a CMS cell of several paragraphs (label / value): live module rules on the cell's <p>s */
+.table th p:not(:only-child) {
+  margin: 0 0 16px;
+  font-family: var(--f-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.table td p:not(:only-child) {
+  margin: 0 0 16px;
+  line-height: 22px;
+}
+
+.table td p:first-child:not(:only-child) {
+  margin-bottom: 7px;
+  color: rgb(0 0 0 / 50%);
+  font-family: var(--f-medium);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.table td p:last-child:not(:only-child) {
+  margin-bottom: 0;
+  font-size: 20px;
+}
+
+/* variant `docs`: a Google-Docs paste — fixed 840px table of 419px columns (CMS inline width; it
+   overflows a narrow viewport on live, scrolls here), 5pt body cells in the pasted Arial face */
+.table.docs {
+  overflow-x: auto;
+}
+
+.table.docs table {
+  width: 840px;
+  min-width: 840px;
+  table-layout: fixed;
+}
+
+.table.docs th {
+  padding: 16px 24px;
+  text-align: left;
+}
+
+.table.docs td {
+  padding: 5pt;
+  font-family: arial, "Liberation Sans", arimo, sans-serif;
+}
+
+/* variant `plain`: CMS cells without inline paint — the module's own cell rules */
+.table.plain :is(th, td) {
+  padding: 16px 24px;
+}
+
+.table.plain th {
+  text-align: left;
+}
+
+.table.plain tr:last-child td {
+  padding-bottom: 20px;
+}
+
+/* single-row plain table: its only row is also the last row */
+.table.plain table:not(:has(tbody tr)) th {
+  padding-bottom: 20px;
+}
+
+/* variant `centered`: every CMS cell (head too) carries inline padding 24px 10px + text-align center */
+.table.centered :is(th, td) {
+  padding: 24px 10px;
+  text-align: center;
+}
+
+/* live (max-width 768px): the module's narrow cell rules */
+@media (width < 769px) {
+  .table td p:first-child:not(:only-child) {
+    margin-bottom: 4px;
+  }
+
+  .table td p:last-child:not(:only-child) {
+    font-size: 16px;
+  }
+
+  .table.plain th {
+    padding: 16px;
+  }
+
+  .table.plain td {
+    padding: 8px 12px;
+  }
+
+  .table.plain tr:last-child td,
+  .table.plain table:not(:has(tbody tr)) th {
+    padding-bottom: 70px;
+  }
+}
+
+/* live: the CMS cells carry inline padding (18px 10px head, 24px 10px body) at every width */
+@media (width >= 769px) {
+  .table th {
+    font-size: 28px;
+  }
+}

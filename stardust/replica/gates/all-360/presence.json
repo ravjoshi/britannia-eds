@@ -1,0 +1,402 @@
+{
+ "privacy-policy": {
+  "main": "div.main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-cheese-it-up": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "index": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-bourbon-it-season-2": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-britannia-a-eye": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-britannia-snackinc": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-har-pocket-ab-dustbin": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-her-store": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-nutri-plus": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-personalized-diet-charts-by-nutri-choice": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "campaign-wise-bite": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "blogs-is-cheese-gluten-free": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "product-good-day": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "distributor": {
+  "main": "div.main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "terms-of-use": {
+  "main": "div.main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "disclaimer": {
+  "main": "div.main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "suppliers": {
+  "main": "div.main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "blogs": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper as on the news-article archetype): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper as on the news-article archetype): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "india-love-snacking": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "news-and-media": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "about-us": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "the-snack-trap": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "what-is-it": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "wisebite": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "careers": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "impact": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "contact": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "do-not-litter": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "blogs-5-smart-indian-lunch-box-ideas-for-school-kids": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-cheese-vs-paneer-what-s-the-difference": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-cookies-vs-biscuits-what-s-the-real-difference": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "product-50-50": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-biscafe": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-bourbon": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-cakes-fudge-it": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-cakes-layerz": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-dahi": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-dairy-cheese": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-dairy-whitener": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-does-cheese-have-lactose-what-you-should-know": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build"
+ },
+ "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "product-gobbles": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-gourmet-breads": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-jim-jam": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-little-hearts": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-marie": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-milk-bikis": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-muffils": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-nice-time": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-tasty-little-bites-simple-kids-tiffin-ideas": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-what-are-smart-snacks-and-why-your-choice-matters": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-cheese-protein-or-fat-understanding-its-duality": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-cottage-cheese-the-same-as-paneer": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-good-day-biscuit-vegetarian": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-nutri-choice-made-without-all-purpose-flour": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)"
+ },
+ "product-nutrichoice": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-nuts-and-raisin": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-paneer": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-pure-magic": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-roll-yo": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-tiffin-fun": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-tiger": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-toastearusk": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-treat": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-treat-creme-wafers": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-treat-croissant": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-veg-cake": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-wheat-flour-breads": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-white-bread": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ },
+ "product-winkin-cow": {
+  "main": ".main-wrapper=main",
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate"
+ }
+}

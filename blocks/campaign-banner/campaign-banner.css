@@ -1,0 +1,182 @@
+/* campaign-banner — lifted from stardust/prototypes/campaign-cheese-it-up.css (live ProductBanner_* +
+   Cta_* modules), scoped under the block. Authored elements are styled through their slot wrappers (EW2). */
+
+.campaign-banner {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 2% 5%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.campaign-banner .campaign-banner-content {
+  flex: 1;
+  padding-right: 1rem;
+  padding-left: 1.25rem;
+}
+
+.campaign-banner .campaign-banner-title {
+  color: #e1141e;
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8123)), 60px);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.campaign-banner .campaign-banner-subtitle {
+  margin-bottom: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.5178)), 26px);
+  font-family: var(--f-display);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7767)), 32px);
+  text-transform: uppercase;
+}
+
+.campaign-banner .campaign-banner-title :is(h1, h2, h3, h4, h5, h6),
+.campaign-banner .campaign-banner-subtitle :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.campaign-banner .campaign-banner-text {
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.2589)), 20px);
+  /* stylelint-disable-next-line declaration-property-value-keyword-no-deprecated -- live value */
+  word-break: break-word;
+}
+
+/* the CMS inline face of the live body copy (variant word per page); the span keeps the
+   paragraph's body-face strut as on the live page; the editor drops the span, so repaint there */
+.campaign-banner.aptos .campaign-banner-face,
+.campaign-banner.aptos .prosemirror-editor p {
+  font-family: Aptos, sans-serif;
+}
+
+.campaign-banner.arial .campaign-banner-face,
+.campaign-banner.arial .prosemirror-editor p {
+  font-family: Arial, sans-serif;
+}
+
+.campaign-banner .campaign-banner-cta {
+  margin: 20px 0;
+}
+
+/* live Cta_cta / Cta_red / Cta_size-medium, padding from ProductBanner_cta_container */
+.campaign-banner .campaign-banner-cta a.button:any-link {
+  padding: 0.7rem;
+  border-radius: 9.375rem;
+  background-color: #e1141e;
+  color: #fff;
+  font-family: inherit;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+
+.campaign-banner .campaign-banner-cta a.button:hover {
+  opacity: 1;
+  box-shadow: 0 0.5em 0.5em -0.4em #fc7c9a;
+  transform: translateY(-0.25em);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .campaign-banner .campaign-banner-cta a.button:any-link {
+    transition: none;
+  }
+}
+
+.campaign-banner .campaign-banner-media {
+  flex: 2;
+  margin-bottom: 2rem;
+  border-radius: 1.875rem;
+}
+
+.campaign-banner .campaign-banner-media img {
+  border-radius: 1.875rem;
+}
+
+/* next/image "intrinsic" layout: inline-block frame sized 100%, a 1296x660 sizer, the photo covering it */
+.campaign-banner .campaign-banner-media span {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 220px;
+}
+
+.campaign-banner .campaign-banner-frame {
+  display: inline-block;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.campaign-banner .campaign-banner-sizer {
+  display: block;
+  max-width: 100%;
+}
+
+.campaign-banner .campaign-banner-sizer img {
+  display: block;
+  width: initial;
+  max-width: 100%;
+  height: initial;
+}
+
+.campaign-banner .campaign-banner-frame picture {
+  position: absolute;
+  inset: 0;
+}
+
+.campaign-banner .campaign-banner-frame picture img,
+.campaign-banner .campaign-banner-frame > img:not([aria-hidden]) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  height: 0;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  object-fit: cover;
+}
+
+@media (width >= 1024px) {
+  .campaign-banner {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .campaign-banner .campaign-banner-title {
+    font-size: clamp(30px, calc(30px + ((1vw - 3.75px) * 0.6473)), 40px);
+  }
+
+  .campaign-banner .campaign-banner-subtitle {
+    margin-bottom: clamp(8px, calc(8px + ((1vw - 3.75px) * 0.1294)), 10px);
+    font-size: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.1294)), 20px);
+  }
+
+  .campaign-banner .campaign-banner-text {
+    font-size: clamp(14px, calc(14px + ((1vw - 3.75px) * 0.2589)), 18px);
+  }
+
+  .campaign-banner .campaign-banner-media {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  .campaign-banner .campaign-banner-content {
+    padding-left: 0;
+  }
+
+  .campaign-banner .campaign-banner-title {
+    font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8123)), 60px);
+  }
+
+  .campaign-banner .campaign-banner-subtitle {
+    margin-bottom: clamp(24px, calc(24px + ((1vw - 3.75px) * 0.1294)), 26px);
+    font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7767)), 32px);
+  }
+
+  .campaign-banner .campaign-banner-text {
+    font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.2589)), 20px);
+  }
+}

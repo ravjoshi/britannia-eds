@@ -1,0 +1,284 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T07:48:58.590Z",
+  "url": "https://www.britannia.co.in/",
+  "width": 360,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 5733,
+  "scrollWidth": 360,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "TankerComplete",
+    "n": 12
+   },
+   {
+    "stack": "WorkSans-Regular",
+    "n": 7
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 3
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal",
+   "slick 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 TankerComplete uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "INVITING"
+   },
+   {
+    "key": "32/40 400 TankerComplete uppercase",
+    "fontSize": 32,
+    "lineHeight": 40,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "OUR BRANDS"
+   },
+   {
+    "key": "16/24 400 WorkSans-Medium uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "p": 2,
+     "link": 1
+    },
+    "sample": "EXCITING GOODNESS IN EVERY BITE"
+   },
+   {
+    "key": "24/36 400 TankerComplete uppercase",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Britannia Snackinc"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "div": 1,
+     "p": 1
+    },
+    "sample": "Know More"
+   },
+   {
+    "key": "16/19.2 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Party-starter alert! We love helping you snack and now we’d love for you to go …"
+   },
+   {
+    "key": "35.2/31.68 400 TankerComplete uppercase",
+    "fontSize": 35.2,
+    "lineHeight": 31.68,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "SUSTAINABLE"
+   },
+   {
+    "key": "19.2/21.12 400 WorkSans-Regular",
+    "fontSize": 19.2,
+    "lineHeight": 21.12,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "We care for people, resources, and the planet we share"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "Biscuits"
+   },
+   {
+    "key": "14/21 400 WorkSans-Regular",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "The ritual has led consumers to call it ‘Poo Potta Border Biscuit’. Talented’s …"
+   },
+   {
+    "key": "9/13.5 600 WorkSans-Regular uppercase",
+    "fontSize": 9,
+    "lineHeight": 13.5,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "09-Sep-2026"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 7
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 6
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 5
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 5
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 360,
+   "leftCommon": {
+    "x": 0,
+    "n": 5
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":83,"h":817,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"section.relative.h-auto","firstText":"SUSTAINABLE"},
+  {"i":1,"region":"main","y":900,"h":454,"background":"rgb(248, 241, 201)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.OurBrands_our-brands__Be6_7","firstText":"EXCITING GOODNESS IN EVERY BITE"},
+  {"i":2,"region":"main","y":1354,"h":697,"background":"rgb(248, 241, 201)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Intiavtes_our-brands__L0g1u","firstText":"INITIATIVES"},
+  {"i":3,"region":"main","y":2051,"h":1869,"background":"rgb(255, 255, 255)","paddingTop":90,"paddingBottom":90,"selectorHint":"div.CulturePillars_culture-pillars__hn1Yc","firstText":"OUR EXCITING LIFE AT BRITANNIA"},
+  {"i":4,"region":"main","y":3920,"h":627,"background":"rgb(248, 241, 201)","paddingTop":88,"paddingBottom":24,"selectorHint":"div.NewsAndMedia_news-and-media__IPcim","firstText":"BRITANNIA IN THE NEWS"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"picture","role":null,"text":"SUSTAINABLE","x":0,"y":83,"w":360,"h":817,"fit":"cover","shape":{"pos":"50% 60%"},"natural":[428,822],"src":"https://media.britannia.co.in/Banner_1_428_x_822_px_8be420efa9.webp"},
+  {"section":0,"region":"main","kind":"text","tag":"h2","role":"h2","text":"SUSTAINABLE","x":0,"y":142,"w":360,"h":48,"fontFamily":"TankerComplete","fontSize":35.2,"lineHeight":31.68,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(225, 20, 30)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"We care for people, resources, and the planet we share","x":14,"y":217,"w":331,"h":42,"fontFamily":"WorkSans-Regular","fontSize":19.2,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":0,"region":"main","kind":"text","tag":"div","role":null,"text":"Know More","x":18,"y":287,"w":119,"h":32,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"EXCITING GOODNESS IN EVERY BITE","x":0,"y":936,"w":360,"h":24,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"OUR BRANDS","x":0,"y":980,"w":360,"h":40,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"select","role":"field","text":"Biscuits","x":20,"y":1044,"w":320,"h":50,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":19,"y":1124,"w":142,"h":142,"fit":"fill","shape":{"pos":"50% 50%","r":"25px"},"natural":[240,240],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27240%27%20height=%27240%27/%3e","href":"/product/jim-jam"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Jim Jam Pops Cream Filled Fun Biscuits for Kids","x":19,"y":1124,"w":142,"h":142,"fit":"contain","shape":{"pos":"50% 50%","r":"25px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FJim_Jam_Pops_Style_0fc1226ec6.png&w=256&q=100","href":"/product/jim-jam"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":199,"y":1124,"w":142,"h":142,"fit":"fill","shape":{"pos":"50% 50%","r":"25px"},"natural":[240,240],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27240%27%20height=%27240%27/%3e","href":"/product/bourbon"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Bourbon Biscuits Rich Chocolate Cream Sandwich Cookies","x":199,"y":1124,"w":142,"h":142,"fit":"contain","shape":{"pos":"50% 50%","r":"25px"},"natural":[256,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBourbon_Drool_77a99aa3e6.jpg&w=256&q=100","href":"/product/bourbon"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"INITIATIVES","x":0,"y":1359,"w":360,"h":40,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":-285,"y":1423,"w":308,"h":189,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[308,470]},"natural":[410,252],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27410%27%20height=%27252%27/%3e","href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":-285,"y":1423,"w":308,"h":189,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[308,470]},"natural":[401,246],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_Image_401_246_px_981182e80a.png&w=640&q=100","href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Snackinc","x":-265,"y":1632,"w":268,"h":36,"fontFamily":"TankerComplete","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Party-starter alert! We love helping you snack and now we’d love for you to go …","x":-265,"y":1668,"w":268,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5,"href":"/campaign/britannia-snackinc"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":43,"y":1423,"w":308,"h":189,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[308,470]},"natural":[410,252],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27410%27%20height=%27252%27/%3e","href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":43,"y":1423,"w":308,"h":189,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[308,470]},"natural":[640,356],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBTLC_Initiatives_1_1_251eec76e2_e2a2f92705.webp&w=640&q=100","href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Cheese It Up!","x":63,"y":1632,"w":268,"h":36,"fontFamily":"TankerComplete","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"It’s not easy being really cheesy. But we tried, just for you! Discover everyth…","x":63,"y":1668,"w":268,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5,"href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":279,"y":1825,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"/campaign/cheese-it-up"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Back to top","x":279,"y":1825,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[20,20],"src":"https://www.britannia.co.in/images/campaignButton.svg","href":"/campaign/cheese-it-up"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":90,"y":1954,"w":180,"h":187,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1500,1558],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271500%27%20height=%271558%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Cookies","x":90,"y":1954,"w":180,"h":187,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1500,1558],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FGood_Day_Chocochip_509caec02a_converted_e32ee4f9f1.webp&w=1920&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"OUR EXCITING LIFE AT BRITANNIA","x":20,"y":2141,"w":320,"h":24,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"WE MAKE Ti)NGS HAPPEN","x":20,"y":2185,"w":320,"h":41,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"If there were a soundtrack for life, whenever something cool happens, the backg…","x":20,"y":2250,"w":320,"h":240,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":10},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":2520,"w":320,"h":422,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":2520,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[640,597],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FInviting_1_1_0fdc1d6247_converted_187fbb0064.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"INVITING","x":44,"y":2792,"w":46,"h":24,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":2850,"w":320,"h":422,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":2850,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[640,531],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FIgniting_1_1_acd4e7afb3_converted_ba5d9fb1f8.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"IGNITING","x":44,"y":3122,"w":47,"h":24,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":3180,"w":320,"h":422,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":3180,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[640,504],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FCreating_1_1_e905504728_converted_0e63a70a92.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"CREATING","x":44,"y":3452,"w":52,"h":24,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":3510,"w":320,"h":422,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":3510,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,320]},"natural":[640,451],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FRespecting_1_2e2db62bcc_converted_63ae89bd4d.webp&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"RESPECTING","x":44,"y":3782,"w":65,"h":24,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Cheese","x":105,"y":3865,"w":150,"h":111,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,260],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2F50_50_MC.png&w=640&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"BRITANNIA IN THE NEWS","x":0,"y":4008,"w":360,"h":40,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":40,"y":4092,"w":280,"h":142,"fit":"cover","shape":{"pos":"50% 50%","r":"25px 25px 0px 0px"},"natural":[360,202],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fbritannia_2026_09_09_15_47_16_2707be8e02.webp&w=640&q=75"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Britannia Milk Bikis explores Tamil Nadu’s ‘Poo Potta’ biscuit ritual","x":55,"y":4243,"w":250,"h":50,"fontFamily":"TankerComplete","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"The ritual has led consumers to call it ‘Poo Potta Border Biscuit’. Talented’s …","x":55,"y":4299,"w":250,"h":63,"fontFamily":"WorkSans-Regular","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":5},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":62,"y":4378,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[12,10],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2712%27%20height=%2710%27/%3e","href":"https://www.afaqs.com/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Read more about Britannia Milk Bikis explores Tamil Nadu’s ‘Poo Potta’ biscuit …","x":62,"y":4378,"w":12,"h":10,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[7,5],"src":"https://www.britannia.co.in/svg/arrow-right.svg","href":"https://www.afaqs.com/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"09-Sep-2026","x":235,"y":4376,"w":58,"h":14,"fontFamily":"WorkSans-Regular","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"VIEW ALL NEWS & MEDIA","x":30,"y":4463,"w":300,"h":60,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/news-and-media"}
+ ]
+}

@@ -1,0 +1,4809 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-11-27T17:42:59Z",
+    "stardustVersion": "0.46.9"
+  },
+  "site": {
+    "originUrl": "https://www.britannia.co.in",
+    "deployUrl": null,
+    "extractedAt": "2026-11-27T06:52:07.917Z",
+    "pageCap": null,
+    "totalDiscovered": 100,
+    "crawled": 100,
+    "captureGaps": []
+  },
+  "direction": {
+    "resolvedAt": "2026-11-27T07:38:09Z",
+    "phrase": "replica --hands-off (same-design migration)",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-27T06:52:07.917Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.britannia.co.in/",
+      "title": "Britannia Biscuits and Dairy Trusted in India for 100+ Years",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:16.104Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T08:34:56Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "stardust/migrated/index.html"
+    },
+    {
+      "slug": "blogs",
+      "url": "https://www.britannia.co.in/blogs",
+      "title": null,
+      "type": "blog-listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:13.524Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:13:54Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs.json",
+      "prototypePath": "stardust/prototypes/blogs-proposed.html",
+      "migratedPath": "stardust/migrated/blogs/index.html"
+    },
+    {
+      "slug": "impact",
+      "url": "https://www.britannia.co.in/impact",
+      "title": "Britannia Impact: About Britannia People, Growth and Expansion",
+      "type": "impact",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:17.534Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:39:41Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/impact.json",
+      "prototypePath": "stardust/prototypes/impact-proposed.html",
+      "migratedPath": "stardust/migrated/impact/index.html"
+    },
+    {
+      "slug": "about-us",
+      "url": "https://www.britannia.co.in/about-us",
+      "title": "Learn About Britannia’s Legacy and Products in India",
+      "type": "about",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:20.691Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:39:15Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us.json",
+      "prototypePath": "stardust/prototypes/about-us-proposed.html",
+      "migratedPath": "stardust/migrated/about-us/index.html"
+    },
+    {
+      "slug": "careers",
+      "url": "https://www.britannia.co.in/careers",
+      "title": "Explore Britannia Careers: Exciting Job Opportunities Await !",
+      "type": "careers",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:24.007Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:38:01Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/careers.json",
+      "prototypePath": "stardust/prototypes/careers-proposed.html",
+      "migratedPath": "stardust/migrated/careers/index.html"
+    },
+    {
+      "slug": "contact",
+      "url": "https://www.britannia.co.in/contact",
+      "title": "Contact Britannia Customer Support For Any Query You have",
+      "type": "contact",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:24.456Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:56:18Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/contact.json",
+      "prototypePath": "stardust/prototypes/contact-proposed.html",
+      "migratedPath": "stardust/migrated/contact/index.html"
+    },
+    {
+      "slug": "do-not-litter",
+      "url": "https://www.britannia.co.in/do-not-litter",
+      "title": "Earth Day",
+      "type": "pledge",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:30.890Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:57:28Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/do-not-litter.json",
+      "prototypePath": "stardust/prototypes/do-not-litter-proposed.html",
+      "migratedPath": "stardust/migrated/do-not-litter/index.html"
+    },
+    {
+      "slug": "india-love-snacking",
+      "url": "https://www.britannia.co.in/india-love-snacking",
+      "title": null,
+      "type": "wisebite",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:31.702Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:14:09Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/india-love-snacking.json",
+      "prototypePath": "stardust/prototypes/india-love-snacking-proposed.html",
+      "migratedPath": "stardust/migrated/india-love-snacking/index.html"
+    },
+    {
+      "slug": "news-and-media",
+      "url": "https://www.britannia.co.in/news-and-media",
+      "title": "Britannia Latest Updates: About Blog, News and Media",
+      "type": "news-listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:32.311Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:24:16Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/news-and-media.json",
+      "prototypePath": "stardust/prototypes/news-and-media-proposed.html",
+      "migratedPath": "stardust/migrated/news-and-media/index.html"
+    },
+    {
+      "slug": "terms-of-use",
+      "url": "https://www.britannia.co.in/terms-of-use",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia - page",
+      "type": "legal",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:38.101Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T11:36:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/terms-of-use.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/terms-of-use/index.html"
+    },
+    {
+      "slug": "the-snack-trap",
+      "url": "https://www.britannia.co.in/the-snack-trap",
+      "title": null,
+      "type": "wisebite",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:38.689Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T12:08:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/the-snack-trap.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/the-snack-trap/index.html"
+    },
+    {
+      "slug": "what-is-it",
+      "url": "https://www.britannia.co.in/what-is-it",
+      "title": null,
+      "type": "wisebite",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:40.882Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T12:08:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/what-is-it.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/what-is-it/index.html"
+    },
+    {
+      "slug": "wisebite",
+      "url": "https://www.britannia.co.in/wisebite",
+      "title": null,
+      "type": "wisebite",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:44.601Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T12:08:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/wisebite.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/wisebite/index.html"
+    },
+    {
+      "slug": "privacy-policy",
+      "url": "https://www.britannia.co.in/privacy-policy",
+      "title": "Your Information Privacy, Is our Safety Policy | Britannia",
+      "type": "legal",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:45.350Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:00:41Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/privacy-policy.json",
+      "prototypePath": "stardust/prototypes/privacy-policy-proposed.html",
+      "migratedPath": "stardust/migrated/privacy-policy/index.html"
+    },
+    {
+      "slug": "disclaimer",
+      "url": "https://www.britannia.co.in/disclaimer",
+      "title": "Britannia Disclaimer: Know About Britannia Industries",
+      "type": "legal",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:46.878Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T11:36:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/disclaimer.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/disclaimer/index.html"
+    },
+    {
+      "slug": "distributor",
+      "url": "https://www.britannia.co.in/distributor",
+      "title": "Join Britannia as a Distributor | Britannia",
+      "type": "partner-form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:51.417Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:10:46Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/distributor.json",
+      "prototypePath": "stardust/prototypes/distributor-proposed.html",
+      "migratedPath": "stardust/migrated/distributor/index.html"
+    },
+    {
+      "slug": "suppliers",
+      "url": "https://www.britannia.co.in/suppliers",
+      "title": "Suppliers | Britannia",
+      "type": "partner-form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:51.912Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T11:44:16Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/suppliers.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/suppliers/index.html"
+    },
+    {
+      "slug": "product-50-50",
+      "url": "https://www.britannia.co.in/product/50-50",
+      "title": "Britannia 50-50 Biscuits Sweet and Salty Delight",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:53.603Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-50-50.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/50-50/index.html"
+    },
+    {
+      "slug": "product-biscafe",
+      "url": "https://www.britannia.co.in/product/biscafe",
+      "title": "Buy Britannia Biscafe Biscuits for a Coffee Treat",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:58.015Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-biscafe.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/biscafe/index.html"
+    },
+    {
+      "slug": "product-bourbon",
+      "url": "https://www.britannia.co.in/product/bourbon",
+      "title": "Buy Britannia Snacks and Products Online for Every Occasion",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:40:59.425Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-bourbon.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/bourbon/index.html"
+    },
+    {
+      "slug": "product-cakes-fudge-it",
+      "url": "https://www.britannia.co.in/product/cakes-fudge-it",
+      "title": "Chocolate Loaded Fudge Cake by Britannia Products",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:00.757Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-cakes-fudge-it.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/cakes-fudge-it/index.html"
+    },
+    {
+      "slug": "product-cakes-layerz",
+      "url": "https://www.britannia.co.in/product/cakes-layerz",
+      "title": "Try Delicous Britannia Layerz Cake Britannia Online",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:04.643Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-cakes-layerz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/cakes-layerz/index.html"
+    },
+    {
+      "slug": "product-dahi",
+      "url": "https://www.britannia.co.in/product/dahi",
+      "title": "Enjoy Dahlicious ComeAlive Curd from Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:05.951Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-dahi.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/dahi/index.html"
+    },
+    {
+      "slug": "product-dairy-cheese",
+      "url": "https://www.britannia.co.in/product/dairy-cheese",
+      "title": "Cheese Cubes & Cheese Blocks by Britannia Dairy Products",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:07.256Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-dairy-cheese.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/dairy-cheese/index.html"
+    },
+    {
+      "slug": "product-dairy-whitener",
+      "url": "https://www.britannia.co.in/product/dairy-whitener",
+      "title": "Try Sweetening Britannia Dairy Whitener from Britannia Online",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:11.255Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:12:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-dairy-whitener.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/dairy-whitener/index.html"
+    },
+    {
+      "slug": "product-gobbles",
+      "url": "https://www.britannia.co.in/product/gobbles",
+      "title": "Britannia Cake Gobbles Choco Chill Online | Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:13.135Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-gobbles.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/gobbles/index.html"
+    },
+    {
+      "slug": "product-good-day",
+      "url": "https://www.britannia.co.in/product/good-day",
+      "title": "Order Crunchy Britannia Good Day Biscuits Online Now",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:14.173Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:00:22Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-good-day.json",
+      "prototypePath": "stardust/prototypes/product-good-day-proposed.html",
+      "migratedPath": "stardust/migrated/product/good-day/index.html"
+    },
+    {
+      "slug": "product-gourmet-breads",
+      "url": "https://www.britannia.co.in/product/gourmet-breads",
+      "title": "Britannia Crustworthy Gourmet Breads Online | Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:17.631Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-gourmet-breads.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/gourmet-breads/index.html"
+    },
+    {
+      "slug": "product-jim-jam",
+      "url": "https://www.britannia.co.in/product/jim-jam",
+      "title": "Get Britannia Jim Jam Biscuits at Affordable Prices",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:21.564Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-jim-jam.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/jim-jam/index.html"
+    },
+    {
+      "slug": "product-little-hearts",
+      "url": "https://www.britannia.co.in/product/little-hearts",
+      "title": "Order Britannia’s Iconic Heart-Shaped Treats",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:21.565Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-little-hearts.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/little-hearts/index.html"
+    },
+    {
+      "slug": "product-marie",
+      "url": "https://www.britannia.co.in/product/marie",
+      "title": "Buy Britannia's Most Trusted Marie Gold Biscuits at Best Prices",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:24.163Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-marie.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/marie/index.html"
+    },
+    {
+      "slug": "product-milk-bikis",
+      "url": "https://www.britannia.co.in/product/milk-bikis",
+      "title": "Enjoy Britannia Milk Bikis for a Nutritious Snack Time",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:28.101Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-milk-bikis.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/milk-bikis/index.html"
+    },
+    {
+      "slug": "product-muffils",
+      "url": "https://www.britannia.co.in/product/muffils",
+      "title": "Tiny and Sweet Britannia Muffillis Cakes | Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:28.748Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-muffils.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/muffils/index.html"
+    },
+    {
+      "slug": "product-nice-time",
+      "url": "https://www.britannia.co.in/product/nice-time",
+      "title": "Order Britannia Nice Time Biscuits Online Now",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:30.873Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:20:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-nice-time.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/nice-time/index.html"
+    },
+    {
+      "slug": "product-nutrichoice",
+      "url": "https://www.britannia.co.in/product/nutrichoice",
+      "title": "Britannia Presents Nutri Choice Digestive Biscuits for Tea",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:34.843Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:54Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-nutrichoice.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/nutrichoice/index.html"
+    },
+    {
+      "slug": "product-nuts-and-raisin",
+      "url": "https://www.britannia.co.in/product/nuts-and-raisin",
+      "title": "Britannia Nuts and Raisin Cake Online | Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:35.420Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-nuts-and-raisin.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/nuts-and-raisin/index.html"
+    },
+    {
+      "slug": "product-paneer",
+      "url": "https://www.britannia.co.in/product/paneer",
+      "title": "Protein Rich Britannia Paneer / Cottage Cheese | Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:37.557Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-paneer.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/paneer/index.html"
+    },
+    {
+      "slug": "product-pure-magic",
+      "url": "https://www.britannia.co.in/product/pure-magic",
+      "title": "Britannia Pure Magic Biscuit Online | Britannia Store",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:41.425Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-pure-magic.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/pure-magic/index.html"
+    },
+    {
+      "slug": "product-roll-yo",
+      "url": "https://www.britannia.co.in/product/roll-yo",
+      "title": "Britannia Cake Roll Yo Chocolate Flavoured | Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:42.118Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-roll-yo.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/roll-yo/index.html"
+    },
+    {
+      "slug": "product-tiffin-fun",
+      "url": "https://www.britannia.co.in/product/tiffin-fun",
+      "title": "Try Our Britannia Cake Tiffin Fun from Britannia Online",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:44.163Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-tiffin-fun.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/tiffin-fun/index.html"
+    },
+    {
+      "slug": "product-tiger",
+      "url": "https://www.britannia.co.in/product/tiger",
+      "title": "Britannia Tiger Chocolate Biscuit Online For Great Deals",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:47.983Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-tiger.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/tiger/index.html"
+    },
+    {
+      "slug": "product-toastearusk",
+      "url": "https://www.britannia.co.in/product/toastearusk",
+      "title": "Britannia Toastea Rusk Perfect for Tea-Time",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:48.685Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:47:33Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-toastearusk.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/toastearusk/index.html"
+    },
+    {
+      "slug": "product-treat",
+      "url": "https://www.britannia.co.in/product/treat",
+      "title": "Enjoy Britannia Treat Biscuits for a Crunchy Snack",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:50.789Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T16:43:04Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-treat.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/treat/index.html"
+    },
+    {
+      "slug": "product-treat-creme-wafers",
+      "url": "https://www.britannia.co.in/product/treat-creme-wafers",
+      "title": "Britannia Treat Creme Wafers Choco Online | Britannia",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:54.435Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T16:43:04Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-treat-creme-wafers.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/treat-creme-wafers/index.html"
+    },
+    {
+      "slug": "product-treat-croissant",
+      "url": "https://www.britannia.co.in/product/treat-croissant",
+      "title": "Trick or Treat? Find Happy Treats with Britannia Treat Croissant",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:55.486Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T16:43:04Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-treat-croissant.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/treat-croissant/index.html"
+    },
+    {
+      "slug": "product-veg-cake",
+      "url": "https://www.britannia.co.in/product/veg-cake",
+      "title": "Order Britannia Veg Fruity Cake for a Tasty Treat",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:41:57.109Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T16:43:04Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-veg-cake.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/veg-cake/index.html"
+    },
+    {
+      "slug": "product-wheat-flour-breads",
+      "url": "https://www.britannia.co.in/product/wheat-flour-breads",
+      "title": "Britannia Wheat Flour Bread for a Nutritious Meal",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:01.064Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T16:43:04Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-wheat-flour-breads.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/wheat-flour-breads/index.html"
+    },
+    {
+      "slug": "product-white-bread",
+      "url": "https://www.britannia.co.in/product/white-bread",
+      "title": "Buy Britannia White Bread for Soft and Fresh Slices",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:01.680Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T16:43:04Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-white-bread.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/white-bread/index.html"
+    },
+    {
+      "slug": "product-winkin-cow",
+      "url": "https://www.britannia.co.in/product/winkin-cow",
+      "title": "Try Britannia Winkin Cow Milk for Pure Goodness",
+      "type": "product",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:03.472Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T16:43:04Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/product-winkin-cow.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/product/winkin-cow/index.html"
+    },
+    {
+      "slug": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "url": "https://www.britannia.co.in/blogs/5-smart-indian-lunch-box-ideas-for-school-kids",
+      "title": "Healthy Indian Lunch Box Ideas for School",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:08.264Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-5-smart-indian-lunch-box-ideas-for-school-kids.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/5-smart-indian-lunch-box-ideas-for-school-kids/index.html"
+    },
+    {
+      "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "url": "https://www.britannia.co.in/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "title": "Are Britannia 50-50 Biscuits a Good Snack?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:09.098Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/index.html"
+    },
+    {
+      "slug": "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "url": "https://www.britannia.co.in/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "title": "Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:11.507Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth/index.html"
+    },
+    {
+      "slug": "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "url": "https://www.britannia.co.in/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "title": "Can Britannia NutriChoice Oat Biscuits Fit Your Diet",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:15.101Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:55Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/index.html"
+    },
+    {
+      "slug": "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "url": "https://www.britannia.co.in/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "title": "Can Good Day Biscuits Be Consumed on a Diet?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:16.002Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/index.html"
+    },
+    {
+      "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+      "url": "https://www.britannia.co.in/blogs/cheese-vs-paneer-what-s-the-difference",
+      "title": "Cheese vs Paneer: What’s the Difference?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:18.586Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-cheese-vs-paneer-what-s-the-difference.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/cheese-vs-paneer-what-s-the-difference/index.html"
+    },
+    {
+      "slug": "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "url": "https://www.britannia.co.in/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+      "title": "Cookies vs Biscuits: What’s the Real Difference?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:22.429Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-cookies-vs-biscuits-what-s-the-real-difference.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/cookies-vs-biscuits-what-s-the-real-difference/index.html"
+    },
+    {
+      "slug": "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "url": "https://www.britannia.co.in/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "title": "Do Biscuits Contain Egg?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:23.140Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T13:10:39Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know/index.html"
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "url": "https://www.britannia.co.in/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "title": "Does Britannia Bread Contain Egg?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:25.521Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know/index.html"
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "url": "https://www.britannia.co.in/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "title": "Does Britannia Bread Contain Maida?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:29.648Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide/index.html"
+    },
+    {
+      "slug": "blogs-does-cheese-have-lactose-what-you-should-know",
+      "url": "https://www.britannia.co.in/blogs/does-cheese-have-lactose-what-you-should-know",
+      "title": "Does Cheese Have Lactose?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:30.711Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-does-cheese-have-lactose-what-you-should-know.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/does-cheese-have-lactose-what-you-should-know/index.html"
+    },
+    {
+      "slug": "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "url": "https://www.britannia.co.in/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "title": "Does Cheese Have Protein?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:32.745Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/index.html"
+    },
+    {
+      "slug": "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "url": "https://www.britannia.co.in/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "title": "Does Good Day Biscuit Contain Salt",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:37.068Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/index.html"
+    },
+    {
+      "slug": "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "url": "https://www.britannia.co.in/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "title": "Does Good Day Biscuits Contain Egg?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:38.959Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says/index.html"
+    },
+    {
+      "slug": "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "url": "https://www.britannia.co.in/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "title": "Iodised salt vs regular salt: The difference",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:40.814Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/index.html"
+    },
+    {
+      "slug": "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "url": "https://www.britannia.co.in/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "title": "Are Britannia Little Hearts Biscuits Veg?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:44.397Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:12:06Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian/index.html"
+    },
+    {
+      "slug": "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "url": "https://www.britannia.co.in/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "title": "Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:46.243Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/index.html"
+    },
+    {
+      "slug": "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "url": "https://www.britannia.co.in/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "title": "How Much Protein Is in Cheese?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:48.024Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range/index.html"
+    },
+    {
+      "slug": "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "url": "https://www.britannia.co.in/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "title": "Easy Bread Snack Ideas for Every Craving at Home",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:51.087Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/index.html"
+    },
+    {
+      "slug": "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "url": "https://www.britannia.co.in/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "title": "How to Use Britannia The Laughing Cow Spread in Everyday Meals",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:54.139Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/index.html"
+    },
+    {
+      "slug": "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "url": "https://www.britannia.co.in/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "title": "Is Britannia Bread Vegetarian?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:54.899Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:56Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look/index.html"
+    },
+    {
+      "slug": "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "url": "https://www.britannia.co.in/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "title": "Is Britannia Rusk Better Than Bread?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:42:57.860Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-britannia-rusk-better-than-bread-here-s-the-truth.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth/index.html"
+    },
+    {
+      "slug": "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "url": "https://www.britannia.co.in/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "title": "Is Britannia The Laughing Cow Cheese Vegetarian?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:01.323Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know/index.html"
+    },
+    {
+      "slug": "blogs-is-cheese-gluten-free",
+      "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+      "title": "Is Cheese Gluten-Free?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:02.337Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T08:51:00Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-cheese-gluten-free.json",
+      "prototypePath": "stardust/prototypes/blogs-is-cheese-gluten-free-proposed.html",
+      "migratedPath": "stardust/migrated/blogs/is-cheese-gluten-free/index.html"
+    },
+    {
+      "slug": "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "url": "https://www.britannia.co.in/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "title": "Is Cheese Good for Kids?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:04.781Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T14:14:30Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-cheese-good-for-kids-a-quick-guide-for-parents.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents/index.html"
+    },
+    {
+      "slug": "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+      "url": "https://www.britannia.co.in/blogs/is-cheese-protein-or-fat-understanding-its-duality",
+      "title": "Is Cheese Protein Or Fat?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:08.897Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-cheese-protein-or-fat-understanding-its-duality.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-cheese-protein-or-fat-understanding-its-duality/index.html"
+    },
+    {
+      "slug": "blogs-is-cottage-cheese-the-same-as-paneer",
+      "url": "https://www.britannia.co.in/blogs/is-cottage-cheese-the-same-as-paneer",
+      "title": "Is Cottage Cheese the Same as Paneer?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:09.758Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-cottage-cheese-the-same-as-paneer.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-cottage-cheese-the-same-as-paneer/index.html"
+    },
+    {
+      "slug": "blogs-is-good-day-biscuit-vegetarian",
+      "url": "https://www.britannia.co.in/blogs/is-good-day-biscuit-vegetarian",
+      "title": "Is Britannia Good Day Biscuit Vegetarian or Not",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:12.109Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-good-day-biscuit-vegetarian.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-good-day-biscuit-vegetarian/index.html"
+    },
+    {
+      "slug": "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "url": "https://www.britannia.co.in/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "title": "Is Britannia Jim Jam Veg or Non-Veg?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:16.409Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/index.html"
+    },
+    {
+      "slug": "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "url": "https://www.britannia.co.in/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "title": "Is NutriChoice Biscuit Made of Maida?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:17.292Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients/index.html"
+    },
+    {
+      "slug": "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "url": "https://www.britannia.co.in/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "title": "Is Britannia NutriChoice High in Sugar Content",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:19.854Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/index.html"
+    },
+    {
+      "slug": "blogs-is-nutri-choice-made-without-all-purpose-flour",
+      "url": "https://www.britannia.co.in/blogs/is-nutri-choice-made-without-all-purpose-flour",
+      "title": "Is Britannia NutriChoice Made Without Maida Flour",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:23.387Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-made-without-all-purpose-flour.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-nutri-choice-made-without-all-purpose-flour/index.html"
+    },
+    {
+      "slug": "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "url": "https://www.britannia.co.in/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "title": "Is Britannia NutriChoice Sugar Free or Not?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:25.368Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite/index.html"
+    },
+    {
+      "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "url": "https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "title": "Easy Kids Lunch Ideas They’ll Love |",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:26.737Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/index.html"
+    },
+    {
+      "slug": "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "url": "https://www.britannia.co.in/blogs/tasty-little-bites-simple-kids-tiffin-ideas",
+      "title": "Tasty Little Bites: Simple Kids Tiffin Ideas",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:31.004Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-tasty-little-bites-simple-kids-tiffin-ideas.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/tasty-little-bites-simple-kids-tiffin-ideas/index.html"
+    },
+    {
+      "slug": "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "url": "https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:34.802Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-what-are-smart-snacks-and-why-your-choice-matters.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/what-are-smart-snacks-and-why-your-choice-matters/index.html"
+    },
+    {
+      "slug": "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "url": "https://www.britannia.co.in/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "title": "What Kind of Cheese Is Britannia The Laughing Cow Cheese?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:34.797Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese/index.html"
+    },
+    {
+      "slug": "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "url": "https://www.britannia.co.in/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "title": "What to Eat for Evening Snacks?",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:38.085Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas/index.html"
+    },
+    {
+      "slug": "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "url": "https://www.britannia.co.in/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "title": "Best Cheese for Sandwich: Guide to the Perfect Bite",
+      "type": "blog-post",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:41.818Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T15:44:15Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite/index.html"
+    },
+    {
+      "slug": "campaign-bourbon-it-season-2",
+      "url": "https://www.britannia.co.in/campaign/bourbon-it-season-2",
+      "title": "BourbonIT Season 2",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:43.347Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-bourbon-it-season-2.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/bourbon-it-season-2/index.html"
+    },
+    {
+      "slug": "campaign-britannia-a-eye",
+      "url": "https://www.britannia.co.in/campaign/britannia-a-eye",
+      "title": null,
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:44.066Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-britannia-a-eye.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/britannia-a-eye/index.html"
+    },
+    {
+      "slug": "campaign-britannia-snackinc",
+      "url": "https://www.britannia.co.in/campaign/britannia-snackinc",
+      "title": "Britannia Snackinc | Discover Delicious Snacking Innovations",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:47.678Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-britannia-snackinc.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/britannia-snackinc/index.html"
+    },
+    {
+      "slug": "campaign-cheese-it-up",
+      "url": "https://www.britannia.co.in/campaign/cheese-it-up",
+      "title": "Britannia's Cheese It Up! Your Hub for Cheesy Recipes and Tips",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:49.965Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T08:43:56Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-cheese-it-up.json",
+      "prototypePath": "stardust/prototypes/campaign-cheese-it-up-proposed.html",
+      "migratedPath": "stardust/migrated/campaign/cheese-it-up/index.html"
+    },
+    {
+      "slug": "campaign-har-pocket-ab-dustbin",
+      "url": "https://www.britannia.co.in/campaign/har-pocket-ab-dustbin",
+      "title": "Har Pocket Ab Dustbin | Britannia’s Sustainability Campaign",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:50.453Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-har-pocket-ab-dustbin.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/har-pocket-ab-dustbin/index.html"
+    },
+    {
+      "slug": "campaign-her-store",
+      "url": "https://www.britannia.co.in/campaign/her-store",
+      "title": "Her Store | Empowering Women Entrepreneurs with Britannia",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:53.606Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-her-store.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/her-store/index.html"
+    },
+    {
+      "slug": "campaign-nutri-plus",
+      "url": "https://www.britannia.co.in/campaign/nutri-plus",
+      "title": "Nutri Plus | Health & Wellness by Britannia NutriChoice",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:55.846Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-nutri-plus.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/nutri-plus/index.html"
+    },
+    {
+      "slug": "campaign-personalized-diet-charts-by-nutri-choice",
+      "url": "https://www.britannia.co.in/campaign/personalized-diet-charts-by-nutri-choice",
+      "title": "Personalized Diet Charts | NutriChoice’s Nutrition Plans",
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:56.971Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:58Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-personalized-diet-charts-by-nutri-choice.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/personalized-diet-charts-by-nutri-choice/index.html"
+    },
+    {
+      "slug": "campaign-wise-bite",
+      "url": "https://www.britannia.co.in/campaign/wise-bite",
+      "title": null,
+      "type": "campaign",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:43:59.405Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T10:54:07Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/campaign-wise-bite.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/campaign/wise-bite/index.html"
+    },
+    {
+      "slug": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "url": "https://www.britannia.co.in/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "type": "news-article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:44:02.226Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T11:52:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/index.html"
+    },
+    {
+      "slug": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "url": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "type": "news-article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:44:02.949Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-27T09:01:28Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.json",
+      "prototypePath": "stardust/prototypes/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable-proposed.html",
+      "migratedPath": "stardust/migrated/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable/index.html"
+    },
+    {
+      "slug": "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "url": "https://www.britannia.co.in/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "title": "Buy Healthy Snacks and Biscuits Online | Britannia",
+      "type": "news-article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-27T06:44:05.506Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-27T11:52:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-27T17:42:59Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-11-27T16:43:07Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blogs",
+        "outputPath": "blogs/index.html",
+        "slug": "blogs",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/impact",
+        "outputPath": "impact/index.html",
+        "slug": "impact",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us",
+        "outputPath": "about-us/index.html",
+        "slug": "about-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/careers",
+        "outputPath": "careers/index.html",
+        "slug": "careers",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/contact",
+        "outputPath": "contact/index.html",
+        "slug": "contact",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/do-not-litter",
+        "outputPath": "do-not-litter/index.html",
+        "slug": "do-not-litter",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/india-love-snacking",
+        "outputPath": "india-love-snacking/index.html",
+        "slug": "india-love-snacking",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/news-and-media",
+        "outputPath": "news-and-media/index.html",
+        "slug": "news-and-media",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/terms-of-use",
+        "outputPath": "terms-of-use/index.html",
+        "slug": "terms-of-use",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/the-snack-trap",
+        "outputPath": "the-snack-trap/index.html",
+        "slug": "the-snack-trap",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/what-is-it",
+        "outputPath": "what-is-it/index.html",
+        "slug": "what-is-it",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/wisebite",
+        "outputPath": "wisebite/index.html",
+        "slug": "wisebite",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/privacy-policy",
+        "outputPath": "privacy-policy/index.html",
+        "slug": "privacy-policy",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/disclaimer",
+        "outputPath": "disclaimer/index.html",
+        "slug": "disclaimer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/distributor",
+        "outputPath": "distributor/index.html",
+        "slug": "distributor",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/suppliers",
+        "outputPath": "suppliers/index.html",
+        "slug": "suppliers",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/50-50",
+        "outputPath": "product/50-50/index.html",
+        "slug": "product-50-50",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/biscafe",
+        "outputPath": "product/biscafe/index.html",
+        "slug": "product-biscafe",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/bourbon",
+        "outputPath": "product/bourbon/index.html",
+        "slug": "product-bourbon",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/cakes-fudge-it",
+        "outputPath": "product/cakes-fudge-it/index.html",
+        "slug": "product-cakes-fudge-it",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/cakes-layerz",
+        "outputPath": "product/cakes-layerz/index.html",
+        "slug": "product-cakes-layerz",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/dahi",
+        "outputPath": "product/dahi/index.html",
+        "slug": "product-dahi",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/dairy-cheese",
+        "outputPath": "product/dairy-cheese/index.html",
+        "slug": "product-dairy-cheese",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/dairy-whitener",
+        "outputPath": "product/dairy-whitener/index.html",
+        "slug": "product-dairy-whitener",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/gobbles",
+        "outputPath": "product/gobbles/index.html",
+        "slug": "product-gobbles",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/good-day",
+        "outputPath": "product/good-day/index.html",
+        "slug": "product-good-day",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/gourmet-breads",
+        "outputPath": "product/gourmet-breads/index.html",
+        "slug": "product-gourmet-breads",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/jim-jam",
+        "outputPath": "product/jim-jam/index.html",
+        "slug": "product-jim-jam",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/little-hearts",
+        "outputPath": "product/little-hearts/index.html",
+        "slug": "product-little-hearts",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/marie",
+        "outputPath": "product/marie/index.html",
+        "slug": "product-marie",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/milk-bikis",
+        "outputPath": "product/milk-bikis/index.html",
+        "slug": "product-milk-bikis",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/muffils",
+        "outputPath": "product/muffils/index.html",
+        "slug": "product-muffils",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/nice-time",
+        "outputPath": "product/nice-time/index.html",
+        "slug": "product-nice-time",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/nutrichoice",
+        "outputPath": "product/nutrichoice/index.html",
+        "slug": "product-nutrichoice",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/nuts-and-raisin",
+        "outputPath": "product/nuts-and-raisin/index.html",
+        "slug": "product-nuts-and-raisin",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/paneer",
+        "outputPath": "product/paneer/index.html",
+        "slug": "product-paneer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/pure-magic",
+        "outputPath": "product/pure-magic/index.html",
+        "slug": "product-pure-magic",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/roll-yo",
+        "outputPath": "product/roll-yo/index.html",
+        "slug": "product-roll-yo",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/tiffin-fun",
+        "outputPath": "product/tiffin-fun/index.html",
+        "slug": "product-tiffin-fun",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/tiger",
+        "outputPath": "product/tiger/index.html",
+        "slug": "product-tiger",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/toastearusk",
+        "outputPath": "product/toastearusk/index.html",
+        "slug": "product-toastearusk",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/treat",
+        "outputPath": "product/treat/index.html",
+        "slug": "product-treat",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/treat-creme-wafers",
+        "outputPath": "product/treat-creme-wafers/index.html",
+        "slug": "product-treat-creme-wafers",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/treat-croissant",
+        "outputPath": "product/treat-croissant/index.html",
+        "slug": "product-treat-croissant",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/veg-cake",
+        "outputPath": "product/veg-cake/index.html",
+        "slug": "product-veg-cake",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/wheat-flour-breads",
+        "outputPath": "product/wheat-flour-breads/index.html",
+        "slug": "product-wheat-flour-breads",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/white-bread",
+        "outputPath": "product/white-bread/index.html",
+        "slug": "product-white-bread",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/product/winkin-cow",
+        "outputPath": "product/winkin-cow/index.html",
+        "slug": "product-winkin-cow",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids",
+        "outputPath": "blogs/5-smart-indian-lunch-box-ideas-for-school-kids/index.html",
+        "slug": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+        "outputPath": "blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/index.html",
+        "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+        "outputPath": "blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth/index.html",
+        "slug": "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+        "outputPath": "blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/index.html",
+        "slug": "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+        "outputPath": "blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/index.html",
+        "slug": "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/cheese-vs-paneer-what-s-the-difference",
+        "outputPath": "blogs/cheese-vs-paneer-what-s-the-difference/index.html",
+        "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+        "outputPath": "blogs/cookies-vs-biscuits-what-s-the-real-difference/index.html",
+        "slug": "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know",
+        "outputPath": "blogs/do-biscuits-contain-eggs-here-is-what-you-should-know/index.html",
+        "slug": "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know",
+        "outputPath": "blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know/index.html",
+        "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+        "outputPath": "blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide/index.html",
+        "slug": "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/does-cheese-have-lactose-what-you-should-know",
+        "outputPath": "blogs/does-cheese-have-lactose-what-you-should-know/index.html",
+        "slug": "blogs-does-cheese-have-lactose-what-you-should-know",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+        "outputPath": "blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/index.html",
+        "slug": "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+        "outputPath": "blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/index.html",
+        "slug": "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+        "outputPath": "blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says/index.html",
+        "slug": "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+        "outputPath": "blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/index.html",
+        "slug": "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+        "outputPath": "blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian/index.html",
+        "slug": "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+        "outputPath": "blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/index.html",
+        "slug": "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+        "outputPath": "blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range/index.html",
+        "slug": "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+        "outputPath": "blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/index.html",
+        "slug": "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+        "outputPath": "blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/index.html",
+        "slug": "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+        "outputPath": "blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look/index.html",
+        "slug": "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth",
+        "outputPath": "blogs/is-britannia-rusk-better-than-bread-here-s-the-truth/index.html",
+        "slug": "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+        "outputPath": "blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know/index.html",
+        "slug": "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-cheese-gluten-free",
+        "outputPath": "blogs/is-cheese-gluten-free/index.html",
+        "slug": "blogs-is-cheese-gluten-free",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents",
+        "outputPath": "blogs/is-cheese-good-for-kids-a-quick-guide-for-parents/index.html",
+        "slug": "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-cheese-protein-or-fat-understanding-its-duality",
+        "outputPath": "blogs/is-cheese-protein-or-fat-understanding-its-duality/index.html",
+        "slug": "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-cottage-cheese-the-same-as-paneer",
+        "outputPath": "blogs/is-cottage-cheese-the-same-as-paneer/index.html",
+        "slug": "blogs-is-cottage-cheese-the-same-as-paneer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-good-day-biscuit-vegetarian",
+        "outputPath": "blogs/is-good-day-biscuit-vegetarian/index.html",
+        "slug": "blogs-is-good-day-biscuit-vegetarian",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+        "outputPath": "blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/index.html",
+        "slug": "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+        "outputPath": "blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients/index.html",
+        "slug": "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+        "outputPath": "blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/index.html",
+        "slug": "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-nutri-choice-made-without-all-purpose-flour",
+        "outputPath": "blogs/is-nutri-choice-made-without-all-purpose-flour/index.html",
+        "slug": "blogs-is-nutri-choice-made-without-all-purpose-flour",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+        "outputPath": "blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite/index.html",
+        "slug": "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+        "outputPath": "blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/index.html",
+        "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/tasty-little-bites-simple-kids-tiffin-ideas",
+        "outputPath": "blogs/tasty-little-bites-simple-kids-tiffin-ideas/index.html",
+        "slug": "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+        "outputPath": "blogs/what-are-smart-snacks-and-why-your-choice-matters/index.html",
+        "slug": "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+        "outputPath": "blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese/index.html",
+        "slug": "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+        "outputPath": "blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas/index.html",
+        "slug": "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+        "outputPath": "blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite/index.html",
+        "slug": "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/bourbon-it-season-2",
+        "outputPath": "campaign/bourbon-it-season-2/index.html",
+        "slug": "campaign-bourbon-it-season-2",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/britannia-a-eye",
+        "outputPath": "campaign/britannia-a-eye/index.html",
+        "slug": "campaign-britannia-a-eye",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/britannia-snackinc",
+        "outputPath": "campaign/britannia-snackinc/index.html",
+        "slug": "campaign-britannia-snackinc",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/cheese-it-up",
+        "outputPath": "campaign/cheese-it-up/index.html",
+        "slug": "campaign-cheese-it-up",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/har-pocket-ab-dustbin",
+        "outputPath": "campaign/har-pocket-ab-dustbin/index.html",
+        "slug": "campaign-har-pocket-ab-dustbin",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/her-store",
+        "outputPath": "campaign/her-store/index.html",
+        "slug": "campaign-her-store",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/nutri-plus",
+        "outputPath": "campaign/nutri-plus/index.html",
+        "slug": "campaign-nutri-plus",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/personalized-diet-charts-by-nutri-choice",
+        "outputPath": "campaign/personalized-diet-charts-by-nutri-choice/index.html",
+        "slug": "campaign-personalized-diet-charts-by-nutri-choice",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/campaign/wise-bite",
+        "outputPath": "campaign/wise-bite/index.html",
+        "slug": "campaign-wise-bite",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "outputPath": "article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/index.html",
+        "slug": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+        "outputPath": "article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable/index.html",
+        "slug": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+        "outputPath": "article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/index.html",
+        "slug": "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 1037,
+    "bundledAssets": [
+      "about-us.css",
+      "about-us.js",
+      "about-us/250x250_5d37dbf927.webp",
+      "about-us/Biscafe1_1_3c3f9f88a8.webp",
+      "about-us/Cakes_Category_1000x1000_17_08_2022_8b5cba6a2d.webp",
+      "about-us/Distinguished_Executive_at_the_Desk_fc4ee0218d.webp",
+      "about-us/Dr_YSP_Thorat_de56393ebf.webp",
+      "about-us/Executive_Portrait_at_a_Polished_Desk_627f8c2b54.webp",
+      "about-us/IMG_20260804_WA_0013_8b7a9af91f.webp",
+      "about-us/Image_394_978c80d830.webp",
+      "about-us/Image_422_dd5681eb2b.webp",
+      "about-us/Little_Heart_1_8343782808.webp",
+      "about-us/Milk_Bikis_1000x1000_22_08_2022_2_3_188c7b799f.webp",
+      "about-us/Mr_Ajay_Shah_9070eb70a5.webp",
+      "about-us/Mr_Jeh_Wadia_1_67460a5db8.webp",
+      "about-us/Nouveau_Logo_Bel_5e4133186c.webp",
+      "about-us/Premium_rusk_1_3780f8189a.webp",
+      "about-us/Professional_Portrait_in_Navy_Suit_76fa10cbf0.webp",
+      "about-us/Untitled_design_2_ee1b93b49f.webp",
+      "about-us/Untitled_design_55_9715f45325.png",
+      "about-us/Venkat_black_bg_751a7445e8.webp",
+      "about-us/Wafers_1000x1000_16_08_2022_564bbe9a4a.webp",
+      "about-us/Warm_Professional_Portrait_at_White_Table_d1093a0290.webp",
+      "about-us/Winkin_Cow_Thick_Shake_Clubbed_Shot_min_b9aabab177.webp",
+      "about-us/cropped_director_95b3000b41.webp",
+      "about-us/cup.svg",
+      "about-us/logo_1984fa7e51.svg",
+      "about-us/milestone_1892_6146c39442.webp",
+      "about-us/pillar-leaf-1.png",
+      "about-us/pillar-leaf-2.png",
+      "about-us/shutterstock_2136544011_1_434d3aefde.webp",
+      "about-us/shutterstock_383183104_1_1_956b4d99a4.webp",
+      "about-us/shutterstock_600903620_1_1_b572426612.webp",
+      "angle-left.svg",
+      "angle-right.svg",
+      "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.css",
+      "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.js",
+      "article/facebook.svg",
+      "article/image_3596cc5d29.png",
+      "article/image_547285abd5.png",
+      "article/image_75eb945138.png",
+      "article/image_7621e22c77.png",
+      "article/image_87f9b909a9.png",
+      "article/image_a6e82b1ea8.png",
+      "article/link.svg",
+      "article/linkedin.svg",
+      "article/share-2.svg",
+      "article/twitter.svg",
+      "article/whatsapp.svg",
+      "blog/100_per_veg_76b57fd172.png",
+      "blog/1_bb53af72af.webp",
+      "blog/2_675100ccca.webp",
+      "blog/5050_Maska_8c7fd48a66.png",
+      "blog/5050_Sweet_1f99df48bd.png",
+      "blog/5050_potazos_e839390d44.png",
+      "blog/6927_ZERO_Maida_Whole_Wheat_Bread_450g_T_and_T_3_D_FOP_60d582a6b6.png",
+      "blog/AW_1981_96115_Atta_Bread_With_Caremel_400g_LR_T_and_T_FOP_f87ea6dc59.png",
+      "blog/Asset_1_4_15e781acab.png",
+      "blog/Asset_1_5_702da91eb6.png",
+      "blog/Atta_Kulcha_Bread_250g_North_3_D_FOP_ce74aa1053.png",
+      "blog/Bri_Cheese_Slices_200g_3a28116e01.png",
+      "blog/Brown_Bread_400g_T_and_T_3_D_FOP_0936c309ad.png",
+      "blog/Cheese_Blocks_200g_42546fd41f.png",
+      "blog/Cheese_Cubes_200g_e307b8e17b.png",
+      "blog/Cheese_Traingles_120g_AW_03_02_2025_FOP_d7c7c5e437.png",
+      "blog/Creame_Richness_7b4cd1d2a4.webp",
+      "blog/Creamy_Cheese_Sachets_150g_c3b9e40934.png",
+      "blog/Earth_7eab3b614a.png",
+      "blog/Frame_1_73ebfd44d8.webp",
+      "blog/Frame_1_d62867b478.webp",
+      "blog/Frame_2147225838_converted_ff2a013843_2c370c1399.webp",
+      "blog/Frame_2147225839_1_converted_2ec9a4b44c_d1f757af24.webp",
+      "blog/Frame_2147225845_converted_afdad9318a.webp",
+      "blog/Frame_2147225846_converted_51b90ddeec.webp",
+      "blog/Frame_2147225848_converted_adcf948653.webp",
+      "blog/Frame_2147225849_1_4d3030fd4b.webp",
+      "blog/Frame_2147225849_2_1_fc792ec7c4.webp",
+      "blog/Frame_2147225849_2_f75a2122fc.webp",
+      "blog/Frame_2147225849_859b4660f5.webp",
+      "blog/Frame_2147225850_4_ce50ba2006.png",
+      "blog/Frame_2147225851_167ad2ba40.webp",
+      "blog/Frame_2147225852_5e349ccac8.webp",
+      "blog/Frame_2147225867_3_9cd340980b.png",
+      "blog/Frame_22_29b163edc9.webp",
+      "blog/Frame_23_deb2f7f5b7.webp",
+      "blog/Frame_24_bbd9d6bcf5.webp",
+      "blog/Frame_25_bbf096112e.webp",
+      "blog/Frame_26_3732c6a861.webp",
+      "blog/Frame_27_2e1ce4ad82.webp",
+      "blog/Frame_28_8b1cf5cff9.webp",
+      "blog/Frame_29_1e1a925fe3.webp",
+      "blog/Frame_2_eb3a2c36e1.webp",
+      "blog/Frame_30_2a9527f045.webp",
+      "blog/Frame_31_3cecab03e8.webp",
+      "blog/Frame_39_ca1648b0c2.webp",
+      "blog/Frame_3_c15dadc942.webp",
+      "blog/Frame_40_486bbedbf3.webp",
+      "blog/Frame_42_0d2c8f16f8.webp",
+      "blog/Frame_46_5fb0d4aaca.webp",
+      "blog/Frame_47_30229d6303.webp",
+      "blog/Frame_4_eca7cd79c8.webp",
+      "blog/Frame_4_eedf830752.webp",
+      "blog/Frame_55_e4b18389db.webp",
+      "blog/Frame_5_cf5c6fe9ba.webp",
+      "blog/Frame_60_3a7967b54b.webp",
+      "blog/Frame_61_c52ff0656b.webp",
+      "blog/Frame_61bfa8d853.webp",
+      "blog/Frame_62_0827ee5b19.webp",
+      "blog/Frame_6_6b7c6597eb.webp",
+      "blog/Frame_6_bd0d4cdf4a.webp",
+      "blog/Frame_7_664cd5ea74.webp",
+      "blog/Good_Day_Chunkies_removebg_preview_dbc2f71171.png",
+      "blog/Goodness_of_Cow_Milk_3c0c02a644.webp",
+      "blog/Goodness_of_wheat_b1fcbbe87c.png",
+      "blog/Group_180bc91924.webp",
+      "blog/Group_1_4908662f27.webp",
+      "blog/Group_25_51629aead9.webp",
+      "blog/Group_26_be43b07a5f.webp",
+      "blog/Group_2_8531d2291b.webp",
+      "blog/Group_30_bf2eb0e688.webp",
+      "blog/Group_3_28dc1cb140.webp",
+      "blog/Group_4_c1e7aae3d1.webp",
+      "blog/Group_68_0bb4143468.png",
+      "blog/Jim_Jam_Pops_c8ae89e7b7.jpg",
+      "blog/LH_New_Pack_1_62ac87e359.jpg",
+      "blog/MM_4bb7470c74.png",
+      "blog/MM_7fdb292dd1.png",
+      "blog/MM_Choco_Chip_4bc5851493.png",
+      "blog/MM_Choco_Chip_Whole_Wheat_Atta_copy_30275772f7.png",
+      "blog/MM_Nuts_copy_c965618350.png",
+      "blog/M_Britannia_Butter_2dca5ab219.png",
+      "blog/M_Britannia_Cheese_dd824152b6.png",
+      "blog/M_Britannia_Chocolate_4608e6c356.png",
+      "blog/M_Britannia_Chocolate_e57ddc478f.png",
+      "blog/M_Britannia_Kasuri_Methi_1881d9a30c.png",
+      "blog/M_Britannia_Kasuri_Methi_86250b8e2a.png",
+      "blog/M_Britannia_Milk_0a34e03981.png",
+      "blog/M_Britannia_Milk_1b56b6299f.png",
+      "blog/M_Britannia_Milk_2_492cde8d38.png",
+      "blog/M_Britannia_No_Trans_Fat_02c76d057d.png",
+      "blog/M_Britannia_No_Trans_Fat_1_3a27d9cd00.png",
+      "blog/M_Britannia_No_Trans_Fat_3_78fa54514f.png",
+      "blog/M_Britannia_No_Trans_Fat_675ada4705.png",
+      "blog/M_Britannia_No_Trans_Fat_7628c6de23.png",
+      "blog/M_Britannia_Vanilla_2_2e2b37061b.png",
+      "blog/M_Britannia_Vanilla_2e79f2e73f.png",
+      "blog/M_Britannia_Vanilla_3_c2bbfadb40.png",
+      "blog/M_Britannia_Vitamins_Minerals_3_905ae8800c.png",
+      "blog/M_Britannia_Vitamins_Minerals_5_beb6cd2780.png",
+      "blog/M_Britannia_Vitamins_Minerals_7549e28b87.png",
+      "blog/Marie_Marie_Gold_Pack_63a738e5fc.png",
+      "blog/Multi_Grain_Bread_450g_Without_Caramel_T_and_T_3_D_FOP_b95843d9e8.png",
+      "blog/Nutri_Choice_Cream_Cracker_a47c6b38ad.png",
+      "blog/Nutri_Choice_Oat_Cookie_Pack_d84788d041.png",
+      "blog/Nutri_Choice_Oats_Milk_Almond_Pack_0289e9db60.png",
+      "blog/Nutri_Choice_Ragi_Cookie_Pack_af2b850f17.png",
+      "blog/Nutri_Choice_Thin_Arrow_f53ed095fa.png",
+      "blog/Nutri_Choice_Zero_558f174502.png",
+      "blog/Nutrichoice_5_grain_digestive_packshot_thumb_9577f1bb20.jpg",
+      "blog/Paneer_Pack_945b8641f1.png",
+      "blog/Pav_250g_6pcs_Impulse_Sealing_3_D_FOP_1ae34546b6.png",
+      "blog/Pizza_Cheese_Diced_Blend_1kg_681b0c3785.png",
+      "blog/Pure_Magic_PM_Choco_Pack_f837fe0f74.png",
+      "blog/Roll_Yo_Swiss_Roll_Choco_Pack_301af80367.png",
+      "blog/Source_Of_Protein_7e6a9d1b4c.webp",
+      "blog/Treat_Creme_Wafers_Cheese_Pack_9db11fb7e1.png",
+      "blog/Untitled_design_1_2a6eef5d64.png",
+      "blog/Untitled_design_2_6ee1be83c2.webp",
+      "blog/Untitled_design_2_d0da19ca43.webp",
+      "blog/Untitled_design_3_d40dd9df1c.webp",
+      "blog/Untitled_design_3b582f0ba2.webp",
+      "blog/Untitled_design_57_e2ee71476b.png",
+      "blog/Untitled_design_5_d8a2493818.webp",
+      "blog/Winkin_Cow_Winkin_Shake_Vanilla_Pack_New_97142558b5.jpg",
+      "blog/bg_texture.svg",
+      "blog/bike_count_4560df63f9.webp",
+      "blog/bread_pizza_94193d47f8.webp",
+      "blog/britannia_processed_cream_cheese_180g_3e4a77a223.webp",
+      "blog/cheese_cubes_sandwich_6cecac6d7f.webp",
+      "blog/cheese_sandwich_34ee2049c8.webp",
+      "blog/cheesy_sandwich_80b331c0ff.webp",
+      "blog/chocolust_9bfd521ca5.png",
+      "blog/contains_egg_e8c029fc60.png",
+      "blog/dropDown-arrow.webp",
+      "blog/french_toast_6175773a06.webp",
+      "blog/garlic_bread_5cd77eb4eb.webp",
+      "blog/image_10_40bd87debd.webp",
+      "blog/image_11_609a56673a.webp",
+      "blog/image_12_1_converted_62c8aebbba.webp",
+      "blog/image_12_77fa6cbc54.webp",
+      "blog/image_13_1_aae6517443_converted_18a98980b3.webp",
+      "blog/image_13_e34ffea474.webp",
+      "blog/image_14_115e2aeea9_converted_8f18e0e00a.webp",
+      "blog/image_14_1_369111d8e9.png",
+      "blog/image_14_5b35762699.webp",
+      "blog/image_15_165ab50d46.webp",
+      "blog/image_15_1_converted_f66e65ba3a_504817e4ba.webp",
+      "blog/image_16_867e89ee49.webp",
+      "blog/image_16_d91220fb2e_converted_87e3a34581.webp",
+      "blog/image_17_1_converted_bdbda4e74a.webp",
+      "blog/image_17_5911fb0855.webp",
+      "blog/image_18_1_7fb2fc9e60_converted_ceaf80374d.webp",
+      "blog/image_18_1fd565b334_converted_e3e2cec1fd.webp",
+      "blog/image_18_2_converted_9f7271d96a_993b4a1b41.webp",
+      "blog/image_18_3_converted_e8745fc856_145ff29cbf.webp",
+      "blog/image_18_5836558ea9.webp",
+      "blog/image_18_converted_3ad23756d4.webp",
+      "blog/image_19_2_011475816d_converted_f40a8e2be1.webp",
+      "blog/image_19_3_converted_1_24b401b35c_06f8f0654c.webp",
+      "blog/image_19_641c0a44ab_converted_356643986e.webp",
+      "blog/image_19_826e53d236.webp",
+      "blog/image_1_b2b000625e.webp",
+      "blog/image_1_d474e5785a.webp",
+      "blog/image_20_3_e4bd9f64e9_converted_4a68651240.webp",
+      "blog/image_20_4_converted_ac5aebbe8e_0e3a7d3fb0.webp",
+      "blog/image_20_9fe6af8e4a.webp",
+      "blog/image_21_5562074ea6.webp",
+      "blog/image_22_converted_8cb6a8d9f7_b047bb3b5c.webp",
+      "blog/image_22_e8ec159606.webp",
+      "blog/image_23_1_converted_f1c212c789_37cb71bb60.webp",
+      "blog/image_23_c19de2b178.webp",
+      "blog/image_23_converted_f2d85ce0c5_0d18411754.webp",
+      "blog/image_25_1_converted_4c33702dbe_d8b74fd505.webp",
+      "blog/image_25_2_converted_7410f2b689_1f9bcdecd1.webp",
+      "blog/image_25_converted_d4c8d85a6f_c2242cba97.webp",
+      "blog/image_26_converted_35390d8cb3_6d89a77385.webp",
+      "blog/image_27_1_converted_4889cf9f81_34eb75aac9.webp",
+      "blog/image_27_2_converted_b73defba0a_57d5928a18.webp",
+      "blog/image_27_converted_7c5eed887a_548a13118a.webp",
+      "blog/image_28_converted_0f5f0c8d49_1405028827.webp",
+      "blog/image_29_1_92d57c541e.png",
+      "blog/image_29_converted_6fb1ae6972.webp",
+      "blog/image_29_f722cc133b.png",
+      "blog/image_2_12df6eacb3.webp",
+      "blog/image_2_2e6b435a08.webp",
+      "blog/image_30_3bb763ede2.webp",
+      "blog/image_31_1_4ba2a0cf6f.png",
+      "blog/image_3_0297cc9260.webp",
+      "blog/image_3_a7d6c58619.webp",
+      "blog/image_4_2a23c81f9c.webp",
+      "blog/image_4_2ef7ae9088.webp",
+      "blog/image_5_0273c6cfc4.webp",
+      "blog/image_5_6b5a25d701.webp",
+      "blog/image_6_56b137b7a9.webp",
+      "blog/image_6_cea435351c.webp",
+      "blog/image_7_3ea63e4895.webp",
+      "blog/image_7_4a83f3a675.webp",
+      "blog/image_8_9e29c0a177.webp",
+      "blog/image_8_e6edfcc221.webp",
+      "blog/image_9_db80caeb36.webp",
+      "blog/image_ebd3e5f6b2.webp",
+      "blog/image_f9b017c1ab.webp",
+      "blog/inside_a_packet_0fa0ae7903.webp",
+      "blog/large_Frame_1_73ebfd44d8.webp",
+      "blog/large_Frame_2_eb3a2c36e1.webp",
+      "blog/medium_Frame_1_73ebfd44d8.webp",
+      "blog/medium_Frame_2_eb3a2c36e1.webp",
+      "blog/mm_Diabetic_Friendly_91347f8286.png",
+      "blog/mm_Diabetic_Friendly_9dfd569aa2.png",
+      "blog/nutrichoice_biscuit_banner_6a82d92b93.webp",
+      "blog/nutrichoice_contain_salt_e3cef27c9a.webp",
+      "blog/nutrichoice_cookies_ce6b80b162.webp",
+      "blog/nutrichoice_oats_best_choice_ad84b48dd9.webp",
+      "blog/ragi_cookies_e196cef366.jpg",
+      "blog/small_Frame_1_73ebfd44d8.webp",
+      "blog/small_Frame_2_eb3a2c36e1.webp",
+      "blog/thumbnail_Frame_1_73ebfd44d8.webp",
+      "blog/thumbnail_Frame_2_eb3a2c36e1.webp",
+      "blog/veg_06eff21df5.png",
+      "blog/veg_1e95519a8e.png",
+      "blog/veg_671785b0c8.png",
+      "blog/veg_712b8663a6.png",
+      "blog/veg_icon.svg",
+      "blog/veg_sign_5a154f1991.png",
+      "blog/wb_logo.svg",
+      "blog/wholewheatbig_0f68094c56.png",
+      "blogs-is-cheese-gluten-free.css",
+      "blogs.css",
+      "blogs/Frame_0a1085f329.webp",
+      "blogs/Frame_1_ebd7c0c804.webp",
+      "blogs/Frame_2147225850_1_ee962be672.webp",
+      "blogs/Frame_2147225865_8_3ec154ebe4.webp",
+      "blogs/Frame_2147225873_7_fcbe8e5d1d.webp",
+      "blogs/Frame_2147225873_8_5feddc924a.webp",
+      "blogs/Frame_2147225873_9_5a8afa4f5f.webp",
+      "blogs/Frame_66_3933d4b007.webp",
+      "blogs/Frame_68_0dc07901eb.webp",
+      "blogs/Frame_70_b063bc81e4.webp",
+      "blogs/a28423ebe61a6f570f586a716c6a25ffb659e3f0_fd36daa53d.webp",
+      "blogs/add_cheese_to_diet_e08dd11093.png",
+      "blogs/add_cheese_to_diet_image_b2d413bd18.png",
+      "blogs/consuming_cheese_while_eating_smarter_478fa9abbe.png",
+      "blogs/element.svg",
+      "blogs/hero_bg.svg",
+      "blogs/hero_bg_mobile.svg",
+      "blogs/processed_cheese_05369a139e.png",
+      "campaign-bourbon-it-season-2/bourbon_season_two_f3b7a3423a.webp",
+      "campaign-britannia-a-eye/Britannia_A_Eye_7086a90093.webp",
+      "campaign-britannia-snackinc/900x500_Britannia_Image_22nd_e229376400.webp",
+      "campaign-cheese-it-up.css",
+      "campaign-cheese-it-up/BTLC_Initiatives_1_1_251eec76e2_252365bddc.webp",
+      "campaign-her-store/Her_Store_2_f29a7557c2.webp",
+      "campaign-personalized-diet-charts-by-nutri-choice/Container_3_ee17aa8493.webp",
+      "campaign-wise-bite/Header_Banner_aad214b233.webp",
+      "canon/assets/GlobalIcon.svg",
+      "canon/assets/angle-left.svg",
+      "canon/assets/angle-right-red.svg",
+      "canon/assets/angle-right.svg",
+      "canon/assets/arrow-right.svg",
+      "canon/assets/back-to-top-bg.svg",
+      "canon/assets/britannia-logo.png",
+      "canon/assets/campaignButton.svg",
+      "canon/assets/facebook_1630e87315_9f3e152171.svg",
+      "canon/assets/favicon.ico",
+      "canon/assets/humburger.svg",
+      "canon/assets/instagram_f62a8e8548_9b002b98a0.svg",
+      "canon/assets/linkedin_1fdbd0007b_a668639b24.svg",
+      "canon/assets/linkto.svg",
+      "canon/assets/little-heart-duo.png",
+      "canon/assets/logo.svg",
+      "canon/assets/products/1041_x_484_Choco_01e91a6a6f.webp",
+      "canon/assets/products/3_258cec513f.webp",
+      "canon/assets/products/5050_Sweet_1f99df48bd.webp",
+      "canon/assets/products/6927_ZERO_Maida_Whole_Wheat_Bread_450g_T_and_T_3_D_FOP_60d582a6b6.webp",
+      "canon/assets/products/Biscafe_Pack_588093b453.webp",
+      "canon/assets/products/Bourbon_thumbnail_ce29ecbf66.webp",
+      "canon/assets/products/Bri_Cheese_Slices_200g_3a28116e01.webp",
+      "canon/assets/products/Come_Alive_Daily_Fresh_Dahi_Pack_c6d6cbca7b.webp",
+      "canon/assets/products/Fruit_Bun_70g_Lam_Roll_250x290mm_3_D_FOP_719559994d.webp",
+      "canon/assets/products/Fudge_It_Pack_8e163dcbef.webp",
+      "canon/assets/products/Ghee_Hi_Aroma_Pouch_20_Pack_8c30a7e112.webp",
+      "canon/assets/products/Gobbles_Choco_Pack_6887befb99.webp",
+      "canon/assets/products/Jim_Jam_Pops_c8ae89e7b7.webp",
+      "canon/assets/products/LH_New_Pack_1_62ac87e359.webp",
+      "canon/assets/products/Layered_Cake_Orange_Pack_c0c4bc03e7.webp",
+      "canon/assets/products/Marie_Marie_Gold_Pack_63a738e5fc.webp",
+      "canon/assets/products/Milk_Bikis_e8d2d3c4ff.webp",
+      "canon/assets/products/Muffils_Strawberry_Pack_188bdf6083.webp",
+      "canon/assets/products/Nice_time_Pack_d152ade9fe.webp",
+      "canon/assets/products/Nut_And_Raisin_Pack_76bc6d0c32.webp",
+      "canon/assets/products/Paneer_Pack_945b8641f1.webp",
+      "canon/assets/products/Roll_Yo_Choco_Vanilla_Swiss_Roll_Pack_17db7972d0.webp",
+      "canon/assets/products/Tiffin_Cake_Pack_a5ae4dc929.webp",
+      "canon/assets/products/Tiger_Kreemz_Krunch_Choco_Chips_Pack_88614e034b.webp",
+      "canon/assets/products/Time_Pass_TP_Groovy_Chips_Masala_Pack_59848be2e2.webp",
+      "canon/assets/products/Treat_Croissant_Cocoa_47_Pack_85184e07f4.webp",
+      "canon/assets/products/Treat_Treat_Fruit_Cream_Orange_Pack_de8f06a186.webp",
+      "canon/assets/products/Untitled_design_2_6ee1be83c2.webp",
+      "canon/assets/products/Untitled_design_3_fa0b9c884d.webp",
+      "canon/assets/products/Untitled_design_57_e2ee71476b.webp",
+      "canon/assets/products/Winkin_Cow_Winkin_Shake_Strawberry_Pack_new_86a255fcda.webp",
+      "canon/assets/products/chocolust_9bfd521ca5.webp",
+      "canon/assets/search-white.svg",
+      "canon/assets/search.svg",
+      "canon/assets/select-icon-dark.svg",
+      "canon/assets/twitter_46a38eab55_c0d17d8d5c.svg",
+      "canon/assets/youtube_c3f02620c9_1abf92b884.svg",
+      "canon/canon.css",
+      "canon/canon.js",
+      "canon/fonts/Chaloops.woff2",
+      "canon/fonts/Raleway-Bold.woff2",
+      "canon/fonts/Raleway-Regular.woff2",
+      "canon/fonts/Tanker-Regular.woff2",
+      "canon/fonts/WorkSans-Bold.woff2",
+      "canon/fonts/WorkSans-Light.woff2",
+      "canon/fonts/WorkSans-Medium.woff2",
+      "canon/fonts/WorkSans-Regular.woff2",
+      "canon/fonts/WorkSans-SemiBold.woff2",
+      "careers.css",
+      "careers.js",
+      "careers/64953402_348880476009490_1173637149782704128_n_d0af2a64d1.webp",
+      "careers/Britannia_R_and_D_376_3c0fe502b8.webp",
+      "careers/Creating_1_1_1a1b7f3fa1.webp",
+      "careers/IMG_20190605_WA_0020_b1dcbb4e53_1_9c5cc8d08c.webp",
+      "careers/IMG_20190607_WA_0052_e4f469c983.webp",
+      "careers/Igniting_1_1_acd4e7afb3.webp",
+      "careers/Inviting_1_1_0fdc1d6247.webp",
+      "careers/Party_22_08_2022_2_1_2a1c4d21cc.webp",
+      "careers/Respecting_1_d209df0555.webp",
+      "careers/Screenshot_2022_09_15_at_12_42_58_PM_c1d861f3f9.webp",
+      "careers/Screenshot_2022_09_15_at_2_20_43_PM_ee7d542044.webp",
+      "careers/Screenshot_2022_09_15_at_3_07_21_PM_c34b1596d7.webp",
+      "careers/Screenshot_2022_09_15_at_4_00_32_PM_88c9da914d.webp",
+      "careers/Testimonial_1_349e041404.webp",
+      "careers/The_Big_Ting_a2a6f70368.webp",
+      "careers/plus.svg",
+      "careers/shutterstock_1715071423_1_1ed513a6fd.webp",
+      "careers/shutterstock_2066562635_1_5bddb19d79.webp",
+      "careers/unnamed_b871179542.webp",
+      "contact.css",
+      "contact.js",
+      "contact/feedback-48.png",
+      "contact/feedback-96.png",
+      "contact/international-business-48.png",
+      "contact/international-business-96.png",
+      "contact/ouroffice-48.png",
+      "contact/ouroffice-96.png",
+      "distributor.css",
+      "distributor.js",
+      "do-not-litter.css",
+      "do-not-litter.js",
+      "do-not-litter/brit-logo.svg",
+      "do-not-litter/dustbin-section.svg",
+      "do-not-litter/hero-banner.svg",
+      "do-not-litter/join-mission-btn.svg",
+      "do-not-litter/lottie.min.js",
+      "do-not-litter/pledge-btn.svg",
+      "do-not-litter/pocket-mobile.svg",
+      "do-not-litter/pocket.svg",
+      "impact.css",
+      "impact.js",
+      "impact/ESG_73e086a3c2.webp",
+      "impact/FINAL_1_d939a86261.webp",
+      "impact/Factory_1_c236724d29.webp",
+      "impact/Nutri_Choice_1000x1000_18_08_2022_5899b0e4c7.webp",
+      "impact/Organic_food_1_f6b0bf35bf.webp",
+      "impact/angle-down.svg",
+      "impact/pillar-leaf-1.png",
+      "impact/pillar-leaf-2.png",
+      "impact/shutterstock_1008530026_1_2_beaeb9bb2d.webp",
+      "impact/shutterstock_1732057171_1_b61c7aaad7.webp",
+      "impact/shutterstock_2082745618_1_6fc53ec99c.webp",
+      "impact/shutterstock_727265005_1_ea15d3b193.webp",
+      "index.css",
+      "index/1_Artboard_3x_12_79d5c0e27c.webp",
+      "index/5050_Sweet_Style_91f9dc3ce3.png",
+      "index/Banner_1_1440_x_768_px_34b5c16b6a.webp",
+      "index/Banner_1_428_x_822_px_8be420efa9.webp",
+      "index/Banner_2_1440_x_768_px_07deb839f1.webp",
+      "index/Banner_2_428_x_822_px_dcdbd32d60.webp",
+      "index/Banner_3_1440_x_768_px_eb2824f90c.webp",
+      "index/Banner_3_428_x_822_px_9610745f26.webp",
+      "index/Britannia_Good_Day_Butter_Cookies_Pack_5e64e7986d.png",
+      "index/Creating_1_1_e905504728_converted_0e63a70a92.webp",
+      "index/Good_Day_Chocochip_509caec02a_converted_e32ee4f9f1.webp",
+      "index/Igniting_1_1_acd4e7afb3_converted_ba5d9fb1f8.webp",
+      "index/Inviting_1_1_0fdc1d6247_converted_187fbb0064.webp",
+      "index/Jim_Jam_Pops_Style_0fc1226ec6.png",
+      "index/Marie_Gold_ba9a053ec6.jpg",
+      "index/Milk_Bikis_Style_2b410c958c.png",
+      "index/Respecting_1_2e2db62bcc_converted_63ae89bd4d.webp",
+      "index/Tiger_Kreemz_Krunch_Choco_Chips_d317885019.jpg",
+      "index/campaign-bourbon-it-season-2.webp",
+      "index/campaign-britannia-a-eye.webp",
+      "index/campaign-britannia-snackinc.webp",
+      "index/campaign-cheese-it-up.webp",
+      "index/campaign-har-pocket-ab-dustbin.webp",
+      "index/campaign-her-store.webp",
+      "index/campaign-nutri-plus.webp",
+      "index/campaign-personalized-diet-charts-by-nutri-choice.webp",
+      "index/campaign-wise-bite.webp",
+      "index/images_50_50_MC.png",
+      "index/news-0.webp",
+      "index/news-1.webp",
+      "index/news-2.webp",
+      "index/news-3.webp",
+      "index/news-4.webp",
+      "index/news-5.webp",
+      "india-love-snacking.css",
+      "news-and-media.css",
+      "news-and-media.js",
+      "news-and-media/1790248595088_05d816c1cf.webp",
+      "news-and-media/Bourbon_Modak_1790006698933_d_56c8dcbacf.webp",
+      "news-and-media/Britannia_Article_800x450_3e62257dfd.webp",
+      "news-and-media/Screenshot_2026_10_02_000145_6888d34905.webp",
+      "news-and-media/Screenshot_2026_10_02_000630_90f5fc23cb.webp",
+      "news-and-media/britannia_2026_09_09_15_47_16_2707be8e02.webp",
+      "news-and-media/britannia_2026_09_25_17_50_08_d03322d4e0.webp",
+      "news-and-media/df0abfdf5f6b0a166b558e9f8917d1e8_7d9d173230.webp",
+      "news-and-media/press-releases.svg",
+      "news-and-media/web_Banner_03_1_51244232ff.webp",
+      "privacy-policy.css",
+      "product-50-50/5050_Golmaal_Butter_Garlic_removebg_preview_a242009da8.png",
+      "product-50-50/5050_Golmaal_Top_Buttery_Bites_removebg_preview_c7fd04d017.png",
+      "product-50-50/5050_Maska_Style_6996074d77.png",
+      "product-50-50/5050_potazos_Style_7dcce395e0.png",
+      "product-50-50/50_50_Revise_Stew_2_ec718158cf.mp4",
+      "product-50-50/Bourbon_thumbnail_ce29ecbf66.jpg",
+      "product-50-50/Facebook_New_ba9fbd07f0.svg",
+      "product-50-50/Flipkart_logo_735add12c9.png",
+      "product-50-50/Insta_New_44793a4289.svg",
+      "product-50-50/Twitter_New_d1b847ef4d.svg",
+      "product-50-50/Untitled_design_3_d40dd9df1c.webp",
+      "product-50-50/Untitled_design_57_e2ee71476b.png",
+      "product-50-50/Youtube_New_44d43d789b.svg",
+      "product-50-50/bb_logo_9f314f9ac0.svg",
+      "product-50-50/blinkit_ab4d562826.webp",
+      "product-50-50/large_5050_Golmaal_e98b590b78.png",
+      "product-50-50/large_5050_Jeera_851f4f8efc.png",
+      "product-50-50/large_5050_Maska_8c7fd48a66.png",
+      "product-50-50/large_5050_Sweet_1f99df48bd.png",
+      "product-50-50/large_5050_Timepass_5bc31fee57.png",
+      "product-50-50/large_5050_Top_5f2504f2db.png",
+      "product-50-50/large_5050_potazos_e839390d44.png",
+      "product-50-50/large_50_50_Maska_Chaska_765e34455f.png",
+      "product-50-50/large_50_50_Potazos_32c9c4a964.png",
+      "product-50-50/small_M_Britannia_Kasuri_Methi_1881d9a30c.png",
+      "product-50-50/small_veg_671785b0c8.png",
+      "product-biscafe/5050_potazos_e839390d44.png",
+      "product-biscafe/Biscafe_bb4546d786.jpg",
+      "product-biscafe/Facebook_New_ba9fbd07f0.svg",
+      "product-biscafe/Insta_New_44793a4289.svg",
+      "product-biscafe/Twitter_New_d1b847ef4d.svg",
+      "product-biscafe/Youtube_New_44d43d789b.svg",
+      "product-biscafe/bb_logo_9f314f9ac0.svg",
+      "product-biscafe/biscafe4-dfa7b78f8e.mp4",
+      "product-biscafe/biscafe_english_video_thumbnail_5a4cfe02c1.jpeg",
+      "product-biscafe/biscafe_tamil_video_thumbnail_152dd62a0d.jpg",
+      "product-biscafe/blinkit_ab4d562826.webp",
+      "product-biscafe/large_Biscafe_Variant_a3e3c08b9e.png",
+      "product-biscafe/small_M_Britannia_Coffee_Beans_3552c39159.png",
+      "product-biscafe/small_veg_4e2c54167d.png",
+      "product-bourbon/Facebook_New_ba9fbd07f0.svg",
+      "product-bourbon/Insta_New_44793a4289.svg",
+      "product-bourbon/Introducing_the_All_New_Original_Britannia_Bourbon_It_s_Chocolate_Chocolate_Chocolate_HINDI_0_28_screenshot11_9fb018a506.png",
+      "product-bourbon/Jim_Jam_Pops_c8ae89e7b7.jpg",
+      "product-bourbon/Milk_Bikis_e8d2d3c4ff.png",
+      "product-bourbon/Picture1_51904187a0.jpg",
+      "product-bourbon/Twitter_New_d1b847ef4d.svg",
+      "product-bourbon/Youtube_New_44d43d789b.svg",
+      "product-bourbon/bb_logo_9f314f9ac0.svg",
+      "product-bourbon/biscuit_a191d1dbec.png",
+      "product-bourbon/blinkit_ab4d562826.webp",
+      "product-bourbon/large_Bourbon_049b73d9a5.png",
+      "product-bourbon/large_Bourbon_Drool_77a99aa3e6.jpg",
+      "product-bourbon/small_M_Britannia_Chocolate_e57ddc478f.png",
+      "product-bourbon/small_veg_712b8663a6.png",
+      "product-cakes-fudge-it/Fudge_It_7271c9fa72.jpg",
+      "product-cakes-fudge-it/Fudge_It_a10b8f106d.mp4",
+      "product-cakes-fudge-it/Gobbles_Choco_Pack_6887befb99.png",
+      "product-cakes-fudge-it/Layered_Cake_Choco_Pack_4aac5827d3.png",
+      "product-cakes-fudge-it/Muffils_Strawberry_Pack_188bdf6083.png",
+      "product-cakes-fudge-it/bb_logo_9f314f9ac0.svg",
+      "product-cakes-fudge-it/blinkit_ab4d562826.webp",
+      "product-cakes-fudge-it/large_Fudge_It_Variant_Shot_FINAL_1_fbd2226180.jpg",
+      "product-cakes-fudge-it/small_MM_Choco_Chip_73301d2ba7.png",
+      "product-cakes-fudge-it/small_M_Britannia_Milk_0a34e03981.png",
+      "product-cakes-fudge-it/small_contains_egg_be84f21c80.png",
+      "product-cakes-layerz/Fudge_It_Pack_8e163dcbef.png",
+      "product-cakes-layerz/Layered_Cake_Choco_622933f38b.jpg",
+      "product-cakes-layerz/Layered_Cake_Choco_Pack_4aac5827d3.png",
+      "product-cakes-layerz/Layered_Cake_Orange_Pack_c0c4bc03e7.png",
+      "product-cakes-layerz/Muffils_Strawberry_Pack_188bdf6083.png",
+      "product-cakes-layerz/Nut_And_Raisin_Pack_76bc6d0c32.png",
+      "product-cakes-layerz/bb_logo_9f314f9ac0.svg",
+      "product-cakes-layerz/large_Layerz_Brand_Range_Static_1_14b350cef9.jpg",
+      "product-cakes-layerz/large_Layerz_Choco_1_ba458c1f18.jpg",
+      "product-cakes-layerz/small_M_Britannia_Chocolate_3_c819d988a2.png",
+      "product-cakes-layerz/small_contains_egg_e8c029fc60.png",
+      "product-dahi/Come_Alive_Daily_Fresh_Dahi_710c4836c0.jpg",
+      "product-dahi/Diary_Whitener_Pouch_Pack_54e2107f88.png",
+      "product-dahi/Winkin_Cow_Winkin_Shake_Vanilla_Pack_New_97142558b5.jpg",
+      "product-dahi/bb_logo_9f314f9ac0.svg",
+      "product-dahi/large_Come_Alive_Dahi_BRS_417c98711e.png",
+      "product-dahi/large_Come_Alive_Dahi_Variant_b59e4f498a.png",
+      "product-dahi/small_M_Britannia_Probiotic_11d5adb9c4.png",
+      "product-dahi/small_veg_06eff21df5.png",
+      "product-dairy-cheese/Cheese_Slices_1_ed73415d0b.jpg",
+      "product-dairy-cheese/Creame_Richness_7b4cd1d2a4.webp",
+      "product-dairy-cheese/Diary_Whitener_Pouch_Pack_54e2107f88.png",
+      "product-dairy-cheese/Facebook_New_ba9fbd07f0.svg",
+      "product-dairy-cheese/Goodness_of_Cow_Milk_3c0c02a644.webp",
+      "product-dairy-cheese/Insta_New_44793a4289.svg",
+      "product-dairy-cheese/Source_Of_Protein_7e6a9d1b4c.webp",
+      "product-dairy-cheese/Twitter_New_d1b847ef4d.svg",
+      "product-dairy-cheese/Winkin_Cow_Winkin_Shake_Vanilla_Pack_New_97142558b5.jpg",
+      "product-dairy-cheese/Youtube_New_44d43d789b.svg",
+      "product-dairy-cheese/Zepto_Pink_Gradient_Logo_865ba71701.png",
+      "product-dairy-cheese/blinkit_ab4d562826.webp",
+      "product-dairy-cheese/dairy_cheese_brand_range_8c294baf04.jpg",
+      "product-dairy-cheese/large_8_Bri_Cheese_Slices_200g_AW_08_01_2025_FOP_e2ce4ae7e6.png",
+      "product-dairy-cheese/large_Bri_Cheese_Slices_200g_3a28116e01.png",
+      "product-dairy-cheese/large_Cheese_Blocks_200g_42546fd41f.png",
+      "product-dairy-cheese/large_Cheese_Cubes_200g_e307b8e17b.png",
+      "product-dairy-cheese/large_Cheese_Spread_Classic_6e61dab141.png",
+      "product-dairy-cheese/large_Cheese_Traingles_120g_AW_03_02_2025_FOP_d7c7c5e437.png",
+      "product-dairy-cheese/large_Cheezza_200g_290c65c514.png",
+      "product-dairy-cheese/large_Pizza_Cheese_Diced_Blend_1kg_681b0c3785.png",
+      "product-dairy-cheese/large_britannia_processed_cream_cheese_180g_3e4a77a223.webp",
+      "product-dairy-cheese/large_cheese_diced_mozzarella_1kg_f6dcce9360.png",
+      "product-dairy-cheese/small_Social_Media_Logos_04_d6c634871d.png",
+      "product-dairy-whitener/3_258cec513f.webp",
+      "product-dairy-whitener/Diary_Whitener_Pouch_8298b15dad.jpg",
+      "product-dairy-whitener/Flipkart_logo_735add12c9.png",
+      "product-dairy-whitener/Marie_Marie_Gold_Pack_63a738e5fc.png",
+      "product-dairy-whitener/Untitled_design_57_e2ee71476b.png",
+      "product-dairy-whitener/bb_logo_9f314f9ac0.svg",
+      "product-dairy-whitener/large_Dairy_Whitener_BRS_409f0f051d.png",
+      "product-dairy-whitener/large_Dairy_Whitener_Pouch_a51c861b63.png",
+      "product-dairy-whitener/small_M_Britannia_Milk_2_492cde8d38.png",
+      "product-dairy-whitener/small_veg_06eff21df5.png",
+      "product-gobbles/Fudge_It_Pack_8e163dcbef.png",
+      "product-gobbles/Gobbles_Choco_Pack_6887befb99.png",
+      "product-gobbles/Gobbles_Choco_f6f368dd4b.jpg",
+      "product-gobbles/Gobbles_Fruit_Pack_962ce53db1.png",
+      "product-gobbles/Gobbles_Marble_Cake_Pack_b9fb0426b0.png",
+      "product-gobbles/Gobbles_Marble_Cake_Red_Velvet_Pack_3c79e852f0.png",
+      "product-gobbles/Gobbles_Milk_Pack_b8ef5b00c7.png",
+      "product-gobbles/Gobbles_Orange_Pack_6d904f5d62.png",
+      "product-gobbles/Gobbles_Pineapple_Pack_342648e821.png",
+      "product-gobbles/Roll_Yo_Swiss_Roll_Choco_Pack_301af80367.png",
+      "product-gobbles/Untitled_design_3_fa0b9c884d.webp",
+      "product-gobbles/bb_logo_9f314f9ac0.svg",
+      "product-gobbles/blinkit_ab4d562826.webp",
+      "product-gobbles/large_Gobbles_Brand_Range_v2_53e6bb3c78.png",
+      "product-gobbles/large_Gobbles_Butter_Blast_8619c362c1.png",
+      "product-gobbles/large_Gobbles_Choco_cf056576dd.png",
+      "product-gobbles/small_M_Britannia_Chocolate_8c4c6dca3e.png",
+      "product-gobbles/small_contains_egg_be84f21c80.png",
+      "product-good-day.css",
+      "product-good-day.js",
+      "product-good-day/BiscuitTilted-w256.webp",
+      "product-good-day/Creamy_Blended_Greek_Yogurt_BG.svg",
+      "product-good-day/Facebook_New_ba9fbd07f0.svg",
+      "product-good-day/Good_Day_Chunkies_removebg_preview_dbc2f71171-w256.webp",
+      "product-good-day/Good_Day_Cinemagraph_12e5034cce.mp4",
+      "product-good-day/Good_Day_Coconut_Chunkies_Drool_11ea09d4c3-w128.webp",
+      "product-good-day/Insta_New_44793a4289.svg",
+      "product-good-day/M_Britannia_No_Trans_Fat_3_78fa54514f-w64.webp",
+      "product-good-day/Marie_Marie_Gold_Pack_63a738e5fc-w256.webp",
+      "product-good-day/Milk_Bikis_e8d2d3c4ff-w256.webp",
+      "product-good-day/Screenshot_2022_08_11_at_12_07_23_AM_9fbfb12008-w3840.webp",
+      "product-good-day/Screenshot_2022_08_11_at_12_09_00_AM_fe4a55c0e4-w3840.webp",
+      "product-good-day/Screenshot_2022_08_11_at_12_10_50_AM_1d4058724f-w3840.webp",
+      "product-good-day/Screenshot_2022_08_11_at_12_11_37_AM_99e7f066a6-w3840.webp",
+      "product-good-day/Screenshot_2022_08_11_at_12_13_40_AM_4e84e6c19e-w3840.webp",
+      "product-good-day/Social_Media_Logos_04_d6c634871d-w48.webp",
+      "product-good-day/Tropical_Coconut_Cookie_Delight_5b28052688-w128.webp",
+      "product-good-day/Tropical_Coconut_Cookie_Delight_5b28052688-w750.webp",
+      "product-good-day/Twitter_New_d1b847ef4d.svg",
+      "product-good-day/Untitled_design_1_23697c6c89-w256.webp",
+      "product-good-day/Untitled_design_1_29ae44c796-w256.webp",
+      "product-good-day/Untitled_design_2_6ee1be83c2-w256.webp",
+      "product-good-day/Untitled_design_2_d0da19ca43-w256.webp",
+      "product-good-day/Untitled_design_3_d40dd9df1c-w256.webp",
+      "product-good-day/Untitled_design_3b582f0ba2-w256.webp",
+      "product-good-day/Untitled_design_4_1e2b45bc6f-w256.webp",
+      "product-good-day/Untitled_design_57_e2ee71476b-w256.webp",
+      "product-good-day/Untitled_design_5_d8a2493818-w256.webp",
+      "product-good-day/Youtube_New_44d43d789b.svg",
+      "product-good-day/Zepto_Pink_Gradient_Logo_865ba71701-w48.webp",
+      "product-good-day/blinkit_ab4d562826-w48.webp",
+      "product-good-day/gd_chocochip_hindi_video_thumb_3b8bb19545-w640.webp",
+      "product-good-day/playicon-w64.webp",
+      "product-good-day/select-icon-light.svg",
+      "product-good-day/veg_sign_5a154f1991-w64.webp",
+      "product-gourmet-breads/1_Fruit_Bun_70g_Lam_Roll_250x290mm_1400x1400_2a62a89532.png",
+      "product-gourmet-breads/6927_ZERO_Maida_Whole_Wheat_Bread_450g_T_and_T_3_D_FOP_60d582a6b6.png",
+      "product-gourmet-breads/Atta_Kulcha_Bread_250g_North_3_D_FOP_ce74aa1053.png",
+      "product-gourmet-breads/Atta_Pizza_Bread_250g_3_D_FOP_f79f55f50c.png",
+      "product-gourmet-breads/Bri_Cheese_Slices_200g_3a28116e01.png",
+      "product-gourmet-breads/Burger_Bun_200g_LDPE_Pre_Pouch_3_D_FOP_6d8a2b6d7f.png",
+      "product-gourmet-breads/Cheese_Garlic_Bread_300g_T_and_T_3_D_FOP_91981163ce.png",
+      "product-gourmet-breads/Choco_Bread_3b8ba07389.png",
+      "product-gourmet-breads/Facebook_New_ba9fbd07f0.svg",
+      "product-gourmet-breads/Fruit_Bread_PP_Design_200g_Kolkata_T_and_T_3_D_FOP_1ffd900278.png",
+      "product-gourmet-breads/Fruit_Bun_70g_Lam_Roll_250x290mm_3_D_FOP_719559994d.png",
+      "product-gourmet-breads/Pav_250g_6pcs_Impulse_Sealing_3_D_FOP_1ae34546b6.png",
+      "product-gourmet-breads/Pizza_Bread_250g_3_D_FOP_03f10de0f1.png",
+      "product-gourmet-breads/Sweet_Bun_600g_12pcs_T_and_T_3_D_FOP_f11fdcda9a.png",
+      "product-gourmet-breads/Sweet_Slice_Bread_600g_T_and_T_3_D_FOP_ff9b1e3b01.png",
+      "product-gourmet-breads/bb_logo_9f314f9ac0.svg",
+      "product-gourmet-breads/large_9000461_BRITANNIA_CHOCO_BUN_100_G_2_PCS_1_158e307a2f.png",
+      "product-gourmet-breads/large_990314_BRITANNIA_MISSI_BREAD_300_G_LR_1_905e68daeb.png",
+      "product-gourmet-breads/large_990315_BRITANNIA_HOT_DOG_PLAIN_200_G_4_PCS_1_7c402fa09a.png",
+      "product-gourmet-breads/large_990316_BRITANNIA_HOT_DOG_CHEESE_200_G_4_PCS_1_196e513377.png",
+      "product-gourmet-breads/large_990317_BRITANNIA_FOOTLONG_MULTIGRAIN_BREAD_300_G_1_a8afbe965b.png",
+      "product-gourmet-breads/large_Fruit_Bun_and_Fruit_Bread_2fad909e0b.png",
+      "product-gourmet-breads/large_Gourmet_Bread_BRS_8ef922176a.png",
+      "product-gourmet-breads/large_Maida_Kulcha_Bread_200g_North_3_D_FOP_f75942a125.png",
+      "product-gourmet-breads/small_MM_Choco_Chip_Pineapple_5de9a6ebd3.png",
+      "product-gourmet-breads/small_veg_06eff21df5.png",
+      "product-jim-jam/Bourbon_thumbnail_ce29ecbf66.jpg",
+      "product-jim-jam/Facebook_New_ba9fbd07f0.svg",
+      "product-jim-jam/Insta_New_44793a4289.svg",
+      "product-jim-jam/Jim_Jam_Pack_aa2e0478ea.png",
+      "product-jim-jam/Jim_Jam_Pops_Style_0fc1226ec6.png",
+      "product-jim-jam/Milk_Bikis_e8d2d3c4ff.png",
+      "product-jim-jam/Twitter_New_d1b847ef4d.svg",
+      "product-jim-jam/Youtube_New_44d43d789b.svg",
+      "product-jim-jam/biscuit_a191d1dbec.png",
+      "product-jim-jam/jim_jim_hospital_video_thumb_23bbddc3f7.jpg",
+      "product-jim-jam/large_Jim_Jam_BRS_4bbb67699f.png",
+      "product-jim-jam/large_Jim_Jam_Pops_Drool_8fe79cc34e.jpg",
+      "product-jim-jam/large_Jim_Jam_Pops_c8ae89e7b7.jpg",
+      "product-jim-jam/small_M_Britannia_No_Trans_Fat_02c76d057d.png",
+      "product-jim-jam/small_M_Britannia_Vanilla_2e79f2e73f.png",
+      "product-jim-jam/small_veg_06eff21df5.png",
+      "product-little-hearts/5050_potazos_e839390d44.png",
+      "product-little-hearts/Biscafe_Pack_588093b453.png",
+      "product-little-hearts/Facebook_New_ba9fbd07f0.svg",
+      "product-little-hearts/Insta_New_44793a4289.svg",
+      "product-little-hearts/Little_Hearts_Revise_Stew_58c266dad1.mp4",
+      "product-little-hearts/Twitter_New_d1b847ef4d.svg",
+      "product-little-hearts/Youtube_New_44d43d789b.svg",
+      "product-little-hearts/bb_logo_9f314f9ac0.svg",
+      "product-little-hearts/blinkit_ab4d562826.webp",
+      "product-little-hearts/large_LH_New_Pack_60c4fd2645.jpg",
+      "product-little-hearts/large_Little_Hearts_31d4140cd2.png",
+      "product-little-hearts/little_heart_english_video_thumbnail_c32f6a92b0.jpeg",
+      "product-little-hearts/small_veg_712b8663a6.png",
+      "product-marie/5050_potazos_e839390d44.png",
+      "product-marie/Facebook_New_ba9fbd07f0.svg",
+      "product-marie/Flipkart_logo_735add12c9.png",
+      "product-marie/Insta_New_44793a4289.svg",
+      "product-marie/Marie_Gold_ba9a053ec6.jpg",
+      "product-marie/Marie_Marie_Gold_Pack_63a738e5fc.png",
+      "product-marie/Marie_Vita_Marie_Gold_Pack_c4d421de26.jpg",
+      "product-marie/Twitter_New_d1b847ef4d.svg",
+      "product-marie/Untitled_design_3_d40dd9df1c.webp",
+      "product-marie/Untitled_design_57_e2ee71476b.png",
+      "product-marie/Youtube_New_44d43d789b.svg",
+      "product-marie/bb_logo_9f314f9ac0.svg",
+      "product-marie/blinkit_ab4d562826.webp",
+      "product-marie/large_Marie_BRS_1_73b5c5af55.jpg",
+      "product-marie/large_Marie_Gold_Variant_2863655656.png",
+      "product-marie/mariegold_hindi_video_thumbnail_54ffd7aab6.jpeg",
+      "product-marie/small_M_Britannia_No_Trans_Fat_3_78fa54514f.png",
+      "product-marie/small_veg_1e95519a8e.png",
+      "product-milk-bikis/Bourbon_thumbnail_ce29ecbf66.jpg",
+      "product-milk-bikis/Copy_of_Milk_Bikis3_1_e16eeaa616.mp4",
+      "product-milk-bikis/Facebook_New_ba9fbd07f0.svg",
+      "product-milk-bikis/Flipkart_logo_735add12c9.png",
+      "product-milk-bikis/Insta_New_44793a4289.svg",
+      "product-milk-bikis/Milk_Bikis_Classic_Pack_7677cc5068.png",
+      "product-milk-bikis/Milk_Bikis_Milk_Cream_Pack_090be80919.png",
+      "product-milk-bikis/Milk_Bikis_Style_2b410c958c.png",
+      "product-milk-bikis/Tiger_Kreemz_Krunch_Choco_Chips_Pack_88614e034b.png",
+      "product-milk-bikis/Untitled_design_1_b8a220755d.webp",
+      "product-milk-bikis/Untitled_design_57_e2ee71476b.png",
+      "product-milk-bikis/Youtube_New_44d43d789b.svg",
+      "product-milk-bikis/bb_logo_9f314f9ac0.svg",
+      "product-milk-bikis/blinkit_ab4d562826.webp",
+      "product-milk-bikis/large_Milk_Bikis_Regular_16082524a0.png",
+      "product-milk-bikis/large_Milk_Bikis_e8d2d3c4ff.png",
+      "product-milk-bikis/large_Screenshot_2022_08_10_at_5_51_12_PM_e79a3e4c84.png",
+      "product-milk-bikis/large_Screenshot_2022_08_10_at_5_52_28_PM_9905bec8c5.png",
+      "product-milk-bikis/milk_bikis_classic_thum_video_tamil_f9131eb17b.png",
+      "product-milk-bikis/milk_bikis_tamil_thumb_6191e3d36c.png",
+      "product-milk-bikis/small_M_Britannia_Milk_04e69c1775.png",
+      "product-milk-bikis/small_M_Britannia_Vitamins_Minerals_46266bc815.png",
+      "product-milk-bikis/small_veg_4e2c54167d.png",
+      "product-muffils/Fudge_It_Pack_8e163dcbef.png",
+      "product-muffils/Gobbles_Choco_Pack_6887befb99.png",
+      "product-muffils/Layered_Cake_Choco_Pack_4aac5827d3.png",
+      "product-muffils/Muffils_Double_Choco_Pack_384e1a810d.png",
+      "product-muffils/Muffils_Strawberry_0b851dee73.jpg",
+      "product-muffils/Muffils_Strawberry_Pack_188bdf6083.png",
+      "product-muffils/bb_logo_9f314f9ac0.svg",
+      "product-muffils/blinkit_ab4d562826.webp",
+      "product-muffils/large_Muffils_Brand_Range_Static_bda9af0d7f.png",
+      "product-muffils/large_Strawberry_Muffill_Variant_2bb4f2bc20.png",
+      "product-muffils/small_M_Britannia_No_Trans_Fat_9def376ff9.png",
+      "product-muffils/small_M_Britannia_Strawberries_33d99a3326.png",
+      "product-muffils/small_contains_egg_e8c029fc60.png",
+      "product-nice-time/Facebook_New_ba9fbd07f0.svg",
+      "product-nice-time/Insta_New_44793a4289.svg",
+      "product-nice-time/Marie_Marie_Gold_Pack_63a738e5fc.png",
+      "product-nice-time/Milk_Bikis_e8d2d3c4ff.png",
+      "product-nice-time/Nice_time_e26caddb2a.jpg",
+      "product-nice-time/Twitter_New_d1b847ef4d.svg",
+      "product-nice-time/Untitled_design_3_d40dd9df1c.webp",
+      "product-nice-time/Youtube_New_44d43d789b.svg",
+      "product-nice-time/bb_logo_9f314f9ac0.svg",
+      "product-nice-time/blinkit_ab4d562826.webp",
+      "product-nice-time/large_Nice_Time_Brand_Range_Statics_v3_21abf24f1f.png",
+      "product-nice-time/large_Nice_Time_Variant_36ec558ff8.png",
+      "product-nice-time/small_M_Britannia_Coconuts_277acb834c.png",
+      "product-nice-time/small_veg_712b8663a6.png",
+      "product-nutrichoice/3_258cec513f.webp",
+      "product-nutrichoice/Diary_Whitener_Pouch_Pack_54e2107f88.png",
+      "product-nutrichoice/Facebook_New_ba9fbd07f0.svg",
+      "product-nutrichoice/Insta_New_44793a4289.svg",
+      "product-nutrichoice/Marie_Marie_Gold_Pack_63a738e5fc.png",
+      "product-nutrichoice/Nutri_Choice_Oats_Milk_Almond_Pack_0289e9db60.png",
+      "product-nutrichoice/Nutrichoice2_69614501e6.mp4",
+      "product-nutrichoice/Nutrichoice_5_grain_digestive_packshot_thumb_9577f1bb20.jpg",
+      "product-nutrichoice/Nutrichoice_sugarfreecrackers_naturespice_Pack_bd3bddc204.png",
+      "product-nutrichoice/Twitter_New_d1b847ef4d.svg",
+      "product-nutrichoice/Untitled_design_57_e2ee71476b.png",
+      "product-nutrichoice/Untitled_design_58_b623688fb7.png",
+      "product-nutrichoice/Untitled_design_59_e10fa29240.png",
+      "product-nutrichoice/Youtube_New_44d43d789b.svg",
+      "product-nutrichoice/bb_logo_9f314f9ac0.svg",
+      "product-nutrichoice/blinkit_ab4d562826.webp",
+      "product-nutrichoice/large_26_00590_013_Bri_Nut_Na_Mfg_Car_Car_200g_AW_1_FOP_97efe1903c.jpg",
+      "product-nutrichoice/large_26_00590_014_Bri_Nut_Na_Mil_Wra_Wra_66_6g_AW_0_FOP_1_c53c0fcef0.jpg",
+      "product-nutrichoice/large_Nutri_Choice_Cream_Cracker_a47c6b38ad.png",
+      "product-nutrichoice/large_Nutri_Choice_Digestive_Zero_Drool_47b8cd9b35.jpg",
+      "product-nutrichoice/large_Nutri_Choice_Digestive_Zero_v2_d3cd47de17.png",
+      "product-nutrichoice/large_Nutri_Choice_Oat_Cookie_Pack_d84788d041.png",
+      "product-nutrichoice/large_Nutri_Choice_Ragi_Cookie_Pack_af2b850f17.png",
+      "product-nutrichoice/large_Nutri_Choice_Thin_Arrow_f53ed095fa.png",
+      "product-nutrichoice/large_Nutri_Choice_Zero_558f174502.png",
+      "product-nutrichoice/large_Screenshot_2022_08_17_at_1_16_42_PM_3280e3f45c.png",
+      "product-nutrichoice/large_Screenshot_2022_08_17_at_1_18_22_PM_7e31fa3766.png",
+      "product-nutrichoice/large_Screenshot_2022_08_17_at_1_19_51_PM_bab50f5f64.png",
+      "product-nutrichoice/large_Screenshot_2022_08_17_at_1_21_14_PM_a4b0a78970.png",
+      "product-nutrichoice/small_veg_06eff21df5.png",
+      "product-nutrichoice/small_wholewheatbig_0f68094c56.png",
+      "product-nuts-and-raisin/Fudge_It_Pack_8e163dcbef.png",
+      "product-nuts-and-raisin/Gobbles_Choco_Pack_6887befb99.png",
+      "product-nuts-and-raisin/Layered_Cake_Choco_Pack_4aac5827d3.png",
+      "product-nuts-and-raisin/Nut_And_Raisin_6c75bf00c6.jpg",
+      "product-nuts-and-raisin/bb_logo_9f314f9ac0.svg",
+      "product-nuts-and-raisin/blinkit_ab4d562826.webp",
+      "product-nuts-and-raisin/large_Nut_and_Raisin_1_89e9813ec0.jpg",
+      "product-nuts-and-raisin/large_Nut_and_Raisin_BRS_1_32597bec75.jpg",
+      "product-nuts-and-raisin/small_MM_Almonds_3cc5c824ac.png",
+      "product-nuts-and-raisin/small_M_Britannia_Vitamins_Minerals_b19dcdbaa7.png",
+      "product-nuts-and-raisin/small_contains_egg_e8c029fc60.png",
+      "product-paneer/Diary_Whitener_Pouch_Pack_54e2107f88.png",
+      "product-paneer/Paneer_7284ecd6b4.jpg",
+      "product-paneer/Winkin_Cow_Winkin_Shake_Vanilla_Pack_New_97142558b5.jpg",
+      "product-paneer/bb_logo_9f314f9ac0.svg",
+      "product-paneer/large_Paneer_BRS_1_d2e53d704c.jpg",
+      "product-paneer/large_Paneer_Variant_114a7b8441.png",
+      "product-paneer/small_M_Britannia_Milk_1b56b6299f.png",
+      "product-paneer/small_veg_06eff21df5.png",
+      "product-pure-magic/Facebook_New_ba9fbd07f0.svg",
+      "product-pure-magic/Insta_New_44793a4289.svg",
+      "product-pure-magic/Jim_Jam_Pops_c8ae89e7b7.jpg",
+      "product-pure-magic/Pure_Magic_PM_Choco_Pack_f837fe0f74.png",
+      "product-pure-magic/Pure_Magic_PM_Vanilla_Pack_2e97c40545.png",
+      "product-pure-magic/Pure_Magic_Video_English_thumb_ea71488fea.jpeg",
+      "product-pure-magic/Pure_magic_v2_82087eee14.mp4",
+      "product-pure-magic/Treat_Croissant_Cocoa_47_Pack_85184e07f4.png",
+      "product-pure-magic/Twitter_New_d1b847ef4d.svg",
+      "product-pure-magic/Youtube_New_44d43d789b.svg",
+      "product-pure-magic/blinkit_ab4d562826.webp",
+      "product-pure-magic/chocolust_9bfd521ca5.png",
+      "product-pure-magic/large_HP_Pure_Magic_1920x1920px_57a3f9fb0d.jpg",
+      "product-pure-magic/large_Pure_Magic_Stars_f10b69390f.png",
+      "product-pure-magic/large_Pure_magic_choco_frames_FOP_1920_X1920_75ca1f0267.jpg",
+      "product-pure-magic/large_biscuit_a191d1dbec.png",
+      "product-pure-magic/small_veg_06eff21df5.png",
+      "product-pure-magic/treat_burst_5b7200b736.png",
+      "product-roll-yo/Gobbles_Choco_Pack_6887befb99.png",
+      "product-roll-yo/Layered_Cake_Choco_Pack_4aac5827d3.png",
+      "product-roll-yo/Roll_Yo_Choco_Vanilla_Swiss_Roll_Pack_17db7972d0.png",
+      "product-roll-yo/Roll_Yo_Swiss_Roll_Choco_Pack_301af80367.png",
+      "product-roll-yo/Roll_Yo_Swiss_Roll_Choco_bebd20800f.jpg",
+      "product-roll-yo/Roll_Yo_Triple_Choco_Swiss_Roll_Pack_b08325f948.png",
+      "product-roll-yo/Tiffin_Cake_Pack_a5ae4dc929.png",
+      "product-roll-yo/bb_logo_9f314f9ac0.svg",
+      "product-roll-yo/large_ROLL_YO_BANNER_Mobile_830_x_422_CC_new_3ee049002e_0031ecb76d.webp",
+      "product-roll-yo/large_Roll_Yo_Choco_adac243a79.png",
+      "product-roll-yo/small_M_Britannia_Chocolate_e57ddc478f.png",
+      "product-roll-yo/small_M_Britannia_Vanilla_2_2e2b37061b.png",
+      "product-roll-yo/small_contains_egg_e8c029fc60.png",
+      "product-tiffin-fun/Fudge_It_Pack_8e163dcbef.png",
+      "product-tiffin-fun/Gobbles_Choco_Pack_6887befb99.png",
+      "product-tiffin-fun/Tiffin_Cake_c10dae517e.jpg",
+      "product-tiffin-fun/Untitled_design_3_fa0b9c884d.webp",
+      "product-tiffin-fun/bb_logo_9f314f9ac0.svg",
+      "product-tiffin-fun/large_Tiffin_Fun_BRS_a4edc1f766.png",
+      "product-tiffin-fun/large_Tiffin_Fun_Variant_79736ef728.png",
+      "product-tiffin-fun/small_M_Britannia_Vitamins_Minerals_5_beb6cd2780.png",
+      "product-tiffin-fun/small_contains_egg_e8c029fc60.png",
+      "product-tiger/Facebook_New_ba9fbd07f0.svg",
+      "product-tiger/Flipkart_logo_735add12c9.png",
+      "product-tiger/Insta_New_44793a4289.svg",
+      "product-tiger/Tiger_Glucose_Pack_1d1a5a0689.png",
+      "product-tiger/Tiger_Kreemz_Choco_Pack_edd9c800e7.png",
+      "product-tiger/Tiger_Kreemz_Choco_Vanilla_Pack_26a0fb5358.png",
+      "product-tiger/Tiger_Kreemz_Illaichi_Pack_66fe4839b6.png",
+      "product-tiger/Tiger_Kreemz_Krunch_Choco_Chips_Pack_88614e034b.png",
+      "product-tiger/Tiger_Kreemz_Krunch_Choco_Chips_d317885019.jpg",
+      "product-tiger/Tiger_Kreemz_Orange_Pack_a5f80466a6.png",
+      "product-tiger/Tiger_Krunch_Coconut_0973c64873.png",
+      "product-tiger/Twitter_New_d1b847ef4d.svg",
+      "product-tiger/Untitled_design_3_d40dd9df1c.webp",
+      "product-tiger/Youtube_New_44d43d789b.svg",
+      "product-tiger/bb_logo_9f314f9ac0.svg",
+      "product-tiger/blinkit_ab4d562826.webp",
+      "product-tiger/large_Tiger_Brand_Range_Static_2_1_1c9cd86216.jpg",
+      "product-tiger/large_Tiger_Krunch_Chocochip_a36508475d.png",
+      "product-tiger/small_MM_Choco_Chip_21ded0e032.png",
+      "product-tiger/small_veg_b4211aa631.png",
+      "product-tiger/tiger_hindi_video_thumbnail_219b9022f5.jpeg",
+      "product-tiger/treat_burst_5b7200b736.png",
+      "product-toastearusk/1_bb53af72af.webp",
+      "product-toastearusk/2_675100ccca.webp",
+      "product-toastearusk/3_258cec513f.webp",
+      "product-toastearusk/Chat_GPT_Image_Sep_11_2026_08_07_54_PM_b371d0844c.webp",
+      "product-toastearusk/Diary_Whitener_Pouch_Pack_54e2107f88.png",
+      "product-toastearusk/Facebook_New_ba9fbd07f0.svg",
+      "product-toastearusk/Flipkart_logo_735add12c9.png",
+      "product-toastearusk/Insta_New_44793a4289.svg",
+      "product-toastearusk/Marie_Marie_Gold_Pack_63a738e5fc.png",
+      "product-toastearusk/Twitter_New_d1b847ef4d.svg",
+      "product-toastearusk/Untitled_design_57_e2ee71476b.png",
+      "product-toastearusk/Youtube_New_44d43d789b.svg",
+      "product-toastearusk/bb_logo_9f314f9ac0.svg",
+      "product-toastearusk/blinkit_ab4d562826.webp",
+      "product-toastearusk/large_Chat_GPT_Image_Sep_11_2026_09_49_43_PM_1_cf6f491149.webp",
+      "product-toastearusk/large_Premium_Bake_Rusk_89a5a12e12.png",
+      "product-toastearusk/large_Screenshot_2022_08_12_at_7_48_50_PM_d054b722d5.png",
+      "product-toastearusk/small_Goodness_of_wheat_b1fcbbe87c.png",
+      "product-toastearusk/small_veg_671785b0c8.png",
+      "product-treat-creme-wafers/1041_x_484_Choco_01e91a6a6f.png",
+      "product-treat-creme-wafers/1041_x_484_Coconut_d4c18ce0af.png",
+      "product-treat-creme-wafers/1041_x_484_Orange_1e2f44ddbe.png",
+      "product-treat-creme-wafers/1041_x_484_Strawberry_b18409421f.png",
+      "product-treat-creme-wafers/1041_x_484_Vanilla_237796336b.png",
+      "product-treat-creme-wafers/4000_x_4000_Chocolate_0a3e7ba384.png",
+      "product-treat-creme-wafers/Flipkart_logo_735add12c9.png",
+      "product-treat-creme-wafers/Treat_Creme_Wafers_Cheese_Pack_9db11fb7e1.png",
+      "product-treat-creme-wafers/Treat_Creme_Wafers_Treat_Stix_Pack_9296bcea00.png",
+      "product-treat-creme-wafers/Treat_Croissant_Cocoa_47_Pack_85184e07f4.png",
+      "product-treat-creme-wafers/Untitled_design_3_fa0b9c884d.webp",
+      "product-treat-creme-wafers/bb_logo_9f314f9ac0.svg",
+      "product-treat-creme-wafers/blinkit_ab4d562826.webp",
+      "product-treat-creme-wafers/large_NEW_PACKS_Wafers_Brand_Range_Static_c6028a3ef1_6695f6b59a.png",
+      "product-treat-creme-wafers/large_Treat_Wafers_Choco_0e805678be.png",
+      "product-treat-creme-wafers/small_M_Britannia_Chocolate_4_408fc333e3.png",
+      "product-treat-creme-wafers/small_veg_06eff21df5.png",
+      "product-treat-creme-wafers/treat_burst_5b7200b736.png",
+      "product-treat-croissant/1041_x_484_Choco_01e91a6a6f.png",
+      "product-treat-croissant/BB_CHOCO_13_91de3a37ab.png",
+      "product-treat-croissant/Flipkart_logo_735add12c9.png",
+      "product-treat-croissant/Treat_Croissant_Cocoa_47_Pack_85184e07f4.png",
+      "product-treat-croissant/Treat_Croissant_Mixed_Fruit_47_Pack_05eabd97f0.png",
+      "product-treat-croissant/Treat_Croissant_Vanilla_Pack_6384f7218d.png",
+      "product-treat-croissant/Untitled_design_3_fa0b9c884d.webp",
+      "product-treat-croissant/Youtube_New_44d43d789b.svg",
+      "product-treat-croissant/bb_logo_9f314f9ac0.svg",
+      "product-treat-croissant/blinkit_ab4d562826.webp",
+      "product-treat-croissant/large_Brand_Range_Static_Croissant_1_b566477d85.jpg",
+      "product-treat-croissant/large_Cocoa_Croissant_738e11b399.jpg",
+      "product-treat-croissant/small_M_Britannia_Chocolate_4_408fc333e3.png",
+      "product-treat-croissant/small_veg_06eff21df5.png",
+      "product-treat-croissant/treat_burst_5b7200b736.png",
+      "product-treat/Bourbon_thumbnail_ce29ecbf66.jpg",
+      "product-treat/Facebook_New_ba9fbd07f0.svg",
+      "product-treat/Insta_New_44793a4289.svg",
+      "product-treat/Jim_Jam_Pops_c8ae89e7b7.jpg",
+      "product-treat/Treat_Burst_4e038c8733.jpg",
+      "product-treat/Treat_Chocolate_And_Vanilla_Kool_Vanilla_Pack_e3badb9e31.png",
+      "product-treat/Treat_Treat_Chocolate_And_Vanilla_Chocolate_Pack_fcfffe5f8a.png",
+      "product-treat/Treat_Treat_Fruit_Cream_Orange_Pack_de8f06a186.png",
+      "product-treat/Twitter_New_d1b847ef4d.svg",
+      "product-treat/Youtube_New_44d43d789b.svg",
+      "product-treat/bb_logo_9f314f9ac0.svg",
+      "product-treat/biscuit_a191d1dbec.png",
+      "product-treat/blinkit_ab4d562826.webp",
+      "product-treat/large_Treat_BRS_1_2_1_a0cfa132ee.jpg",
+      "product-treat/large_Treat_Burst_Choco_Variant_f5935d6748.png",
+      "product-treat/small_M_Britannia_Chocolate_1_288d78779e.png",
+      "product-treat/small_veg_1_d0e209ad13.png",
+      "product-treat/treat_burst_5b7200b736.png",
+      "product-veg-cake/Chat_GPT_Image_Sep_11_2026_08_57_31_PM_4ffaa7a3cf.webp",
+      "product-veg-cake/Fudge_It_Pack_8e163dcbef.png",
+      "product-veg-cake/Layered_Cake_Choco_Pack_4aac5827d3.png",
+      "product-veg-cake/Roll_Yo_Swiss_Roll_Choco_Pack_301af80367.png",
+      "product-veg-cake/Untitled_design_2_f1257bcb12.webp",
+      "product-veg-cake/Untitled_design_3_fa0b9c884d.webp",
+      "product-veg-cake/bb_logo_9f314f9ac0.svg",
+      "product-veg-cake/large_100_Veg_Fruit_Cake_green_1_88d390db43.jpg",
+      "product-veg-cake/large_26_00292_016_Bri_Gob_Na_Vfr_Wra_Wra_55g_AW_1_BOP_891d2d8a67.webp",
+      "product-veg-cake/large_26_00292_016_Bri_Gob_Na_Vfr_Wra_Wra_55g_AW_1_Side_1_0c90bb4d4c.webp",
+      "product-veg-cake/large_Chat_GPT_Image_Sep_11_2026_09_06_17_PM_2d69a5139c.webp",
+      "product-veg-cake/small_M_Britannia_Vitamins_Minerals_7549e28b87.png",
+      "product-veg-cake/small_veg_06eff21df5.png",
+      "product-wheat-flour-breads/6927_ZERO_Maida_Whole_Wheat_Bread_450g_T_and_T_3_D_FOP_60d582a6b6.png",
+      "product-wheat-flour-breads/9000285_BRITANNIA_HONEY_and_OAT_BREAD_300_G_LARGE_3c2baa835c.png",
+      "product-wheat-flour-breads/AW_1981_96115_Atta_Bread_With_Caremel_400g_LR_T_and_T_FOP_f87ea6dc59.png",
+      "product-wheat-flour-breads/Bri_Cheese_Slices_200g_3a28116e01.png",
+      "product-wheat-flour-breads/Brown_Bread_400g_T_and_T_3_D_FOP_0936c309ad.png",
+      "product-wheat-flour-breads/Chat_GPT_Image_Aug_25_2026_01_35_39_PM_ab01f96b2b.webp",
+      "product-wheat-flour-breads/Facebook_New_ba9fbd07f0.svg",
+      "product-wheat-flour-breads/Fruit_Bun_70g_Lam_Roll_250x290mm_3_D_FOP_719559994d.png",
+      "product-wheat-flour-breads/High_Fibre_300g_T_and_T_3_D_FOP_925bdce809.png",
+      "product-wheat-flour-breads/Multi_Grain_Bread_450g_Without_Caramel_T_and_T_3_D_FOP_b95843d9e8.png",
+      "product-wheat-flour-breads/Sweet_Slice_Bread_600g_T_and_T_3_D_FOP_ff9b1e3b01.png",
+      "product-wheat-flour-breads/bb_logo_9f314f9ac0.svg",
+      "product-wheat-flour-breads/blinkit_ab4d562826.webp",
+      "product-wheat-flour-breads/breads2-b23a364384.mp4",
+      "product-wheat-flour-breads/large_100_Whole_Wheat_Bread_fc6b11d358.png",
+      "product-wheat-flour-breads/small_MM_Choco_Chip_Whole_Wheat_Atta_copy_30275772f7.png",
+      "product-wheat-flour-breads/small_veg_06eff21df5.png",
+      "product-white-bread/2234_Milk_Slice_Bread_400g_T_and_T_3_D_FOP_3169386c94.png",
+      "product-white-bread/6927_ZERO_Maida_Whole_Wheat_Bread_450g_T_and_T_3_D_FOP_60d582a6b6.png",
+      "product-white-bread/Bri_Cheese_Slices_200g_3a28116e01.png",
+      "product-white-bread/Facebook_New_ba9fbd07f0.svg",
+      "product-white-bread/Fruit_Bun_70g_Lam_Roll_250x290mm_3_D_FOP_719559994d.png",
+      "product-white-bread/Sandwich_Bread_300g_Blue_Blue_LR_HV_T_and_T_3_D_FOP_922a003e0d.png",
+      "product-white-bread/Sweet_Slice_Bread_600g_T_and_T_3_D_FOP_ff9b1e3b01.png",
+      "product-white-bread/Vitarich_Sandwich_600g_Large_T_and_T_3_D_FOP_7a8351aca0.png",
+      "product-white-bread/White_Breads_Sweet_Slice_Bread_600g_T_and_T_3_D_FOP_1400x1400_0e53f66021.jpg",
+      "product-white-bread/bb_logo_9f314f9ac0_d75bb6e70f.svg",
+      "product-white-bread/large_Clubbed_Cheese_Garlic_Bread_and_Missi_Bread_bab4900cb4.png",
+      "product-white-bread/large_Healthy_Slice_Vitarich_Milk_Slice_Bread_191b7acac2.jpg",
+      "product-white-bread/small_M_Britannia_Vitamins_Minerals_3_905ae8800c.png",
+      "product-white-bread/small_veg_06eff21df5.png",
+      "product-winkin-cow/Bri_Cheese_Slices_200g_3a28116e01.png",
+      "product-winkin-cow/Diary_Whitener_Pouch_Pack_54e2107f88.png",
+      "product-winkin-cow/Flipkart_logo_735add12c9.png",
+      "product-winkin-cow/Winkin_Cow_Flavoured_Badam_Milk_Pack_7b6970cc20.png",
+      "product-winkin-cow/Winkin_Cow_Lassi_Classic_Pack_666fb3d5de.png",
+      "product-winkin-cow/Winkin_Cow_Thick_Shake_Clubbed_Shot_New_1975773ef2.jpg",
+      "product-winkin-cow/Winkin_Cow_Winkin_Lassi_Mango_Pack_020e4dca99.png",
+      "product-winkin-cow/Winkin_Cow_Winkin_Shake_Vanilla_new_86637a4672.jpg",
+      "product-winkin-cow/Winkin_cow_1_5258a03373.mp4",
+      "product-winkin-cow/bb_logo_9f314f9ac0.svg",
+      "product-winkin-cow/blinkit_ab4d562826.webp",
+      "product-winkin-cow/large_Winkin_Cow_Winkin_Shake_Choco_Pack_new_f91647dd08.jpg",
+      "product-winkin-cow/large_Winkin_Cow_Winkin_Shake_Strawberry_Pack_new_86a255fcda.jpg",
+      "product-winkin-cow/large_Winkin_Cow_Winkin_Shake_Vanilla_Pack_New_97142558b5.jpg",
+      "product-winkin-cow/small_M_Britannia_Milk_2_492cde8d38.png",
+      "product-winkin-cow/small_M_Britannia_Vanilla_3_c2bbfadb40.png",
+      "product-winkin-cow/small_veg_06eff21df5.png",
+      "wisebite/box-shadow.webp",
+      "wisebite/card-fx-1.webp",
+      "wisebite/card-fx-2.webp",
+      "wisebite/card-fx-3.webp",
+      "wisebite/card-fx-4.webp",
+      "wisebite/img-box-1.webp",
+      "wisebite/img-box-10.webp",
+      "wisebite/img-box-2.webp",
+      "wisebite/img-box-3.webp",
+      "wisebite/img-box-4.webp",
+      "wisebite/img-box-5.webp",
+      "wisebite/img-box-6.webp",
+      "wisebite/img-box-7.webp",
+      "wisebite/img-box-9.webp",
+      "wisebite/love-snacking-banner.webp",
+      "wisebite/next-arrow.svg",
+      "wisebite/prev-arrow.svg",
+      "wisebite/read-more-button.webp",
+      "wisebite/snack-right-banner.webp",
+      "wisebite/snack-right-text.webp",
+      "wisebite/snack-trap-what-is-it-mobile.webp",
+      "wisebite/snack-what-is-it.webp",
+      "wisebite/snackRide-Banner.webp",
+      "wisebite/what-is-it-know-mob.webp",
+      "wisebite/wisebite-what-is-it-mob.webp"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 96
+      },
+      {
+        "slug": "about-us",
+        "file": "stardust/migrated/about-us/index.html",
+        "assetsBundled": 89
+      },
+      {
+        "slug": "careers",
+        "file": "stardust/migrated/careers/index.html",
+        "assetsBundled": 74
+      },
+      {
+        "slug": "product-good-day",
+        "file": "stardust/migrated/product/good-day/index.html",
+        "assetsBundled": 90
+      },
+      {
+        "slug": "campaign-cheese-it-up",
+        "file": "stardust/migrated/campaign/cheese-it-up/index.html",
+        "assetsBundled": 55
+      },
+      {
+        "slug": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+        "file": "stardust/migrated/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable/index.html",
+        "assetsBundled": 62
+      },
+      {
+        "slug": "impact",
+        "file": "stardust/migrated/impact/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "contact",
+        "file": "stardust/migrated/contact/index.html",
+        "assetsBundled": 61
+      },
+      {
+        "slug": "do-not-litter",
+        "file": "stardust/migrated/do-not-litter/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "news-and-media",
+        "file": "stardust/migrated/news-and-media/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "privacy-policy",
+        "file": "stardust/migrated/privacy-policy/index.html",
+        "assetsBundled": 53
+      },
+      {
+        "slug": "distributor",
+        "file": "stardust/migrated/distributor/index.html",
+        "assetsBundled": 54
+      },
+      {
+        "slug": "blogs-is-cheese-gluten-free",
+        "file": "stardust/migrated/blogs/is-cheese-gluten-free/index.html",
+        "assetsBundled": 74
+      },
+      {
+        "slug": "blogs",
+        "file": "stardust/migrated/blogs/index.html",
+        "assetsBundled": 80
+      },
+      {
+        "slug": "india-love-snacking",
+        "file": "stardust/migrated/india-love-snacking/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "campaign-bourbon-it-season-2",
+        "file": "stardust/migrated/campaign/bourbon-it-season-2/index.html",
+        "assetsBundled": 60
+      },
+      {
+        "slug": "campaign-britannia-snackinc",
+        "file": "stardust/migrated/campaign/britannia-snackinc/index.html",
+        "assetsBundled": 55
+      },
+      {
+        "slug": "campaign-har-pocket-ab-dustbin",
+        "file": "stardust/migrated/campaign/har-pocket-ab-dustbin/index.html",
+        "assetsBundled": 54
+      },
+      {
+        "slug": "campaign-her-store",
+        "file": "stardust/migrated/campaign/her-store/index.html",
+        "assetsBundled": 55
+      },
+      {
+        "slug": "campaign-nutri-plus",
+        "file": "stardust/migrated/campaign/nutri-plus/index.html",
+        "assetsBundled": 54
+      },
+      {
+        "slug": "campaign-personalized-diet-charts-by-nutri-choice",
+        "file": "stardust/migrated/campaign/personalized-diet-charts-by-nutri-choice/index.html",
+        "assetsBundled": 55
+      },
+      {
+        "slug": "campaign-britannia-a-eye",
+        "file": "stardust/migrated/campaign/britannia-a-eye/index.html",
+        "assetsBundled": 60
+      },
+      {
+        "slug": "campaign-wise-bite",
+        "file": "stardust/migrated/campaign/wise-bite/index.html",
+        "assetsBundled": 55
+      },
+      {
+        "slug": "terms-of-use",
+        "file": "stardust/migrated/terms-of-use/index.html",
+        "assetsBundled": 59
+      },
+      {
+        "slug": "disclaimer",
+        "file": "stardust/migrated/disclaimer/index.html",
+        "assetsBundled": 53
+      },
+      {
+        "slug": "suppliers",
+        "file": "stardust/migrated/suppliers/index.html",
+        "assetsBundled": 60
+      },
+      {
+        "slug": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+        "file": "stardust/migrated/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/index.html",
+        "assetsBundled": 69
+      },
+      {
+        "slug": "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+        "file": "stardust/migrated/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/index.html",
+        "assetsBundled": 63
+      },
+      {
+        "slug": "the-snack-trap",
+        "file": "stardust/migrated/the-snack-trap/index.html",
+        "assetsBundled": 74
+      },
+      {
+        "slug": "what-is-it",
+        "file": "stardust/migrated/what-is-it/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "wisebite",
+        "file": "stardust/migrated/wisebite/index.html",
+        "assetsBundled": 62
+      },
+      {
+        "slug": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+        "file": "stardust/migrated/blogs/5-smart-indian-lunch-box-ideas-for-school-kids/index.html",
+        "assetsBundled": 74
+      },
+      {
+        "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+        "file": "stardust/migrated/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/index.html",
+        "assetsBundled": 64
+      },
+      {
+        "slug": "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+        "file": "stardust/migrated/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+        "file": "stardust/migrated/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/index.html",
+        "assetsBundled": 67
+      },
+      {
+        "slug": "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+        "file": "stardust/migrated/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+        "file": "stardust/migrated/blogs/cheese-vs-paneer-what-s-the-difference/index.html",
+        "assetsBundled": 70
+      },
+      {
+        "slug": "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+        "file": "stardust/migrated/blogs/cookies-vs-biscuits-what-s-the-real-difference/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+        "file": "stardust/migrated/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know/index.html",
+        "assetsBundled": 64
+      },
+      {
+        "slug": "product-50-50",
+        "file": "stardust/migrated/product/50-50/index.html",
+        "assetsBundled": 86
+      },
+      {
+        "slug": "product-biscafe",
+        "file": "stardust/migrated/product/biscafe/index.html",
+        "assetsBundled": 71
+      },
+      {
+        "slug": "product-bourbon",
+        "file": "stardust/migrated/product/bourbon/index.html",
+        "assetsBundled": 72
+      },
+      {
+        "slug": "product-cakes-fudge-it",
+        "file": "stardust/migrated/product/cakes-fudge-it/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "product-cakes-layerz",
+        "file": "stardust/migrated/product/cakes-layerz/index.html",
+        "assetsBundled": 73
+      },
+      {
+        "slug": "product-dahi",
+        "file": "stardust/migrated/product/dahi/index.html",
+        "assetsBundled": 63
+      },
+      {
+        "slug": "product-dairy-cheese",
+        "file": "stardust/migrated/product/dairy-cheese/index.html",
+        "assetsBundled": 79
+      },
+      {
+        "slug": "product-dairy-whitener",
+        "file": "stardust/migrated/product/dairy-whitener/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+        "file": "stardust/migrated/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know/index.html",
+        "assetsBundled": 71
+      },
+      {
+        "slug": "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+        "file": "stardust/migrated/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-does-cheese-have-lactose-what-you-should-know",
+        "file": "stardust/migrated/blogs/does-cheese-have-lactose-what-you-should-know/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+        "file": "stardust/migrated/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+        "file": "stardust/migrated/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/index.html",
+        "assetsBundled": 67
+      },
+      {
+        "slug": "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+        "file": "stardust/migrated/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says/index.html",
+        "assetsBundled": 69
+      },
+      {
+        "slug": "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+        "file": "stardust/migrated/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/index.html",
+        "assetsBundled": 64
+      },
+      {
+        "slug": "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+        "file": "stardust/migrated/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian/index.html",
+        "assetsBundled": 67
+      },
+      {
+        "slug": "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+        "file": "stardust/migrated/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/index.html",
+        "assetsBundled": 71
+      },
+      {
+        "slug": "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+        "file": "stardust/migrated/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+        "file": "stardust/migrated/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/index.html",
+        "assetsBundled": 70
+      },
+      {
+        "slug": "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+        "file": "stardust/migrated/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/index.html",
+        "assetsBundled": 67
+      },
+      {
+        "slug": "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+        "file": "stardust/migrated/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+        "file": "stardust/migrated/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+        "file": "stardust/migrated/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+        "file": "stardust/migrated/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "product-gobbles",
+        "file": "stardust/migrated/product/gobbles/index.html",
+        "assetsBundled": 80
+      },
+      {
+        "slug": "product-gourmet-breads",
+        "file": "stardust/migrated/product/gourmet-breads/index.html",
+        "assetsBundled": 81
+      },
+      {
+        "slug": "product-jim-jam",
+        "file": "stardust/migrated/product/jim-jam/index.html",
+        "assetsBundled": 73
+      },
+      {
+        "slug": "product-little-hearts",
+        "file": "stardust/migrated/product/little-hearts/index.html",
+        "assetsBundled": 70
+      },
+      {
+        "slug": "product-marie",
+        "file": "stardust/migrated/product/marie/index.html",
+        "assetsBundled": 75
+      },
+      {
+        "slug": "product-milk-bikis",
+        "file": "stardust/migrated/product/milk-bikis/index.html",
+        "assetsBundled": 80
+      },
+      {
+        "slug": "product-muffils",
+        "file": "stardust/migrated/product/muffils/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "product-nice-time",
+        "file": "stardust/migrated/product/nice-time/index.html",
+        "assetsBundled": 69
+      },
+      {
+        "slug": "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+        "file": "stardust/migrated/blogs/is-cheese-protein-or-fat-understanding-its-duality/index.html",
+        "assetsBundled": 70
+      },
+      {
+        "slug": "blogs-is-cottage-cheese-the-same-as-paneer",
+        "file": "stardust/migrated/blogs/is-cottage-cheese-the-same-as-paneer/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "blogs-is-good-day-biscuit-vegetarian",
+        "file": "stardust/migrated/blogs/is-good-day-biscuit-vegetarian/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+        "file": "stardust/migrated/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/index.html",
+        "assetsBundled": 70
+      },
+      {
+        "slug": "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+        "file": "stardust/migrated/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients/index.html",
+        "assetsBundled": 70
+      },
+      {
+        "slug": "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+        "file": "stardust/migrated/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/index.html",
+        "assetsBundled": 71
+      },
+      {
+        "slug": "blogs-is-nutri-choice-made-without-all-purpose-flour",
+        "file": "stardust/migrated/blogs/is-nutri-choice-made-without-all-purpose-flour/index.html",
+        "assetsBundled": 67
+      },
+      {
+        "slug": "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+        "file": "stardust/migrated/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+        "file": "stardust/migrated/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/index.html",
+        "assetsBundled": 75
+      },
+      {
+        "slug": "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+        "file": "stardust/migrated/blogs/tasty-little-bites-simple-kids-tiffin-ideas/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+        "file": "stardust/migrated/blogs/what-are-smart-snacks-and-why-your-choice-matters/index.html",
+        "assetsBundled": 71
+      },
+      {
+        "slug": "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+        "file": "stardust/migrated/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese/index.html",
+        "assetsBundled": 65
+      },
+      {
+        "slug": "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+        "file": "stardust/migrated/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+        "file": "stardust/migrated/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "product-nutrichoice",
+        "file": "stardust/migrated/product/nutrichoice/index.html",
+        "assetsBundled": 95
+      },
+      {
+        "slug": "product-nuts-and-raisin",
+        "file": "stardust/migrated/product/nuts-and-raisin/index.html",
+        "assetsBundled": 66
+      },
+      {
+        "slug": "product-paneer",
+        "file": "stardust/migrated/product/paneer/index.html",
+        "assetsBundled": 63
+      },
+      {
+        "slug": "product-pure-magic",
+        "file": "stardust/migrated/product/pure-magic/index.html",
+        "assetsBundled": 75
+      },
+      {
+        "slug": "product-roll-yo",
+        "file": "stardust/migrated/product/roll-yo/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "product-tiffin-fun",
+        "file": "stardust/migrated/product/tiffin-fun/index.html",
+        "assetsBundled": 64
+      },
+      {
+        "slug": "product-tiger",
+        "file": "stardust/migrated/product/tiger/index.html",
+        "assetsBundled": 79
+      },
+      {
+        "slug": "product-toastearusk",
+        "file": "stardust/migrated/product/toastearusk/index.html",
+        "assetsBundled": 76
+      },
+      {
+        "slug": "product-treat",
+        "file": "stardust/migrated/product/treat/index.html",
+        "assetsBundled": 80
+      },
+      {
+        "slug": "product-treat-creme-wafers",
+        "file": "stardust/migrated/product/treat-creme-wafers/index.html",
+        "assetsBundled": 73
+      },
+      {
+        "slug": "product-treat-croissant",
+        "file": "stardust/migrated/product/treat-croissant/index.html",
+        "assetsBundled": 70
+      },
+      {
+        "slug": "product-veg-cake",
+        "file": "stardust/migrated/product/veg-cake/index.html",
+        "assetsBundled": 68
+      },
+      {
+        "slug": "product-wheat-flour-breads",
+        "file": "stardust/migrated/product/wheat-flour-breads/index.html",
+        "assetsBundled": 72
+      },
+      {
+        "slug": "product-white-bread",
+        "file": "stardust/migrated/product/white-bread/index.html",
+        "assetsBundled": 69
+      },
+      {
+        "slug": "product-winkin-cow",
+        "file": "stardust/migrated/product/winkin-cow/index.html",
+        "assetsBundled": 72
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-11-27T16:43:07Z",
+      "rendered": [
+        "product-treat",
+        "product-treat-creme-wafers",
+        "product-treat-croissant",
+        "product-veg-cake",
+        "product-wheat-flour-breads",
+        "product-white-bread",
+        "product-winkin-cow"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

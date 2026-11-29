@@ -1,0 +1,3743 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T18:18:34.334Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/product/winkin-cow",
+  "at": "2026-11-27T18:18:34.188Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3696,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductBanner_product-banner__dMJZv.flex > div.ProductBanner_product-banner-content__Wy0Wu > h2.font-TankerComplete.uppercase",
+    "x": 38,
+    "y": 304,
+    "w": 288,
+    "h": 32,
+    "level": 2,
+    "text": "winkin' cow"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductBanner_product-banner__dMJZv.flex > div.ProductBanner_product-banner-content__Wy0Wu > h3.font-TankerComplete.uppercase",
+    "x": 38,
+    "y": 336,
+    "w": 288,
+    "h": 30,
+    "level": 3,
+    "text": "thick up the deliciousness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ProductBanner_product-banner-content__Wy0Wu > div.ProductBanner_text__h7SDK > p",
+    "x": 38,
+    "y": 384,
+    "w": 288,
+    "h": 168,
+    "text": "Delicious and thickalicious, Winkin’ Cow has a tasty range of milkshakes, lassi "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div.Tab_tabs__OakUg > h2.font-TankerComplete.uppercase",
+    "x": 0,
+    "y": 584,
+    "w": 360,
+    "h": 82,
+    "level": 2,
+    "text": "explore the range"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 721,
+    "w": 40,
+    "h": 20,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Tab_selected-image__x12Dd > span > img.object-contain",
+    "x": 30,
+    "y": 721,
+    "w": 40,
+    "h": 20,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Tab_tab-header__5Lf5W > div.block.md:hidden > select.Select_select__gz2g7.Select_light__6kSMH",
+    "x": 20,
+    "y": 706,
+    "w": 320,
+    "h": 50,
+    "label": "flavor",
+    "value": "winkin’ cow vanillicious thick shake",
+    "via": "select"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col-reverse > div.flex.mt-8 > button#4513",
+    "x": 54,
+    "y": 1161,
+    "w": 116,
+    "h": 116,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 57,
+    "y": 1164,
+    "w": 110,
+    "h": 110,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button#4513 > span > img.object-contain",
+    "x": 57,
+    "y": 1164,
+    "w": 110,
+    "h": 110,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.flex-col-reverse > div.flex.mt-8 > button#4520",
+    "x": 190,
+    "y": 1161,
+    "w": 116,
+    "h": 116,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 193,
+    "y": 1164,
+    "w": 110,
+    "h": 110,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button#4520 > span > img.object-contain",
+    "x": 193,
+    "y": 1164,
+    "w": 110,
+    "h": 110,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 18,
+    "y": 797,
+    "w": 324,
+    "h": 324,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img.object-contain",
+    "x": 18,
+    "y": 797,
+    "w": 324,
+    "h": 324,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-104 > div.p-0.text-center > h2.font-TankerComplete.uppercase",
+    "x": 18,
+    "y": 1307,
+    "w": 324,
+    "h": 80,
+    "level": 2,
+    "text": "winkin’ cow vanillicious thick shake"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.p-0.text-center > div.Tab_product-description__Tg7X3 > p",
+    "x": 18,
+    "y": 1397,
+    "w": 324,
+    "h": 216,
+    "text": "Goodness of Milk paired with classic vanilla flavour, Britannia Winkin’ Cow Vani"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.p-0.text-center > div.Tab_product-nutrients__w7vrO > span.Tab_product-nutrients-title__KX2Wx",
+    "x": 18,
+    "y": 1649,
+    "w": 324,
+    "h": 24,
+    "text": "PRODUCT HIGHLIGHTS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Tab_product-nutrients__w7vrO > div.flex.flex-wrap > div.flex.items-center",
+    "x": 18,
+    "y": 1695,
+    "w": 325,
+    "h": 68,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 18,
+    "y": 1695,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Tab_product-nutrient-icon__DXaU9 > span > img.object-contain",
+    "x": 18,
+    "y": 1695,
+    "w": 60,
+    "h": 60,
+    "text": "veg.png",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Tab_product-nutrients__w7vrO > div.flex.flex-wrap > div.flex.items-center",
+    "x": 18,
+    "y": 1783,
+    "w": 325,
+    "h": 68,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 18,
+    "y": 1783,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Tab_product-nutrient-icon__DXaU9 > span > img.object-contain",
+    "x": 18,
+    "y": 1783,
+    "w": 60,
+    "h": 60,
+    "text": "m_britannia_milk (2).png",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Tab_product-nutrients__w7vrO > div.flex.flex-wrap > div.flex.items-center",
+    "x": 18,
+    "y": 1871,
+    "w": 325,
+    "h": 68,
+    "text": "VANILLA DELIGHT"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 18,
+    "y": 1871,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Tab_product-nutrient-icon__DXaU9 > span > img.object-contain",
+    "x": 18,
+    "y": 1871,
+    "w": 60,
+    "h": 60,
+    "text": "m_britannia_vanilla (3).png",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.p-0.text-center > div.Tab_product-shop-online__gcG_u > span.Tab_product-shop-online-title__CwT7s",
+    "x": 18,
+    "y": 1947,
+    "w": 324,
+    "h": 24,
+    "text": "SHOP ONLINE"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Tab_product-shop-online__gcG_u > div > a.uppercase.Cta_cta__rlphv",
+    "x": 94,
+    "y": 1991,
+    "w": 163,
+    "h": 64,
+    "text": "big basket",
+    "href": "/pd/40165623/britannia-winkin-cow-vanillicious-thick-milkshake-200-ml/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 106,
+    "y": 2003,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Cta_cta-icon__i970S > span > img.object-contain",
+    "x": 106,
+    "y": 2003,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "bb_logo_9f314f9ac0"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Tab_product-shop-online__gcG_u > div > a.uppercase.Cta_cta__rlphv",
+    "x": 38,
+    "y": 2065,
+    "w": 144,
+    "h": 64,
+    "text": "flipkart",
+    "href": "/britannia-winkin-cow-flavoured-milk/p/itm0812debc3115c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 50,
+    "y": 2077,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Cta_cta-icon__i970S > span > img.object-contain",
+    "x": 50,
+    "y": 2077,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Tab_product-shop-online__gcG_u > div > a.uppercase.Cta_cta__rlphv",
+    "x": 192,
+    "y": 2065,
+    "w": 130,
+    "h": 64,
+    "text": "blinkit",
+    "href": "/prn/britannia-winkin-cow-vanilla-thick-milkshake/prid/401249"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 204,
+    "y": 2077,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Cta_cta-icon__i970S > span > img.object-contain",
+    "x": 204,
+    "y": 2077,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div.RelatedBrand_related-brands__V1uJr > h3.RelatedBrand_heading__C6otb",
+    "x": 30,
+    "y": 2202,
+    "w": 300,
+    "h": 38,
+    "level": 3,
+    "text": "more goodness for you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main-wrapper > div.RelatedBrand_related-brands__V1uJr > p.RelatedBrand_subheading__z1tEE",
+    "x": 30,
+    "y": 2239,
+    "w": 300,
+    "h": 27,
+    "text": "Related Brands"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedBrand_related-brands__V1uJr > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 30,
+    "y": 2375,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.RelatedBrand_brand-item__FIBmH > h3.font-TankerComplete.uppercase",
+    "x": 155,
+    "y": 2324,
+    "w": 51,
+    "h": 16,
+    "level": 3,
+    "text": "cheese"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 105,
+    "y": 2352,
+    "w": 150,
+    "h": 100,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > span > img.object-contain",
+    "x": 105,
+    "y": 2352,
+    "w": 150,
+    "h": 100,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.RelatedBrand_brand-item__FIBmH > a.RelatedBrand_brand-link__ohN7P",
+    "x": 57,
+    "y": 2308,
+    "w": 246,
+    "h": 168,
+    "text": "dairy cheese",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.RelatedBrand_brand-item__FIBmH > a.RelatedBrand_brand-link__ohN7P",
+    "x": 357,
+    "y": 2308,
+    "w": 246,
+    "h": 168,
+    "text": "dairy whitener",
+    "href": "/product/dairy-whitener"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RelatedBrand_related-brands__V1uJr > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 286,
+    "y": 2375,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 2525,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 2525,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 2525,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 2670,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2718,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2766,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2814,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2862,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2910,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2958,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 2670,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2718,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2766,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2814,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2862,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 2910,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 3018,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 3066,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 3066,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 3138,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 3138,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 3186,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 3186,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 3234,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 3274,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 3314,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 3357,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 3422,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 3470,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 3470,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 3470,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 3470,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 3470,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 3470,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 3470,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 3470,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 3578,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 3639,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 3639,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 3639,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 3639,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 50,
+    "controls": 44,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.RelatedBrand_related-brands__V1uJr",
+     "path": "div.slick-slide > div > div.RelatedBrand_brand-item__FIBmH > a.RelatedBrand_brand-link__ohN7P",
+     "text": "dairy whitener",
+     "cutMin": 243,
+     "cutMax": 243
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/product/winkin-cow",
+  "at": "2026-11-27T18:18:34.249Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3672,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-banner-content > div.pdp-banner-title > h1#winkin-cow",
+    "x": 38,
+    "y": 304,
+    "w": 288,
+    "h": 32,
+    "level": 1,
+    "text": "winkin' cow"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-banner-content > div.pdp-banner-sub > h2#thick-up-the-deliciousness",
+    "x": 38,
+    "y": 336,
+    "w": 288,
+    "h": 30,
+    "level": 2,
+    "text": "thick up the deliciousness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-banner-content > div.pdp-banner-text > p",
+    "x": 38,
+    "y": 384,
+    "w": 288,
+    "h": 168,
+    "text": "Delicious and thickalicious, Winkin’ Cow has a tasty range of milkshakes, lassi "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.pdp-range-container > div.default-content-wrapper > h2#explore-the-range",
+    "x": 0,
+    "y": 560,
+    "w": 360,
+    "h": 82,
+    "level": 2,
+    "text": "explore the range"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-range-select-img > picture > img",
+    "x": 30,
+    "y": 697,
+    "w": 40,
+    "h": 20,
+    "text": "",
+    "file": "media_129720c961dbfeaa18ab60482bf074ea14"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-range-header > div.pdp-range-select > select.pdp-select",
+    "x": 20,
+    "y": 682,
+    "w": 320,
+    "h": 50,
+    "label": "select variant",
+    "value": "winkin’ cow vanillicious thick shake",
+    "via": "select"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-pane-left > div.pdp-pane-thumbs > button.pdp-thumb.is-active",
+    "x": 54,
+    "y": 1137,
+    "w": 116,
+    "h": 116,
+    "text": "image 1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-thumb-img > picture > img",
+    "x": 57,
+    "y": 1140,
+    "w": 110,
+    "h": 110,
+    "text": "",
+    "file": "media_150d8d8ee1c210217ebe5a4f4d0ee5de45"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-pane-left > div.pdp-pane-thumbs > button.pdp-thumb",
+    "x": 190,
+    "y": 1137,
+    "w": 116,
+    "h": 116,
+    "text": "image 2"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-thumb-img > picture > img",
+    "x": 193,
+    "y": 1140,
+    "w": 110,
+    "h": 110,
+    "text": "",
+    "file": "media_1aa06d83a8af6b098abb8ab6cd0b066134"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-pane-img.is-active > picture > img",
+    "x": 18,
+    "y": 773,
+    "w": 324,
+    "h": 324,
+    "text": "",
+    "file": "media_150d8d8ee1c210217ebe5a4f4d0ee5de45"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-pane-right > div.pdp-pane-title > h3#winkin-cow-vanillicious-thick-shake",
+    "x": 18,
+    "y": 1283,
+    "w": 324,
+    "h": 80,
+    "level": 3,
+    "text": "winkin’ cow vanillicious thick shake"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-pane-right > div.pdp-pane-desc > p",
+    "x": 18,
+    "y": 1373,
+    "w": 324,
+    "h": 216,
+    "text": "Goodness of Milk paired with classic vanilla flavour, Britannia Winkin’ Cow Vani"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-nutrients > div.pdp-nutrients-title > p",
+    "x": 18,
+    "y": 1625,
+    "w": 324,
+    "h": 24,
+    "text": "PRODUCT HIGHLIGHTS"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-nutrients-wrap > ul > li",
+    "x": 18,
+    "y": 1671,
+    "w": 324,
+    "h": 68,
+    "text": "VEGETARIAN"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-nutrient-icon > picture > img",
+    "x": 18,
+    "y": 1671,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "media_1f10af54670102fa32385aeb2e57a2c1a6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-nutrients-wrap > ul > li",
+    "x": 18,
+    "y": 1759,
+    "w": 324,
+    "h": 68,
+    "text": "GOODNESS OF MILK"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-nutrient-icon > picture > img",
+    "x": 18,
+    "y": 1759,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "media_1d0993e9b71e17f72a6c063ba9dfbf9ae6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-nutrients-wrap > ul > li",
+    "x": 18,
+    "y": 1847,
+    "w": 324,
+    "h": 68,
+    "text": "VANILLA DELIGHT"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-nutrient-icon > picture > img",
+    "x": 18,
+    "y": 1847,
+    "w": 60,
+    "h": 60,
+    "text": "",
+    "file": "media_1cae93574e3decc62abd8c69c88f7011e3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-shop > div.pdp-shop-title > p",
+    "x": 18,
+    "y": 1923,
+    "w": 324,
+    "h": 24,
+    "text": "SHOP ONLINE"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 94,
+    "y": 1967,
+    "w": 163,
+    "h": 64,
+    "text": "big basket",
+    "href": "/pd/40165623/britannia-winkin-cow-vanillicious-thick-milkshake-200-ml/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-shop-icon > picture > img",
+    "x": 106,
+    "y": 1979,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "media_1152cf0498dba63bdd87b59fe91d1c892e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 2041,
+    "w": 144,
+    "h": 64,
+    "text": "flipkart",
+    "href": "/britannia-winkin-cow-flavoured-milk/p/itm0812debc3115c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-shop-icon > picture > img",
+    "x": 47,
+    "y": 2053,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "media_1cb59531b4b3e30a6d767b50c93e9d6972"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 194,
+    "y": 2041,
+    "w": 130,
+    "h": 64,
+    "text": "blinkit",
+    "href": "/prn/britannia-winkin-cow-vanilla-thick-milkshake/prid/401249"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.pdp-shop-icon > picture > img",
+    "x": 206,
+    "y": 2053,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "media_18758e03730c4b98a1f5fed23e4dcbaf6d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.pdp-related-container > div.default-content-wrapper > h2#more-goodness-for-you",
+    "x": 30,
+    "y": 2178,
+    "w": 300,
+    "h": 38,
+    "level": 2,
+    "text": "more goodness for you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.pdp-related-container > div.default-content-wrapper > p",
+    "x": 30,
+    "y": 2215,
+    "w": 300,
+    "h": 27,
+    "text": "Related Brands"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-related.block > div.carousel.pdp-related-carousel > button.carousel-arrow.carousel-prev",
+    "x": 30,
+    "y": 2351,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-brand > div.pdp-brand-name > h3#cheese",
+    "x": 155,
+    "y": 2300,
+    "w": 51,
+    "h": 20,
+    "level": 3,
+    "text": "cheese"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-brand-img > picture > img",
+    "x": 105,
+    "y": 2328,
+    "w": 150,
+    "h": 100,
+    "text": "",
+    "file": "media_154b1c30984994536c8d5b34cb53c551d2"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-brand-link > p > a",
+    "x": 57,
+    "y": 2284,
+    "w": 246,
+    "h": 168,
+    "text": "dairy cheese",
+    "href": "/product/dairy-cheese"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-brand-link > p > a",
+    "x": 357,
+    "y": 2284,
+    "w": 246,
+    "h": 168,
+    "text": "dairy whitener",
+    "href": "/product/dairy-whitener"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pdp-related.block > div.carousel.pdp-related-carousel > button.carousel-arrow.carousel-next",
+    "x": 286,
+    "y": 2351,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 2501,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 2501,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 2646,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2694,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2742,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2790,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2838,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/product/winkin-cow"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2886,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2934,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 2646,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2694,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2742,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2790,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2838,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 2886,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 2994,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 3042,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 3042,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 3114,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 3114,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 3162,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 3162,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 3210,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 3250,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 3290,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 3333,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 3398,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 3446,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 3446,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 3446,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 3446,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 3446,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 3446,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 3446,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 3446,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 3446,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 3446,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 3554,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 3615,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 3615,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 3615,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 3615,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 50,
+    "controls": 44,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.carousel-list",
+     "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+     "text": "dairy whitener",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+     "text": "dairy whitener",
+     "clipper": "div.carousel-list",
+     "rect": {
+      "l": 357,
+      "t": 2284,
+      "r": 603,
+      "b": 2452,
+      "w": 246,
+      "h": 168
+     },
+     "clip": {
+      "l": 30,
+      "t": 2282,
+      "r": 330,
+      "b": 2454,
+      "w": 300,
+      "h": 172
+     }
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "winkin' cow",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "thick up the deliciousness",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "explore the range",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 0,
+    "image": 8
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "COUNT IMAGES",
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "winkin’ cow vanillicious thick shake",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 6,
+    "image": 12
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "more goodness for you",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 1,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "cheese",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×2 \"image 1\" served in band \"explore the range\", no origin link or button",
+   "band": 3,
+   "n": 2,
+   "text": "image 1"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"explore the range\": 8 origin → 4 served visible",
+   "band": 3,
+   "origin": 8,
+   "eds": 4,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "flavor = \"winkin’ cow vanillicious thick shake\" (band \"explore the range\") has no served counterpart",
+   "band": 3,
+   "label": "flavor",
+   "value": "winkin’ cow vanillicious thick shake"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"winkin’ cow vanillicious thick shake\": 12 origin → 6 served visible",
+   "band": 4,
+   "origin": 12,
+   "eds": 6,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 2,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 4,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 111,
+    "y": 301,
+    "w": 143,
+    "h": 38
+   },
+   {
+    "x": 84,
+    "y": 339,
+    "w": 197,
+    "h": 24
+   },
+   {
+    "x": 45,
+    "y": 387,
+    "w": 274,
+    "h": 17
+   },
+   {
+    "x": 85,
+    "y": 411,
+    "w": 194,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 435,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 71,
+    "y": 459,
+    "w": 222,
+    "h": 17
+   },
+   {
+    "x": 70,
+    "y": 483,
+    "w": 225,
+    "h": 17
+   },
+   {
+    "x": 63,
+    "y": 507,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 531,
+    "w": 99,
+    "h": 17
+   },
+   {
+    "x": 72,
+    "y": 623,
+    "w": 216,
+    "h": 38
+   },
+   {
+    "x": 33,
+    "y": 1308,
+    "w": 293,
+    "h": 38
+   },
+   {
+    "x": 110,
+    "y": 1348,
+    "w": 139,
+    "h": 38
+   },
+   {
+    "x": 37,
+    "y": 1400,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 1424,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 1448,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 22,
+    "y": 1472,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1496,
+    "w": 320,
+    "h": 17
+   },
+   {
+    "x": 44,
+    "y": 1520,
+    "w": 273,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1544,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 41,
+    "y": 1568,
+    "w": 279,
+    "h": 17
+   },
+   {
+    "x": 156,
+    "y": 1592,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 76,
+    "y": 1652,
+    "w": 208,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1720,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1808,
+    "w": 183,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1896,
+    "w": 161,
+    "h": 17
+   },
+   {
+    "x": 117,
+    "y": 1950,
+    "w": 127,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 2014,
+    "w": 94,
+    "h": 17
+   },
+   {
+    "x": 95,
+    "y": 2088,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 249,
+    "y": 2088,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 72,
+    "y": 2205,
+    "w": 216,
+    "h": 30
+   },
+   {
+    "x": 113,
+    "y": 2243,
+    "w": 134,
+    "h": 19
+   },
+   {
+    "x": 155,
+    "y": 2322,
+    "w": 51,
+    "h": 24
+   },
+   {
+    "x": 159,
+    "y": 2533,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 2546,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 2673,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2721,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2769,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2817,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2865,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2913,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2961,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2673,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2721,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2769,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2817,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2865,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2913,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3021,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3069,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3093,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3069,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3093,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3141,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3141,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3189,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3189,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3237,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3277,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3317,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3357,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 3425,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3580,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 3600,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 3639,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3639,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3659,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3639,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3659,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3639,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3659,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 111,
+    "y": 301,
+    "w": 143,
+    "h": 38
+   },
+   {
+    "x": 84,
+    "y": 339,
+    "w": 197,
+    "h": 24
+   },
+   {
+    "x": 45,
+    "y": 387,
+    "w": 274,
+    "h": 17
+   },
+   {
+    "x": 85,
+    "y": 411,
+    "w": 194,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 435,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 71,
+    "y": 459,
+    "w": 222,
+    "h": 17
+   },
+   {
+    "x": 70,
+    "y": 483,
+    "w": 225,
+    "h": 17
+   },
+   {
+    "x": 63,
+    "y": 507,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 135,
+    "y": 531,
+    "w": 94,
+    "h": 17
+   },
+   {
+    "x": 72,
+    "y": 599,
+    "w": 216,
+    "h": 38
+   },
+   {
+    "x": 33,
+    "y": 1284,
+    "w": 293,
+    "h": 38
+   },
+   {
+    "x": 110,
+    "y": 1324,
+    "w": 139,
+    "h": 38
+   },
+   {
+    "x": 37,
+    "y": 1376,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 36,
+    "y": 1400,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 1424,
+    "w": 295,
+    "h": 17
+   },
+   {
+    "x": 22,
+    "y": 1448,
+    "w": 316,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1472,
+    "w": 320,
+    "h": 17
+   },
+   {
+    "x": 44,
+    "y": 1496,
+    "w": 273,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1520,
+    "w": 299,
+    "h": 17
+   },
+   {
+    "x": 41,
+    "y": 1544,
+    "w": 279,
+    "h": 17
+   },
+   {
+    "x": 159,
+    "y": 1568,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 76,
+    "y": 1628,
+    "w": 208,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1696,
+    "w": 113,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1784,
+    "w": 183,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1872,
+    "w": 161,
+    "h": 17
+   },
+   {
+    "x": 117,
+    "y": 1926,
+    "w": 127,
+    "h": 17
+   },
+   {
+    "x": 151,
+    "y": 1990,
+    "w": 94,
+    "h": 17
+   },
+   {
+    "x": 92,
+    "y": 2064,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 251,
+    "y": 2064,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 72,
+    "y": 2181,
+    "w": 216,
+    "h": 30
+   },
+   {
+    "x": 113,
+    "y": 2219,
+    "w": 134,
+    "h": 19
+   },
+   {
+    "x": 155,
+    "y": 2298,
+    "w": 51,
+    "h": 24
+   },
+   {
+    "x": 159,
+    "y": 2509,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 2522,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 2649,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2697,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2745,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2793,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2841,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2889,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2937,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2649,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2697,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2745,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2793,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2841,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 2889,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2997,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3045,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3069,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3045,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3069,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3117,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3117,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3165,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 3165,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3213,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3253,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3293,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3333,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 3401,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 3556,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 3576,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 3615,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3615,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 3635,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3615,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 3635,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3615,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 3635,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

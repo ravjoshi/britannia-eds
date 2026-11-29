@@ -1,0 +1,577 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T20:05:09.406Z",
+  "tol": 4,
+  "n": 3,
+  "width": 2575,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/product/muffils",
+  "at": "2026-11-27T20:04:51.282Z",
+  "docH": 3185
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/product/muffils",
+  "at": "2026-11-27T20:05:09.343Z",
+  "docH": 3298
+ },
+ "results": [
+  {
+   "sel": ".BrandCampaigns_card-item__7cXVj=.pdp-tale",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".RelatedBrand_brand-item__FIBmH=.pdp-brand",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:layerz",
+       "role": "heading",
+       "text": "layerz",
+       "edsText": "layerz",
+       "byPosition": false,
+       "origin": {
+        "x": 83,
+        "y": 18,
+        "w": 84,
+        "h": 54
+       },
+       "eds": {
+        "x": 83,
+        "y": 18,
+        "w": 84,
+        "h": 40,
+        "sel": "h3#layerz",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -14,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "35/40/400",
+        "eds": "35/40/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:layeredcake_choco_pack.png",
+       "role": "image",
+       "text": "layeredcake_choco_pack.png",
+       "edsText": "layeredcake_choco_pack.png",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2208,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "layerz",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2321,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:layerz"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 444,
+       "y": 2206,
+       "w": 250,
+       "h": 210
+      },
+      "eds": {
+       "x": 324,
+       "y": 2319,
+       "w": 250,
+       "h": 210
+      },
+      "dx": -120,
+      "dy": 113,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:gobbles",
+       "role": "heading",
+       "text": "gobbles",
+       "edsText": "gobbles",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 18,
+        "w": 105,
+        "h": 54
+       },
+       "eds": {
+        "x": 72,
+        "y": 18,
+        "w": 105,
+        "h": 40,
+        "sel": "h3#gobbles",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -14,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "35/40/400",
+        "eds": "35/40/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:gobbles_choco_pack.png",
+       "role": "image",
+       "text": "gobbles_choco_pack.png",
+       "edsText": "gobbles_choco_pack.png",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2208,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "gobbles",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2321,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:gobbles"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1163,
+       "y": 2206,
+       "w": 250,
+       "h": 210
+      },
+      "eds": {
+       "x": 1162,
+       "y": 2319,
+       "w": 250,
+       "h": 210
+      },
+      "dx": -1,
+      "dy": 113,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:fudge it",
+       "role": "heading",
+       "text": "fudge it",
+       "edsText": "fudge it",
+       "byPosition": false,
+       "origin": {
+        "x": 74,
+        "y": 18,
+        "w": 102,
+        "h": 54
+       },
+       "eds": {
+        "x": 74,
+        "y": 18,
+        "w": 102,
+        "h": 40,
+        "sel": "h3#fudge-it",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -14,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "35/40/400",
+        "eds": "35/40/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:fudgeit_pack.png",
+       "role": "image",
+       "text": "fudgeit_pack.png",
+       "edsText": "fudgeit_pack.png",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 84,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2208,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "fudge it",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 206,
+       "absY": 2321,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:fudge it"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1882,
+       "y": 2206,
+       "w": 250,
+       "h": 210
+      },
+      "eds": {
+       "x": 2001,
+       "y": 2319,
+       "w": 250,
+       "h": 210
+      },
+      "dx": 119,
+      "dy": 113,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 6,
+  "off": 3,
+  "hidden": 0,
+  "missing": 3,
+  "errors": 1,
+  "requiredOff": 6
+ }
+}

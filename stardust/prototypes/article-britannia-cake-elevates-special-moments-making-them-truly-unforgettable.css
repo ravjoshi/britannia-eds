@@ -1,0 +1,54 @@
+/* news-article archetype — per-archetype CSS on top of canon/canon.css.
+   Values lifted from the live Article_* / SocialShare_* CSS modules (586f99a262047c78.css)
+   and the Tailwind preflight/utilities (bfeb409a8a3eaec7.css: hr, sm:hidden, sm:flex @640px). */
+
+/* ---- Article banner (Article_banner) ---- */
+.article-banner{background:#e1141e;min-height:400px;color:#fff;padding:40px 20px 20px}
+.article-banner__heading{font-size:clamp(40px,calc(40px + ((1vw - 3.75px) * 2.5889967638)),80px);text-align:center}
+.article-banner__desc{width:100%;text-align:center;margin:0 auto 100px}
+@media (min-width:768px){.article-banner__desc{width:45%}}
+
+/* ---- Article content (Article_content-wrapper) ---- */
+.article-content{position:relative;display:flex;flex-wrap:wrap;min-height:500px}
+.article-content__left{width:100%;order:2;position:relative;top:-100px}
+@media (min-width:768px){.article-content__left{width:25%;order:1;top:0}}
+.article-content__middle{width:100%;top:-100px;background-color:#fff8e5;border-radius:30px 30px 0 0;position:relative;padding:20px;order:1}
+@media (min-width:768px){.article-content__middle{width:50%;order:2}}
+.article-content__middle a{color:blue}
+.article-content__divider{height:0;color:inherit;border-top-width:1px;margin:2rem 0;border-bottom:3px solid #2b2b2b}
+.article-content__right{width:100%;order:3;position:relative;top:-100px}
+@media (min-width:768px){.article-content__right{width:25%;top:0;display:block}}
+
+/* ---- Share panel (Article_right-section + SocialShare) ---- */
+.article-share{width:auto;margin:20px;background:#fff;padding:20px;border-radius:10px}
+@media (min-width:768px){.article-share{margin:10% 10% 10% 5%}}
+.article-share__title{color:#e1141e}
+.article-share__icons{margin-top:1rem}
+.article-share__icons ul{display:flex;gap:1rem;flex-wrap:wrap}
+.social-share{display:flex;gap:1rem}
+.social-share li>a{gap:1rem;display:flex;align-items:center}
+.social-share li .share-icon{display:flex;align-items:center;justify-content:center;width:40px;height:40px;background-color:#fdd700;border:2px solid #000;border-radius:50%}
+.social-share__sm-hidden{display:flex}
+.social-share__sm-flex{display:none}
+@media (min-width:640px){.social-share__sm-hidden{display:none}.social-share__sm-flex{display:flex}}
+/* next/image "intrinsic" 20×20 frame (inline styles on live) */
+.nimg{box-sizing:border-box;display:inline-block;overflow:hidden;width:initial;height:initial;position:relative;max-width:100%}
+.nimg__sizer{box-sizing:border-box;display:block;width:initial;height:initial;max-width:100%}
+.nimg__sizer img{display:block;max-width:100%;width:initial;height:initial}
+.nimg__img{position:absolute;inset:0;box-sizing:border-box;padding:0;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%}
+
+/* ---- Mobile share FAB + modal (Article_social-share-mobile, SocialShare_modal-*) ---- */
+.article-share-mobile{z-index:3;right:22px;width:58px;height:58px;bottom:22px;display:flex;position:fixed;border-radius:50%;background:#fff;align-items:center;justify-content:center;box-shadow:0 3px 6px rgba(0,0,0,.161);cursor:pointer}
+@media (min-width:768px){.article-share-mobile{display:none}}
+.article-share-modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
+.article-share-modal[hidden]{display:none}
+@media (min-width:768px){.article-share-modal{display:none}}
+.article-share-modal__box{position:relative;background:#fff;border-radius:10px;padding:20px;width:90vw;max-height:80vh;overflow-y:scroll}
+.article-share-modal__close{position:absolute;top:8px;right:12px;font-size:24px;line-height:1}
+.article-share-modal__heading{color:#e1141e;font-size:24px;text-align:center;margin-bottom:10px}
+.social-share--modal{flex-direction:column}
+.social-share--modal li{padding:0 0 10px 48px;border-bottom:1px solid #e6e6e6}
+.social-share--modal li:first-child{border-top:1px solid #e6e6e6}
+.u-underline{text-decoration-line:underline}
+.article-copied{margin-top:1rem;padding:.75rem 1rem;border:1px solid #4ade80;background:#dcfce7;color:#15803d;border-radius:.25rem}
+body.overflow-hidden{overflow:hidden} /* live modal scroll lock (Tailwind .overflow-hidden on body) */

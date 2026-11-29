@@ -1,0 +1,281 @@
+/* home-hero — lifted from stardust/prototypes/index.css (Hero) + canon carousel module,
+   scoped under the block class. Values are the live site's (CSS modules + Tailwind). */
+
+.home-hero {
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.home-hero .home-hero-carousel {
+  position: relative;
+  display: block;
+  height: 100%;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.home-hero .home-hero-list {
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.home-hero .home-hero-track {
+  position: relative;
+}
+
+.home-hero .home-hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.8s;
+  color: #fff;
+}
+
+.home-hero .home-hero-slide.is-active {
+  position: relative;
+  z-index: 1;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero .home-hero-slide {
+    transition: none;
+  }
+}
+
+/* media: the source's <picture> switches banners at 768 (art direction) */
+.home-hero .home-hero-media {
+  position: relative;
+  width: 100%;
+  height: calc(100svh - 83px);
+}
+
+.home-hero .home-hero-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+.home-hero .home-hero-desktop {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .home-hero .home-hero-media {
+    height: calc(100vh - 100px);
+  }
+
+  .home-hero .home-hero-media img {
+    object-position: center 15%;
+  }
+
+  .home-hero .home-hero-desktop {
+    display: block;
+  }
+
+  .home-hero .home-hero-mobile {
+    display: none;
+  }
+}
+
+/* caption */
+.home-hero .home-hero-caption {
+  position: absolute;
+  top: 6.5vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.home-hero .home-hero-title {
+  width: fit-content;
+  padding: 0.5rem 0.75rem 0.5rem 5%;
+  background: #fff;
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: 2.2rem;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.home-hero .home-hero-title :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.home-hero .home-hero-text {
+  margin: 1.5rem 4%;
+  color: #fff;
+  font-size: 1.2rem;
+  line-height: 1.1;
+}
+
+.home-hero .home-hero-cta {
+  z-index: 40;
+  width: fit-content;
+  margin-left: 5%;
+  border-radius: 9999px;
+  padding: 0.25rem 1rem;
+  background: #fff;
+  color: #000;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5rem;
+  cursor: pointer;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.home-hero .home-hero-cta:hover {
+  background: #f3f4f6;
+}
+
+@media (width >= 768px) {
+  .home-hero .home-hero-caption {
+    top: 23vh;
+    gap: 1rem;
+  }
+
+  .home-hero .home-hero-title {
+    border-top-right-radius: 9999px;
+    border-bottom-right-radius: 9999px;
+    padding-right: 3rem;
+    padding-left: 15%;
+    font-size: 2.7rem;
+  }
+
+  .home-hero .home-hero-text {
+    margin: 2rem 4% 2rem 15%;
+    font-size: 1.6rem;
+  }
+
+  .home-hero .home-hero-cta {
+    margin-left: 15%;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .home-hero .home-hero-caption {
+    width: 40%;
+  }
+}
+
+/* arrows + dots (canon carousel module) */
+.home-hero .home-hero-arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  display: block;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.home-hero .home-hero-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.home-hero .home-hero-arrow:hover::before,
+.home-hero .home-hero-arrow:focus::before {
+  opacity: 1;
+}
+
+.home-hero .home-hero-arrow-prev {
+  left: 0;
+}
+
+.home-hero .home-hero-arrow-next {
+  right: 0;
+}
+
+.home-hero .home-hero-arrow-prev::before {
+  background-image: url("angle-left.svg");
+}
+
+.home-hero .home-hero-arrow-next::before {
+  background-image: url("angle-right.svg");
+}
+
+@media (width >= 768px) {
+  .home-hero .home-hero-arrow-prev {
+    left: 1.25rem;
+  }
+
+  .home-hero .home-hero-arrow-next {
+    right: 1.25rem;
+  }
+}
+
+.home-hero .home-hero-dots {
+  position: absolute;
+  bottom: -50px;
+  z-index: 3;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.home-hero .home-hero-dots li {
+  position: relative;
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  padding: 0;
+}
+
+.home-hero .home-hero-dots button {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--c-ink);
+  border-radius: 100%;
+  padding: 5px;
+  background: #fff;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+}
+
+.home-hero .home-hero-dots .is-active button {
+  border-color: var(--c-red);
+  background: var(--c-red);
+}

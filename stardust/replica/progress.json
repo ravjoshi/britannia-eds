@@ -1,0 +1,3676 @@
+{
+  "_provenance": {
+    "writtenBy": "replica archetype contact (merge)",
+    "writtenAt": "2026-11-27T09:56:00Z"
+  },
+  "types": {
+    "index": {
+      "pageType": "landing",
+      "archetype": "index",
+      "liveUrl": "https://www.britannia.co.in/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/index.css"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "created: stardust/prototypes/canon/ (canon.css, canon.js, header.html, footer.html, fonts/, assets/)",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "accept-residual (cap)",
+          "result": {
+            "structuralRed": 4,
+            "structuralRedNote": "iter3: 4 ICON DIFF = next/image sizer pairing, accepted after the round (accepted.json); same build as 1440 iter3 which read 0",
+            "nothingLost": 0,
+            "pixelPct": 0.23,
+            "pixelNote": "0.41% in counted iter3; 0.23% after the mobile-logo margin fix (verified stitch stardust/.work/index/shots/build-360-final.png)",
+            "heightDelta": 0,
+            "clipped": 1,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/index-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "ICON DIFF data:image/svg+xml",
+              "why": "next/image sizer pairing (accepted.json)"
+            },
+            {
+              "probe": "clip",
+              "flag": "TEXT HIDDEN x1 in news-card copy",
+              "why": "mirrored live overflow (prototypes-360/clip-allow.json)",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 1500–2000",
+              "pct": 1.8,
+              "cause": "initiatives card images: same files, different rendition resampling",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "hero held on slide 1 (mobile 428x822 banner)",
+              "where": "hero",
+              "restoreAtDelivery": "fade auto-rotate ~3 s"
+            },
+            {
+              "what": "Our Brands cards empty (track outside list)",
+              "where": "brands carousel",
+              "restoreAtDelivery": "2 cards per view, select filter"
+            },
+            {
+              "what": "news + initiatives carousels on first slide",
+              "where": "carousels",
+              "restoreAtDelivery": "news infinite autoplay; initiatives 1.1 per view auto-advance"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "accept-residual (cap)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "7 advisory, justified",
+            "pixelPct": 0.63,
+            "heightDelta": 0,
+            "clipped": 2,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.55
+            },
+            "capProbe": "PASS @2575",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/index-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "MISSING HEADING/EYEBROW/TITLE on news cards",
+              "why": "live react-slick infinite loop clones carry full text; replica clones are presentational (accepted.json)"
+            },
+            {
+              "probe": "content",
+              "flag": "MISSING ICON / ICON DIFF data:image/svg+xml",
+              "why": "next/image transparent sizer <img> beside every live image (accepted.json)"
+            },
+            {
+              "probe": "chrome",
+              "flag": "ICONS 8 live vs 4 build",
+              "why": "next/image sizer imgs shift the order pairing; real glyph boxes verified equal (accepted.json)"
+            },
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT hero h2 / CONTENT GAP",
+              "why": "mirrors live: hero title pill starts at x0 with padding-left 15%; heading count gap = live slick clones"
+            },
+            {
+              "probe": "clip",
+              "flag": "TEXT HIDDEN x2 in news-card copy",
+              "why": "live NewsCard copy is height 3.9375rem + overflow hidden (no clamp) — same lines hidden on live (prototypes-1440/clip-allow.json)",
+              "permanent": true
+            },
+            {
+              "probe": "header-contract",
+              "flag": "4 errors (logo/About router buttons read as panels)",
+              "why": "classed instrument in stardust/chrome/header-decisions.json; needs the site owner's by/at to clear"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3500–4000",
+              "pct": 3.9,
+              "cause": "news card images: same files at next/image w=640 vs the live rendition — resampling edges + 1px card edge",
+              "flaggedFor": "user"
+            },
+            {
+              "band": "y 4000–4500",
+              "pct": 1.7,
+              "cause": "footer illustration / yellow ellipse antialiasing at the shape edge",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "hero carousel held on slide 1 SUSTAINABLE (gate timer hold)",
+              "where": "hero",
+              "restoreAtDelivery": "3-slide fade (opacity .8s), auto-rotate ~3 s, prev/next arrows, dots — implemented in canon.js data-carousel=fade data-autoplay=3000"
+            },
+            {
+              "what": "Our Brands cards render empty: live slick track sits outside the list at capture (7 of 13 card images loaded, 6 on next/image lazy placeholders)",
+              "where": "brands carousel",
+              "restoreAtDelivery": "visible product cards, 5 per view (2 at 360), continuous slide .5s (live speed transition on slick-track), category tabs/select filter the set; real pack renditions per card"
+            },
+            {
+              "what": "news carousel held on its first slide (timer hold)",
+              "where": "news carousel",
+              "restoreAtDelivery": "infinite autoplay, .5s slide; 19 news items on live (6 most recent authored in the prototype)"
+            },
+            {
+              "what": "initiatives carousel at slide 1 (timer hold); unheld live advances to the last 4 cards",
+              "where": "initiatives carousel",
+              "restoreAtDelivery": "auto-advance (non-infinite) .5s, prev disabled at start"
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "hero fade opacity .8s (auto-advance); slick-track transform .5s on news/brands/initiatives (arrows + autoplay); culture pillar card hover scale(1.04) .1s ease-in-out; nav item hover color #e1141e; View All CTA hover translateY(-.25em) + #fc7c9a shadow .3s; Know More background transition .15s",
+        "implemented": "all observed: canon.js carousels (fade + slide .5s + autoplay 3000 ms, held by the gate), :hover rules for pillar, nav, CTA; Know More bg transition; header menus (mega menu tabs, search overlay, mobile drawer + Products submenu)",
+        "dead": [
+          "campaign card hover scale (rule in live CSS, no measured diff)",
+          "news card hover scale",
+          "brand category pill hover",
+          "back-to-top hover",
+          "header scroll morph (header fixed, static)"
+        ],
+        "compare": "stardust/replica/motion/index-live.json vs index-build.json: 8 parity, missing = slick class names + Card border-color transitions (incidental), 0 out of tolerance"
+      },
+      "units": [
+        "home-campaign-card",
+        "home-culture-pillar",
+        "home-news-card"
+      ],
+      "notes": [
+        "source-spec compare never reached exit 0: the spec capture is unheld, so carousels sit on other slides than the frozen reference; section heights matched Δ0 at both widths and remaining node deltas were carousel state / next/image sizer imgs",
+        "Know More on live is a div with an onClick (no href captured) — mirrored as role=button div",
+        "Forms: search overlay UI only, submission disabled (regulated surface per dynamic-features.md)"
+      ]
+    },
+    "campaign-cheese-it-up": {
+      "pageType": "campaign",
+      "archetype": "campaign-cheese-it-up",
+      "typePages": 9,
+      "liveUrl": "https://www.britannia.co.in/campaign/cheese-it-up",
+      "prototype": "stardust/prototypes/campaign-cheese-it-up-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/campaign-cheese-it-up.css"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer copied verbatim from index between CANON markers); nothing appended. Candidate for canon: .btn-cta (live Cta_cta/Cta_red/Cta_size-medium) currently in campaign-cheese-it-up.css",
+      "modules": [
+        "campaign-banner (live ProductBanner_*: col-reverse <1024, row ≥1024; next/image intrinsic frame 1296×660 sizer + cover photo, min-height 220)"
+      ],
+      "assets": [
+        "stardust/prototypes/assets/campaign-cheese-it-up/BTLC_Initiatives_1_1_251eec76e2_252365bddc.webp (live _next/image w=1920 q=100 rendition, selected at both gate widths)"
+      ],
+      "notes": [
+        "body copy span keeps the CMS inline style font-family:Aptos, sans-serif verbatim (Aptos not served by live either; renders the platform sans-serif on both sides)"
+      ],
+      "sourceSpec": {
+        "360": "0 section deltas, 0 nodes off",
+        "1440": "0 section deltas, 0 nodes off"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "decision": "pass (round 1, --full; no fixes after it, so it is also the confirmation round)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/campaign-cheese-it-up-360/verdict-iter1.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "accepted.json canon header entry (same as index)"
+            }
+          ],
+          "residuals": [],
+          "captureState": []
+        },
+        "1440": {
+          "iterations": 1,
+          "decision": "pass (round 1, --full; no fixes after it, so it is also the confirmation round)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.9,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.65
+            },
+            "pass": true,
+            "capProbe": "PASS @2575"
+          },
+          "evidence": "stardust/replica/gates/campaign-cheese-it-up-1440/verdict-iter1.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "accepted.json canon header entry (same as index)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 500–1000",
+              "pct": 2.1,
+              "cause": "footer illustration (Little_heart_Duo) / yellow ellipse antialiasing at the shape edge — canon footer, same residual as index (main banner region 0 differing px)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": []
+        }
+      },
+      "motion": {
+        "observed": "hover on banner CTA: transform translateY(-.25em) + box-shadow, 300ms (live); header scroll-morph dead on live",
+        "implemented": "Cta hover transition (all .3s) in campaign-cheese-it-up.css; canon header/footer behaviour from canon.js",
+        "dead": [
+          "header scroll-morph"
+        ],
+        "compare": "3 parity, 0 missing, 0 extra (gates/campaign-cheese-it-up-1440/motion-{live,build}.json)"
+      },
+      "approvedBy": null,
+      "updatedAt": "2026-11-27T08:43:40.032934Z"
+    },
+    "blogs-is-cheese-gluten-free": {
+      "pageType": "blog-post",
+      "archetype": "blogs-is-cheese-gluten-free",
+      "pages": 39,
+      "liveUrl": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+      "prototype": "stardust/prototypes/blogs-is-cheese-gluten-free-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/blogs-is-cheese-gluten-free.css"
+      ],
+      "assets": "stardust/prototypes/assets/blog/ (hero, srcset renditions thumbnail/small/medium/large, pick packs + claim icons, wb_logo/bg_texture/veg_icon/dropDown-arrow)",
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header.html/footer.html verbatim, canon.css, canon.js); nothing appended",
+      "sourceCss": "stardust/.work/css-blog/e338b5c375ae442e.css (BlogContentSection module) + Tailwind utilities",
+      "sourceSpecCompare": "0 section height deltas, total offset 0px at 1440 and 360; remaining node deltas/missing are canon footer only (link box widths, button>img pairing) — same as the gated index",
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "units": "PASS (7 compared, 0 off)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/blogs-is-cheese-gluten-free-360/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "116 advisory content-diff findings, 0 red / 0 nothing-lost",
+              "why": "advisory only (inherited canon chrome pairing, next/image sizer imgs)"
+            }
+          ],
+          "residuals": []
+        },
+        "1440": {
+          "iterations": 2,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.26,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.65
+            },
+            "units": "PASS (7 compared, 0 off)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/blogs-is-cheese-gluten-free-1440/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "116 advisory content-diff findings, 0 red / 0 nothing-lost",
+              "why": "advisory only (inherited canon chrome pairing, next/image sizer imgs)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3896-4601 (footer)",
+              "pct": 0.7,
+              "cause": "canon footer illustration / yellow ellipse antialiasing (same residual as index)",
+              "flaggedFor": "user"
+            },
+            {
+              "band": "y 0-100 (header)",
+              "pct": 0.32,
+              "cause": "canon header glyph antialiasing",
+              "flaggedFor": "none"
+            }
+          ]
+        }
+      },
+      "capProbe": "PASS @2575 (0 of 5 rows failed; advisory: live wraps sections in #__next div, build has the subnav at body level)",
+      "motion": {
+        "observed": "none (motion-observe: 0 animations/transitions/class mutations; header scroll-morph not observed; subnav .drop-down click produced no sampled change)",
+        "implemented": [
+          "More to Munch On h3 click → navigate (live router push, no anchor; data-href + 6-line inline script)"
+        ],
+        "dead": [
+          ".drop-down subnav arrows (The Snack Trap / The Wisebite Program) — no change observed on live"
+        ],
+        "compare": "0 parity, 0 missing, 0 extra, 2 dead on live"
+      },
+      "captureState": [
+        {
+          "what": "reading-progress bar (sticky top 100/90, #D5F2B7 track, rgb(127,189,63) bar) captured at scale(0,1)",
+          "where": "top of .main-wrapper",
+          "restoreAtDelivery": "live inline transform suggests a scroll-linked scaleX reading-progress; not observed by motion-observe — verify on live and wire scaleX = scroll progress if it fires"
+        },
+        {
+          "what": "subnav dropdowns (The Snack Trap, The Wisebite Program; mobile 'Blogs' switcher) rendered closed",
+          "where": "blog subnav",
+          "restoreAtDelivery": "dropdown panels not observed firing headless; menu items unknown — capture from live with a real click before delivery"
+        }
+      ],
+      "units": [
+        "blog-pick-card (n2)",
+        "blog-munch-item (n5)"
+      ],
+      "approvedBy": null
+    },
+    "product-good-day": {
+      "pageType": "product",
+      "archetype": "product-good-day",
+      "typePages": 32,
+      "liveUrl": "https://www.britannia.co.in/product/good-day",
+      "prototype": "stardust/prototypes/product-good-day-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/product-good-day.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/product-good-day.js"
+      ],
+      "assets": "stardust/prototypes/assets/product-good-day/ (next/image 1x renditions as served at DPR1, cinemagraph mp4, Creamy_Blended_Greek_Yogurt_BG.svg, select-icon-light.svg)",
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header.html/footer.html copied verbatim between CANON markers; chrome-parity clean at 1440/360). Nothing appended to canon.",
+      "sourceCss": "stardust/.work/css-product/bc0a4550f612c352.css (ProductBanner, Tab, BrandCampaigns, RelatedBrand, CarouselSlick, Select) + 1472cf1e39b658d4.css (Cta)",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "accept-residual (cap) — all pass-bar rows green except the then-required unit rows (sizer-twin pairing), now advisory",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.03,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/product-good-day-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "MISSING ICON button#1–4 (banner social) and 9× select-option anchors",
+              "why": "next/image sizer pairing; mobile select image is the live lazy 1x1 gif placeholder mirrored (accepted.json)"
+            },
+            {
+              "probe": "units",
+              "flag": "element rows",
+              "why": "sizer twins; unit boxes Δ0"
+            }
+          ],
+          "residuals": []
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.54,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.65
+            },
+            "capProbe": "PASS @2575",
+            "units": "PASS (advisory; unit boxes Δ≤1px)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/product-good-day-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "MISSING ICON blinkit/zepto/swiggy",
+              "why": "next/image sizer <img> pairs with the build glyph; real glyph present once (accepted.json)"
+            },
+            {
+              "probe": "units",
+              "flag": "element rows missing/off in product-tale-card / product-related-brand",
+              "why": "live next/image sizer+real <img> twins mis-pair element rows; unit boxes Δ0–1px; families advisory in units.json"
+            },
+            {
+              "probe": "source-spec",
+              "flag": "compare never exit 0 (img nodes only)",
+              "why": "all text nodes and all section heights match (Δ0 at both widths); remaining node deltas are next/image sizer imgs paired by order — same as index"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 2500–3000",
+              "pct": 2.3,
+              "cause": "canon footer illustration (Little_heart_Duo) / yellow ellipse antialiasing — same residual as index footer",
+              "flaggedFor": "user"
+            },
+            {
+              "band": "y 1500–2000",
+              "pct": 1,
+              "cause": "tales card thumbnails: same files, rendition resampling (w3840 screenshots / w640 thumb scaled to 399x230 cover)",
+              "flaggedFor": "user"
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": [
+          "hero cinemagraph mp4 autoplay muted loop (playing)",
+          "slick slide transform .5s on arrow click",
+          "opacity transition (arrow hover)"
+        ],
+        "implemented": [
+          "video autoplay muted loop playsinline",
+          "canon.js data-carousel=slide (.5s transform) on range tabs / tales / related (related arrows <768 only)",
+          "variant tab + mobile select active-state switch, pane thumbnail → active image swap (product-good-day.js)",
+          "social buttons open the brand URLs in a new tab"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "tab hover (no measured diff)"
+        ],
+        "compare": "3 parity, 2 missing (slick-active/slick-current class names — build tracks state via transform, no slick classes), 0 extra; stardust/replica/motion/product-good-day-{live,build}.json"
+      },
+      "units": [
+        "product-tale-card",
+        "product-related-brand"
+      ],
+      "captureState": [
+        {
+          "what": "only the active variant (Chunkies Coconut) panel is in the live DOM; other 8 variants' panels (description, pack images, highlights, shop links) not captured",
+          "where": "explore-the-range tab panel",
+          "restoreAtDelivery": "each variant tab / select option renders its own panel content from the product data source (tab switch is wired; per-variant content must be authored/imported for all 9 variants and for each of the 32 product pages)"
+        },
+        {
+          "what": "mobile variant select shows the live lazy 1x1 gif placeholder instead of the selected-variant thumbnail",
+          "where": "range select (<768)",
+          "restoreAtDelivery": "selected variant thumbnail (40x20 contain) beside the select"
+        },
+        {
+          "what": "carousels at slide 1 (range tabs 5/9 visible, tales 3/6, related 3/3; mobile 1 per view)",
+          "where": "carousels",
+          "restoreAtDelivery": "slick slide .5s, non-infinite, prev disabled at start; related arrows only when slides exceed view (<768)"
+        },
+        {
+          "what": "tales cards are video thumbnails; live opens a video modal/iframe (BrandCampaigns_videoIframe 50vh) on click — URLs not in the capture",
+          "where": "Good Day - Tales",
+          "restoreAtDelivery": "click opens the campaign video player (source video URLs to be harvested from the CMS)"
+        },
+        {
+          "what": "hero cinemagraph frozen at t=0 in captures",
+          "where": "product banner",
+          "restoreAtDelivery": "autoplay muted loop playsinline mp4 (implemented)"
+        }
+      ],
+      "notes": [
+        "Banner social icons are <button>s on live (onClick, no href) — mirrored as buttons with data-href + JS open",
+        "Marie Gold related link: live has an empty sr-only label and no title — mirrored verbatim",
+        "Shop links outbound (regulated? no — plain retailer links), target=_blank as live"
+      ]
+    },
+    "privacy-policy": {
+      "pageType": "legal",
+      "archetype": "privacy-policy",
+      "siblings": [
+        "terms-of-use",
+        "disclaimer"
+      ],
+      "liveUrl": "https://www.britannia.co.in/privacy-policy",
+      "prototype": "stardust/prototypes/privacy-policy-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/privacy-policy.css"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header.html/footer.html verbatim between CANON markers, canon.css, canon.js); nothing appended",
+      "conventions": [
+        "live NewsAndMedia_main-wrapper -> .legal (width 90%, margin auto, overflow hidden); page-heading -> .legal__title (TankerComplete clamp 32–60px, margin 20px 0, centred) from acc6f3b3dd421d71.css",
+        "CMS rich text authored verbatim incl. the CMS inline styles (text-align:justify; font-family:'Times New Roman',serif spans; &nbsp; spacer paragraphs) — live renders Times New Roman too",
+        "siblings terms-of-use / disclaimer use the same .legal wrapper + rich-text body"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "decision": "pass (first --full round, no fixes)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/privacy-policy-360/verdict-iter1.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "none — static rich-text page (timers held: 6 by gate, no carousels in content)",
+              "where": "page",
+              "restoreAtDelivery": null
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 1,
+          "decision": "pass (first --full round, no fixes)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.23,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.55
+            },
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "capProbe": "PASS @2575",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/privacy-policy-1440/verdict-iter1.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "footer",
+              "band": "y 4000–4500",
+              "pct": 1.8,
+              "cause": "canon footer illustration / yellow ellipse antialiasing (identical to index footer crop 1.55%)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "none — static rich-text page (timers held: 6 by gate, no carousels in content)",
+              "where": "page",
+              "restoreAtDelivery": null
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "none (0 animations/transitions/class mutations on live)",
+        "implemented": "none beyond canon header/footer",
+        "dead": [
+          "header scroll-morph not observed on live"
+        ]
+      }
+    },
+    "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable": {
+      "pageType": "news-article",
+      "archetype": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "typePages": 3,
+      "liveUrl": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "prototype": "stardust/prototypes/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.js"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer copied verbatim from campaign/index between CANON markers); nothing appended",
+      "modules": [
+        "article-banner (live Article_banner: red band, min-height 400, fluid Tanker h1 clamp 40→80, desc 45% ≥768 with 100px bottom margin)",
+        "article-content (Article_content-wrapper 25/50/25 flex ≥768; middle cream #fff8e5 card radius 30 30 0 0 pulled up -100px; rich text verbatim with CMS inline Verdana spans; hr divider 3px #2b2b2b)",
+        "article-share (Article_right-section + SocialShare: 40px yellow #fdd700 circles, 2px black border, next/image intrinsic 20×20 frames; whatsapp sm:hidden/sm:flex pair with lazy-placeholder model)",
+        "article-share-mobile FAB (<768, fixed 58px white circle) + share modal (md:hidden), copy-link via clipboard"
+      ],
+      "assets": [
+        "stardust/prototypes/assets/article/ (image_7621e22c77.png original 1600×1600 — live serves the raw media URL in rich text; social_icons facebook/twitter/linkedin/whatsapp/link.svg, share-2.svg)"
+      ],
+      "notes": [
+        "title/description are the live fallback strings (article has no MetaData) — verbatim",
+        "copy-link sidebar href is the live rendered '/article/<path>#' (Next Link href '#')",
+        "rich-text spans keep the CMS inline font-family Verdana,sans-serif verbatim"
+      ],
+      "sourceSpec": {
+        "360": "0 section deltas, 0 nodes off, 0 missing, 0 extra",
+        "1440": "0 section deltas, 0 nodes off, 0 missing, 0 extra"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full: pixel pass, 1 structural 🔴 ICON DIFF — whatsapp lazy-placeholder in the display:none variant; fixed → iter2 --full pass; iter3 --full confirmation after the motion fix (body scroll-lock), unchanged)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "accepted.json canon header entry (same as index)"
+            }
+          ],
+          "residuals": [],
+          "captureState": []
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full: pixel pass, 1 structural 🔴 ICON DIFF — whatsapp lazy-placeholder in the display:none variant; fixed → iter2 --full pass; iter3 --full confirmation after the motion fix (body scroll-lock), unchanged)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.39,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.65
+            },
+            "pass": true,
+            "capProbe": "PASS @2575"
+          },
+          "evidence": "stardust/replica/gates/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "accepted.json canon header entry (same as index)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "footer y 2392–3097",
+              "pct": 1.65,
+              "cause": "canon footer illustration (Little_heart_Duo) / yellow ellipse antialiasing — same residual as index/campaign; article body 0 differing px outside header (0.32%) and footer",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": []
+        }
+      },
+      "motion": {
+        "observed": "360: FAB click opens the share modal and adds body.overflow-hidden (scroll lock); 1440: share-icon hover dead on live (no measured diff); header scroll-morph dead on live",
+        "implemented": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.js: FAB → modal open/close + body.overflow-hidden, copy-link clipboard + 'Copied to Clipboard' alert, next/image lazy placeholder swap; canon header/footer behaviour from canon.js",
+        "dead": [
+          "header scroll-morph",
+          "share-icon hover",
+          "FAB widget frame sampling (no sampled change)"
+        ],
+        "compare": "1440: 0 parity/0 missing/0 extra; 360: 1 parity (overflow-hidden), 0 missing, 0 extra (gates/<slug>-{1440,360}/motion-{live,build}.json)"
+      },
+      "approvedBy": null,
+      "updatedAt": "2026-11-27T09:01:11.787954Z"
+    },
+    "distributor": {
+      "pageType": "partner-form",
+      "archetype": "distributor",
+      "siblings": [
+        "suppliers"
+      ],
+      "liveUrl": "https://www.britannia.co.in/distributor",
+      "prototype": "stardust/prototypes/distributor-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/distributor.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/distributor.js"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header.html/footer.html verbatim between CANON markers, canon.css, canon.js); nothing appended",
+      "conventions": [
+        "live ComapnyForm module -> .partner-form (#f8f1c9, padding 20px, 960px at >=1024, fluid below) with __heading/__subheading/__group/__field(48%, 98% <768)/__submit, values from 205d8d847c107397.css + Tailwind text-right/mt-2/flex utilities",
+        "all 16 controls verbatim: ids, names, placeholders (incl. live typos 'Annaul', 'Distributer', 'start_busniess_year'), maxlength/min/max, 36 state options",
+        "regulated-pii: form method=post action=# data-submission=disabled; distributor.js preventDefault + status 'no backend connected' (empty status hidden); never submitted to live",
+        "sibling suppliers: same module minus the State field, heading/pageType differ"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "decision": "pass (first --full round, no fixes)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.31,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/distributor-360/verdict-iter1.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "form at rest (empty fields, no validation errors shown); timers held 7 by gate, no carousels",
+              "where": "partner form",
+              "restoreAtDelivery": "regulated-pii: submission stays DISABLED until a secured backend + field mapping + retention is connected (dynamic-features.md #8); live client validation messages in p.text-error and GTM distributor_form_submit to be wired with that backend"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 1,
+          "decision": "pass (first --full round, no fixes)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.74,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "pass": true,
+            "capProbe": "PASS @2575 (iter2: --build-main .main-wrapper; iter1 FAIL was the build root defaulting to main)"
+          },
+          "evidence": "stardust/replica/gates/distributor-1440/verdict-iter1.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "footer",
+              "band": "y 1302–2007",
+              "pct": 1.65,
+              "cause": "canon footer illustration / yellow ellipse antialiasing (same as index 1.55%, privacy-policy 1.8%); form band y1000–1302 is 0.37%",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "form at rest (empty fields, no validation errors shown); timers held 7 by gate, no carousels",
+              "where": "partner form",
+              "restoreAtDelivery": "regulated-pii: submission stays DISABLED until a secured backend + field mapping + retention is connected (dynamic-features.md #8); live client validation messages in p.text-error and GTM distributor_form_submit to be wired with that backend"
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "none (0 animations/transitions/class mutations on live)",
+        "implemented": "none beyond canon header/footer; submit intercepted (no-backend message)",
+        "dead": [
+          "header scroll-morph not observed on live"
+        ]
+      }
+    },
+    "blogs": {
+      "pageType": "blog-listing",
+      "archetype": "blogs",
+      "pages": 1,
+      "liveUrl": "https://www.britannia.co.in/blogs",
+      "prototype": "stardust/prototypes/blogs-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/blogs.css"
+      ],
+      "assets": "stardust/prototypes/assets/blogs/ (15 card images, hero_bg.svg, hero_bg_mobile.svg, element.svg); reuses assets/blog/ wb_logo.svg, bg_texture.svg, dropDown-arrow.webp",
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer copied verbatim between CANON markers, canon.css, canon.js); nothing appended. Wisebite sub-nav markup+CSS reused from blogs-is-cheese-gluten-free (identical live markup) as a page-local copy in blogs.css; candidate for a shared blog layer",
+      "sourceSpecCompare": "0 section height deltas, total offset 0px at 1440 and 360; remaining node deltas/missing are canon footer + next/image sizer imgs only (same as gated index/blog-post)",
+      "metadata": "live <title> is empty and meta title/description read 'null' — mirrored verbatim (register empty); flag for owner",
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "confirmRounds": 1,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "clampedAdvisory": 5,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "units": "PASS (5 compared, 0 off)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/blogs-360/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "185 advisory content-diff findings, 0 red / 0 nothing-lost",
+              "why": "advisory only (inherited canon chrome pairing, next/image sizer imgs — auto-accepted via accepted.json)"
+            }
+          ],
+          "residuals": []
+        },
+        "1440": {
+          "iterations": 1,
+          "confirmRounds": 1,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.26,
+            "heightDelta": 0,
+            "clipped": 0,
+            "clampedAdvisory": 14,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.55
+            },
+            "units": "PASS (5 compared, 0 off)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/blogs-1440/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "124 advisory content-diff findings, 0 red / 0 nothing-lost",
+              "why": "advisory only (inherited canon chrome pairing, next/image sizer imgs — auto-accepted via accepted.json)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3626-4332 (footer)",
+              "pct": 1.55,
+              "cause": "canon footer illustration / yellow ellipse antialiasing (same residual as index)",
+              "flaggedFor": "user"
+            },
+            {
+              "band": "y 0-100 (header)",
+              "pct": 0.32,
+              "cause": "canon header glyph antialiasing",
+              "flaggedFor": "none"
+            }
+          ]
+        }
+      },
+      "capProbe": "PASS @2575 (0 of 4 rows failed; advisory: live 2 vs build 5 top-level sections — build has subnav/header/footer at body level)",
+      "motion": {
+        "observed": "pagination click on live swaps the grid for an animate-pulse skeleton (54 pulse animations) while the next page fetches; card hover not sampled on live (cards replaced by the skeleton at hover time); hover mechanics lifted from live classes: card translateY(-6px) .5s, image scale(1.05) .7s, arrow rotate(-45deg) .5s cubic-bezier(.22,1,.36,1); Read More hover opacity .9; search button hover/active",
+        "implemented": [
+          "card hover lift/zoom/arrow rotate (CSS)",
+          "Read More hover opacity",
+          "search button hover/active states",
+          "pager hover colour"
+        ],
+        "dead": [
+          "Wisebite subnav .drop-down arrows (as on the blog-post archetype)"
+        ],
+        "missing": [
+          "pagination page fetch + pulse skeleton (data-driven — delivery)"
+        ],
+        "compare": "0 parity, 1 missing (pulse skeleton on page change), 0 extra, 2 advisory (header static; build hover transitions not sampled on live)"
+      },
+      "captureState": [
+        {
+          "what": "listing shows page 1 only: 15 cards + pager '1 2 3 4' at >=1024, first 5 cards + pager '1 2 3 … 12' below 1024 (CSS toggle; live switches page size by JS — exact breakpoint between 360 and 1440 not observed, 1024 assumed)",
+          "where": "Browse All Blogs grid + pager",
+          "restoreAtDelivery": "client-side paginated blog index (15/page desktop, 5/page mobile, ~60 posts); page change shows an animate-pulse skeleton then the fetched page; pager links are href=# on live"
+        },
+        {
+          "what": "search box rendered, no behaviour",
+          "where": "Browse All Blogs header",
+          "restoreAtDelivery": "keyword search over the blog index (live behaviour not observed — verify before delivery)"
+        },
+        {
+          "what": "featured blog hero (5 Smart Indian Lunch Box Ideas) is CMS-selected",
+          "where": "hero",
+          "restoreAtDelivery": null
+        }
+      ],
+      "units": [
+        "blog-list-card (n5 compared; 15 at desktop)"
+      ],
+      "approvedBy": null
+    },
+    "india-love-snacking": {
+      "pageType": "wisebite",
+      "archetype": "india-love-snacking",
+      "typePages": [
+        "india-love-snacking",
+        "the-snack-trap",
+        "what-is-it",
+        "wisebite"
+      ],
+      "liveUrl": "https://www.britannia.co.in/india-love-snacking",
+      "prototype": "stardust/prototypes/india-love-snacking-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/india-love-snacking.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js (data-carousel=slide for the <768 snack-ride slider)"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer copied verbatim from index between CANON markers); nothing appended. Canon candidate: the WiseBite sub-nav — same markup/values as blog-post .blog-subnav, here page-local as .wb-subnav",
+      "assets": "stardust/prototypes/assets/wisebite/ (love-snacking-banner.webp = live _next/image w=3840 q=75 rendition, the only srcset entry; snack-ride box-shadow, img-box-1..3, read-more-button, prev/next-arrow.svg); subnav arrow reused from assets/blog/dropDown-arrow.webp",
+      "sourceCss": "stardust/.work/css-blog/bfeb409a8a3eaec7.css (Tailwind: tobo/mTobo spacing, react-slick globals) + page chunk stardust/.work/wisebite/page.js.txt (snack-ride card arbitrary values, slick settings infinite/speed 500/1 per view); b9ab44298ae36e2e.css = fonts + footer only",
+      "sourceSpecCompare": {
+        "360": "0 section deltas, 0 nodes off, 0 missing",
+        "1440": "0 section deltas, 0 nodes off, 0 missing"
+      },
+      "capProbe": "PASS @2575 (0 of 5 rows failed; advisory: live 3 vs build 5 top-level sections — live wraps the page in div.p-0.m-0) evidence stardust/replica/gates/india-love-snacking-2575/cap-iter.json",
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok (iter1 failed +25px: live slick-next sits at right:-25px and the live document is 385px wide; build clips .wb-cards-mob overflow-x — arrow off-screen on both)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/india-love-snacking-360/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "overflow",
+              "flag": "live scrollWidth 385 at 360",
+              "why": "live defect (slick arrows at ±25px outside a 100vw slider); not mirrored — overflow is a hard assert"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "snack-ride slider at rest on slide 1 (India Loves Snacking)",
+              "where": "mobile snack-ride slider (<768)",
+              "restoreAtDelivery": "react-slick infinite, 1 per view, .5s transform slide on prev/next (arrows are off-screen at ±25px on live, so in practice swipe/drag); canon.js data-carousel=slide data-loop=true wraps end→start instead of slick's clone-based seamless loop; add touch-swipe at delivery"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 2,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.46,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.65
+            },
+            "capProbe": "PASS @2575",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/india-love-snacking-1440/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "116 advisory (EXTRA header mega-menu items/linkto.svg)",
+              "why": "canon header mega-menu content is not in the live DOM at rest; same advisory set as every gated archetype"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "footer y 1870–2576",
+              "pct": 1.65,
+              "cause": "footer illustration / yellow ellipse antialiasing at the shape edge (same as index 1.55%)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": []
+        }
+      },
+      "motion": {
+        "observed": "1440: snack-ride card hover transform scale(1.005) .5s; 360: slider track transform .5s on prev/next (slick-active/slick-current class swaps); header scroll-morph none",
+        "implemented": [
+          "card :hover scale(1.005), transition-duration .5s",
+          "slider translateX .5s ease via canon.js data-carousel=slide",
+          "card click → navigate (/india-love-snacking, /the-snack-trap, /what-is-it) — live next/link on a div, no anchor; data-href + inline script"
+        ],
+        "dead": [
+          "subnav span hover (no measured diff on live; source CSS hover:text-red-500 kept as in the blog archetype)",
+          "slick prev/next sampled no change (arrows off-screen)"
+        ],
+        "compare": "1440: 2 parity, 0 missing, 0 extra; 360: 1 parity, 2 missing (slick-active/slick-current library state classes — mechanism equivalent), 0 extra",
+        "evidence": "stardust/replica/motion/india-love-snacking-{live,build}-{1440,360}.json"
+      },
+      "units": [
+        "wisebite-snack-card (n3)"
+      ],
+      "notes": [
+        "live page has no <title>/description/og — mirrored (only canonical + keywords)",
+        "sup styled by the live Tailwind preflight rule (75%, line-height 0, top -.5em), page-local",
+        "banner keeps the next/image intrinsic model: inline-block frame + 5000x2800 data:svg sizer + absolutely filled photo (keeps the 8px baseline gap: section 814/210)",
+        "md band 768–1023: live shows no cards (hidden lg:flex + md:hidden) — mirrored"
+      ],
+      "approvedBy": null,
+      "updatedAt": "2026-11-27T09:13:46Z"
+    },
+    "news-and-media": {
+      "pageType": "news-listing",
+      "archetype": "news-and-media",
+      "liveUrl": "https://www.britannia.co.in/news-and-media",
+      "prototype": "stardust/prototypes/news-and-media-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/news-and-media.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/news-and-media.js"
+      ],
+      "assets": "stardust/prototypes/assets/news-and-media/ (banner 1920w, 8 card images 640w webp as the live srcset picks, tab icons press-releases.svg/news.svg)",
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header.html/footer.html verbatim between CANON markers, canon.css, canon.js); nothing appended",
+      "conventions": [
+        "live NewsAndMedia main-wrapper (90%, overflow hidden) → .nm; page-heading → .nm__heading; body background #fff (NewsAndMedia body class) via body.page-news-and-media",
+        "live Tabs module → .nm-tabs (nav ≥768 / dark Select <768, news-tabs-filter search box), grid-layout → .nm-grid (300/350@1280/370@1536 cards, gap 2rem)",
+        "live NewsCard in Tabs (investor-news-card: hsla(0,4%,90%,.7) bg, RightArrowIcon black) → .nm-card; hover scale(1.04)+border:0 as observed",
+        "next/image rebuilt structurally: intrinsic .nimg (+transparent sizer img) for banner/icons, responsive .nimg-r (padding-top 50.6329%) for card images — same pattern as the article archetype; tab icons lazy (gif placeholder → src on intersect) as live",
+        "Load More = live Cta yellow size-small + Tabs_load-more rebuilt page-local as .btn-cta.btn-cta--yellow.btn-cta--small.nm-more__btn",
+        "filter behaviour (news-and-media.js): tab/select switch + title search filter over authored cards; Load More inert (no backend)"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full map; iter2 --full confirmation after tab-icon lazy-swap fix; iter3 pixel round after motion)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 8,
+            "clipAllowed": 8,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "units": "news-listing-card 8 compared, 0 off → PASS",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/news-and-media-360/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            },
+            {
+              "probe": "clip",
+              "flag": "TEXT HIDDEN in p.nm-card__copy (7 @1440, 8 @360)",
+              "why": "live NewsCard copy is height 3.9375rem + overflow hidden (no clamp) — same lines hidden on live (gates/prototypes-<w>/clip-allow.json news-and-media)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "default listing state: tab 'Media coverage' active, empty search, first page of 8 media-coverage cards, Load More shown; next/image lazy tab icons swapped when in view (nav display:none <768 so placeholders stay there, as live); live timers held by gate (8 @1440, 6 @360), no carousels",
+              "where": "news listing (Tabs + NewsCard grid)",
+              "restoreAtDelivery": "listing-index-backed (dynamic-features.md #3): Blogs tab items, Load More pagination (8/page) and server-side search (Strapi /admin/api articles title $containsi) need the query-index/authored rows at delivery; prototype filters the 8 authored media-coverage cards client-side and Load More is inert (no further authored page)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full map; iter2 --full confirmation after tab-icon lazy-swap fix; iter3 pixel round after motion)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.42,
+            "heightDelta": 0,
+            "clipped": 7,
+            "clipAllowed": 7,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.56
+            },
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "units": "news-listing-card 8 compared, 0 off → PASS",
+            "pass": true,
+            "capProbe": "PASS @2575 (--build-main .main-wrapper), 0 of 4 rows failed"
+          },
+          "evidence": "stardust/replica/gates/news-and-media-1440/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            },
+            {
+              "probe": "clip",
+              "flag": "TEXT HIDDEN in p.nm-card__copy (7 @1440, 8 @360)",
+              "why": "live NewsCard copy is height 3.9375rem + overflow hidden (no clamp) — same lines hidden on live (gates/prototypes-<w>/clip-allow.json news-and-media)"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "footer",
+              "band": "y 1976–2681",
+              "pct": 1.56,
+              "cause": "canon footer illustration / yellow ellipse antialiasing (same as index 1.55%, distributor 1.65%)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "default listing state: tab 'Media coverage' active, empty search, first page of 8 media-coverage cards, Load More shown; next/image lazy tab icons swapped when in view (nav display:none <768 so placeholders stay there, as live); live timers held by gate (8 @1440, 6 @360), no carousels",
+              "where": "news listing (Tabs + NewsCard grid)",
+              "restoreAtDelivery": "listing-index-backed (dynamic-features.md #3): Blogs tab items, Load More pagination (8/page) and server-side search (Strapi /admin/api articles title $containsi) need the query-index/authored rows at delivery; prototype filters the 8 authored media-coverage cards client-side and Load More is inert (no further authored page)"
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "card hover transform scale(1.04) 100ms (+border-color transitions), Load More hover box-shadow+translateY 300ms; 0 animations, 0 class mutations, no videos/carousels",
+        "implemented": "card hover + Load More hover (8/8 parity in motion-compare); tab switch / search / select via news-and-media.js; canon header/footer from canon.js",
+        "dead": [
+          "header scroll-morph not observed on live",
+          "inactive tab hover — no measured diff on live"
+        ]
+      },
+      "units": [
+        "news-listing-card"
+      ]
+    },
+    "careers": {
+      "pageType": "careers",
+      "archetype": "careers",
+      "liveUrl": "https://www.britannia.co.in/careers",
+      "prototype": "stardust/prototypes/careers-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/careers.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/careers.js"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer copied verbatim between CANON markers); nothing appended",
+      "sourceSpec": "compare exit 0 at 1440 and 360 (0 offset, 0 off, 0 missing, 0 extra) with the rail-card link as <span>; the live <a> (no href) was restored after gate iter1 read it as a cta (10 ROLE SWAP reds) — source-spec then lists 3 rail texts as 'off' only because it pairs the build <a> as a control vs the live <span>; measure.mjs --against shows both boxes Δ0",
+      "dynamic": "no in-page job listing; WE'RE HIRING is an outbound link to britannia.turbohire.co (target _blank), never submitted",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "accepted": 4,
+            "visualFlags": "3 advisory, justified",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/careers-360/",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "SURFACE/GROUND MISMATCH x3 (IGNITING/CREATING/RESPECTING white tab headings)",
+              "why": "mirrors live: inactive tab titles are white over the photo + black gradient"
+            },
+            {
+              "probe": "chrome",
+              "flag": "ICON/ICONS pairing",
+              "why": "next/image sizer pairing, canon header (accepted.json)"
+            },
+            {
+              "probe": "content",
+              "flag": "MISSING ICON x4 data:image/gif 1x1",
+              "why": "live tab bar hidden <640 keeps next/image lazy placeholders; narrowly keyed in accepted.json"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "Culture panel video autoplays on both sides; gate holds timers (frame at capture)",
+              "where": "our-values video",
+              "restoreAtDelivery": "<video controls muted autoplay> from media.britannia.co.in (62 MB, referenced not harvested), plays on load as live"
+            },
+            {
+              "what": "Culture tabs on INVITING (default); other 3 panels hidden",
+              "where": "culture tabs/accordion",
+              "restoreAtDelivery": "tab click (>=640) / accordion title click (<640) switches the single active panel; border-bottom colour .4s transition; implemented in careers.js"
+            },
+            {
+              "what": "panel card rail at slide 1",
+              "where": "culture rail",
+              "restoreAtDelivery": "slick rail: 4 per view >=1024 (no arrows), 1 per view <640 with prev/next arrows (prev disabled at start), .5s slide; canon data-carousel=slide"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "3 advisory, justified",
+            "pixelPct": 0.29,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.55
+            },
+            "capProbe": "PASS @2575",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/careers-1440/",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "SURFACE/GROUND MISMATCH x3 (IGNITING/CREATING/RESPECTING white tab headings)",
+              "why": "mirrors live: inactive tab titles are white over the photo + black gradient"
+            },
+            {
+              "probe": "chrome",
+              "flag": "ICON/ICONS pairing",
+              "why": "next/image sizer pairing, canon header (accepted.json)"
+            },
+            {
+              "probe": "content",
+              "flag": "iter1: 10 ROLE SWAP",
+              "why": "fixed in iter2 (rail card link restored to <a> as live)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3000–3500",
+              "pct": 1.7,
+              "cause": "canon footer heart illustration / yellow ellipse edge (y 3243+; 3000–3243 is 0.00%) — same residual as index",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Culture panel video autoplays on both sides; gate holds timers (frame at capture)",
+              "where": "our-values video",
+              "restoreAtDelivery": "<video controls muted autoplay> from media.britannia.co.in (62 MB, referenced not harvested), plays on load as live"
+            },
+            {
+              "what": "Culture tabs on INVITING (default); other 3 panels hidden",
+              "where": "culture tabs/accordion",
+              "restoreAtDelivery": "tab click (>=640) / accordion title click (<640) switches the single active panel; border-bottom colour .4s transition; implemented in careers.js"
+            },
+            {
+              "what": "panel card rail at slide 1",
+              "where": "culture rail",
+              "restoreAtDelivery": "slick rail: 4 per view >=1024 (no arrows), 1 per view <640 with prev/next arrows (prev disabled at start), .5s slide; canon data-carousel=slide"
+            }
+          ]
+        }
+      },
+      "units": [
+        "careers-culture-tab",
+        "careers-rail-card",
+        "careers-philosophy-card"
+      ],
+      "unitsNote": "declared after the --full rounds (round cap reached); rail card geometry verified Δ0 by measure.mjs --against",
+      "motion": {
+        "observed": "hover scale 1.04 100ms on tab cards (+h3 red) and philosophy cards; tab border-bottom colour .4s; video autoplay; tab click swaps panels (Culture_active/hidden class state)",
+        "implemented": "all observed: same hovers/transitions, video autoplay, tab + accordion panel switch (is-active/is-hidden class names — same state machine); motion-compare 8 parity, 3 'missing' = live class names only",
+        "dead": [
+          "rail card hover (Card_card-inner)",
+          "hero CTA hover",
+          "header scroll-morph"
+        ],
+        "evidence": "stardust/replica/motion/careers-live.json, careers-build.json"
+      }
+    },
+    "about-us": {
+      "pageType": "about",
+      "archetype": "about-us",
+      "liveUrl": "https://www.britannia.co.in/about-us",
+      "prototype": "stardust/prototypes/about-us-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/about-us.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/about-us.js"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer copied from index between CANON markers); nothing added to canon/",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "accept-residual (cap; iter3 exit 2 only from mirrored clips)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 advisory, justified",
+            "pixelPct": 0.06,
+            "heightDelta": 0,
+            "clipped": 2,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.03
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/about-us-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "clip",
+              "flag": "TEXT CLIPPED x2",
+              "why": "mirrored live overflow:hidden — INITIATIVES h2 glyph box 0.1em above its line box at the top of overflow:hidden Pillars_pillars + JointVenture copy height:65px overflow:hidden (Bel SA 3rd line) (gates/prototypes-360/clip-allow.json)",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "STRETCHED IMAGE Mr_Jeh_Wadia 256x218 → 250x250",
+              "why": "live next/image intrinsic 250x250 box renders the same 256x218 rendition stretched"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "hero react-slick marquee held on the frozen reference frame (real slide 4 Wafers first; 2 per view)",
+              "where": "hero",
+              "restoreAtDelivery": "continuous infinite marquee: one slide per 5000 ms, transform 5000ms linear, wraps through post-clones (implemented in about-us.js, gate holds the timer)"
+            },
+            {
+              "what": "Leadership shows the Board of Directors panel only (Executive Leadership / Management Committee panels not captured)",
+              "where": "leadership tabs + select",
+              "restoreAtDelivery": "tab/select switches the panel to that group's leader cards (live fetches per tab); the prototype only toggles the active tab"
+            },
+            {
+              "what": "Awards carousel shows the 2026 year (1 award)",
+              "where": "awards",
+              "restoreAtDelivery": "Year select (2026…2018) filters the award cards in the slick carousel; other years' cards not captured"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "accept-residual (cap; iter3 exit 2 only from mirrored clip)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.19,
+            "pixelNote": "hero rows 92–376 masked by the reference freeze (authored-volatile marquee)",
+            "heightDelta": 0,
+            "clipped": 1,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.56
+            },
+            "capProbe": "PASS @2575",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/about-us-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "clip",
+              "flag": "TEXT CLIPPED x1",
+              "why": "mirrored live overflow:hidden — INITIATIVES h2 glyph box 0.1em above its line box at the top of overflow:hidden Pillars_pillars (gates/prototypes-1440/clip-allow.json)",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 5663–6363 (footer)",
+              "pct": 1.56,
+              "cause": "canon footer illustration / yellow ellipse antialiasing (same as index)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "hero react-slick marquee held on the frozen reference frame (real slide 4 Wafers first; 4 per view)",
+              "where": "hero",
+              "restoreAtDelivery": "continuous infinite marquee: one slide per 5000 ms, transform 5000ms linear, wraps through post-clones (implemented in about-us.js, gate holds the timer)"
+            },
+            {
+              "what": "Leadership shows the Board of Directors panel only (Executive Leadership / Management Committee panels not captured)",
+              "where": "leadership tabs + select",
+              "restoreAtDelivery": "tab/select switches the panel to that group's leader cards (live fetches per tab); the prototype only toggles the active tab"
+            },
+            {
+              "what": "Awards carousel shows the 2026 year (1 award)",
+              "where": "awards",
+              "restoreAtDelivery": "Year select (2026…2018) filters the award cards in the slick carousel; other years' cards not captured"
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "hero slick-track transform 5000ms linear (continuous marquee); leader image hover img scale(1.04) .5s; pillar/award/CTA hovers measured no diff",
+        "implemented": "hero marquee (about-us.js), leader image hover (lifted), CTA hover lift, awards card hover scale, ExpandablePillar hover expand (about-us.js), leadership tabs/select, mobile leader slider (canon.js slide + arrows)",
+        "dead": [
+          "ExpandablePillar hover (no measured diff)",
+          "awards card hover",
+          "Cta hover",
+          "header scroll morph"
+        ],
+        "compare": "stardust/replica/motion/about-us-live.json vs about-us-build.json: 2 parity, missing = slick-active/slick-current class names (incidental), 0 out of tolerance"
+      },
+      "units": [
+        "about-leader-card",
+        "about-initiative-pillar"
+      ],
+      "notes": [
+        "source-spec compare: 0 section Δh at both widths (page Δ0); remaining deltas = hero marquee position in the unheld spec and off-view slider slides the live spec drops outside the viewport",
+        "Leadership renders the desktop grid (>=768) OR the mobile slick slider (<768), never both, as live (about-us.js moves the 12 cards)",
+        "next/image sizer <img>s mirrored (nimg markup) so content-diff pairs 1:1; image renditions = live 1x srcset picks (w=1080/640/256) as webp",
+        "Forms/selects: UI only (Year filter, leadership select)"
+      ]
+    },
+    "impact": {
+      "pageType": "impact",
+      "archetype": "impact",
+      "liveUrl": "https://www.britannia.co.in/impact",
+      "prototype": "stardust/prototypes/impact-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/impact.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/impact.js"
+      ],
+      "assets": "stardust/prototypes/assets/impact/ (hero 1920w, 4 pillar 640w, 4 highlight 1920w webp as live 1x srcset picks; pillar-leaf-1/2.png; angle-down.svg)",
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer verbatim from index between CANON markers); nothing appended",
+      "conventions": [
+        "live Navigation (fixed #2b2b2b bar ≥640, collapsed select <640) → .imp-nav/.imp-nav-m",
+        "live Hero + Hero_hero-footer (negative margin under footer) → .imp-hero/.imp-hero--footer with Sustainability reports dropdown",
+        "RichTextContainer → .imp-approach; Pillars+ExpandablePillar → .imp-pillars/.imp-ep (hover expand); Highlights → .imp-hl",
+        "next/image intrinsic rebuilt as .nimg with live data-URI sizers; Cta red medium → page-local .btn-cta"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full map: overflow@1440 + h1 face; iter2 --full confirmation; iter3 pixel round after motion)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "5 justified",
+            "pixelPct": 0.51,
+            "heightDelta": 0,
+            "clipped": 5,
+            "clipAllowed": 5,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "units": "impact-pillar/impact-highlight-card declared advisory after gating",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/impact-360/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            },
+            {
+              "probe": "visual",
+              "flag": "SURFACE/GROUND MISMATCH ×4 (Governance/People/Resources/Growth)",
+              "why": "false pairing by case-insensitive text: white pillar h3s on photos matched to the #2b2b2b Highlights h2s GOVERNANCE/PEOPLE/RESOURCES/GROWTH; both colours mirror live"
+            },
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT h1 at -1px",
+              "why": "live sr-only h1 'Impact - Britannia' (Tailwind sr-only margin -1px), mirrored"
+            },
+            {
+              "probe": "overflow",
+              "flag": ".imp-hl overflow-x:clip",
+              "why": "live document is 1545px wide at 1440 from Highlights:after leaf (right -6.5625rem) but body overflow-x:hidden propagates to the viewport so it is never scrollable/visible; clip drops only the invisible overflow (pixels identical)"
+            },
+            {
+              "probe": "clip",
+              "flag": "Clipped 5",
+              "why": "pillars h2 glyph top cut by live Pillars overflow:hidden (as about-us); 4 mobile sub-nav links hidden in the live collapsed 50px ul — gates/prototypes-360/clip-allow.json impact"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "default state: sub-nav PHILOSOPHY active, Sustainability reports dropdowns closed, pillars un-hovered, mobile sub-nav collapsed; no carousels/videos; live timers held by gate",
+              "where": "impact page",
+              "restoreAtDelivery": "dropdown report lists (6 PDF links each, from live __NEXT_DATA__, top and footer lists differ in the FY2023-24 URL) render on click via <template>; mobile sub-nav arrow toggles list; pillar hover widens item (60%/140% ≥1024) — implemented in impact.js, carry into blocks"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full map: overflow@1440 + h1 face; iter2 --full confirmation; iter3 pixel round after motion)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "5 justified",
+            "pixelPct": 0.39,
+            "heightDelta": 0,
+            "clipped": 1,
+            "clipAllowed": 1,
+            "overflow": "ok",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.67
+            },
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "units": "impact-pillar/impact-highlight-card declared advisory after gating",
+            "pass": true,
+            "capProbe": "PASS @2575 (--build-main .main-wrapper), 0 of 8 rows failed"
+          },
+          "evidence": "stardust/replica/gates/impact-1440/verdict-iter2.json",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "ICONS/ICON next/image sizer pairing in header",
+              "why": "canon header accepted (same as index)"
+            },
+            {
+              "probe": "visual",
+              "flag": "SURFACE/GROUND MISMATCH ×4 (Governance/People/Resources/Growth)",
+              "why": "false pairing by case-insensitive text: white pillar h3s on photos matched to the #2b2b2b Highlights h2s GOVERNANCE/PEOPLE/RESOURCES/GROWTH; both colours mirror live"
+            },
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT h1 at -1px",
+              "why": "live sr-only h1 'Impact - Britannia' (Tailwind sr-only margin -1px), mirrored"
+            },
+            {
+              "probe": "overflow",
+              "flag": ".imp-hl overflow-x:clip",
+              "why": "live document is 1545px wide at 1440 from Highlights:after leaf (right -6.5625rem) but body overflow-x:hidden propagates to the viewport so it is never scrollable/visible; clip drops only the invisible overflow (pixels identical)"
+            },
+            {
+              "probe": "clip",
+              "flag": "Clipped 1",
+              "why": "pillars h2 glyph top cut by live Pillars overflow:hidden (as about-us) — gates/prototypes-1440/clip-allow.json impact"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "footer",
+              "band": "y 3865–4571",
+              "pct": 1.67,
+              "cause": "canon footer yellow ellipse / hero-footer edge antialiasing (same as index 1.55%, news-and-media 1.56%); strip visually identical",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "default state: sub-nav PHILOSOPHY active, Sustainability reports dropdowns closed, pillars un-hovered, mobile sub-nav collapsed; no carousels/videos; live timers held by gate",
+              "where": "impact page",
+              "restoreAtDelivery": "dropdown report lists (6 PDF links each, from live __NEXT_DATA__, top and footer lists differ in the FY2023-24 URL) render on click via <template>; mobile sub-nav arrow toggles list; pillar hover widens item (60%/140% ≥1024) — implemented in impact.js, carry into blocks"
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "Highlights card hover scale(1.04) 100ms; Cta hover shadow+translateY 300ms; ExpandablePillar hover width transition 400ms (hovered/active classes); dropdown click (no sampled change)",
+        "implemented": "all of the above (is-hovered/is-active rename), dropdown + mobile sub-nav toggle; motion-compare 9 parity, 2 'missing' = renamed classes",
+        "dead": [
+          "header scroll-morph",
+          "pillar hover box diff (unmeasured on live)",
+          "dropdown sampled change"
+        ]
+      }
+    },
+    "contact": {
+      "pageType": "contact",
+      "archetype": "contact",
+      "liveUrl": "https://www.britannia.co.in/contact",
+      "prototype": "stardust/prototypes/contact-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/contact.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/contact.js"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer copied verbatim between CANON markers); nothing appended",
+      "assets": "stardust/prototypes/assets/contact/ (3 tab icons, next/image w=48 + w=96 renditions)",
+      "sourceSpec": "compare exit 0 at 360; 1440 exit 2 only on the 3 tab labels, which source-spec pairs with the <a> box (careers-style pairing artifact) — measure.mjs --against shows the <a>, its icon div and title spans all Δ0; page height 1934/3014 Δ0",
+      "dynamic": "contact-tabs (#7) rebuilt native; forms #10/#11 rebuilt, submission disabled (data-submission=disabled), never submitted on live (tab DOM captured by clicking tabs only: stardust/.work/contact/)",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "accept-residual (cap)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "accepted": 3,
+            "visualFlags": "0",
+            "pixelPct": 0.01,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (8 office cards; standalone re-run after dropping a late tab family)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.02
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/contact-360/verdict-iter3.json + units-post-iter3.json",
+          "note": "iter1 3 ICON DIFF (hidden tab bar lazy gif placeholders) -> narrowly keyed accepted.json; iter2 PASS; iter3 failed only on a contact-tab unit family invisible <768 (dropped, unit check re-run PASS); rounds.mjs decide recorded",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "chrome-parity accepted items",
+              "why": "canon header/footer next/image sizer pairing (accepted.json), same as every archetype"
+            },
+            {
+              "probe": "content",
+              "flag": "ICON DIFF x3 data:image/gif 1x1",
+              "why": "live tab bar display:none <768 keeps next/image lazy placeholders; narrowly keyed in accepted.json"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "tabs on Our Offices (default); Consumer Feedback / International Business panels not rendered (live React renders only the active panel)",
+              "where": "contact tabs",
+              "restoreAtDelivery": "tab click (>=768) / select change (<768) swaps the single #panel (Our Offices / Consumer Feedback / International Business); implemented in contact.js from <template>s; hidden panels verified vs live at 1440 (crop 0.02% / 0.08%, identical page heights 2375 / 2326)"
+            },
+            {
+              "what": "consumer-feedback and international-business forms (regulated-pii, dynamic-features #10/#11) rebuilt with submission DISABLED",
+              "where": "contact forms",
+              "restoreAtDelivery": "secured endpoint incl. file upload + retention + grievance routing (owner decision); until then submit shows 'Submission is not available: no backend connected.', no request leaves the page (verified 0 non-GET requests); Packed On is a plain text input (live react-datepicker popup not rebuilt); business-category picker active state implemented"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 1,
+          "decision": "pass",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "accepted": 3,
+            "visualFlags": "0",
+            "pixelPct": 0.62,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "units": "PASS (11 compared incl. 8 office cards)",
+            "chromeCrop": {
+              "header": 0.32,
+              "footer": 1.65
+            },
+            "capProbe": "PASS @2575",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/contact-1440/verdict-iter2.json",
+          "note": "iter1 --full PASS, iter2 --full confirmation PASS (free)",
+          "justified": [
+            {
+              "probe": "chrome",
+              "flag": "chrome-parity accepted items",
+              "why": "canon header/footer next/image sizer pairing (accepted.json), same as every archetype"
+            },
+            {
+              "probe": "content",
+              "flag": "3 SAME IMAGE auto-accepted",
+              "why": "next/image sizer + 48px tab icon pairing"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 1000–1500",
+              "pct": 1.9,
+              "cause": "canon footer illustration / yellow ellipse edge from y 1228 (content y 1000–1228 is 0.00%) — same residual as index/careers",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "tabs on Our Offices (default); Consumer Feedback / International Business panels not rendered (live React renders only the active panel)",
+              "where": "contact tabs",
+              "restoreAtDelivery": "tab click (>=768) / select change (<768) swaps the single #panel (Our Offices / Consumer Feedback / International Business); implemented in contact.js from <template>s; hidden panels verified vs live at 1440 (crop 0.02% / 0.08%, identical page heights 2375 / 2326)"
+            },
+            {
+              "what": "consumer-feedback and international-business forms (regulated-pii, dynamic-features #10/#11) rebuilt with submission DISABLED",
+              "where": "contact forms",
+              "restoreAtDelivery": "secured endpoint incl. file upload + retention + grievance routing (owner decision); until then submit shows 'Submission is not available: no backend connected.', no request leaves the page (verified 0 non-GET requests); Packed On is a plain text input (live react-datepicker popup not rebuilt); business-category picker active state implemented"
+            }
+          ]
+        }
+      },
+      "units": [
+        "contact-office-card"
+      ],
+      "motion": {
+        "observed": "tab click toggles Tabs_active/Contact_active (2x) and swaps the panel; no transitions, animations or hover diffs fired (tabs, office cards)",
+        "implemented": "tab click / select change toggles is-active + aria-selected and swaps #panel (motion-compare: class names differ only — same trigger, same count)",
+        "dead": [
+          "hover on office cards (transition all .1s but no hover rule)",
+          "hover on tabs",
+          "header scroll-morph"
+        ],
+        "evidence": "stardust/replica/motion/contact-live.json, contact-build.json"
+      }
+    },
+    "do-not-litter": {
+      "pageType": "pledge",
+      "archetype": "do-not-litter",
+      "siblings": [],
+      "liveUrl": "https://www.britannia.co.in/do-not-litter",
+      "prototype": "stardust/prototypes/do-not-litter-proposed.html",
+      "css": [
+        "stardust/prototypes/canon/canon.css",
+        "stardust/prototypes/do-not-litter.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon/canon.js",
+        "stardust/prototypes/assets/do-not-litter/lottie.min.js",
+        "stardust/prototypes/do-not-litter.js"
+      ],
+      "contentRoot": ".main-wrapper",
+      "canon": "imported unchanged (header/footer verbatim between CANON markers, canon.css, canon.js); appended only font files canon/fonts/Chaloops.woff2, Raleway-Regular.woff2, Raleway-Bold.woff2 (live files; @font-face declared in do-not-litter.css, not canon.css)",
+      "conventions": [
+        "live EarthDay CSS module (7b9e3da554f0e015.css) -> .pledge-hero/.pledge/.pledge-video + Tailwind utilities; hero height calc(100vh - 100px), 100vh <=768",
+        "lotties: lottie-web 5.12.2 (live build version, svg renderer), animation JSON harvested from the live page chunk into assets/do-not-litter/{pocket,dustbin}-lottie.json; wrappers mirror react-lottie (role=button aria-label=animation, px width/height, overflow hidden, click-to-pause)",
+        "dustbin lottie: live autoplay:false but react-lottie play() on re-render -> plays once, rests closed; reproduced as one autoplay pass",
+        "counter digits use the body face (live font-chaloops utility is undefined -> WorkSans-Regular 36px bold)",
+        "Join the Mission smooth-scrolls to #container2; Take the Pledge submission disabled (no request), status \"no backend connected\""
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full pass; iter2 fix: dustbin lottie plays once on load to rest on its closed-lid last frame like live; iter3 --full confirmation pass)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.36,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "units": "pledge-counter-digit 8 compared, 0 off",
+            "pass": true,
+            "chromeCrop": "header 0.00%, footer 0.02%"
+          },
+          "evidence": "stardust/replica/gates/do-not-litter-360/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "content-diff",
+              "flag": "ICON DIFF at \"animation\" (iter2 only)",
+              "why": "lottie-web runtime svg id counter (__lottie_element_N) differs by load order; accepted.json entry kind ICON DIFF text animation root .main-wrapper"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "hero",
+              "band": "y 500–1000",
+              "pct": 1.6,
+              "cause": "hero lottie frame timing / pocket illustration antialiasing (live itself varies in the lottie rows)",
+              "flaggedFor": "none"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "pledge counter frozen at the captured live value 00024237 (8 digit tiles, last digit #0E8550)",
+              "where": ".pledge__counter",
+              "restoreAtDelivery": "dynamic-features.md #12 pledge-counter: live reads GET /admin/api//saveearth?populate=* (count padStart 8) and Take the Pledge increments it behind invisible reCAPTCHA (k=6LcW2bsp...); interim = snapshot as content + button shows \"no backend connected\" (do-not-litter.js); wire backend + reCAPTCHA key ownership, then on success play the dustbin lottie (remount, no loop) and the .5s button scale pulse (EarthDay_active)"
+            },
+            {
+              "what": "YouTube embed FigGTM3U_d4 (rel=0&autoplay=1) same src on both sides; gate masks it as authored-volatile",
+              "where": ".pledge-video",
+              "restoreAtDelivery": "keep same-src embed, autoplay as live (dynamic-features #13)"
+            },
+            {
+              "what": "hero lottie \"Every pocket Vector\" loops (lottie-web 5.12.2, harvested JSON); gate masks its variable rows",
+              "where": ".pledge-hero__anim",
+              "restoreAtDelivery": "loop+autoplay as live (already implemented)"
+            },
+            {
+              "what": "invisible reCAPTCHA iframe/badge not loaded on the prototype",
+              "where": "body",
+              "restoreAtDelivery": "load with the counter backend (#12)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "decision": "pass (iter1 --full pass; iter2 fix: dustbin lottie plays once on load to rest on its closed-lid last frame like live; iter3 --full confirmation pass)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0",
+            "pixelPct": 0.64,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok",
+            "sourceSpec": "compare exit 0 (0 sections Δh, 0 nodes off, 0 missing/extra)",
+            "units": "pledge-counter-digit 8 compared, 0 off",
+            "pass": true,
+            "capProbe": "PASS @2575 (--build-main .main-wrapper)",
+            "chromeCrop": "header 0.32%, footer 1.55%"
+          },
+          "evidence": "stardust/replica/gates/do-not-litter-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "content-diff",
+              "flag": "ICON DIFF at \"animation\" (iter2 only)",
+              "why": "lottie-web runtime svg id counter (__lottie_element_N) differs by load order; accepted.json entry kind ICON DIFF text animation root .main-wrapper"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "footer",
+              "band": "y 2416–3121",
+              "pct": 1.55,
+              "cause": "canon footer illustration/ellipse antialiasing (same as index 1.55%); header crop 0.32%",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "pledge counter frozen at the captured live value 00024237 (8 digit tiles, last digit #0E8550)",
+              "where": ".pledge__counter",
+              "restoreAtDelivery": "dynamic-features.md #12 pledge-counter: live reads GET /admin/api//saveearth?populate=* (count padStart 8) and Take the Pledge increments it behind invisible reCAPTCHA (k=6LcW2bsp...); interim = snapshot as content + button shows \"no backend connected\" (do-not-litter.js); wire backend + reCAPTCHA key ownership, then on success play the dustbin lottie (remount, no loop) and the .5s button scale pulse (EarthDay_active)"
+            },
+            {
+              "what": "YouTube embed FigGTM3U_d4 (rel=0&autoplay=1) same src on both sides; gate masks it as authored-volatile",
+              "where": ".pledge-video",
+              "restoreAtDelivery": "keep same-src embed, autoplay as live (dynamic-features #13)"
+            },
+            {
+              "what": "hero lottie \"Every pocket Vector\" loops (lottie-web 5.12.2, harvested JSON); gate masks its variable rows",
+              "where": ".pledge-hero__anim",
+              "restoreAtDelivery": "loop+autoplay as live (already implemented)"
+            },
+            {
+              "what": "invisible reCAPTCHA iframe/badge not loaded on the prototype",
+              "where": "body",
+              "restoreAtDelivery": "load with the counter backend (#12)"
+            }
+          ]
+        }
+      },
+      "motion": {
+        "observed": "motion-observe: 0 CSS animations/transitions/class mutations on live (lottie rAF playback not visible to it; evidenced by the gate reference noise floor in the hero lottie rows)",
+        "implemented": "hero lottie loop+autoplay; dustbin lottie single pass on load; Join the Mission smooth scroll; motion-compare 0 parity/0 missing/0 extra",
+        "dead": [
+          "header scroll-morph not observed on live"
+        ]
+      }
+    }
+  },
+  "siblings": {
+    "campaign-bourbon-it-season-2": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": "1 hosted",
+      "gatesPassed": [
+        "content-count",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/bourbon-it-season-2/index.html"
+    },
+    "campaign-britannia-a-eye": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": "1 hosted",
+      "gatesPassed": [
+        "content-count",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/britannia-a-eye/index.html"
+    },
+    "campaign-britannia-snackinc": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": "1 hosted",
+      "gatesPassed": [
+        "content-count",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/britannia-snackinc/index.html"
+    },
+    "campaign-har-pocket-ab-dustbin": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "media-reconcile",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/har-pocket-ab-dustbin/index.html"
+    },
+    "campaign-her-store": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [
+        "arial"
+      ],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": "1 hosted",
+      "gatesPassed": [
+        "content-count",
+        "variance-probe",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/her-store/index.html"
+    },
+    "campaign-nutri-plus": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "media-reconcile",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/nutri-plus/index.html"
+    },
+    "campaign-personalized-diet-charts-by-nutri-choice": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": "1 hosted",
+      "gatesPassed": [
+        "content-count",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/personalized-diet-charts-by-nutri-choice/index.html"
+    },
+    "campaign-wise-bite": {
+      "archetype": "campaign-cheese-it-up",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "169 (0 structural 🔴)",
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": "1 hosted",
+      "gatesPassed": [
+        "content-count",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-360",
+        "pixel-gate-1440",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/campaign/wise-bite/index.html"
+    },
+    "disclaimer": {
+      "archetype": "privacy-policy",
+      "variants": [
+        "plain"
+      ],
+      "pixel": {},
+      "contentDiff": "170 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "content-count",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile"
+      ],
+      "migrated": "stardust/migrated/disclaimer/index.html"
+    },
+    "terms-of-use": {
+      "archetype": "privacy-policy",
+      "variants": [
+        "plain"
+      ],
+      "pixel": {},
+      "contentDiff": "217 (0 structural 🔴)",
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "content-count",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile"
+      ],
+      "migrated": "stardust/migrated/terms-of-use/index.html"
+    },
+    "suppliers": {
+      "archetype": "distributor",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/suppliers/index.html"
+    },
+    "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai": {
+      "archetype": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": "188 (3 structural 🔴)",
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": "3 hosted",
+      "gatesPassed": [
+        "variance-probe",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/index.html"
+    },
+    "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment": {
+      "archetype": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "variants": [
+        "small-images spaced"
+      ],
+      "pixel": {},
+      "contentDiff": "189 (3 structural 🔴)",
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": "2 hosted",
+      "gatesPassed": [
+        "variance-probe",
+        "media-reconcile",
+        "delivery-lint",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment/index.html"
+    },
+    "the-snack-trap": {
+      "archetype": "india-love-snacking",
+      "variants": [
+        "wisebite-banner.panel wisebite-banner.green wisebite-cards.bottom-gap"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/the-snack-trap/index.html"
+    },
+    "what-is-it": {
+      "archetype": "india-love-snacking",
+      "variants": [
+        "wisebite-banner.panel wisebite-banner.yellow wisebite-banner.photo wisebite-cards.framed"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/what-is-it/index.html"
+    },
+    "wisebite": {
+      "archetype": "india-love-snacking",
+      "variants": [
+        "wisebite-banner.yellow wisebite-cards.tall"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/wisebite/index.html"
+    },
+    "blogs-5-smart-indian-lunch-box-ideas-for-school-kids": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.intro"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/5-smart-indian-lunch-box-ideas-for-school-kids/index.html"
+    },
+    "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial.intro table.docs"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/index.html"
+    },
+    "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.calibri.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth/index.html"
+    },
+    "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.calibri.intro table.plain"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet/index.html"
+    },
+    "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body table.plain"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/index.html"
+    },
+    "blogs-cheese-vs-paneer-what-s-the-difference": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/cheese-vs-paneer-what-s-the-difference/index.html"
+    },
+    "blogs-cookies-vs-biscuits-what-s-the-real-difference": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.intro columns.fun-fact"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/cookies-vs-biscuits-what-s-the-real-difference/index.html"
+    },
+    "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "variance-probe",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know/index.html"
+    },
+    "product-50-50": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/50-50/index.html"
+    },
+    "product-biscafe": {
+      "archetype": "product-good-day",
+      "variants": [
+        "framed"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/biscafe/index.html"
+    },
+    "product-bourbon": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/bourbon/index.html"
+    },
+    "product-cakes-fudge-it": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/cakes-fudge-it/index.html"
+    },
+    "product-cakes-layerz": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/cakes-layerz/index.html"
+    },
+    "product-dahi": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/dahi/index.html"
+    },
+    "product-dairy-cheese": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/dairy-cheese/index.html"
+    },
+    "product-dairy-whitener": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/dairy-whitener/index.html"
+    },
+    "product-gobbles": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/gobbles/index.html"
+    },
+    "product-gourmet-breads": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/gourmet-breads/index.html"
+    },
+    "product-jim-jam": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/jim-jam/index.html"
+    },
+    "product-little-hearts": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/little-hearts/index.html"
+    },
+    "product-marie": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/marie/index.html"
+    },
+    "product-milk-bikis": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/milk-bikis/index.html"
+    },
+    "product-muffils": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/muffils/index.html"
+    },
+    "product-nice-time": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/product/nice-time/index.html"
+    },
+    "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial.intro"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know/index.html"
+    },
+    "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide/index.html"
+    },
+    "blogs-does-cheese-have-lactose-what-you-should-know": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/does-cheese-have-lactose-what-you-should-know/index.html"
+    },
+    "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg columns.fun-fact"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese/index.html"
+    },
+    "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial.intro columns.fun-fact"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack/index.html"
+    },
+    "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg table.plain"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says/index.html"
+    },
+    "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial.intro"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite/index.html"
+    },
+    "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian/index.html"
+    },
+    "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial",
+        "section.blog-body.pimg",
+        "section.blog-body.fig-1",
+        "div.columns.fun-fact"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts/index.html"
+    },
+    "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg",
+        "div.table"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range/index.html"
+    },
+    "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving/index.html"
+    },
+    "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial",
+        "section.blog-body.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals/index.html"
+    },
+    "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look/index.html"
+    },
+    "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth/index.html"
+    },
+    "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know/index.html"
+    },
+    "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg",
+        "div.table"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents/index.html"
+    },
+    "blogs-is-cheese-protein-or-fat-understanding-its-duality": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.intro section.blog-body.pimg div.table"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-cheese-protein-or-fat-understanding-its-duality/index.html"
+    },
+    "blogs-is-cottage-cheese-the-same-as-paneer": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-cottage-cheese-the-same-as-paneer/index.html"
+    },
+    "blogs-is-good-day-biscuit-vegetarian": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial section.blog-body.intro"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-good-day-biscuit-vegetarian/index.html"
+    },
+    "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it/index.html"
+    },
+    "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg div.table"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients/index.html"
+    },
+    "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed/index.html"
+    },
+    "blogs-is-nutri-choice-made-without-all-purpose-flour": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "div.table.plain"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-nutri-choice-made-without-all-purpose-flour/index.html"
+    },
+    "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite/index.html"
+    },
+    "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/index.html"
+    },
+    "blogs-tasty-little-bites-simple-kids-tiffin-ideas": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.intro.pimg"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 5 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/tasty-little-bites-simple-kids-tiffin-ideas/index.html"
+    },
+    "blogs-what-are-smart-snacks-and-why-your-choice-matters": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.arial"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/what-are-smart-snacks-and-why-your-choice-matters/index.html"
+    },
+    "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg",
+        "div.table"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese/index.html"
+    },
+    "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.pimg",
+        "div.table.centered"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas/index.html"
+    },
+    "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite": {
+      "archetype": "blogs-is-cheese-gluten-free",
+      "variants": [
+        "section.blog-body.calibri.intro",
+        "div.table.docs"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "variance-probe",
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite/index.html"
+    },
+    "product-nutrichoice": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/nutrichoice/index.html"
+    },
+    "product-nuts-and-raisin": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/nuts-and-raisin/index.html"
+    },
+    "product-paneer": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/paneer/index.html"
+    },
+    "product-pure-magic": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/pure-magic/index.html"
+    },
+    "product-roll-yo": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/roll-yo/index.html"
+    },
+    "product-tiffin-fun": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/tiffin-fun/index.html"
+    },
+    "product-tiger": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/tiger/index.html"
+    },
+    "product-toastearusk": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/toastearusk/index.html"
+    },
+    "product-treat": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/treat/index.html"
+    },
+    "product-treat-creme-wafers": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/treat-creme-wafers/index.html"
+    },
+    "product-treat-croissant": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/treat-croissant/index.html"
+    },
+    "product-veg-cake": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/veg-cake/index.html"
+    },
+    "product-wheat-flour-breads": {
+      "archetype": "product-good-day",
+      "variants": [
+        "framed"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/wheat-flour-breads/index.html"
+    },
+    "product-white-bread": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/white-bread/index.html"
+    },
+    "product-winkin-cow": {
+      "archetype": "product-good-day",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "1 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [],
+      "migrated": "stardust/migrated/product/winkin-cow/index.html"
+    }
+  },
+  "migrate": {
+    "at": "2026-11-27T16:40:54.869Z",
+    "pages": 93,
+    "archetypes": 15,
+    "siblings": 78,
+    "thin": 0,
+    "gates": {
+      "pixel-gate-1440": 63,
+      "pixel-gate-360": 63,
+      "content-count": 64,
+      "variance-probe": 43,
+      "media-reconcile": 50,
+      "delivery-lint": 50,
+      "content-fidelity": 70
+    },
+    "missing": {
+      "campaign-bourbon-it-season-2": [
+        "variance-probe"
+      ],
+      "campaign-britannia-a-eye": [
+        "variance-probe"
+      ],
+      "campaign-britannia-snackinc": [
+        "variance-probe"
+      ],
+      "campaign-har-pocket-ab-dustbin": [
+        "variance-probe"
+      ],
+      "campaign-nutri-plus": [
+        "variance-probe"
+      ],
+      "campaign-personalized-diet-charts-by-nutri-choice": [
+        "variance-probe"
+      ],
+      "campaign-wise-bite": [
+        "variance-probe"
+      ],
+      "disclaimer": [
+        "pixel-gate-1440",
+        "pixel-gate-360"
+      ],
+      "product-50-50": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-biscafe": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-bourbon": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-cakes-fudge-it": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-cakes-layerz": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-dahi": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-dairy-cheese": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-dairy-whitener": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-gobbles": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-gourmet-breads": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-jim-jam": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-little-hearts": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-marie": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-milk-bikis": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-muffils": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-nice-time": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "product-nutrichoice": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "product-nuts-and-raisin": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "product-paneer": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "product-pure-magic": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "product-roll-yo": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "product-tiffin-fun": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "product-tiger": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "product-toastearusk": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-fidelity",
+        "content-count"
+      ],
+      "suppliers": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "terms-of-use": [
+        "pixel-gate-1440",
+        "pixel-gate-360"
+      ],
+      "the-snack-trap": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "what-is-it": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ],
+      "wisebite": [
+        "variance-probe",
+        "pixel-gate-1440",
+        "pixel-gate-360",
+        "delivery-lint",
+        "media-reconcile",
+        "content-count"
+      ]
+    }
+  }
+}

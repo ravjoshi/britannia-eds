@@ -1,0 +1,269 @@
+/* awards — lifted from stardust/prototypes/about-us.css (Awards + Select + CarouselSlick), scoped
+   under the block class (.aw-awards-wrapper on live). Live values, verbatim. */
+
+.awards {
+  margin-top: 4rem;
+  overflow: hidden;
+}
+
+.awards .aw-heading {
+  margin-bottom: 20px;
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px); /* stylelint-disable-line number-max-precision */
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ---- Year filter ---- */
+.awards .aw-awards-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.awards .aw-label {
+  width: 63%;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+.awards .sel-select {
+  width: 63%;
+  height: 3.125rem;
+  margin-bottom: 10px;
+  border-radius: 0.25rem;
+  padding: 0 3.4375rem 0 1.25rem;
+  background-position: 100%;
+  background-repeat: no-repeat;
+  background-size: 3.125rem;
+  appearance: none;
+  cursor: pointer;
+}
+
+.awards .sel-select.sel-dark {
+  background-color: #2b2b2b;
+  background-image: url("select-icon-dark.svg");
+  color: #fff;
+}
+
+/* ---- carousel ---- */
+.awards .aw-region {
+  margin: 2rem 0.5rem 1rem;
+}
+
+.awards .cs-carousel {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.awards .aw-list {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.awards .aw-slider.has-arrows .aw-list {
+  overflow: hidden;
+}
+
+.awards .aw-track {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+
+.awards .aw-slide {
+  display: flex;
+  flex: 0 0 100%;
+  justify-content: center;
+  width: 100%;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+.awards .aw-slide-in {
+  display: inline-block;
+  width: 100%;
+  vertical-align: baseline;
+}
+
+.awards .cs-slick-arrows {
+  display: none;
+  position: absolute;
+  top: 40% !important;
+  z-index: 2;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  transform: none;
+  cursor: pointer;
+}
+
+.awards .aw-slider.has-arrows .cs-slick-arrows {
+  display: block;
+}
+
+.awards .cs-slick-arrows::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #2b2b2b;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.awards .cs-slick-arrows.is-disabled::before {
+  opacity: 0.25;
+}
+
+.awards .cs-prev-button {
+  left: 0;
+}
+
+.awards .cs-prev-button::before {
+  background-image: url("angle-left.svg");
+}
+
+.awards .cs-next-button {
+  right: 0;
+}
+
+.awards .cs-next-button::before {
+  background-image: url("angle-right.svg");
+}
+
+/* ---- award card ---- */
+.awards .aw-awards-card {
+  border-radius: 30px;
+  background: #fdfbef;
+  box-shadow: 0 5px 7px rgb(0 0 0 / 10%);
+  transition: all 0.1s ease-in-out;
+}
+
+.awards .aw-awards-card:hover {
+  border: 0;
+  transform: scale(1.04);
+}
+
+.awards .aw-awards-card-sec {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  border-radius: 30px 30px 0 0;
+  background: #fff;
+}
+
+.awards .aw-award-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px;
+}
+
+.awards .aw-award-image img {
+  max-height: 300px;
+}
+
+.awards .aw-body {
+  padding: 1rem;
+}
+
+.awards .aw-award-description {
+  height: 80px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.awards .aw-award-year-sec {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.awards .aw-year {
+  font-weight: 600;
+}
+
+/* next/image layout=intrinsic frame (the 24px cup) */
+.awards .nimg {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.awards .nimg-sz,
+.awards .nimg-sz img {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.awards .nimg img.cup {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  height: 0;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  padding: 0;
+}
+
+@media (width >= 640px) {
+  .awards {
+    margin-top: 0;
+  }
+
+  .awards .aw-label,
+  .awards .sel-select {
+    width: auto;
+    margin-top: 10px;
+  }
+
+  .awards .aw-label {
+    margin-right: 1rem;
+  }
+}
+
+@media (width >= 768px) {
+  .awards .cs-prev-button {
+    left: 1.25rem;
+  }
+
+  .awards .cs-next-button {
+    right: 1.25rem;
+  }
+}

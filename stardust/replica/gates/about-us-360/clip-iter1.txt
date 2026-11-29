@@ -1,0 +1,5 @@
+clip-probe http://localhost:8791/about-us-proposed.html @ 360px — docH 6335, 89 text nodes, 46 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×1     in div.pl-pillars  div.pl-pillars > div.pl-container > div.pl-heading > h2.u-display.pl-title  "initiatives"  cut 3px
+  🔴 TEXT CLIPPED           ×1     in p.jv-venture-text  div.jv-joint-venture > div.jv-row > div.jv-joint-venture-box > p.jv-venture-text  "britannia enters jv with bel sa to manufacture and sell chee"  cut 3px
+Clipped: 2 (text clipped 2, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/about-us-360/clip-iter1.json

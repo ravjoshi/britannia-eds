@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- stardust:provenance
+  writtenBy:        stardust:extract
+  writtenAt:        2026-11-27T07:32:12.315Z
+  mode:             offline (captured data only), replica flow
+  readArtifacts:
+    - stardust/current/_brand-extraction.json
+    - stardust/current/DESIGN.md
+    - stardust/current/DESIGN.json
+    - stardust/current/PRODUCT.md
+    - stardust/current/_crawl-log.json
+    - stardust/current/pages/*.json (100)
+    - stardust/current/assets/screenshots/*.png
+    - stardust/current/assets/logo.png
+  synthesizedInputs: []
+  stardustVersion:  0.46.9
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Britannia · Current-state brand review</title>
+<link rel="icon" href="assets/favicon.ico">
+<style>
+:root{
+  --primary:#e1141e;          /* most-frequent saturated palette colour */
+  --primary-dark:#9e0e15;  /* derived: --primary darkened 30% (no darker same-hue palette entry) */
+  --accent:#e1141e;            /* fallback: no saturated palette entry ≥60° from primary (yellow #fdd700 is 53° away), no secondary role → --primary */
+  --secondary:#e12726;           /* palette accent-2 */
+  --text:#000000; --text-muted:#6b6b6b; --charcoal:#2b2b2b;
+  --surface:#ffffff; --surface-alt:#f8f1c9; --border:#ccc7b7;
+  --display:"TankerComplete", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --body:"WorkSans-Regular", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --body-medium:"WorkSans-Medium", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--surface-alt);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.45}
+h1,h2,h3,h4,.badge,.pill,.label,th,nav.top a,nav.top .site{font-family:var(--display);font-weight:400;text-transform:uppercase;}
+h2{color:var(--primary);font-size:51.3px;line-height:1;margin:0 0 6px}
+h3{font-size:24px;margin:18px 0 8px}
+h4{font-size:20px;margin:0 0 6px}
+a{color:var(--primary)}
+nav.top{position:sticky;top:0;z-index:10;background:var(--primary-dark);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:10px 20px;font-size:12px;letter-spacing:1.5px;box-shadow:rgba(0,0,0,.08) 0 2px 10px 0}
+nav.top .site{font-size:15px;margin-right:16px}
+nav.top a{color:#fff;text-decoration:none;padding:5px 11px;border-radius:150px}
+nav.top a:hover{background:rgba(255,255,255,.18)}
+section{padding:56px 6vw;border-bottom:1px solid var(--border)}
+section.band-white{background:var(--surface)}
+.sub{font-family:var(--body-medium);color:var(--charcoal);margin:0 0 22px}
+.badge{display:inline-block;font-size:11px;letter-spacing:1px;padding:3px 10px;border-radius:150px;margin:0 4px 0 0;vertical-align:middle;background:var(--accent);color:#fff}
+.b-cross-page,.b-observed{background:var(--primary);color:#fff}
+.b-home-only{background:#fff;color:var(--primary);border:1px solid var(--primary)}
+.b-inferred{background:#6b6b6b;color:#fff}
+.b-synthesized{background:#2b2b2b;color:#fff}
+.cite{font-size:12px;color:var(--text-muted);font-family:ui-monospace,Menlo,Consolas,monospace;margin:14px 0 0}
+code,.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+header.mast{background:var(--surface);padding:40px 6vw 34px;display:flex;gap:36px;align-items:center;flex-wrap:wrap;border-bottom:8px solid var(--accent)}
+header.mast img{width:240px;height:auto}
+header.mast h1{font-size:67.57px;line-height:1;margin:0;color:var(--primary)}
+.hero-line{color:var(--accent);background:var(--surface-alt);display:inline-block;padding:6px 26px 6px 18px;border-radius:0 150px 150px 0;font-family:var(--display);font-size:34px;margin:10px 0}
+.stats{display:flex;flex-wrap:wrap;gap:16px}
+.stat{flex:1;min-width:220px;background:var(--surface);border-radius:30px;padding:20px 24px}
+.stat b{display:block;font-family:var(--display);font-size:40px;color:var(--primary);font-weight:400}
+.fail{color:var(--accent)}
+.grid{display:grid;gap:18px}
+.thumbs{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.thumb{background:var(--surface);border-radius:16px;overflow:hidden}
+.thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;background:#eee}
+.thumb p{margin:0;padding:8px 10px;font-size:12px}
+.thumb .mono{display:block;color:var(--text-muted);font-size:11px;word-break:break-all}
+.sw{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.swatch{background:var(--surface);border-radius:30px;padding:18px;min-height:200px}
+.chip{width:96px;height:96px;border-radius:50%;border:1px solid var(--border);margin-bottom:10px}
+.swatch .label{font-size:18px;color:var(--charcoal)}
+.tags span{display:inline-block;font-size:11px;background:var(--surface-alt);border-radius:150px;padding:2px 8px;margin:2px}
+.spec{background:var(--surface);border-radius:16px;padding:14px 20px;margin:0 0 12px}
+.spec .mono{color:var(--text-muted)}
+.voice-card{background:var(--surface);border-radius:30px;padding:22px 24px;margin:0 0 12px}
+table{border-collapse:collapse;width:100%;background:var(--surface);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:9px 14px;border-bottom:1px solid var(--surface-alt);font-size:14px;vertical-align:top}
+th{background:var(--primary);color:#fff;font-size:14px;letter-spacing:1px}
+.pill{display:inline-block;background:var(--primary);color:#fff;border-radius:150px;padding:7px 18px;font-size:14px}
+.cols2{columns:2;column-gap:28px}
+.cols2 li{break-inside:avoid;margin:0 0 6px}
+.tensions{grid-template-columns:1fr}
+@media (min-width:720px){.tensions{grid-template-columns:1fr 1fr}}
+.tension{background:var(--surface);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:16px 20px}
+.tension .tag{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--primary)}
+.tension p{margin:6px 0}
+.radii{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.rcard{background:var(--surface);border-radius:16px;padding:14px;text-align:center}
+.rbox{width:84px;height:84px;margin:4px auto 10px;background:var(--primary)}
+.shadow-demo{display:flex;gap:28px;flex-wrap:wrap}
+.shadow-demo div{background:#fff;width:200px;height:110px;border-radius:30px;padding:14px;font-size:12px}
+.complist{border-left:3px solid var(--primary);padding-left:18px}
+.complist li{margin:0 0 10px}
+.promo{background:var(--primary-dark);border:4px dashed var(--primary);border-radius:30px;padding:26px;color:#fff}
+.promo .tag{color:var(--accent);font-family:var(--display);letter-spacing:1px}
+.promo .tiles{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+.promo .tiles div{background:#fff;color:#000;border-radius:30px;padding:16px 22px;min-width:220px}
+.sys{background:var(--surface);border-radius:16px;padding:14px 18px;margin:0 0 12px}
+.kind{display:inline-block;background:var(--accent);color:#fff;border-radius:150px;padding:2px 10px;font-size:11px;font-family:var(--display);margin-right:6px}
+.logo-row{display:flex;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.logo-row img{max-width:280px;background:#fff;padding:18px;border-radius:16px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}
+dt{font-family:var(--display);color:var(--primary)}
+dd{margin:0}
+.bars{display:flex;align-items:flex-end;gap:12px;height:120px;margin:12px 0}
+.bars div{width:34px;background:var(--primary);border-radius:6px 6px 0 0;color:#fff;font-size:10px;text-align:center}
+.rpills span{display:inline-block;border:1px solid var(--primary);color:var(--primary);background:#fff;border-radius:150px;padding:4px 12px;margin:3px;font-size:12px}
+footer.end{background:#fdd700;padding:40px 6vw 28px;border-radius:60% 60% 0 0/40px 40px 0 0}
+footer.end .bar{background:#333;color:#fff;margin:28px -6vw -28px;padding:12px 6vw;font-size:13px}
+.modtbl td:nth-child(2){text-align:right}
+@media print{nav.top{position:static}section{break-inside:avoid-page}.thumb img{aspect-ratio:auto;max-height:180px}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Review sections"><span class="site">Britannia · Current state</span><a href="#pages">Pages</a><a href="#palette">Palette</a><a href="#type">Typography</a><a href="#voice">Voice</a><a href="#tensions">Tensions</a><a href="#motifs">Motifs</a><a href="#components">Components</a><a href="#crosspromo">Cross-promo</a><a href="#system">System</a><a href="#modules">Modules</a><a href="#logo">Logo</a><a href="#spacing">Spacing</a><a href="#breakpoints">Breakpoints</a></nav>
+
+<header class="mast">
+  <img src="assets/logo.png" alt="Britannia logo (captured)">
+  <div>
+    <h1>Britannia</h1>
+    <p class="hero-line">Wholesome</p>
+    <p>Britannia has been trusted in India for over a century, offering biscuits, dairy, and snacks across 80+ countries with a commitment to quality and taste.</p>
+    <p class="mono">https://www.britannia.co.in · replica flow · offline review</p>
+  </div>
+</header>
+
+<section id="coverage">
+  <h2>Coverage</h2>
+  <div class="stats">
+    <div class="stat"><b>100</b>pages extracted (15 page types); visionCheck 93 ok / 7 suspect</div>
+    <div class="stat"><b>2525 ms</b>avg wait · mode medium / slow · chrome fetch</div>
+    <div class="stat"><b>8 · 10 · 5</b>palette roles · font families · system components (census at 360 + 1440)</div>
+  </div>
+  <p>No crawl failures.</p>
+  <p><b>Missing / not captured:</b> font binaries and @font-face CSS (type.files[] empty); linked CSS bundle (breakpoint px are Tailwind defaults, unverified); heroImage rect; card/section paddings; focus states; embedDominance (no page record carries it — no iframes found). Suspect pages: <code>do-not-litter</code>, <code>impact</code>, <code>index</code>, <code>india-love-snacking</code>, <code>the-snack-trap</code>, <code>what-is-it</code>, <code>wisebite</code>.</p>
+  <p class="cite">Source: _crawl-log.json § crawl, visionCheck; pages/*.json § _provenance</p>
+</section>
+
+<section id="pages" class="band-white">
+  <h2>Pages</h2>
+  <p class="sub">100 full-page captures at 1440, cropped to the first viewport, grouped by page type.</p>
+  <div class="grid thumbs">
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/index.png" alt="index screenshot"><p>Britannia Biscuits and Dairy Trusted in India for 100+ Years<span class="mono">/ · landing</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/about-us.png" alt="about-us screenshot"><p>Learn About Britannia’s Legacy and Products in India<span class="mono">/about-us · about</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/careers.png" alt="careers screenshot"><p>Explore Britannia Careers: Exciting Job Opportunities Await !<span class="mono">/careers · careers</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/impact.png" alt="impact screenshot"><p>Britannia Impact: About Britannia People, Growth and Expansion<span class="mono">/impact · impact</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/contact.png" alt="contact screenshot"><p>Contact Britannia Customer Support For Any Query You have<span class="mono">/contact · contact</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/news-and-media.png" alt="news-and-media screenshot"><p>Britannia Latest Updates: About Blog, News and Media<span class="mono">/news-and-media · news-listing</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai.png" alt="article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai screenshot"><p>Buy Healthy Snacks and Biscuits Online | Britannia<span class="mono">/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai · news-article</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable.png" alt="article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable screenshot"><p>Buy Healthy Snacks and Biscuits Online | Britannia<span class="mono">/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable · news-article</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment.png" alt="article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment screenshot"><p>Buy Healthy Snacks and Biscuits Online | Britannia<span class="mono">/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment · news-article</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs.png" alt="blogs screenshot"><p>5 Smart Indian Lunch Box Ideas for School Kids<span class="mono">/blogs · blog-listing</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-5-smart-indian-lunch-box-ideas-for-school-kids.png" alt="blogs-5-smart-indian-lunch-box-ideas-for-school-kids screenshot"><p>Healthy Indian Lunch Box Ideas for School<span class="mono">/blogs/5-smart-indian-lunch-box-ideas-for-school-kids · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular.png" alt="blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular screenshot"><p>Are Britannia 50-50 Biscuits a Good Snack?<span class="mono">/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth.png" alt="blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth screenshot"><p>Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese?<span class="mono">/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet.png" alt="blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet screenshot"><p>Can Britannia NutriChoice Oat Biscuits Fit Your Diet<span class="mono">/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know.png" alt="blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know screenshot"><p>Can Good Day Biscuits Be Consumed on a Diet?<span class="mono">/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-cheese-vs-paneer-what-s-the-difference.png" alt="blogs-cheese-vs-paneer-what-s-the-difference screenshot"><p>Cheese vs Paneer: What’s the Difference?<span class="mono">/blogs/cheese-vs-paneer-what-s-the-difference · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-cookies-vs-biscuits-what-s-the-real-difference.png" alt="blogs-cookies-vs-biscuits-what-s-the-real-difference screenshot"><p>Cookies vs Biscuits: What’s the Real Difference?<span class="mono">/blogs/cookies-vs-biscuits-what-s-the-real-difference · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know.png" alt="blogs-do-biscuits-contain-eggs-here-is-what-you-should-know screenshot"><p>Do Biscuits Contain Egg?<span class="mono">/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know.png" alt="blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know screenshot"><p>Does Britannia Bread Contain Egg?<span class="mono">/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide.png" alt="blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide screenshot"><p>Does Britannia Bread Contain Maida?<span class="mono">/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-does-cheese-have-lactose-what-you-should-know.png" alt="blogs-does-cheese-have-lactose-what-you-should-know screenshot"><p>Does Cheese Have Lactose?<span class="mono">/blogs/does-cheese-have-lactose-what-you-should-know · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese.png" alt="blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese screenshot"><p>Does Cheese Have Protein?<span class="mono">/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack.png" alt="blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack screenshot"><p>Does Good Day Biscuit Contain Salt<span class="mono">/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says.png" alt="blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says screenshot"><p>Does Good Day Biscuits Contain Egg?<span class="mono">/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite.png" alt="blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite screenshot"><p>Iodised salt vs regular salt: The difference<span class="mono">/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian.png" alt="blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian screenshot"><p>Are Britannia Little Hearts Biscuits Veg?<span class="mono">/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts.png" alt="blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts screenshot"><p>Gym Snack Talk: Is NutriChoice 5 Grain Good For Workouts?<span class="mono">/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range.png" alt="blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range screenshot"><p>How Much Protein Is in Cheese?<span class="mono">/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving.png" alt="blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving screenshot"><p>Easy Bread Snack Ideas for Every Craving at Home<span class="mono">/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals.png" alt="blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals screenshot"><p>How to Use Britannia The Laughing Cow Spread in Everyday Meals<span class="mono">/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look.png" alt="blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look screenshot"><p>Is Britannia Bread Vegetarian?<span class="mono">/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-britannia-rusk-better-than-bread-here-s-the-truth.png" alt="blogs-is-britannia-rusk-better-than-bread-here-s-the-truth screenshot"><p>Is Britannia Rusk Better Than Bread?<span class="mono">/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know.png" alt="blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know screenshot"><p>Is Britannia The Laughing Cow Cheese Vegetarian?<span class="mono">/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-cheese-gluten-free.png" alt="blogs-is-cheese-gluten-free screenshot"><p>Is Cheese Gluten-Free?<span class="mono">/blogs/is-cheese-gluten-free · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-cheese-good-for-kids-a-quick-guide-for-parents.png" alt="blogs-is-cheese-good-for-kids-a-quick-guide-for-parents screenshot"><p>Is Cheese Good for Kids?<span class="mono">/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-cheese-protein-or-fat-understanding-its-duality.png" alt="blogs-is-cheese-protein-or-fat-understanding-its-duality screenshot"><p>Is Cheese Protein Or Fat?<span class="mono">/blogs/is-cheese-protein-or-fat-understanding-its-duality · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-cottage-cheese-the-same-as-paneer.png" alt="blogs-is-cottage-cheese-the-same-as-paneer screenshot"><p>Is Cottage Cheese the Same as Paneer?<span class="mono">/blogs/is-cottage-cheese-the-same-as-paneer · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-good-day-biscuit-vegetarian.png" alt="blogs-is-good-day-biscuit-vegetarian screenshot"><p>Is Britannia Good Day Biscuit Vegetarian or Not<span class="mono">/blogs/is-good-day-biscuit-vegetarian · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it.png" alt="blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it screenshot"><p>Is Britannia Jim Jam Veg or Non-Veg?<span class="mono">/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients.png" alt="blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients screenshot"><p>Is NutriChoice Biscuit Made of Maida?<span class="mono">/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed.png" alt="blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed screenshot"><p>Is Britannia NutriChoice High in Sugar Content<span class="mono">/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-nutri-choice-made-without-all-purpose-flour.png" alt="blogs-is-nutri-choice-made-without-all-purpose-flour screenshot"><p>Is Britannia NutriChoice Made Without Maida Flour<span class="mono">/blogs/is-nutri-choice-made-without-all-purpose-flour · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite.png" alt="blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite screenshot"><p>Is Britannia NutriChoice Sugar Free or Not?<span class="mono">/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly.png" alt="blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly screenshot"><p>Easy Kids Lunch Ideas They’ll Love |<span class="mono">/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-tasty-little-bites-simple-kids-tiffin-ideas.png" alt="blogs-tasty-little-bites-simple-kids-tiffin-ideas screenshot"><p>Tasty Little Bites: Simple Kids Tiffin Ideas<span class="mono">/blogs/tasty-little-bites-simple-kids-tiffin-ideas · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-what-are-smart-snacks-and-why-your-choice-matters.png" alt="blogs-what-are-smart-snacks-and-why-your-choice-matters screenshot"><p>Buy Healthy Snacks and Biscuits Online | Britannia<span class="mono">/blogs/what-are-smart-snacks-and-why-your-choice-matters · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese.png" alt="blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese screenshot"><p>What Kind of Cheese Is Britannia The Laughing Cow Cheese?<span class="mono">/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas.png" alt="blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas screenshot"><p>What to Eat for Evening Snacks?<span class="mono">/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite.png" alt="blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite screenshot"><p>Best Cheese for Sandwich: Guide to the Perfect Bite<span class="mono">/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite · blog-post</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/india-love-snacking.png" alt="india-love-snacking screenshot"><p>india-love-snacking<span class="mono">/india-love-snacking · wisebite</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/the-snack-trap.png" alt="the-snack-trap screenshot"><p>Snacking is a way of life—whether it's a mid-meal munch or a post-work<span class="mono">/the-snack-trap · wisebite</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/what-is-it.png" alt="what-is-it screenshot"><p>Purpose<span class="mono">/what-is-it · wisebite</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/wisebite.png" alt="wisebite screenshot"><p>wisebite<span class="mono">/wisebite · wisebite</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/do-not-litter.png" alt="do-not-litter screenshot"><p>Earth Day<span class="mono">/do-not-litter · pledge</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-bourbon-it-season-2.png" alt="campaign-bourbon-it-season-2 screenshot"><p>BourbonIT Season 2<span class="mono">/campaign/bourbon-it-season-2 · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-britannia-a-eye.png" alt="campaign-britannia-a-eye screenshot"><p>Britannia A-Eye<span class="mono">/campaign/britannia-a-eye · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-britannia-snackinc.png" alt="campaign-britannia-snackinc screenshot"><p>Britannia Snackinc | Discover Delicious Snacking Innovations<span class="mono">/campaign/britannia-snackinc · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-cheese-it-up.png" alt="campaign-cheese-it-up screenshot"><p>Britannia's Cheese It Up! Your Hub for Cheesy Recipes and Tips<span class="mono">/campaign/cheese-it-up · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-har-pocket-ab-dustbin.png" alt="campaign-har-pocket-ab-dustbin screenshot"><p>Har Pocket Ab Dustbin | Britannia’s Sustainability Campaign<span class="mono">/campaign/har-pocket-ab-dustbin · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-her-store.png" alt="campaign-her-store screenshot"><p>Her Store | Empowering Women Entrepreneurs with Britannia<span class="mono">/campaign/her-store · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-nutri-plus.png" alt="campaign-nutri-plus screenshot"><p>Nutri Plus | Health &amp; Wellness by Britannia NutriChoice<span class="mono">/campaign/nutri-plus · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-personalized-diet-charts-by-nutri-choice.png" alt="campaign-personalized-diet-charts-by-nutri-choice screenshot"><p>Personalized Diet Charts | NutriChoice’s Nutrition Plans<span class="mono">/campaign/personalized-diet-charts-by-nutri-choice · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/campaign-wise-bite.png" alt="campaign-wise-bite screenshot"><p>WiseBite<span class="mono">/campaign/wise-bite · campaign</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-50-50.png" alt="product-50-50 screenshot"><p>Britannia 50-50 Biscuits Sweet and Salty Delight<span class="mono">/product/50-50 · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-biscafe.png" alt="product-biscafe screenshot"><p>Buy Britannia Biscafe Biscuits for a Coffee Treat<span class="mono">/product/biscafe · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-bourbon.png" alt="product-bourbon screenshot"><p>Buy Britannia Snacks and Products Online for Every Occasion<span class="mono">/product/bourbon · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-cakes-fudge-it.png" alt="product-cakes-fudge-it screenshot"><p>Chocolate Loaded Fudge Cake by Britannia Products<span class="mono">/product/cakes-fudge-it · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-cakes-layerz.png" alt="product-cakes-layerz screenshot"><p>Try Delicous Britannia Layerz Cake Britannia Online<span class="mono">/product/cakes-layerz · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-dahi.png" alt="product-dahi screenshot"><p>Enjoy Dahlicious ComeAlive Curd from Britannia<span class="mono">/product/dahi · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-dairy-cheese.png" alt="product-dairy-cheese screenshot"><p>Cheese Cubes &amp; Cheese Blocks by Britannia Dairy Products<span class="mono">/product/dairy-cheese · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-dairy-whitener.png" alt="product-dairy-whitener screenshot"><p>Try Sweetening Britannia Dairy Whitener from Britannia Online<span class="mono">/product/dairy-whitener · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-gobbles.png" alt="product-gobbles screenshot"><p>Britannia Cake Gobbles Choco Chill Online | Britannia<span class="mono">/product/gobbles · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-good-day.png" alt="product-good-day screenshot"><p>Order Crunchy Britannia Good Day Biscuits Online Now<span class="mono">/product/good-day · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-gourmet-breads.png" alt="product-gourmet-breads screenshot"><p>Britannia Crustworthy Gourmet Breads Online | Britannia<span class="mono">/product/gourmet-breads · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-jim-jam.png" alt="product-jim-jam screenshot"><p>Get Britannia Jim Jam Biscuits at Affordable Prices<span class="mono">/product/jim-jam · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-little-hearts.png" alt="product-little-hearts screenshot"><p>Order Britannia’s Iconic Heart-Shaped Treats<span class="mono">/product/little-hearts · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-marie.png" alt="product-marie screenshot"><p>Buy Britannia's Most Trusted Marie Gold Biscuits at Best Prices<span class="mono">/product/marie · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-milk-bikis.png" alt="product-milk-bikis screenshot"><p>Enjoy Britannia Milk Bikis for a Nutritious Snack Time<span class="mono">/product/milk-bikis · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-muffils.png" alt="product-muffils screenshot"><p>Tiny and Sweet Britannia Muffillis Cakes | Britannia<span class="mono">/product/muffils · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-nice-time.png" alt="product-nice-time screenshot"><p>Order Britannia Nice Time Biscuits Online Now<span class="mono">/product/nice-time · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-nutrichoice.png" alt="product-nutrichoice screenshot"><p>Britannia Presents Nutri Choice Digestive Biscuits for Tea<span class="mono">/product/nutrichoice · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-nuts-and-raisin.png" alt="product-nuts-and-raisin screenshot"><p>Britannia Nuts and Raisin Cake Online | Britannia<span class="mono">/product/nuts-and-raisin · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-paneer.png" alt="product-paneer screenshot"><p>Protein Rich Britannia Paneer / Cottage Cheese | Britannia<span class="mono">/product/paneer · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-pure-magic.png" alt="product-pure-magic screenshot"><p>Britannia Pure Magic Biscuit Online | Britannia Store<span class="mono">/product/pure-magic · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-roll-yo.png" alt="product-roll-yo screenshot"><p>Britannia Cake Roll Yo Chocolate Flavoured | Britannia<span class="mono">/product/roll-yo · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-tiffin-fun.png" alt="product-tiffin-fun screenshot"><p>Try Our Britannia Cake Tiffin Fun from Britannia Online<span class="mono">/product/tiffin-fun · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-tiger.png" alt="product-tiger screenshot"><p>Britannia Tiger Chocolate Biscuit Online For Great Deals<span class="mono">/product/tiger · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-toastearusk.png" alt="product-toastearusk screenshot"><p>Britannia Toastea Rusk Perfect for Tea-Time<span class="mono">/product/toastearusk · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-treat.png" alt="product-treat screenshot"><p>Enjoy Britannia Treat Biscuits for a Crunchy Snack<span class="mono">/product/treat · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-treat-creme-wafers.png" alt="product-treat-creme-wafers screenshot"><p>Britannia Treat Creme Wafers Choco Online | Britannia<span class="mono">/product/treat-creme-wafers · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-treat-croissant.png" alt="product-treat-croissant screenshot"><p>Trick or Treat? Find Happy Treats with Britannia Treat Croissant<span class="mono">/product/treat-croissant · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-veg-cake.png" alt="product-veg-cake screenshot"><p>Order Britannia Veg Fruity Cake for a Tasty Treat<span class="mono">/product/veg-cake · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-wheat-flour-breads.png" alt="product-wheat-flour-breads screenshot"><p>Britannia Wheat Flour Bread for a Nutritious Meal<span class="mono">/product/wheat-flour-breads · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-white-bread.png" alt="product-white-bread screenshot"><p>Buy Britannia White Bread for Soft and Fresh Slices<span class="mono">/product/white-bread · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/product-winkin-cow.png" alt="product-winkin-cow screenshot"><p>Try Britannia Winkin Cow Milk for Pure Goodness<span class="mono">/product/winkin-cow · product</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/distributor.png" alt="distributor screenshot"><p>Join Britannia as a Distributor | Britannia<span class="mono">/distributor · partner-form</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/suppliers.png" alt="suppliers screenshot"><p>Suppliers | Britannia<span class="mono">/suppliers · partner-form</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/disclaimer.png" alt="disclaimer screenshot"><p>Britannia Disclaimer: Know About Britannia Industries<span class="mono">/disclaimer · legal</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/privacy-policy.png" alt="privacy-policy screenshot"><p>Your Information Privacy, Is our Safety Policy | Britannia<span class="mono">/privacy-policy · legal</span></p></figure>
+  <figure class="thumb" style="margin:0"><img loading="lazy" src="assets/screenshots/terms-of-use.png" alt="terms-of-use screenshot"><p>Buy Healthy Snacks and Biscuits Online | Britannia - page<span class="mono">/terms-of-use · legal</span></p></figure>
+  </div>
+  <p class="cite">Source: assets/screenshots/&lt;slug&gt;.png; state.json § pages[].type</p>
+</section>
+
+<section id="palette">
+  <h2>Palette <span class="badge b-cross-page">cross-page</span><span class="badge b-observed">observed</span></h2>
+  <p class="sub">8 roles, capped by census weight. #81bc3f leaf green (140) and border greys sit outside the cap (see _provenance.notes).</p>
+  <div class="grid sw">
+  <div class="swatch"><div class="chip" style="background:#fcf5d5"></div><div class="label">background</div><div class="mono">#fcf5d5 <span style="color:var(--text-muted)">(rgb(252, 245, 213) | rgb(248, 241, 201) | rgb(255, 247, 216) | rgb(255, 248, 217))</span></div><div>314 occurrences</div><div class="tags"><span>text</span><span>background</span><span>border</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">do-not-litter, index, about-us</div></div>
+  <div class="swatch"><div class="chip" style="background:#ffffff"></div><div class="label">surface</div><div class="mono">#ffffff <span style="color:var(--text-muted)">(rgb(255, 255, 255) | rgb(255, 253, 247))</span></div><div>4,917 occurrences</div><div class="tags"><span>text</span><span>background</span><span>border</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">about-us, impact, index</div></div>
+  <div class="swatch"><div class="chip" style="background:#000000"></div><div class="label">text-primary</div><div class="mono">#000000</div><div>12,704 occurrences</div><div class="tags"><span>text</span><span>border</span><span>background</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">terms-of-use, privacy-policy, blogs-is-cheese-good-for-kids-a-quick-guide-for-parents</div></div>
+  <div class="swatch"><div class="chip" style="background:#2b2b2b"></div><div class="label">text-secondary</div><div class="mono">#2b2b2b <span style="color:var(--text-muted)">(rgb(43, 43, 43) | rgb(51, 51, 51))</span></div><div>1,288 occurrences</div><div class="tags"><span>text</span><span>background</span><span>border</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">impact, news-and-media, careers</div></div>
+  <div class="swatch"><div class="chip" style="background:#e1141e"></div><div class="label">primary</div><div class="mono">#e1141e</div><div>938 occurrences</div><div class="tags"><span>text</span><span>background</span><span>border</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">index, contact, about-us</div></div>
+  <div class="swatch"><div class="chip" style="background:#fdd700"></div><div class="label">accent-1</div><div class="mono">#fdd700 <span style="color:var(--text-muted)">(rgb(253, 215, 0) | rgb(255, 217, 0))</span></div><div>402 occurrences</div><div class="tags"><span>background</span><span>text</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai, article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable, article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment</div></div>
+  <div class="swatch"><div class="chip" style="background:#e12726"></div><div class="label">accent-2</div><div class="mono">#e12726</div><div>392 occurrences</div><div class="tags"><span>text</span><span>background</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">the-snack-trap, india-love-snacking, blogs-5-smart-indian-lunch-box-ideas-for-school-kids</div></div>
+  <div class="swatch"><div class="chip" style="background:#6b6b6b"></div><div class="label">text-muted</div><div class="mono">#6b6b6b</div><div>388 occurrences</div><div class="tags"><span>text</span></div><div class="mono" style="font-size:11px;color:var(--text-muted)">blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals, blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients, blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed</div></div>
+  </div>
+  <p class="cite">Source: _brand-extraction.json § palette ← _computed-styles.json#aggregate.colors</p>
+</section>
+
+<section id="type" class="band-white">
+  <h2>Typography <span class="badge b-cross-page">cross-page</span><span class="badge b-synthesized">synthesized</span> <span class="badge b-synthesized">No modular scale</span></h2>
+  <p class="sub">Display: <b>TankerComplete</b> (uppercase, 400). Headings by census count: <b>WorkSans-Medium</b>. Body: <b>WorkSans-Regular</b>. Font files were not captured, so specimens below render in the fallback stack unless the faces are installed locally.</p>
+  <h3>Display face (TankerComplete)</h3>
+  <div class="spec"><div class="mono">TankerComplete 400 / 51.301px / 51.301px · uppercase · / :: #ourbrand (h2)</div><div style="font-family:var(--display);font-size:51.301px;line-height:51.301px;text-transform:uppercase;color:var(--primary)">OUR BRANDS</div></div>
+  <div class="spec"><div class="mono">TankerComplete 400 / 37.5146px / 40px · uppercase · /product/50-50 (h2)</div><div style="font-family:var(--display);font-size:37.5146px;line-height:40px;text-transform:uppercase;color:var(--primary)">EXPLORE THE RANGE</div></div>
+  <div class="spec"><div class="mono">TankerComplete 400 / 30.3398px / 33.7864px · uppercase · /product/50-50 (h3)</div><div style="font-family:var(--display);font-size:30.3398px;line-height:33.7864px;text-transform:uppercase;color:var(--primary)">Good Day</div></div>
+  <div class="spec"><div class="mono">TankerComplete 400 / 67.5728px / 101.359px · uppercase · /article/… (h1)</div><div style="font-family:var(--display);font-size:67.5728px;line-height:101.359px;text-transform:uppercase;color:var(--primary)">Britannia Cake and Blinkit Light up…</div></div>
+  <h3>Census heading levels (weighted score)</h3>
+  <div class="spec"><div class="mono">H1 · WorkSans-Regular 600 / 48px / 55.2px</div><div style="font-family:'WorkSans-Regular', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-size:48px;font-weight:600;line-height:55.2px;text-transform:none">5 Smart Indian Lunch Box Ideas for School Kids</div></div>
+  <div class="spec"><div class="mono">H2 · WorkSans-SemiBold 600 / 24px / 36px</div><div style="font-family:'WorkSans-SemiBold', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-size:24px;font-weight:600;line-height:36px;text-transform:none">Britannia Picks</div></div>
+  <div class="spec"><div class="mono">H3 · WorkSans-Medium 500 / 16px / 24px</div><div style="font-family:'WorkSans-Medium', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-size:16px;font-weight:500;line-height:24px;text-transform:none">Zero Maida Whole Wheat Bread</div></div>
+  <div class="spec"><div class="mono">H4 · TankerComplete 400 / 28.27px / 28.2718px</div><div style="font-family:'TankerComplete', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-size:28.27px;font-weight:400;line-height:28.2718px;text-transform:uppercase">ADDRESSING MALNUTRITION IN OUR</div></div>
+  <h3>Body</h3>
+  <div class="spec"><div class="mono">BODY · WorkSans-Regular 400 / 16px / 22px</div><p style="font-family:var(--body);font-size:16px;line-height:22px;margin:4px 0">Get your hands dirty for the cleanest of causes. Because tackling plastic pollution and keeping our streets tidy, takes little investment. Just one little pocket.</p></div>
+  <p>Scale audit: sizes 48px → 28.27px → 24px → 16px, ratios 1.698, 1.178, 1.5 → <b>ad-hoc</b>. Single-page faces: Gotham-Bold (the-snack-trap, what-is-it); Gotham-Book (the-snack-trap); Raleway (do-not-litter); Chaloops (do-not-litter); Gotham-XLight (what-is-it).</p>
+  <p class="cite">Source: _brand-extraction.json § type (levels ← _computed-styles.json#aggregate.type.levels)</p>
+</section>
+
+<section id="voice">
+  <h2>Voice <span class="badge b-home-only">home-only</span><span class="badge b-cross-page">cross-page</span> <span class="badge b-inferred">tone guess: playful-bright</span></h2>
+  <div class="voice-card"><span class="label">Hero headline</span><p style="font-family:var(--display);font-size:40px;color:var(--primary);margin:6px 0;text-transform:uppercase">Wholesome</p><p>Every recipe is designed to make your world tastier and healthier</p><p class="cite">3-slide carousel: SUSTAINABLE / Wholesome / Exciting</p></div>
+  <div class="voice-card"><span class="label">Tagline</span><p>Britannia has been trusted in India for over a century, offering biscuits, dairy, and snacks across 80+ countries with a commitment to quality and taste.</p></div>
+  <div class="voice-card"><span class="label">First paragraph</span><p>Get your hands dirty for the cleanest of causes. Because tackling plastic pollution and keeping our streets tidy, takes little investment. Just one little pocket.</p></div>
+  <h3>CTA frequency (non-chrome, top 8)</h3>
+  <table><tr><th>Label</th><th>Total</th><th>Pages</th></tr><tr><td><span class="pill">SHOP NOW</span></td><td>71</td><td>39</td></tr><tr><td><span class="pill">View Related Products</span></td><td>39</td><td>39</td></tr><tr><td><span class="pill">View All Blogs</span></td><td>39</td><td>39</td></tr><tr><td><span class="pill">Blinkit</span></td><td>22</td><td>22</td></tr><tr><td><span class="pill">Big Basket</span></td><td>17</td><td>17</td></tr><tr><td><span class="pill">Bigbasket</span></td><td>11</td><td>11</td></tr><tr><td><span class="pill">Read More</span></td><td>11</td><td>3</td></tr><tr><td><span class="pill">Share</span></td><td>9</td><td>9</td></tr></table>
+  <h3>Repeated headings (≥3 pages)</h3>
+  <ul class="cols2"><li><b>Britannia Picks</b> <span class="mono">h2 · 39× / 39 pages</span></li><li><b>More to Munch On</b> <span class="mono">h2 · 39× / 39 pages</span></li><li><b>More Goodness for You</b> <span class="mono">h3 · 32× / 32 pages</span></li><li><b>EXPLORE THE RANGE</b> <span class="mono">h2 · 22× / 22 pages</span></li><li><b>Are 50-50 Biscuits a Good Snack? Here’s What Makes Them So Popular</b> <span class="mono">h3 · 17× / 17 pages</span></li><li><b>Does Good Day Biscuit Contain Salt? A Closer Look at What’s Inside Your Favourite Snack</b> <span class="mono">h3 · 15× / 15 pages</span></li><li><b>Do Biscuits Contain Eggs? Here is What You Should Know</b> <span class="mono">h3 · 13× / 13 pages</span></li><li><b>Feeling the Love: Are Little Hearts Biscuits Vegetarian?</b> <span class="mono">h3 · 12× / 12 pages</span></li><li><b>5 Smart Indian Lunch Box Ideas for School Kids</b> <span class="mono">h3 · 12× / 12 pages</span></li><li><b>Which Cheese is Best for a Sandwich? Your Guide to the Perfect Bite</b> <span class="mono">h3 · 12× / 12 pages</span></li><li><b>Cheese vs Paneer: What’s the Difference?</b> <span class="mono">h3 · 11× / 11 pages</span></li><li><b>Does Cheese Have Protein? The Truth About How Protein Works in Cheese</b> <span class="mono">h3 · 10× / 10 pages</span></li><li><b>Can Britannia NutriChoice Oat Biscuits Be Included in a Diet?</b> <span class="mono">h3 · 10× / 10 pages</span></li><li><b>Is Jim Jam Biscuit Veg or Non-Veg? Let’s Get to the Jam of It</b> <span class="mono">h3 · 8× / 8 pages</span></li><li><b>Cheese Block</b> <span class="mono">h3 · 8× / 8 pages</span></li><li><b>Smart Kids Lunch Ideas for School: Bright, Balanced &amp; Lunch-Box Friendly</b> <span class="mono">h3 · 7× / 7 pages</span></li><li><b>Cheese Cubes</b> <span class="mono">h3 · 7× / 7 pages</span></li><li><b>What Are Smart Snacks? And Why Your Choice Matters</b> <span class="mono">h3 · 7× / 7 pages</span></li><li><b>Does Cheese Have Lactose? What You Should Know</b> <span class="mono">h3 · 6× / 6 pages</span></li><li><b>Marie Gold</b> <span class="mono">h3 · 6× / 6 pages</span></li><li><b>How to Make Easy Snacks with Bread: Simple Ideas for Every Craving</b> <span class="mono">h3 · 6× / 6 pages</span></li><li><b>Cheese Slices</b> <span class="mono">h3 · 6× / 6 pages</span></li><li><b>Nutrichoice</b> <span class="mono">h3 · 6× / 6 pages</span></li><li><b>Fudge It</b> <span class="mono">h3 · 6× / 6 pages</span></li><li><b>Dairy Whitener</b> <span class="mono">h3 · 6× / 6 pages</span></li><li><b>Is Good Day Biscuit Vegetarian?</b> <span class="mono">h3 · 5× / 5 pages</span></li><li><b>Tasty Little Bites: Simple Kids Tiffin Ideas</b> <span class="mono">h3 · 5× / 5 pages</span></li><li><b>Layerz</b> <span class="mono">h3 · 5× / 5 pages</span></li><li><b>Gobbles</b> <span class="mono">h3 · 5× / 5 pages</span></li><li><b>Zero Maida Whole Wheat Bread</b> <span class="mono">h3 · 4× / 4 pages</span></li></ul>
+  <p class="cite">+22 more (mostly blog titles repeated in "More to Munch On").</p>
+  <div class="stats">
+    <div class="stat"><b>7%</b>headings uppercase in source text (37% rendered uppercase via text-transform)</div>
+    <div class="stat"><b>428</b>distinct headings of 909</div>
+    <div class="stat"><b>225</b>distinct non-chrome CTA labels</div>
+  </div>
+  <p class="cite">Source: _brand-extraction.json § voice, voiceTable</p>
+</section>
+
+<section id="tensions" class="band-white">
+  <h2>Tensions</h2>
+  <p class="sub">5 from the mechanical detectors + 2 agent-added (inferred). Descriptive, not prescriptive: these are the decision agenda for the inconsistency register.</p>
+  <div class="grid tensions">
+  <div class="tension"><span class="tag">T-scale</span> <span class="badge b-synthesized">synthesized</span><h4>Type scale is ad-hoc</h4><p>Type scale is ad-hoc (48px → 28.27px → 24px → 16px, ratios 1.698, 1.178, 1.5, no consistent ratio). Direct will need to decide whether the target adopts a modular scale.</p><p class="cite">Source: _brand-extraction.json § type.scaleAudit</p></div>
+  <div class="tension"><span class="tag">T-radius-vocab</span> <span class="badge b-observed">observed</span><h4>Radius vocabulary is fragmented</h4><p>Radius vocabulary is fragmented: 13px (264), 10px (165), 5px (134), 4px (92), 15px (65), 12px (39). Direct will need to pick a single small-radius value or accept the variance.</p><p class="cite">Source: _brand-extraction.json § motifs.borderRadius.occurrences</p></div>
+  <div class="tension"><span class="tag">T-logo-variants</span> <span class="badge b-observed">observed</span><h4>Single logo variant captured</h4><p>Only one logo variant captured (img: png 1000×333). The migration will need a monochrome / inverted / SVG variant set; direct should plan that.</p><p class="cite">Source: _brand-extraction.json § logo</p></div>
+  <div class="tension"><span class="tag">T-color-imbalance</span> <span class="badge b-observed">observed</span><h4>#6b6b6b used as text only</h4><p>Color #6b6b6b (text-muted) appears as text only — never as background / border. Direct will need to decide: drop, expand, or keep as accent.</p><p class="cite">Source: _brand-extraction.json § palette[].usedAs</p></div>
+  <div class="tension"><span class="tag">T-no-tokens</span> <span class="badge b-observed">observed</span><h4>Site ships no design tokens</h4><p>No CSS custom properties defined on any of the 100 pages (census customProps empty). Colours live as Tailwind arbitrary values (bg-[#E1141E], text-[#6B6B6B]…) and one named utility (bg-color-footerbg); the migration target will introduce tokens — a structural change worth calling out.</p><p class="cite">Source: pages/*.json § customProps; _computed-styles.json pages[*].customProps</p></div>
+  <div class="tension"><span class="tag">T-display-split</span> <span class="badge b-inferred">inferred</span><h4>Two typographic registers</h4><p>TankerComplete uppercase drives 618 headings on corporate/product/campaign pages, while the 39 blog posts use mixed-case Work Sans only (census h1/h2/h3 level winners are all blog Work Sans). Replica keeps both; the register records it as intentional or not.</p><p class="cite">Source: _brand-extraction.json § type.displayFamily, type.levels</p></div>
+  <div class="tension"><span class="tag">T-label-drift</span> <span class="badge b-inferred">inferred</span><h4>Same retailer, two spellings</h4><p>Marketplace link label drifts: &quot;Big Basket&quot; ×17, &quot;Bigbasket&quot; ×11 (product pages). Inconsistency-register candidate.</p><p class="cite">Source: pages/product-*.json § ctas[].label</p></div>
+  </div>
+  <p class="cite">Detectors run: T-scale, T-radius-vocab, T-cta-vocab, T-link-content-free, T-logo-variants, T-color-imbalance, T-no-tokens, T-tokens-unused (n/a: no custom properties), T-img-alt-generic, T-embed-dominance (no data), T-img-alt-empty (23% &lt; 30%), T-nav-conflict, T-temporal-mark; T-contrast check: #000 on #f8f1c9 = 18.4:1 (pass).</p>
+</section>
+
+<section id="motifs">
+  <h2>Motifs <span class="badge b-cross-page">cross-page</span><span class="badge b-observed">observed</span></h2>
+  <div class="grid radii">
+  <div class="rcard"><div class="rbox" style="border-radius:30px"></div><div class="mono">30px</div><div>429×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:150px"></div><div class="mono">150px</div><div>340×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:50%"></div><div class="mono">50%</div><div>303×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:13px"></div><div class="mono">13px</div><div>264×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:9999px"></div><div class="mono">9999px</div><div>234×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:16px"></div><div class="mono">16px</div><div>225×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:10px"></div><div class="mono">10px</div><div>165×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:19px"></div><div class="mono">19px</div><div>148×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:5px"></div><div class="mono">5px</div><div>134×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:109px"></div><div class="mono">109px</div><div>100×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:150px 0px 0px 150px"></div><div class="mono">150px 0px 0px 150px</div><div>100×</div></div>
+  <div class="rcard"><div class="rbox" style="border-radius:4px"></div><div class="mono">4px</div><div>92×</div></div>
+  </div>
+  <h3>Shadows</h3>
+  <div class="shadow-demo"><div style="box-shadow:rgba(0, 0, 0, 0.08) 0px 2px 10px 0px"><b>site header bar (every page)</b><br><span class="mono">rgba(0, 0, 0, 0.08) 0px 2px 10px 0px</span></div><div style="box-shadow:rgba(0, 0, 0, 0.1) 0px 5px 7px 0px"><b>circular arrow/CTA chips on home cards</b><br><span class="mono">rgba(0, 0, 0, 0.1) 0px 5px 7px 0px</span></div><div style="box-shadow:rgba(0, 0, 0, 0.16) 0px 0px 50px 0px"><b>product &quot;Tales&quot;/range cards</b><br><span class="mono">rgba(0, 0, 0, 0.16) 0px 0px 50px 0px</span></div><div style="box-shadow:rgba(225, 20, 30, 0.25) 0px 4px 12px 0px"><b>button hover lift</b><br><span class="mono">rgba(225, 20, 30, 0.25) 0px 4px 12px 0px</span></div><div style="box-shadow:rgb(252, 124, 154) 0px 8px 8px -6.4px"><b>button hover lift</b><br><span class="mono">rgb(252, 124, 154) 0px 8px 8px -6.4px</span></div></div>
+  <p>Gradients: none captured.</p>
+  <p class="cite">Source: _brand-extraction.json § motifs ← _computed-styles.json#aggregate.motifs, aggregate.hover</p>
+</section>
+
+<section id="components" class="band-white">
+  <h2>Components <span class="badge b-cross-page">cross-page</span><span class="badge b-observed">observed</span></h2>
+  <ul class="complist">
+  <li><b>Button · primary</b> — bg #e1141e, text #ffffff, radius 150px, padding 13px 60px · 78× on 39 pages<br><a class="pill" style="background:#e1141e;color:#ffffff;border-radius:150px;text-decoration:none;font-family:var(--body)">primary</a></li>
+  <li><b>Button · primaryCompact</b> — bg #e1141e, text #ffffff, radius 150px, padding 11.2px · 9× on 9 pages<br><a class="pill" style="background:#e1141e;color:#ffffff;border-radius:150px;text-decoration:none;font-family:var(--body)">primaryCompact</a></li>
+  <li><b>Button · secondary</b> — bg #ffffff, text #e1141e, radius 150px, padding 16px<br><a class="pill" style="background:#ffffff;color:#e1141e;border-radius:150px;text-decoration:none;font-family:var(--body)">secondary</a></li>
+  <li><b>Button · chip</b> — bg #ffffff, text #2b2b2b, radius 150px, padding 13.5px 27px<br><a class="pill" style="background:#ffffff;color:#2b2b2b;border-radius:150px;border:1px solid #e1141e;text-decoration:none;font-family:var(--body)">chip</a></li>
+  <li><b>Button · ghost</b> — bg #ffffff, text #000000, radius 24px, padding 9px 20px · 10× on 10 pages<br><a class="pill" style="background:#ffffff;color:#000000;border-radius:24px;text-decoration:none;font-family:var(--body)">ghost</a></li>
+  <li><b>Button · headerShopNow</b> — bg #e1141e, text #ffffff, radius 150px 0px 0px 150px<br><a class="pill" style="background:#e1141e;color:#ffffff;border-radius:150px 0px 0px 150px;text-decoration:none;font-family:var(--body)">headerShopNow</a></li>
+  <li><b>Button · submit</b> — bg #e1141e, text #ffffff, radius 35px, padding 10px 40px<br><a class="pill" style="background:#e1141e;color:#ffffff;border-radius:35px;text-decoration:none;font-family:var(--body)">submit</a></li>
+  <li><b>Cards</b> — #ffffff, radius 30px; rgba(0, 0, 0, 0.16) 0px 0px 50px 0px (product cards only)</li>
+  <li><b>Inputs</b> — 1px solid #d5d5d5, radius 4px</li>
+  <li><b>Pattern · hero-carousel</b> — index: 3-slide slick carousel of 1440×768 banners (SUSTAINABLE / Wholesome / Exciting) with white rounded-right TankerComplete title tab + &quot;Know More&quot; white pill (.slick-slide img.object-cover)</li>
+  <li><b>Pattern · pill-filter-chips</b> — index #Biscuits/#Dairy…: 150px-radius chips, red fill when active, white with 1px #e1141e border otherwise</li>
+  <li><b>Pattern · card-grid</b> — blogs: 3-column blog cards; news-and-media: 3-column news cards; contact: office-address grid (layouts.md)</li>
+  <li><b>Pattern · feature-4up</b> — index INITIATIVES 4 cards and &quot;We Make Tings Happen&quot; 4 photo cards; careers reuses the latter (layouts.md)</li>
+  <li><b>Pattern · product-range-carousel</b> — product-* (32 pages): &quot;Explore the Range&quot; carousel on cream + pack gallery + &quot;More Goodness for You&quot; 3 related brands (Tab_/RelatedBrand_ modules)</li>
+  <li><b>Pattern · wave-footer-illustration</b> — every page: yellow (#fdd700) wave footer with heart-biscuit illustration (Footer_background-shape / Footer_footer-illus-image) over a #333 copyright bar</li>
+  <li><b>Pattern · coloured-text-band</b> — WiseBite family: red #e12726 / green #81bc3f / yellow full-width text bands (india-love-snacking, the-snack-trap, what-is-it, wisebite)</li>
+  <li><b>Pattern · image-text-hero</b> — do-not-litter, india-love-snacking, the-snack-trap, what-is-it, wisebite: hero title baked into the image (visionCheck notes)</li>
+  <li><b>Pattern · red-title-band</b> — article-* (3) and blog-post heroes: full-width red band carrying h1 + dek (layouts.md)</li>
+  </ul>
+  <p class="cite">Source: _brand-extraction.json § componentStyle, motifs.patterns</p>
+</section>
+
+<section id="crosspromo">
+  <h2>Cross-promo reproduction <span class="badge b-cross-page">cross-page</span><span class="badge b-observed">observed</span></h2>
+  <div class="promo"><span class="tag">Reproduction · approximate</span>
+    <p>Anchor "Britannia Picks" on 39/100 pages (blog-post) — the cream closing block of every blog post.</p>
+    <div class="tiles"><div><h4 style="text-transform:none;font-family:'WorkSans-SemiBold', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-weight:600;font-size:24px">Britannia Picks</h4><span class="mono">39× · overlap 39</span></div><div><h4 style="text-transform:none;font-family:'WorkSans-SemiBold', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-weight:600;font-size:24px">More to Munch On</h4><span class="mono">39× · overlap 39</span></div></div>
+  </div>
+  <p class="cite">Source: _brand-extraction.json § crossPromo</p>
+</section>
+
+<section id="system" class="band-white">
+  <h2>System components <span class="badge b-cross-page">cross-page</span><span class="badge b-observed">observed</span></h2>
+  <div class="sys"><span class="kind">header</span><b>site-header</b> — 100/100 pages<br>Sequence: About · Products · Impact · Investor Relations · WiseBite · Careers · News &amp; Media · Contact<br>CTAs: Shop Now<br><span class="mono">div.Header_header__1mdCC · e.g. about-us, article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai, article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable</span></div>
+  <div class="sys"><span class="kind">footer</span><b>site-footer</b> — 100/100 pages<br>Sequence: Products · Explore · Contact · Connect with us<br>CTAs: back toTop · Biscuits · Dairy · Breads · Rusk · Cakes · Snacking · About · Impact · Careers · Investor Center · News &amp; Media …<br><span class="mono">div.Footer_footer-wrapper__vPZ0E[data-section=&quot;footer&quot;] · e.g. about-us, article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai, article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable</span></div>
+  <div class="sys"><span class="kind">nav-secondary</span><b>wisebite-blog-subnav</b> — 44/100 pages<br>Sequence: About · Blogs · India Loves Snacking · The Snack Trap · The Wisebite Program<br><span class="mono">div.h-\[60px\].bg-\[\#EDEDED\] (no CSS-module class) · e.g. blogs-5-smart-indian-lunch-box-ideas-for-school-kids, blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular, blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth</span></div>
+  <div class="sys"><span class="kind">background-motif</span><b>background-motif:bg_texture.svg</b> — 40/100 pages<br><span class="mono">https://www.britannia.co.in/images/wisebite/bg_texture.svg</span><br><span class="mono"> · e.g. blogs-5-smart-indian-lunch-box-ideas-for-school-kids, blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular, blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth</span></div>
+  <div class="sys"><span class="kind">background-motif</span><b>background-motif:Creamy_Blended_Greek_Yogurt_BG.svg</b> — 11/100 pages<br><span class="mono">https://www.britannia.co.in/svg/Creamy_Blended_Greek_Yogurt_BG.svg</span><br><span class="mono"> · e.g. product-biscafe, product-bourbon, product-good-day</span></div>
+  <p class="cite">Source: _brand-extraction.json § systemComponents</p>
+</section>
+
+<section id="modules">
+  <h2>Module candidates <span class="badge b-observed">observed</span></h2>
+  <p class="sub">40 CSS-module prefixes (Header/Footer are system components). Status: candidate — confirmed in direct --prep / replica.</p>
+  <table class="modtbl"><tr><th>Module</th><th>Instances</th><th>Page types</th></tr><tr><td>Cta</td><td>45</td><td>about, campaign, careers, impact, landing, news-listing, product</td></tr><tr><td>ProductBanner</td><td>41</td><td>campaign, product</td></tr><tr><td>BlogContentSection</td><td>39</td><td>blog-post</td></tr><tr><td>CarouselSlick</td><td>35</td><td>about, careers, landing, product</td></tr><tr><td>Tab</td><td>32</td><td>product</td></tr><tr><td>RelatedBrand</td><td>32</td><td>product</td></tr><tr><td>Select</td><td>26</td><td>about, contact, landing, news-listing, product</td></tr><tr><td>BrandCampaigns</td><td>11</td><td>product</td></tr><tr><td>NewsAndMedia</td><td>5</td><td>landing, legal, news-listing</td></tr><tr><td>Hero</td><td>3</td><td>about, careers, impact</td></tr><tr><td>Tabs</td><td>3</td><td>about, contact, news-listing</td></tr><tr><td>Card</td><td>3</td><td>about, careers, landing</td></tr><tr><td>Article</td><td>3</td><td>news-article</td></tr><tr><td>SocialShare</td><td>3</td><td>news-article</td></tr><tr><td>Pillars</td><td>2</td><td>about, impact</td></tr><tr><td>ExpandablePillar</td><td>2</td><td>about, impact</td></tr><tr><td>ComapnyForm</td><td>2</td><td>partner-form</td></tr><tr><td>NewsCard</td><td>2</td><td>landing, news-listing</td></tr><tr><td>RightArrowIcon</td><td>2</td><td>landing, news-listing</td></tr><tr><td>AboutUs</td><td>1</td><td>about</td></tr><tr><td>MilestonesCards</td><td>1</td><td>about</td></tr><tr><td>Leadership</td><td>1</td><td>about</td></tr><tr><td>WadiaGroup</td><td>1</td><td>about</td></tr><tr><td>Awards</td><td>1</td><td>about</td></tr><tr><td>JointVenture</td><td>1</td><td>about</td></tr><tr><td>Career</td><td>1</td><td>careers</td></tr><tr><td>Culture</td><td>1</td><td>careers</td></tr><tr><td>Policies</td><td>1</td><td>careers</td></tr><tr><td>ColorfulCard</td><td>1</td><td>careers</td></tr><tr><td>Contact</td><td>1</td><td>contact</td></tr><tr><td>OurOffices</td><td>1</td><td>contact</td></tr><tr><td>EarthDay</td><td>1</td><td>pledge</td></tr><tr><td>Navigation</td><td>1</td><td>impact</td></tr><tr><td>RichTextContainer</td><td>1</td><td>impact</td></tr><tr><td>Highlights</td><td>1</td><td>impact</td></tr><tr><td>OurBrands</td><td>1</td><td>landing</td></tr><tr><td>BrandsCard</td><td>1</td><td>landing</td></tr><tr><td>Intiavtes</td><td>1</td><td>landing</td></tr><tr><td>CampaignCard</td><td>1</td><td>landing</td></tr><tr><td>CulturePillars</td><td>1</td><td>landing</td></tr></table>
+  <p class="cite">Source: DESIGN.json § extensions.modules ← .work/tmp/modules.json</p>
+</section>
+
+<section id="logo" class="band-white">
+  <h2>Logo &amp; favicon <span class="badge b-home-only">home-only</span></h2>
+  <div class="logo-row">
+    <img src="assets/logo.png" alt="Britannia logo">
+    <dl>
+      <dt>Source</dt><dd>img · <code>div.Header_header__1mdCC li.Header_logo__NotON img[alt=&quot;britannia&quot;]</code></dd>
+      <dt>File</dt><dd>stardust/current/assets/logo.png (png, 1000×333) ← <span class="mono">https://media.britannia.co.in/Britannia_Logo_fcce3225c0.png</span></dd>
+      <dt>Variants captured</dt><dd>png 1000×333 (original upload)</dd>
+      <dt>Variants not captured</dt><dd>svg, monochrome, inverted</dd>
+      <dt>Favicon</dt><dd><img src="assets/favicon.ico" alt="" width="16" height="16" style="padding:0;vertical-align:middle"> stardust/current/assets/favicon.ico ← <span class="mono">https://www.britannia.co.in/images/brit-fav.ico</span></dd>
+    </dl>
+  </div>
+  <p class="cite">Source: _brand-extraction.json § logo, favicon</p>
+</section>
+
+<section id="spacing">
+  <h2>Spacing &amp; shape <span class="badge b-inferred">inferred</span></h2>
+  <p>Base unit 4px (Tailwind numeric spacing utilities dominate the rendered class lists (default step 0.25rem = 4px; tailwind.config not captured, so the step is the framework default, not measured)).</p>
+  <div class="bars"><div style="height:10px">4</div><div style="height:20px">8</div><div style="height:30px">12</div><div style="height:40px">16</div><div style="height:60px">24</div><div style="height:80px">32</div><div style="height:100px">40</div></div>
+  <p class="mono">gap-1 ×325 · mb-4 ×303 · gap-4 ×245 · gap-2 ×244 · mt-2 ×236 · pt-1 ×195 · gap-8 ×142 · pt-6 ×142 · px-5 ×118 · gap-3 ×113 · pt-0.5 ×100 · mt-10 ×100</p>
+  <h3>Radii revisited</h3>
+  <div class="rpills"><span>30px · 429</span><span>150px · 340</span><span>50% · 303</span><span>13px · 264</span><span>9999px · 234</span><span>16px · 225</span><span>10px · 165</span><span>19px · 148</span><span>5px · 134</span><span>109px · 100</span><span>150px 0px 0px 150px · 100</span><span>4px · 92</span><span>25px · 88</span><span>20px · 76</span><span>15px · 65</span><span>25px 25px 0px 0px · 40</span><span>12px · 39</span><span>0px 16px 0px 0px · 36</span><span>16px 0px 0px · 36</span><span>15px 15px 0px 0px · 22</span><span>0px 0px 25px 25px · 20</span><span>24px · 19</span><span>30px 30px 0px 0px · 8</span><span>8px · 8</span><span>100% · 6</span><span>10px 10px 0px 0px · 4</span><span>35px · 4</span><span>25.3398px · 3</span><span>26.8932px · 3</span><span>16px 16px 0px 0px · 2</span><span>2px · 2</span><span>6px · 2</span><span>0px 9999px 9999px 0px · 1</span></div>
+  <p class="cite">Source: _brand-extraction.json § spacing, motifs.borderRadius</p>
+</section>
+
+<section id="breakpoints" class="band-white">
+  <h2>Source breakpoints <span class="badge b-inferred">inferred</span></h2>
+  <table><tr><th>Name</th><th>Value</th><th>Class uses</th><th>Where</th></tr><tr><td>sm</td><td>640px (unverified default)</td><td>961</td><td>sm:flex-row (Navigation_, impact), sm:mr-2.5 ×300</td></tr><tr><td>md</td><td>768px (unverified default)</td><td>816</td><td>WiseBite/blog sub-nav &quot;hidden md:flex&quot;; Footer_container md:flex-row; md:text-2xl ×203</td></tr><tr><td>lg</td><td>1024px (unverified default)</td><td>4299</td><td>Header_nav-wrap &quot;hidden lg:flex&quot; / Header_mobile-menu &quot;flex lg:hidden&quot; (desktop nav switch); blog hero lg:flex-row</td></tr><tr><td>xl</td><td>1280px (unverified default)</td><td>16</td><td>16 class uses</td></tr><tr><td>2xl</td><td>1536px (unverified default)</td><td>100</td><td>100 class uses</td></tr></table>
+  <p>Layout breakpoints of the source, read from responsive class prefixes in the rendered HTML (pages/*.html). The linked CSS bundle (/_next/static/css/*.css) was not captured, so pixel values are Tailwind defaults — unverified; no custom screens (min-[…]/max-[…]) appear in class names.</p>
+  <p class="cite">Source: DESIGN.json § extensions.sourceBreakpoints</p>
+</section>
+
+<footer class="end">
+  <h3>Provenance</h3>
+  <p>Read: _brand-extraction.json, DESIGN.md, DESIGN.json, PRODUCT.md, _crawl-log.json, pages/*.json (100), assets/screenshots, assets/logo.png. Written offline from captured data; no live fetch except the one logo file. Heading chrome is uppercase because 37% of headings render uppercase (text-transform), though only 7% are uppercase in source text.</p>
+  <p><b>What's next:</b> replica runs its own preserve-mode prep. The tensions above are candidates for the inconsistency register, not a redesign brief (<code>$stardust direct</code> applies only to redesign flows).</p>
+  <p>Badges: <span class="badge b-observed">observed</span> frequency-counted across ≥3 pages · <span class="badge b-cross-page">cross-page</span> aggregated across all pages · <span class="badge b-home-only">home-only</span> home page only · <span class="badge b-inferred">inferred</span> agent judgement · <span class="badge b-synthesized">synthesized</span> derived claim</p>
+  <div class="bar">©Copyright 2026 Britannia Industries, All rights reserved. — quoted from the captured footer</div>
+</footer>
+</body>
+</html>

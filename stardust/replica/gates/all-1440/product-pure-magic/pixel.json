@@ -1,0 +1,236 @@
+{
+  "a": "stardust/replica/gates/all-1440/product-pure-magic/origin.png",
+  "b": "stardust/replica/gates/all-1440/product-pure-magic/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3222,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 27572,
+  "pct": 0.59,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/product-pure-magic/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.44,
+  "textBoxes": 74,
+  "textPixels": 224919,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3222,
+      "pct": 0.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.59,
+    "differingPixels": 27572,
+    "compared": {
+      "width": 1440,
+      "height": 3222,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3222,
+        "pct": 0.1,
+        "unaligned": 0.1
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.59,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/pure-magic",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/pure-magic",
+      "source": "https://www.britannia.co.in/product/pure-magic",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "8a9d0203c520c6bb",
+      "reference": "0c3799c97d36b00f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "423c379244ad6f49",
+      "instruments": "19645e9845285b49",
+      "page content": "d8ae4235e6d77e97",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb",
+      "block pdp-tales": "3448170119c2bd5d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 8,
+          "missingButtons": 5,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 5,
+          "findings": 18,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 0,
+          "textNodes": 72,
+          "controls": 59,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 4,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 69,
+          "controls": 57,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 4,
+          "within": 8,
+          "off": 5,
+          "hidden": 0,
+          "missing": 4,
+          "errors": 0,
+          "requiredOff": 9
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T18:11:31.870Z"
+  }
+}

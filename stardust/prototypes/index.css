@@ -1,0 +1,125 @@
+/* ==========================================================================
+   index (home, page type `landing`) — per-archetype sections.
+   Imports nothing; load after canon/canon.css. Values lifted from the live
+   CSS modules (OurBrands, Intiavtes, CampaignCard, CulturePillars, Card,
+   NewsAndMedia, NewsCard, Cta, CarouselSlick) and Tailwind utilities.
+   ========================================================================== */
+
+/* Hover rules: only the ones motion-observe measured firing on live (pillar scale, view-all lift,
+   Know More background). Lifted-but-dead live rules (brand/campaign/news card scale, category
+   lift) are intentionally not implemented. */
+
+/* ---------- Hero: 3-slide fade carousel (slide 1 at rest) ---------- */
+.home-hero{position:relative;width:100%;height:auto;overflow:hidden}
+.home-hero__carousel{height:100%}
+.home-hero__track{position:relative}
+.home-hero__slide{position:absolute;top:0;left:0;width:100%;opacity:0;pointer-events:none;transition:opacity .8s;color:#fff}
+.home-hero__slide.is-active{position:relative;z-index:1;opacity:1;pointer-events:auto}
+.home-hero__media{position:relative;width:100%;height:calc(100svh - 83px)}
+@media (min-width:768px){.home-hero__media{height:calc(100vh - 100px)}}
+.home-hero__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+@media (min-width:768px){.home-hero__media img{object-position:center 15%}}
+.home-hero__caption{position:absolute;top:6.5vh;display:flex;flex-direction:column;gap:.25rem;width:100%}
+@media (min-width:768px){.home-hero__caption{top:23vh;gap:1rem}}
+@media (min-width:1024px){.home-hero__caption{width:40%}}
+.home-hero__title{font-family:var(--f-display);text-transform:uppercase;line-height:.9;padding:.5rem .75rem .5rem 5%;font-size:2.2rem;background:#fff;color:var(--c-red)}
+@media (min-width:768px){.home-hero__title{font-size:2.7rem;padding-left:15%;padding-right:3rem;border-top-right-radius:9999px;border-bottom-right-radius:9999px;width:fit-content!important}}
+.home-hero__text{color:#fff;font-size:1.2rem;line-height:1.1;margin:1.5rem 4%}
+@media (min-width:768px){.home-hero__text{font-size:1.6rem;margin:2rem 4% 2rem 15%}}
+.home-hero__cta{cursor:pointer;width:fit-content;margin-left:5%;font-size:1rem;line-height:1.5rem;background:#fff;color:#000;font-weight:400;padding:.25rem 1rem;border-radius:9999px;transition:all .15s cubic-bezier(.4,0,.2,1);z-index:40}
+.home-hero__cta:hover{background:#f3f4f6}
+@media (min-width:768px){.home-hero__cta{margin-left:15%;font-size:1.125rem;line-height:1.75rem;padding:.75rem 1.5rem}}
+
+/* ---------- Our Brands ---------- */
+.brands{position:relative;background-color:var(--c-cream);overflow:hidden}
+.brands__content{position:relative;z-index:2;padding:clamp(36px,calc(36px + ((1vw - 3.75px) * 4.142394822)),100px) 0 clamp(50px,calc(50px + ((1vw - 3.75px) * 3.2362459547)),100px)}
+.brands__filter{position:relative;display:flex;flex-wrap:wrap;justify-content:center;padding:0 1.25rem;margin-bottom:clamp(20px,calc(20px + ((1vw - 3.75px) * 1.2944983819)),40px)}
+.brands__anchor{position:absolute;top:-80px}
+.brands__cat{display:none;border-radius:9.375rem;background-color:var(--c-red);border:.0625rem solid var(--c-red);color:#fff;padding:clamp(8px,calc(8px + ((1vw - 3.75px) * .5177993528)),16px) clamp(16px,calc(16px + ((1vw - 3.75px) * 1.0355987055)),32px);margin:0 .625rem .625rem 0;text-transform:uppercase;font-family:var(--f-body);line-height:1.5rem}
+@media (min-width:768px){.brands__cat{display:inline-block}}
+.brands__cat.is-active{background-color:#fff;color:var(--c-ink)}
+.brands__select{display:block;width:100%;height:3.125rem;cursor:pointer;border-radius:9.375rem;padding:0 3.4375rem 0 1.25rem;-webkit-appearance:none;appearance:none;background:var(--c-ink) url(canon/assets/select-icon-dark.svg) 100%/3.125rem no-repeat;color:#fff;text-transform:uppercase;line-height:1.5rem}
+@media (min-width:768px){.brands__select{display:none}}
+.brands__carousel{margin-bottom:clamp(28px,calc(28px + ((1vw - 3.75px) * 3.6893203883)),85px)}
+.brands__slide{width:50%;padding:0 10px}
+@media (min-width:768px){.brands__slide{width:25%}}
+@media (min-width:1024px){.brands__slide{width:20%}}
+/* capture state: the live slick track holds its cards outside the list (cards render empty) */
+.brands__track{transform:translateX(100%)}
+.brand-card{position:relative;margin:0 auto;width:clamp(162px,calc(162px + ((1vw - 3.75px) * 5.0485436893)),240px);border-radius:var(--radius-card);background-color:#fff;box-shadow:var(--shadow-card);overflow:hidden}
+.brand-card a{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;padding:.625rem}
+.brand-card img{width:100%;height:100%;object-fit:contain;border-radius:var(--radius-card)}
+
+/* ---------- Initiatives ---------- */
+.initiatives{position:relative;background-color:var(--c-cream);overflow:hidden}
+.initiatives__content{position:relative;z-index:2;padding:clamp(5px,calc(5px + ((1vw - 3.75px) * .3236245955)),10px) 0 clamp(130px,calc(130px + ((1vw - 3.75px) * 4.5307443366)),200px)}
+.initiatives__carousel{margin-bottom:clamp(28px,calc(28px + ((1vw - 3.75px) * 3.6893203883)),85px)}
+.initiatives__slide{width:90.9091%;padding:0 10px}
+@media (min-width:640px){.initiatives__slide{width:50%}}
+@media (min-width:1024px){.initiatives__slide{width:25%}}
+.carousel__arrow.is-disabled:before{opacity:.25}
+.campaign-card{position:relative;display:flex;flex-direction:column;width:auto;height:470px;margin:0 auto;border-radius:var(--radius-card);background-color:#fff;box-shadow:var(--shadow-card);overflow:hidden}
+@media (min-width:993px){.campaign-card{width:100%;height:490px}}
+.campaign-card__media{display:flex;align-items:center;justify-content:center;flex-shrink:0}
+/* live next/image intrinsic 410x252: the image frame never grows past 410px (cap-probe @2575) */
+.campaign-card__frame{display:block;width:100%;max-width:410px}
+.campaign-card__frame img{width:100%;aspect-ratio:410/252;object-fit:cover}
+.campaign-card__body{display:flex;flex-direction:column;justify-content:space-between;height:100%;min-height:0;margin:20px}
+@media (min-width:1024px){.campaign-card__body{margin:32px}}
+.campaign-card__text{display:flex;flex-direction:column}
+.campaign-card__title{font-family:var(--f-display);text-transform:uppercase;font-size:1.5rem;line-height:2.25rem;color:#000}
+.campaign-card__copy{color:var(--c-ink);font-size:1rem;font-weight:400;line-height:1.2rem}
+.campaign-card__foot{display:flex;justify-content:space-between;align-items:center;margin-right:.75rem;padding-top:5px}
+.campaign-card__go{display:block;margin-left:auto;line-height:1.5rem}
+.campaign-card__go img{display:inline-block;vertical-align:baseline;width:40px;height:40px}
+
+/* ---------- Culture pillars ---------- */
+.pillars{position:relative;background-color:#fff;padding:clamp(90px,calc(90px + ((1vw - 3.75px) * 4.7896440129)),164px) 1.25rem}
+.pillars__container{position:relative;max-width:107.5rem;margin:auto}
+.pillars__head{position:relative}
+.pillars__cookie{position:absolute;top:clamp(-177px,calc(-90px + ((1vw - 3.75px) * -5.6310679612)),-90px);left:50%;transform:translate(-50%,-50%);width:clamp(180px,calc(180px + ((1vw - 3.75px) * 7.7669902913)),300px)}
+.pillars__cookie img{display:inline-block;vertical-align:baseline;width:100%;height:auto;object-fit:cover}
+.pillars__i{text-transform:lowercase;font-family:var(--f-semibold)}
+.pillars__desc{max-width:75rem;margin:0 auto clamp(30px,calc(30px + ((1vw - 3.75px) * 1.2944983819)),50px);font-size:clamp(16px,calc(16px + ((1vw - 3.75px) * .5177993528)),24px);color:var(--c-ink)}
+.pillars__grid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:clamp(10px,calc(10px + ((1vw - 3.75px) * 1.9417475728)),40px);overflow:hidden}
+@media (min-width:640px){.pillars__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.pillars__grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pillar{position:relative;display:flex;border-radius:1.5rem;overflow:hidden;cursor:pointer;box-shadow:0 5px 7px rgba(0,0,0,.1);transition:all .1s ease-in-out}
+.pillar:hover{transform:scale(1.04);border:0}
+.pillar:before{content:"";position:absolute;bottom:0;left:0;z-index:1;display:block;width:100%;height:50%;background:linear-gradient(180deg,transparent,#000)}
+.pillar{color:inherit}
+/* < md the live image is a fill of an aspect-square box; >= md it sits on its 400x527 sizer (+ the inline baseline gap) */
+.pillar__img{position:relative;display:block;width:100%;aspect-ratio:1/1;overflow:hidden}
+.pillar__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (min-width:768px){.pillar__img{position:static;aspect-ratio:auto}.pillar__img img{position:static;display:inline-block;vertical-align:baseline;height:auto;aspect-ratio:400/527}}
+.pillar__body{position:absolute;left:0;bottom:0;z-index:2;padding:clamp(24px,calc(24px + ((1vw - 3.75px) * .7766990291)),36px);color:#fff}
+.pillar__title{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(16px,calc(16px + ((1vw - 3.75px) * 1.0355987055)),32px)}
+.pillar__title span{color:var(--c-red)}
+
+/* ---------- Britannia in the news ---------- */
+.news{position:relative;padding:clamp(88px,calc(88px + ((1vw - 3.75px) * 2.7184466019)),130px) 0 clamp(24px,calc(24px + ((1vw - 3.75px) * 1.6828478964)),50px);background-color:var(--c-cream)}
+.news__deco{position:absolute;top:clamp(-130px,calc(-88px + ((1vw - 3.75px) * -2.7184466019)),-88px);left:50%;transform:translate(-50%,-50%);mix-blend-mode:darken;width:9.375rem}
+.news__deco img{display:block;width:100%;aspect-ratio:150/111;object-fit:cover}
+@media (min-width:640px){.news__deco{width:0;overflow:hidden}}
+.news__carousel{overflow:hidden;padding:20px 0}
+@media (min-width:480px){.news__carousel{margin-bottom:5rem}}
+.news__slide{width:100%;padding:0 10px}
+@media (min-width:768px){.news__slide{width:50%}}
+@media (min-width:1024px){.news__slide{width:33.3333%}}
+.news-card{position:relative;margin:0 auto;width:280px;border-radius:var(--radius-card);cursor:pointer;box-shadow:0 5px 7px rgba(0,0,0,.1);transition:all .1s ease-in-out;background-color:#fff}
+@media (min-width:640px){.news-card{width:300px}}
+@media (min-width:1024px){.news-card{width:385px}}
+.news-card__overlay{position:absolute;left:0;top:0;width:100%;height:100%;z-index:6}
+.news-card__overlay:focus{outline:2px solid blue}
+.news-card__img{width:100%;aspect-ratio:395/200;object-fit:cover;border-radius:25px 25px 0 0}
+.news-card__content{display:grid;margin-top:-.375rem;padding:clamp(15px,calc(15px + ((1vw - 3.75px) * .3236245955)),20px);color:var(--c-ink);border-radius:0 0 1.5625rem 1.5625rem}
+.news-card__title{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(16px,calc(16px + ((1vw - 3.75px) * .5177993528)),24px);margin-bottom:clamp(6px,calc(6px + ((1vw - 3.75px) * .2588996764)),10px);height:clamp(50px,calc(50px + ((1vw - 3.75px) * 1.6181229773)),75px);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.news-card__copy{height:3.9375rem;font-size:.875rem;line-height:1.3125rem;margin-bottom:.5rem;overflow:hidden;text-overflow:ellipsis}
+.news-card__details{display:flex;align-items:center;justify-content:space-between;font-size:clamp(9px,calc(9px + ((1vw - 3.75px) * .1941747573)),12px);font-weight:600}
+.news-card__link{display:block;width:32px}
+.news-card__icon{display:flex;justify-content:center;align-items:center;width:100%;max-width:clamp(26px,calc(26px + ((1vw - 3.75px) * .3883495146)),32px);height:clamp(26px,calc(26px + ((1vw - 3.75px) * .3883495146)),32px);border-radius:50%;background-color:#7fbd3f}
+.news-card__icon img{width:12px;height:10px}
+.news-card__date{text-transform:uppercase;margin-right:.75rem}
+.news__cta{text-align:center;margin-top:2rem}
+.news__all{width:clamp(300px,calc(300px + ((1vw - 3.75px) * 5.1779935275)),380px);padding:clamp(18px,calc(18px + ((1vw - 3.75px) * .3883495146)),24px);font-size:clamp(16px,calc(16px + ((1vw - 3.75px) * .1294498382)),18px);line-height:1.5;transition:all .3s}
+.news__all:hover{opacity:1;box-shadow:0 .5em .5em -.4em #fc7c9a;transform:translateY(-.25em)}

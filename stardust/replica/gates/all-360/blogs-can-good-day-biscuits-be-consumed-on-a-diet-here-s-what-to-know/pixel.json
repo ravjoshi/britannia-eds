@@ -1,0 +1,196 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5737,
+    "mode": "overlap"
+  },
+  "heightDelta": 27,
+  "differingPixels": 206668,
+  "pct": 10.01,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.31,
+  "textBoxes": 152,
+  "textPixels": 501577,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 17.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 10.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 10.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 21
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 13.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 12.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 3.9
+    },
+    {
+      "y0": 5500,
+      "y1": 5737,
+      "pct": 26
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.45,
+    "differingPixels": 30159,
+    "compared": {
+      "width": 360,
+      "height": 5764,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1862,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 2465,
+        "shift": -1,
+        "cumulative": -5
+      },
+      {
+        "y": 3120,
+        "shift": -22,
+        "cumulative": -27
+      }
+    ],
+    "maxOffset": 27,
+    "totalShift": 27,
+    "insertedRows": 0,
+    "deletedRows": 27,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 9.1,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.4,
+        "unaligned": 17.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.5,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 21
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 5500,
+        "y1": 5764,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 58,
+    "totalShift": 27,
+    "pass": true
+  },
+  "reason": null
+}

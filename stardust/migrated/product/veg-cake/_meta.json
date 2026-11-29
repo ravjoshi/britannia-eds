@@ -1,0 +1,108 @@
+{
+  "slug": "product-veg-cake",
+  "type": "product",
+  "renderBranch": "A'",
+  "template": "product-good-day",
+  "modules": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "pdp-banner",
+    "pdp-range",
+    "pdp-related"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Order Britannia Veg Fruity Cake for a Tasty Treat",
+    "description": "Relish Britannia Veg Fruity Cake, loaded with fruity goodness. A soft, flavorful treat available online for a delightful experience.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Order Britannia Veg Fruity Cake for a Tasty Treat",
+    "description": "Relish Britannia Veg Fruity Cake, loaded with fruity goodness. A soft, flavorful treat available online for a delightful experience.",
+    "url": "https://www.britannia.co.in/product/veg-cake"
+  },
+  "migratedAt": "2026-11-27T16:43:07Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "5a549cda0170",
+  "sourceProposedSha": "2ef770d11f50",
+  "fidelityTier": "sibling",
+  "archetypeSource": "product-good-day",
+  "archetypeSha": "982dc2aef608",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 1 P0 · 1 P1 · 1 P2 (delivery-lint --path /product/veg-cake)",
+    "content-fidelity": "published gate PASS 1440 1.12% Δh8 / 360 1.39% Δh32 (aligned); MISSING 0 / HIDDEN 0, clipped 0"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 68,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "product/veg-cake/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "product/veg-cake/_meta.json",
+  "driverVersion": "1"
+}

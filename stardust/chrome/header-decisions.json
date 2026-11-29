@@ -1,0 +1,24 @@
+{
+ "decisions": [
+  {
+   "finding": "control-missing@360 menu",
+   "class": "instrument",
+   "reason": "Same control, different recorded name: the live hamburger (li:first-child>button, rect [20,24,36,44]) wraps a next/image <img alt=\"Britannia menu\"> that the recorder read as the unnamed placeholder; the build's toggle sits at the identical rect [20,24,36,44], opens the same drawer (8 nav entries + Global link + Shop Now) and carries the name from the same alt. Evidence: stardust/chrome/header-contract.json widths.360.controls[0] vs stardust/chrome/header-build.json widths.360.controls[0]."
+  },
+  {
+   "finding": "control-missing@1440 menu",
+   "class": "instrument",
+   "reason": "The live 'menu' is the logo <button> (rect [28,23,160,61]) whose click is a client-side router.push('/') \u2014 the recorder logged the re-rendered home page (12 images, rect 1232x877) as an opened panel. The build renders the logo as the link it is (<a href=\"/\">, same box). Evidence: header-contract.json widths.1440.controls[0].actions.click.panel (links: [] , images 12)."
+  },
+  {
+   "finding": "state-missing@1440 About [click]",
+   "class": "instrument",
+   "reason": "Live 'About' is a <button> that navigates to /about-us via the router; the recorder logged the about-us page's links (Shop Now, phone, footer links) as an opened panel ('focus: body', motion = the next page's slick track). The build's About is the plain link to /about-us \u2014 the same navigation. Evidence: header-contract.json widths.1440.controls[1].actions.click.panel.links."
+  },
+  {
+   "finding": "keyboard@1440 About [key]",
+   "class": "instrument",
+   "reason": "Same as state-missing@1440 About [click]: Enter on the live router button navigates to /about-us; the recorder read the new page as a panel. The build link navigates on Enter identically."
+  }
+ ]
+}

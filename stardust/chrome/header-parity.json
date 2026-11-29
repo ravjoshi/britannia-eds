@@ -1,0 +1,107 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-11-27T08:30:14.739Z",
+ "source": "https://www.britannia.co.in/",
+ "build": "http://localhost:8791/index-proposed.html",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  360,
+  1440
+ ],
+ "stage": "prototype",
+ "round": {
+  "label": "compare-2",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 4,
+  "warn": 4,
+  "decided": 0,
+  "classed": 4
+ },
+ "findings": [
+  {
+   "key": "control-missing@360 menu",
+   "width": 360,
+   "path": "menu",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source menu control opens on click; the build has no control named \"\"",
+   "classed": {
+    "class": "instrument",
+    "reason": "Same control, different recorded name: the live hamburger (li:first-child>button, rect [20,24,36,44]) wraps a next/image <img alt=\"Britannia menu\"> that the recorder read as the unnamed placeholder; the build's toggle sits at the identical rect [20,24,36,44], opens the same drawer (8 nav entries + Global link + Shop Now) and carries the name from the same alt. Evidence: stardust/chrome/header-contract.json widths.360.controls[0] vs stardust/chrome/header-build.json widths.360.controls[0]."
+   }
+  },
+  {
+   "key": "at-rest-watch@360 (page)",
+   "width": 360,
+   "path": "(page)",
+   "id": "at-rest-watch",
+   "severity": "warn",
+   "detail": "source at-rest watch: 8.2 s, 1 self-changing region(s) excluded: body>div>div:nth-of-type(2) [0,0,360,4491] | build at-rest watch: not run (no action revealed content outside the header)"
+  },
+  {
+   "key": "budget-truncated@360 (source)",
+   "width": 360,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "control-missing@1440 menu",
+   "width": 1440,
+   "path": "menu",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source menu control opens on click; the build has no control named \"\"",
+   "classed": {
+    "class": "instrument",
+    "reason": "The live 'menu' is the logo <button> (rect [28,23,160,61]) whose click is a client-side router.push('/') — the recorder logged the re-rendered home page (12 images, rect 1232x877) as an opened panel. The build renders the logo as the link it is (<a href=\"/\">, same box). Evidence: header-contract.json widths.1440.controls[0].actions.click.panel (links: [] , images 12)."
+   }
+  },
+  {
+   "key": "state-missing@1440 About [click]",
+   "width": 1440,
+   "path": "About",
+   "action": "click",
+   "id": "state-missing",
+   "severity": "error",
+   "detail": "opens on click on the source (9 links); the build control is a plain link to /about-us",
+   "classed": {
+    "class": "instrument",
+    "reason": "Live 'About' is a <button> that navigates to /about-us via the router; the recorder logged the about-us page's links (Shop Now, phone, footer links) as an opened panel ('focus: body', motion = the next page's slick track). The build's About is the plain link to /about-us — the same navigation. Evidence: header-contract.json widths.1440.controls[1].actions.click.panel.links."
+   }
+  },
+  {
+   "key": "keyboard@1440 About [key]",
+   "width": 1440,
+   "path": "About",
+   "action": "key",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "opens on Enter on the source (9 links); the build control is a plain link to /about-us",
+   "classed": {
+    "class": "instrument",
+    "reason": "Same as state-missing@1440 About [click]: Enter on the live router button navigates to /about-us; the recorder read the new page as a panel. The build link navigates on Enter identically."
+   }
+  },
+  {
+   "key": "at-rest-watch@1440 (page)",
+   "width": 1440,
+   "path": "(page)",
+   "id": "at-rest-watch",
+   "severity": "warn",
+   "detail": "source at-rest watch: 8.3 s, 1 self-changing region(s) excluded: body>div>div:nth-of-type(2) [0,0,1440,4307] | build at-rest watch: not run (no action revealed content outside the header)"
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  }
+ ]
+}

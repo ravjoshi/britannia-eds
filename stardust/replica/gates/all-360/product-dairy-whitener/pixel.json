@@ -1,0 +1,243 @@
+{
+  "a": "stardust/replica/gates/all-360/product-dairy-whitener/origin.png",
+  "b": "stardust/replica/gates/all-360/product-dairy-whitener/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3243,
+    "mode": "overlap"
+  },
+  "heightDelta": 32,
+  "differingPixels": 202717,
+  "pct": 17.36,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/product-dairy-whitener/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 19.45,
+  "textBoxes": 63,
+  "textPixels": 156200,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 40.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 16.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 23.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3243,
+      "pct": 28.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.44,
+    "differingPixels": 16950,
+    "compared": {
+      "width": 360,
+      "height": 3275,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 337,
+        "shift": -8,
+        "cumulative": -8
+      },
+      {
+        "y": 529,
+        "shift": -24,
+        "cumulative": -32
+      }
+    ],
+    "maxOffset": 32,
+    "totalShift": 32,
+    "insertedRows": 0,
+    "deletedRows": 32,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.6,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.4,
+        "unaligned": 40.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 16.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.2,
+        "unaligned": 23.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3275,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/product-dairy-whitener/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 33,
+    "totalShift": 32,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/dairy-whitener",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/dairy-whitener",
+      "source": "https://www.britannia.co.in/product/dairy-whitener",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "bf5047b0a5c65691",
+      "reference": "d314fc088ffd4852",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "690bbf864b37630a",
+      "instruments": "19645e9845285b49",
+      "page content": "bf390a7da2b88e64",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 3,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 2,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 3,
+          "textNodes": 48,
+          "controls": 43,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-list",
+            "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+            "text": "nutrichoice",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 3,
+          "textNodes": 48,
+          "controls": 43,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 2,
+          "within": 6,
+          "off": 0,
+          "hidden": 0,
+          "missing": 2,
+          "errors": 1,
+          "requiredOff": 2
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:09:09.559Z"
+  }
+}

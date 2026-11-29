@@ -1,0 +1,200 @@
+{
+  "a": "stardust/replica/gates/wide-2575/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/origin.png",
+  "b": "stardust/replica/gates/wide-2575/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 3237,
+    "mode": "overlap"
+  },
+  "heightDelta": 24,
+  "differingPixels": 799743,
+  "pct": 9.59,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 14.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3237,
+      "pct": 11.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.84,
+    "differingPixels": 154787,
+    "compared": {
+      "width": 2575,
+      "height": 3262,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 684,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 1943,
+        "shift": 1,
+        "cumulative": -23
+      },
+      {
+        "y": 2672,
+        "shift": -1,
+        "cumulative": -24
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 26,
+    "insertedRows": 1,
+    "deletedRows": 25,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.4,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 21
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.1,
+        "unaligned": 14.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.2,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3261,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 33,
+    "totalShift": 26,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "source": "https://www.britannia.co.in/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1aab7d1d1ff0fdf6",
+      "options": "b1d2ee445f456a47",
+      "reference": "171c78b3c77e1e25",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "1ab0ebe2ddfbf550",
+      "instruments": "19645e9845285b49",
+      "page content": "4c79754a4b3e5859",
+      "shared code": "e320954b41e01340",
+      "block news-article": "85494f42d827c2cf"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 68,
+          "controls": 49,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 0,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 1,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": [
+          ".Article_social-share-icons____KZC .SocialShare_share-icon__m9Ckp=.article-share — no visible unit on the served side (6 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:24:14.924Z"
+  }
+}

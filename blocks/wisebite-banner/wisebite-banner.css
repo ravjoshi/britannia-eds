@@ -1,0 +1,473 @@
+/* wisebite-banner — Wisebite sub-navigation + red banner + intro copy (prototype .wb-subnav,
+   .ils-banner, .ils-intro; live: Tailwind utilities + next/image intrinsic frame) */
+
+/* ---------- sub-navigation (in flow 60px; painted at 88px / 100px from the top, as on live) ---------- */
+.wisebite-banner .wb-subnav {
+  position: relative;
+  z-index: 4;
+  top: calc(88px - var(--nav-height));
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.wisebite-banner .wb-bar {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+}
+
+.wisebite-banner .wb-bar-desk {
+  display: none;
+  background: #ededed;
+}
+
+.wisebite-banner .wb-bar-mob {
+  display: flex;
+  background: #fff;
+}
+
+.wisebite-banner .wb-mcur {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: #fff;
+}
+
+.wisebite-banner .wb-label {
+  cursor: pointer;
+  transition-duration: 0.3s;
+}
+
+.wisebite-banner .wb-label:hover,
+.wisebite-banner .wb-label[aria-current] {
+  color: #ef4444;
+}
+
+.wisebite-banner .wb-bar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wisebite-banner .wb-bar-desk > ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 80px;
+}
+
+.wisebite-banner .wb-bar-desk li {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: var(--wb-dd-gap, 16px);
+}
+
+.wisebite-banner .wb-bar-desk li:has(ul) {
+  z-index: 1;
+}
+
+.wisebite-banner .wb-toggle {
+  display: block;
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.wisebite-banner .wb-toggle img {
+  width: auto;
+  height: 8px;
+}
+
+.wisebite-banner .wb-bar-desk li ul {
+  display: none;
+}
+
+/* mobile: the switcher opens the full list below the bar */
+.wisebite-banner .wb-subnav.is-open .wb-bar-desk {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  display: flex;
+  height: auto;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 10%);
+}
+
+.wisebite-banner .wb-subnav.is-open .wb-bar-desk > ul {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wisebite-banner .wb-bar-desk li .wb-toggle[aria-expanded="true"] + ul {
+  position: absolute;
+  top: 28px;
+  right: -2vw;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 4px;
+  background: #ededed;
+  color: #000;
+  white-space: nowrap;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -2px rgb(0 0 0 / 10%);
+}
+
+@media (width >= 768px) {
+  .wisebite-banner .wb-subnav {
+    top: calc(100px - var(--nav-height));
+  }
+
+  .wisebite-banner .wb-bar-desk,
+  .wisebite-banner .wb-subnav.is-open .wb-bar-desk {
+    position: relative;
+    top: auto;
+    display: flex;
+    height: 60px;
+    padding: 0;
+    background: #ededed;
+    box-shadow: none;
+  }
+
+  .wisebite-banner .wb-subnav.is-open .wb-bar-desk > ul {
+    flex-direction: row;
+    gap: 80px;
+  }
+
+  .wisebite-banner .wb-bar-mob {
+    display: none;
+  }
+}
+
+/* ---------- banner: next/image intrinsic 5000x2800 frame inside an inline-block (baseline gap kept) ---------- */
+.wisebite-banner .wb-banner {
+  background-color: #e12726;
+}
+
+.wisebite-banner .wb-banner-frame {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.wisebite-banner .wb-banner-sizer {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.wisebite-banner .wb-banner-sizer img {
+  display: block;
+  width: initial;
+  max-width: 100%;
+  height: initial;
+}
+
+.wisebite-banner .wb-banner-frame picture {
+  position: absolute;
+  inset: 0;
+}
+
+.wisebite-banner .wb-banner-frame picture img,
+.wisebite-banner .wb-banner-frame > img:not([aria-hidden]) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  object-fit: fill;
+}
+
+/* ---------- intro copy (px/py-mTobo, pt-6, text-xs → lg: px/py-tobo, text-xl; font-medium, white) ---------- */
+.wisebite-banner .wb-intro {
+  padding: 24px 35px 35px;
+  background-color: #e12726;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+}
+
+/* live: one text run split by <br><br> — each authored block after the first sits one blank line down */
+.wisebite-banner .wb-intro * + :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+  margin-top: 1rem;
+}
+
+.wisebite-banner .wb-intro sup {
+  position: relative;
+  top: -0.5em;
+  font-size: 75%;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+@media (width >= 1024px) {
+  .wisebite-banner .wb-intro {
+    padding: 75px;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+
+  .wisebite-banner .wb-intro * + :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+    margin-top: 1.75rem;
+  }
+}
+
+/* ======================================================================================
+   Sibling variants (live: per-page Tailwind utilities; Gotham faces are not in the frozen
+   foundation — named first, Work Sans fallback; foundation request filed)
+   ====================================================================================== */
+
+/* variant rules are scoped by the block's variant classes; their order follows the page, not
+   specificity */
+/* stylelint-disable no-descending-specificity */
+
+/* ---------- yellow (/wisebite): sage banner, black copy on yellow, min-h-[400px] ---------- */
+.wisebite-banner.yellow:not(.panel) .wb-banner {
+  background-color: #93b54a;
+}
+
+.wisebite-banner.yellow:not(.panel) .wb-intro {
+  box-sizing: border-box;
+  min-height: 400px;
+  padding: 35px;
+  background-color: #ffd900;
+  color: #000;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+
+.wisebite-banner.yellow:not(.panel) .wb-intro * + :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+  margin-top: 1.25rem;
+}
+
+.wisebite-banner:is(.yellow, .panel, .photo) .wb-intro strong,
+.wisebite-banner.yellow:not(.panel) .wb-intro h2 {
+  font-family: Gotham-Bold, var(--f-bold), sans-serif;
+  font-weight: 400;
+}
+
+.wisebite-banner.yellow:not(.panel) .wb-intro h2 sup {
+  font-family: var(--f-body);
+}
+
+@media (width >= 1024px) {
+  .wisebite-banner.yellow:not(.panel) .wb-intro {
+    padding: 75px 80px 75px 64px;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+
+  .wisebite-banner.yellow:not(.panel) .wb-intro * + :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+    margin-top: 1.75rem;
+  }
+}
+
+/* ---------- own-ratio art (panel, photo) ---------- */
+.wisebite-banner .wb-media img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+}
+
+.wisebite-banner .wb-media-desk {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .wisebite-banner .wb-media-desk {
+    display: block;
+  }
+
+  .wisebite-banner .wb-media-mob {
+    display: none;
+  }
+}
+
+/* ---------- panel: art + copy on one coloured panel ---------- */
+.wisebite-banner.panel .wb-panel {
+  padding: 35px;
+}
+
+.wisebite-banner.panel .wb-intro {
+  padding: 0;
+  background: none;
+}
+
+.wisebite-banner.panel .wb-intro * + * {
+  margin-top: 0;
+}
+
+/* green (/the-snack-trap): px/pt/pb-mTobo → md:py-tobo md:pl-[6.4rem]; lede text-sm → lg:text-xl */
+.wisebite-banner.panel.green .wb-panel {
+  background-color: #80c242;
+}
+
+.wisebite-banner.panel.green .wb-media-mob img {
+  padding-left: 8px;
+}
+
+.wisebite-banner.panel.green .wb-intro {
+  color: #fff;
+  font-family: Gotham-Book, var(--f-body), sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+
+@media (width >= 640px) {
+  .wisebite-banner.panel.green .wb-intro {
+    padding: 0 208px;
+  }
+}
+
+@media (width >= 768px) {
+  .wisebite-banner.panel.green .wb-panel {
+    padding: 75px 35px 75px 102.4px;
+  }
+
+  .wisebite-banner.panel .wb-media-desk {
+    width: 70%;
+  }
+}
+
+@media (width >= 1024px) {
+  .wisebite-banner.panel.green .wb-intro {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+/* yellow (/what-is-it): pt-[2.5rem] pb-[2rem] → md:px-[6.5rem] md:py-tobo; next/image art
+   (fixed ratio, inline frame: 8px baseline gap kept) */
+.wisebite-banner.panel.yellow .wb-panel {
+  padding: 40px 35px 32px;
+  background-color: #ffd900;
+}
+
+.wisebite-banner.panel.yellow .wb-media {
+  padding-bottom: 8px;
+}
+
+.wisebite-banner.panel.yellow .wb-media-desk img {
+  aspect-ratio: 862 / 397;
+}
+
+.wisebite-banner.panel.yellow .wb-media-mob img {
+  aspect-ratio: 5 / 3;
+}
+
+.wisebite-banner.panel.yellow .wb-intro {
+  color: #000;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5rem;
+}
+
+.wisebite-banner.panel.yellow .wb-intro h1 {
+  font-family: Gotham-Bold, var(--f-bold), sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.wisebite-banner.panel.yellow .wb-intro h1 + * {
+  padding-top: 8px;
+}
+
+.wisebite-banner.panel.yellow .wb-intro p:has(> strong:first-child) {
+  padding-top: 24px;
+}
+
+@media (width >= 768px) {
+  .wisebite-banner.panel.yellow .wb-panel {
+    padding: 75px 104px;
+  }
+
+  .wisebite-banner.panel.yellow .wb-intro {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+
+  .wisebite-banner.panel.yellow .wb-intro h1 {
+    padding: 8px;
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .wisebite-banner.panel.yellow .wb-intro > :not(h1) {
+    padding: 0 8px;
+  }
+
+  .wisebite-banner.panel.yellow .wb-intro h1 + * {
+    padding-top: 20px;
+  }
+
+  .wisebite-banner.panel.yellow .wb-intro p:has(> strong:first-child) {
+    padding-top: 20px;
+  }
+
+  .wisebite-banner.panel.yellow .wb-intro > :last-child {
+    padding-bottom: 8px;
+  }
+}
+
+/* ---------- photo (/what-is-it): full-bleed art, then the copy on red ---------- */
+.wisebite-banner.photo .wb-photo {
+  background-color: #fff;
+}
+
+.wisebite-banner.photo .wb-intro {
+  padding: 35px 40px;
+  font-family: Gotham-XLight, var(--f-body), sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+}
+
+.wisebite-banner.photo .wb-intro * + * {
+  margin-top: 0;
+}
+
+.wisebite-banner.photo .wb-intro p + p {
+  padding-top: 20px;
+}
+
+.wisebite-banner.photo .wb-intro p:has(> strong:only-child) {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+@media (width >= 768px) {
+  .wisebite-banner.photo .wb-intro {
+    padding: 75px 96px;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+
+  .wisebite-banner.photo .wb-intro p + p {
+    padding-top: 32px;
+  }
+
+  .wisebite-banner.photo .wb-intro p:has(> strong:only-child) {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+/* stylelint-enable no-descending-specificity */

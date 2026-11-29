@@ -1,0 +1,308 @@
+/* pdp-tales — live BrandCampaigns ("<Brand> - Tales"); values lifted by the gated prototype
+   stardust/prototypes/product-good-day.css, rewritten mobile-first */
+/* stylelint-disable number-max-precision */
+
+/* section: the yellow wave and the biscuits are positioned against the whole section */
+main .section.pdp-tales-container {
+  position: relative;
+  padding-top: 1rem;
+  background: url("tales-bg.svg") no-repeat bottom;
+}
+
+main .section.pdp-tales-container .default-content-wrapper :is(h2, h3) {
+  margin: 0;
+  color: var(--c-ink);
+  font-family: var(--f-display);
+  font-size: clamp(25px, calc(25px + ((1vw - 3.75px) * 0.9708737864)), 40px);
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pdp-tales .pdp-tales-biscuit {
+  position: absolute;
+}
+
+.pdp-tales .pdp-tales-biscuit img {
+  display: inline-block;
+  width: 206px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 206 / 189;
+  vertical-align: baseline;
+  object-fit: fill;
+}
+
+.pdp-tales .pdp-tales-biscuit-1 {
+  top: 170px;
+  left: -100px;
+}
+
+.pdp-tales .pdp-tales-biscuit-2 {
+  top: 140px;
+  left: 390px;
+}
+
+.pdp-tales .pdp-tales-biscuit-3 {
+  top: 220px;
+}
+
+.pdp-tales .pdp-tales-biscuit-4 {
+  top: 220px;
+  right: 150px;
+}
+
+.pdp-tales .pdp-tales-rail {
+  position: relative;
+  margin: 0 2rem;
+  padding: 2rem 0 6rem;
+  overflow: hidden;
+  font-size: 20px;
+}
+
+/* ---------- carousel (slick geometry, as on live) ---------- */
+.pdp-tales .carousel {
+  display: block;
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.pdp-tales .carousel-list {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.pdp-tales .carousel-track {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+  column-gap: 0;
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.pdp-tales .carousel-slide {
+  display: flex;
+  flex: 0 0 100%;
+  justify-content: center;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+.pdp-tales .carousel-arrow {
+  display: block;
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.pdp-tales .carousel-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.pdp-tales .carousel-arrow:hover::before,
+.pdp-tales .carousel-arrow:focus::before {
+  opacity: 1;
+}
+
+.pdp-tales .carousel-arrow.is-disabled::before {
+  opacity: 0.25;
+}
+
+.pdp-tales .carousel-prev {
+  left: 0;
+}
+
+.pdp-tales .carousel-next {
+  right: 0;
+}
+
+.pdp-tales .carousel-prev::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 512' fill='%23fff'%3E%3Cpath d='M192 448c-8.188 0-16.38-3.125-22.62-9.375l-160-160c-12.5-12.5-12.5-32.75 0-45.25l160-160c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25L77.25 256l137.4 137.4c12.5 12.5 12.5 32.75 0 45.25C208.4 444.9 200.2 448 192 448z'/%3E%3C/svg%3E");
+}
+
+.pdp-tales .carousel-next::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 512' fill='%23fff'%3E%3Cpath d='M64 448c-8.188 0-16.38-3.125-22.62-9.375c-12.5-12.5-12.5-32.75 0-45.25L178.8 256L41.38 118.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0l160 160c12.5 12.5 12.5 32.75 0 45.25l-160 160C80.38 444.9 72.19 448 64 448z'/%3E%3C/svg%3E");
+}
+
+/* ---------- cards ---------- */
+.pdp-tales .pdp-tale {
+  width: 100%;
+  max-width: 446px;
+  height: 100%;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 50px rgb(0 0 0 / 16.1%);
+}
+
+.pdp-tales .pdp-tale-thumb {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  height: 140px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.pdp-tales .pdp-tale-thumb[role="button"] {
+  cursor: pointer;
+}
+
+.pdp-tales .pdp-tale-play {
+  position: absolute;
+  z-index: 2;
+}
+
+.pdp-tales .pdp-tale-play img {
+  display: inline-block;
+  width: 60px;
+  height: auto;
+  aspect-ratio: 1;
+  vertical-align: baseline;
+}
+
+.pdp-tales .pdp-tale-media {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.pdp-tales .pdp-tale-media picture {
+  width: 100%;
+  height: 100%;
+}
+
+.pdp-tales .pdp-tale-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pdp-tales .pdp-tale-desc {
+  margin-top: 20px;
+}
+
+.pdp-tales .pdp-tale-source {
+  display: none;
+}
+
+/* ---------- video modal (live modal_overlay + BrandCampaigns_videoIframe) ---------- */
+.pdp-tales .pdp-tales-modal {
+  position: fixed;
+  inset: 83px 0 0;
+  z-index: 9999;
+  background: rgb(0 0 0 / 90%);
+}
+
+.pdp-tales .pdp-tales-modal-content {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  border-top: 1px solid #ccc;
+  background-color: #fff;
+}
+
+.pdp-tales .pdp-tales-video {
+  display: block;
+  width: 100%;
+  height: 50vh;
+  border: 0;
+}
+
+.pdp-tales .pdp-tales-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--c-ink);
+}
+
+.pdp-tales .pdp-tales-modal-close::before,
+.pdp-tales .pdp-tales-modal-close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 2px;
+  background-color: #fff;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.pdp-tales .pdp-tales-modal-close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+@media (width >= 768px) {
+  .pdp-tales .carousel-prev {
+    left: 1.25rem;
+  }
+
+  .pdp-tales .carousel-next {
+    right: 1.25rem;
+  }
+
+  .pdp-tales .carousel-slide {
+    flex-basis: 33.3333%;
+  }
+
+  .pdp-tales .pdp-tale-thumb {
+    height: 230px;
+  }
+
+  .pdp-tales .pdp-tales-modal {
+    inset: 0;
+  }
+
+  .pdp-tales .pdp-tales-modal-content {
+    top: 50%;
+    left: 50%;
+    max-width: 56.25rem;
+    border-top: 0;
+    border-radius: 1.875rem;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* all slides in view (slick: slideCount <= slidesToShow): no arrows, the track centres */
+.pdp-tales .carousel.is-static .carousel-arrow {
+  display: none;
+}
+
+.pdp-tales .carousel.is-static .carousel-track {
+  justify-content: center;
+}

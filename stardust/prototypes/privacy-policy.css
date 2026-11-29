@@ -1,0 +1,4 @@
+/* legal archetype (privacy-policy; also terms-of-use, disclaimer) — values lifted from the live
+   NewsAndMedia module (acc6f3b3dd421d71.css) + Tailwind preflight in canon. Imports canon/canon.css. */
+.legal{width:90%;margin:0 auto;overflow:hidden}
+.legal__title{font-family:TankerComplete;text-transform:uppercase;font-size:clamp(32px,calc(32px + ((1vw - 3.75px) * 1.8122977346)),60px);margin:20px 0;text-align:center}

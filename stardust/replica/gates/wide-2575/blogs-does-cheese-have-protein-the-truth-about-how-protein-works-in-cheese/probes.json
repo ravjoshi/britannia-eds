@@ -1,0 +1,57 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T19:06:03.483Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 90,
+   "controls": 60,
+   "total": 2
+  },
+  "groups": [
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 1,
+    "clipper": "p",
+    "path": "div.blog-body.pimg > div.default-content-wrapper > p > strong",
+    "text": "convenient dairy option:",
+    "cutMin": 17,
+    "cutMax": 17
+   },
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 1,
+    "clipper": "p",
+    "path": "main > div.blog-body.pimg > div.default-content-wrapper > p",
+    "text": "cheese is a ready-to-eat dairy product that can be incorpora",
+    "cutMin": 17,
+    "cutMax": 17
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 7,
+   "within": 22,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

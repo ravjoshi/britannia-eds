@@ -1,0 +1,180 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:44:46.770Z",
+  "url": "https://www.britannia.co.in/contact",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/contact",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 1934,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 27
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 5
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14.76/22.14 400 WorkSans-Regular",
+    "fontSize": 14.76,
+    "lineHeight": 22.14,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 19,
+    "roles": {
+     "div": 8,
+     "p": 9,
+     "link": 2
+    },
+    "sample": "5/1A Hungerford Street, Kolkata -700 017 West Bengal"
+   },
+   {
+    "key": "18.14/27.2 700 WorkSans-Regular",
+    "fontSize": 18.14,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "div": 8
+    },
+    "sample": "REGISTERED OFFICE"
+   },
+   {
+    "key": "20.58/15 400 TankerComplete uppercase",
+    "fontSize": 20.58,
+    "lineHeight": 15,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Our Offices"
+   },
+   {
+    "key": "54.41/81.61 400 TankerComplete uppercase",
+    "fontSize": 54.41,
+    "lineHeight": 81.61,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Contact Us"
+   },
+   {
+    "key": "18.14/27.2 400 TankerComplete",
+    "fontSize": 18.14,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "EMPLOYMENT VERIFICATION OF EX-EMPLOYEES OF OUR ORGANIZATION - VERIFYING AUTHORI…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 22
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 10
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 1440,
+   "leftCommon": {
+    "x": 185,
+    "n": 6
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":100,"h":139,"background":"none","paddingTop":28.8,"paddingBottom":28.8,"selectorHint":"h1.font-TankerComplete.uppercase","firstText":"Contact Us"},
+  {"i":1,"region":"main","y":239,"h":989,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Our Offices"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Contact Us","x":0,"y":100,"w":1440,"h":139,"fontFamily":"TankerComplete","fontSize":54.41,"lineHeight":81.61,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":372,"y":250,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2748%27%20height=%2748%27/%3e","href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":372,"y":250,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2Fouroffice.png&w=48&q=75","href":"#"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Our Offices","x":352,"y":327,"w":87,"h":15,"fontFamily":"TankerComplete","fontSize":20.58,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":696,"y":249,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2748%27%20height=%2748%27/%3e","href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":696,"y":249,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2Ffeedback.png&w=48&q=75","href":"#"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Consumer Feedback","x":644,"y":326,"w":151,"h":15,"fontFamily":"TankerComplete","fontSize":20.58,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1020,"y":249,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2748%27%20height=%2748%27/%3e","href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1020,"y":249,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2Finternational-business.png&w=48&q=75","href":"#"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"International Business","x":955,"y":326,"w":178,"h":15,"fontFamily":"TankerComplete","fontSize":20.58,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"REGISTERED OFFICE","x":185,"y":416,"w":330,"h":27,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"5/1A Hungerford Street, Kolkata -700 017 West Bengal","x":185,"y":443,"w":330,"h":66,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 033 - 2287 2439 / 2287 2057","x":185,"y":575,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"EXECUTIVE OFFICE","x":555,"y":416,"w":330,"h":27,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Britannia Industries Limited Prestige Shantiniketan, Tower C, 16th & 17th Floor…","x":555,"y":443,"w":330,"h":111,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 080-37687100","x":555,"y":575,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"RESEARCH & DEVELOPMENT CENTRE","x":925,"y":416,"w":330,"h":54,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Plot # 23 Bidadi Industrial Area, Bidadi Ramanagara District Bangalore - 562 10…","x":925,"y":470,"w":330,"h":89,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 080-37688200/8300","x":925,"y":575,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"INTERNATIONAL BUSINESS","x":185,"y":637,"w":330,"h":27,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Strategic Foods International Co LLC, Al quoz industrial area #1, Al Manara Eas…","x":185,"y":664,"w":330,"h":66,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 0097143389009","x":185,"y":813,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"CHENNAI","x":555,"y":637,"w":330,"h":27,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Britannia industries limited 3rd Floor, No. 126, BNT Towers, Nelson Manickam Ro…","x":555,"y":664,"w":330,"h":133,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":6},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 044-71536000","x":555,"y":813,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"DELHI","x":925,"y":637,"w":330,"h":27,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"33, Lawrence Road, Britannia Chowk New Delhi - 110 035","x":925,"y":664,"w":330,"h":44,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 011-71568000","x":925,"y":813,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"KOLKATA","x":370,"y":875,"w":330,"h":27,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"15, Taratola Road, Kolkata - 700 088 West Bengal","x":370,"y":902,"w":330,"h":66,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 033-71157041/7069","x":370,"y":985,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"MUMBAI","x":740,"y":875,"w":330,"h":27,"fontFamily":"WorkSans-Regular","fontSize":18.14,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(225, 20, 30)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Reay Road East, Mazgaon Mumbai - 400 010 Maharashtra","x":740,"y":902,"w":330,"h":66,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ph: 022-71848500/8585","x":740,"y":985,"w":330,"h":22,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"EMPLOYMENT VERIFICATION OF EX-EMPLOYEES OF OUR ORGANIZATION - VERIFYING AUTHORI…","x":92,"y":1075,"w":1256,"h":27,"fontFamily":"TankerComplete","fontSize":18.14,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We would like to inform that HR Operations team is the verifying authority for …","x":92,"y":1112,"w":1256,"h":66,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"hrhelpdesk@britindia.com","x":374,"y":1137,"w":189,"h":15,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(225, 20, 30)","lines":1,"href":"mailto:hrhelpdesk@britindia.com"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"media@britindia.com","x":429,"y":1159,"w":153,"h":15,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":22.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(225, 20, 30)","lines":1,"href":"mailto:media@britindia.com"}
+ ]
+}

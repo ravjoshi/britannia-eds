@@ -1,0 +1,456 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:02:32.782Z",
+  "url": "https://www.britannia.co.in/blogs",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/blogs",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 4355,
+  "scrollWidth": 360,
+  "root": "body",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 32
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 12
+   },
+   {
+    "stack": "WorkSans-SemiBold",
+    "n": 11
+   },
+   {
+    "stack": "WorkSans-Bold",
+    "n": 2
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 18,
+    "roles": {
+     "button": 18
+    },
+    "sample": "Biscuits"
+   },
+   {
+    "key": "20/28 400 WorkSans-SemiBold",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "Popular Biscuit Choices in India: Our Top Picks"
+   },
+   {
+    "key": "16/22.4 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 22.4,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Popular biscuit choices in India range from tea time to general snacking.1 Comm…"
+   },
+   {
+    "key": "13/19.5 400 WorkSans-Regular",
+    "fontSize": 13,
+    "lineHeight": 19.5,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 1,
+     "link": 4
+    },
+    "sample": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "key": "12/16.6 400 WorkSans-Medium uppercase",
+    "fontSize": 12,
+    "lineHeight": 16.6,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "11 Sept 2026"
+   },
+   {
+    "key": "18/27 400 WorkSans-Medium",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 3,
+     "li": 1
+    },
+    "sample": "2"
+   },
+   {
+    "key": "16/24 400 WorkSans-SemiBold uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Products"
+   },
+   {
+    "key": "16/24 700 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "span": 1,
+     "p": 1
+    },
+    "sample": "Blogs"
+   },
+   {
+    "key": "16/24 400 WorkSans-Bold",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "1-800-4254449"
+   },
+   {
+    "key": "32/48 400 TankerComplete uppercase",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Top"
+   },
+   {
+    "key": "28/32 600 WorkSans-SemiBold",
+    "fontSize": 28,
+    "lineHeight": 32,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Browse All Blogs"
+   },
+   {
+    "key": "20/24 600 WorkSans-SemiBold",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "5 Smart Indian Lunch Box Ideas for School Kids"
+   },
+   {
+    "key": "20/28 400 WorkSans-Regular",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "feedback@britindia.com"
+   },
+   {
+    "key": "18/27 600 WorkSans-Medium",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "1"
+   },
+   {
+    "key": "14/20 400 WorkSans-Medium uppercase",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Read More"
+   },
+   {
+    "key": "14/21 400 WorkSans-Medium",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "Search keywords"
+   },
+   {
+    "key": "14/26.07 400 WorkSans-Medium uppercase",
+    "fontSize": 14,
+    "lineHeight": 26.07,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   },
+   {
+    "key": "10/15 400 WorkSans-Regular uppercase",
+    "fontSize": 10,
+    "lineHeight": 15,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "back to"
+   },
+   {
+    "key": "9/13.5 600 WorkSans-SemiBold",
+    "fontSize": 9,
+    "lineHeight": 13.5,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "FEATURED BLOG"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 30
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 9
+   },
+   {
+    "color": "rgba(43, 43, 43, 0.698)",
+    "n": 5
+   },
+   {
+    "color": "rgba(43, 43, 43, 0.8)",
+    "n": 5
+   },
+   {
+    "color": "rgb(60, 60, 60)",
+    "n": 4
+   },
+   {
+    "color": "rgb(225, 39, 38)",
+    "n": 2
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 2
+   },
+   {
+    "color": "rgb(129, 129, 129)",
+    "n": 1
+   },
+   {
+    "color": "rgb(239, 68, 68)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 14,
+   "right": 14,
+   "content": 332,
+   "leftCommon": {
+    "x": 30,
+    "n": 16
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":0,"h":60,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"Blogs"},
+  {"i":1,"region":"main","y":60,"h":3109,"background":"none","paddingTop":83,"paddingBottom":0,"selectorHint":"div.main-wrapper","firstText":"FEATURED BLOG"},
+  {"i":2,"region":"main","y":3169,"h":1048,"background":"none","paddingTop":100,"paddingBottom":0,"selectorHint":"div.Footer_footer-wrapper__vPZ0E","firstText":"back to"},
+  {"i":3,"region":"main","y":4217,"h":138,"background":"rgb(51, 51, 51)","paddingTop":20,"paddingBottom":20,"selectorHint":"div.Footer_copyright__nZB6a","firstText":"©Copyright 2026 Britannia Industries, All rights reserved."}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"span","role":null,"text":"Blogs","x":143,"y":106,"w":53,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(239, 68, 68)","lines":1},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":204,"y":114,"w":13,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[38,23],"src":"https://www.britannia.co.in/images/snack-ride/dropDown-arrow.webp"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":143,"w":360,"h":250,"bg":true,"fit":"cover","src":"https://www.britannia.co.in/images/wisebite/hero_bg_mobile.svg"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":289,"y":153,"w":56,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[180,147],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27180%27%20height=%27147%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Wisebite logo","x":289,"y":153,"w":56,"h":46,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[218,150],"src":"https://www.britannia.co.in/images/wisebite/wb_logo.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"FEATURED BLOG","x":24,"y":187,"w":97,"h":19,"fontFamily":"WorkSans-SemiBold","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0.9,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"5 Smart Indian Lunch Box Ideas for School Kids","x":24,"y":215,"w":281,"h":48,"fontFamily":"WorkSans-SemiBold","fontSize":20,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"element","x":305,"y":215,"w":23,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[51,55],"src":"https://www.britannia.co.in/images/wisebite/element.svg"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":24,"y":271,"w":115,"h":36,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/blogs/5-smart-indian-lunch-box-ideas-for-school-kids"},
+  {"section":1,"region":"main","kind":"image","tag":"section","role":null,"text":"","x":0,"y":393,"w":360,"h":2776,"bg":true,"fit":"100% auto","src":"https://www.britannia.co.in/images/wisebite/bg_texture.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Browse All Blogs","x":20,"y":417,"w":229,"h":32,"fontFamily":"WorkSans-SemiBold","fontSize":28,"lineHeight":32,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(225, 39, 38)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Search keywords","x":41,"y":458,"w":174,"h":42,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(129, 129, 129)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Search","x":235,"y":458,"w":104,"h":42,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":26.07,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Popular Biscuit Choices in India: Our Top Picks","x":20,"y":525,"w":320,"h":220,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,460]},"natural":[1048,771],"src":"https://media.britannia.co.in/Frame_2147225873_8_5feddc924a.webp","href":"/blogs/popular-biscuit-choices-in-india-our-top-picks"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Popular Biscuit Choices in India: Our Top Picks","x":44,"y":765,"w":272,"h":56,"fontFamily":"WorkSans-SemiBold","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/blogs/popular-biscuit-choices-in-india-our-top-picks"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"Popular biscuit choices in India range from tea time to general snacking.1 Comm…","x":44,"y":825,"w":272,"h":90,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(43, 43, 43, 0.8)","lines":7,"href":"/blogs/popular-biscuit-choices-in-india-our-top-picks"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"11 Sept 2026","x":44,"y":925,"w":78,"h":17,"fontFamily":"WorkSans-Medium","fontSize":12,"lineHeight":16.6,"fontWeight":"400","letterSpacing":0.12,"textTransform":"uppercase","textAlign":"start","color":"rgba(43, 43, 43, 0.698)","lines":1,"href":"/blogs/popular-biscuit-choices-in-india-our-top-picks"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":288,"y":937,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,460]},"href":"/blogs/popular-biscuit-choices-in-india-our-top-picks"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Are Britannia Biscuits Vegetarian? Let’s Get a Closer Look at Your Snack","x":20,"y":1009,"w":320,"h":220,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,488]},"natural":[1048,771],"src":"https://media.britannia.co.in/Frame_2147225873_9_5a8afa4f5f.webp","href":"/blogs/are-britannia-biscuits-vegetarian-let-s-get-a-closer-look-at-your-snack"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Are Britannia Biscuits Vegetarian? Let’s Get a Closer Look at Your Snack","x":44,"y":1249,"w":272,"h":84,"fontFamily":"WorkSans-SemiBold","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"/blogs/are-britannia-biscuits-vegetarian-let-s-get-a-closer-look-at-your-snack"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"Most Britannia biscuits sold in India are vegetarian and carry the green veg lo…","x":44,"y":1337,"w":272,"h":90,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(43, 43, 43, 0.8)","lines":8,"href":"/blogs/are-britannia-biscuits-vegetarian-let-s-get-a-closer-look-at-your-snack"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"09 Sept 2026","x":44,"y":1436,"w":83,"h":17,"fontFamily":"WorkSans-Medium","fontSize":12,"lineHeight":16.6,"fontWeight":"400","letterSpacing":0.12,"textTransform":"uppercase","textAlign":"start","color":"rgba(43, 43, 43, 0.698)","lines":1,"href":"/blogs/are-britannia-biscuits-vegetarian-let-s-get-a-closer-look-at-your-snack"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":288,"y":1448,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,488]},"href":"/blogs/are-britannia-biscuits-vegetarian-let-s-get-a-closer-look-at-your-snack"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Assorted biscuits for everyday snacking with tea or coffee","x":20,"y":1520,"w":320,"h":220,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,460]},"natural":[2092,1542],"src":"https://media.britannia.co.in/Frame_2147225850_1_ee962be672.webp","href":"/blogs/how-biscuits-fit-into-snacking-habits"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"How Biscuits Fit Into Snacking Habits?","x":44,"y":1760,"w":272,"h":56,"fontFamily":"WorkSans-SemiBold","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/blogs/how-biscuits-fit-into-snacking-habits"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"Biscuits are a deeply ingrained part of snacking habits globally,1 2 particular…","x":44,"y":1820,"w":272,"h":90,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(43, 43, 43, 0.8)","lines":10,"href":"/blogs/how-biscuits-fit-into-snacking-habits"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"04 Sept 2026","x":44,"y":1920,"w":83,"h":17,"fontFamily":"WorkSans-Medium","fontSize":12,"lineHeight":16.6,"fontWeight":"400","letterSpacing":0.12,"textTransform":"uppercase","textAlign":"start","color":"rgba(43, 43, 43, 0.698)","lines":1,"href":"/blogs/how-biscuits-fit-into-snacking-habits"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":288,"y":1932,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,460]},"href":"/blogs/how-biscuits-fit-into-snacking-habits"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Britannia NutriChoice sugar-free crackers for everyday snacking","x":20,"y":2004,"w":320,"h":220,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,488]},"natural":[2078,1542],"src":"https://media.britannia.co.in/Frame_2147225865_8_3ec154ebe4.webp","href":"/blogs/what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"What You Need to Know About Sugar-Free Cookies in Daily Diet Plans","x":44,"y":2244,"w":272,"h":84,"fontFamily":"WorkSans-SemiBold","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"/blogs/what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"Sugar-free cookies can be an option for those looking to reduce their sugar int…","x":44,"y":2332,"w":272,"h":90,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(43, 43, 43, 0.8)","lines":10,"href":"/blogs/what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"02 Sept 2026","x":44,"y":2431,"w":83,"h":17,"fontFamily":"WorkSans-Medium","fontSize":12,"lineHeight":16.6,"fontWeight":"400","letterSpacing":0.12,"textTransform":"uppercase","textAlign":"start","color":"rgba(43, 43, 43, 0.698)","lines":1,"href":"/blogs/what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":288,"y":2443,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,488]},"href":"/blogs/what-you-need-to-know-about-sugar-free-cookies-in-daily-diet-plans"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Oats-based cookies and regular biscuits for everyday snacking","x":20,"y":2515,"w":320,"h":220,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[320,488]},"natural":[2096,1542],"src":"https://media.britannia.co.in/Frame_2147225873_7_fcbe8e5d1d.webp","href":"/blogs/oats-based-cookies-and-regular-biscuits-what-you-should-know"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Oats-Based Cookies and Regular Biscuits: What You Should Know","x":44,"y":2755,"w":272,"h":84,"fontFamily":"WorkSans-SemiBold","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"/blogs/oats-based-cookies-and-regular-biscuits-what-you-should-know"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"Oat-based cookies are not automatically healthier than regular biscuits. The nu…","x":44,"y":2843,"w":272,"h":90,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(43, 43, 43, 0.8)","lines":11,"href":"/blogs/oats-based-cookies-and-regular-biscuits-what-you-should-know"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"01 Sept 2026","x":44,"y":2943,"w":81,"h":17,"fontFamily":"WorkSans-Medium","fontSize":12,"lineHeight":16.6,"fontWeight":"400","letterSpacing":0.12,"textTransform":"uppercase","textAlign":"start","color":"rgba(43, 43, 43, 0.698)","lines":1,"href":"/blogs/oats-based-cookies-and-regular-biscuits-what-you-should-know"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":288,"y":2955,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[320,488]},"href":"/blogs/oats-based-cookies-and-regular-biscuits-what-you-should-know"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":52,"y":3068,"w":10,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"1","x":97,"y":3060,"w":15,"h":35,"fontFamily":"WorkSans-Medium","fontSize":18,"lineHeight":27,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(225, 39, 38)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"2","x":128,"y":3060,"w":19,"h":35,"fontFamily":"WorkSans-Medium","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(60, 60, 60)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"3","x":163,"y":3060,"w":19,"h":35,"fontFamily":"WorkSans-Medium","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(60, 60, 60)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"…","x":197,"y":3064,"w":24,"h":27,"fontFamily":"WorkSans-Medium","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(60, 60, 60)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"12","x":237,"y":3060,"w":26,"h":35,"fontFamily":"WorkSans-Medium","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(60, 60, 60)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":298,"y":3068,"w":10,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":143,"y":3184,"w":74,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[74,70],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2774%27%20height=%2770%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Back to top","x":143,"y":3184,"w":74,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[74,70],"src":"https://www.britannia.co.in/images/back-to-top-bg.svg"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"button","text":"back to","x":158,"y":3190,"w":44,"h":15,"fontFamily":"WorkSans-Regular","fontSize":10,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"button","text":"Top","x":160,"y":3200,"w":41,"h":48,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":48,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Products","x":30,"y":3329,"w":150,"h":24,"fontFamily":"WorkSans-SemiBold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Biscuits","x":30,"y":3377,"w":61,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Dairy","x":30,"y":3425,"w":40,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Breads","x":30,"y":3473,"w":53,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Rusk","x":30,"y":3521,"w":38,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Cakes","x":30,"y":3569,"w":46,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Snacking","x":30,"y":3617,"w":70,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Explore","x":180,"y":3329,"w":150,"h":24,"fontFamily":"WorkSans-SemiBold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"About","x":180,"y":3377,"w":47,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Impact","x":180,"y":3425,"w":55,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Careers","x":180,"y":3473,"w":59,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Investor Center","x":180,"y":3521,"w":121,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"News & Media","x":180,"y":3569,"w":109,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Contact","x":30,"y":3677,"w":300,"h":24,"fontFamily":"WorkSans-SemiBold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Consumer Feedback","x":30,"y":3725,"w":144,"h":48,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Link to Smart ODR","x":186,"y":3725,"w":144,"h":48,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Link to Scores 2.0","x":30,"y":3797,"w":141,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Complaints Policy","x":186,"y":3797,"w":140,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Suppliers","x":30,"y":3845,"w":73,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Distributors","x":186,"y":3845,"w":92,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Our Offices","x":30,"y":3893,"w":89,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"1-800-4254449","x":30,"y":3933,"w":259,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":1.6,"textTransform":"none","textAlign":"left","color":"rgb(43, 43, 43)","lines":1,"href":"tel:1-800-4254449"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"1-800-30004530","x":30,"y":3973,"w":259,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":1.6,"textTransform":"none","textAlign":"left","color":"rgb(43, 43, 43)","lines":1,"href":"tel:1-800-30004530"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"feedback@britindia.com","x":30,"y":4016,"w":237,"h":21,"fontFamily":"WorkSans-Regular","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:feedback@britindia.com"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Connect with us","x":30,"y":4081,"w":259,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":30,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"LinkedIn","x":30,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/linkedin_1fdbd0007b_a668639b24.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":85,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Facebook","x":85,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/facebook_1630e87315_9f3e152171.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":139,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Twitter","x":139,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/twitter_46a38eab55_c0d17d8d5c.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":194,"y":4129,"w":41,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[41,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2741%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Instagram","x":194,"y":4129,"w":41,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[41,40],"src":"https://media.britannia.co.in/instagram_f62a8e8548_9b002b98a0.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":249,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Youtube","x":249,"y":4129,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/youtube_c3f02620c9_1abf92b884.svg"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"©Copyright 2026 Britannia Industries, All rights reserved.","x":14,"y":4237,"w":332,"h":39,"fontFamily":"WorkSans-Regular","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Disclaimers","x":14,"y":4298,"w":73,"h":14,"fontFamily":"WorkSans-Regular","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/disclaimer"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":111,"y":4298,"w":44,"h":34,"fontFamily":"WorkSans-Regular","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2,"href":"/privacy-policy"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Terms of use","x":199,"y":4298,"w":56,"h":34,"fontFamily":"WorkSans-Regular","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2,"href":"/terms-of-use"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Cookie Policy","x":284,"y":4298,"w":43,"h":34,"fontFamily":"WorkSans-Regular","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2,"href":"/privacy-policy"}
+ ]
+}

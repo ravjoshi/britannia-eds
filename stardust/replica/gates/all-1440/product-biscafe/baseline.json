@@ -1,0 +1,71 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-11-27T13:23:53.568Z",
+  "url": "https://www.britannia.co.in/product/biscafe",
+  "width": 1440,
+  "vh": 900,
+  "height": 2849,
+  "settle": true,
+  "chunks": 4,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 7,
+    "intervals": 2,
+    "chains": 5,
+    "delays": [
+      3800,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2849,
+    "pct": 1.48,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2849,
+    2849
+  ],
+  "noiseFloor": 1.36,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 272,
+      "h": 316,
+      "pct": 20.6
+    }
+  ],
+  "variableShare": 11.09,
+  "maskArg": "272:316",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-11-27T13:24:22.884Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

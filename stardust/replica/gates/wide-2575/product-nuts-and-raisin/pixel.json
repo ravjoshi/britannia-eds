@@ -1,0 +1,186 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-nuts-and-raisin/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-nuts-and-raisin/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 2830,
+    "mode": "overlap"
+  },
+  "heightDelta": -113,
+  "differingPixels": 1803674,
+  "pct": 24.75,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/product-nuts-and-raisin/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 29.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 38.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 20
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 27.2
+    },
+    {
+      "y0": 2500,
+      "y1": 2830,
+      "pct": 20.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.47,
+    "differingPixels": 414570,
+    "compared": {
+      "width": 2575,
+      "height": 2943,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 152,
+        "shift": 57,
+        "cumulative": 57
+      },
+      {
+        "y": 820,
+        "shift": 56,
+        "cumulative": 113
+      }
+    ],
+    "maxOffset": 113,
+    "totalShift": 113,
+    "insertedRows": 113,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 13.7,
+        "unaligned": 29.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 11.8,
+        "unaligned": 38.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 20
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.1,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.4,
+        "unaligned": 27.2
+      },
+      {
+        "y0": 2500,
+        "y1": 2830,
+        "pct": 0.2,
+        "unaligned": 20.4
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/product-nuts-and-raisin/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 28,
+    "totalShift": 113,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 113px total — +57px at y=152, +56px at y=820 (bound 28px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/nuts-and-raisin",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/nuts-and-raisin",
+      "source": "https://www.britannia.co.in/product/nuts-and-raisin",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "b1d2ee445f456a47",
+      "reference": "bf693ccb1b5f8197",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2c2a9c768ca9ef1e",
+      "instruments": "19645e9845285b49",
+      "page content": "cd1f20533a396df4",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 58,
+          "controls": 50,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 6,
+          "off": 3,
+          "hidden": 0,
+          "missing": 3,
+          "errors": 1,
+          "requiredOff": 6
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T20:09:27.264Z"
+  }
+}

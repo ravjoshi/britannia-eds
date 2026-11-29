@@ -1,0 +1,57 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/product/pure-magic",
+ "at": "2026-11-27T18:14:56.462Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 5,
+  "offPage": 3,
+  "textNodes": 53,
+  "controls": 48,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "a",
+   "path": "div.pdp-banner-social > ul > li > a",
+   "text": "facebook",
+   "cutMin": 0,
+   "cutMax": 20
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.carousel-list",
+   "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+   "text": "treat croissant",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 3,
+   "textNodes": 50,
+   "controls": 47,
+   "total": 0
+  }
+ }
+}

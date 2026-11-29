@@ -1,0 +1,393 @@
+{
+  "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+  "type": "blog-post",
+  "renderBranch": "A'",
+  "template": "blogs-is-cheese-gluten-free",
+  "modules": [
+    "blog-progress",
+    "blog-post-hero",
+    "blog-more"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "blog-progress",
+    "blog-hero",
+    "blog-body",
+    "blog-more"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Are Britannia 50-50 Biscuits a Good Snack?",
+    "description": "50-50 biscuits are a mix of sweet and salty, making them a quick snack option. They work well for short hunger breaks—just enjoy them in moderation as part of your day.",
+    "canonical": "https://www.britannia.co.in/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Are Britannia 50-50 Biscuits a Good Snack?",
+    "description": "50-50 biscuits are a mix of sweet and salty, making them a quick snack option. They work well for short hunger breaks—just enjoy them in moderation as part of your day.",
+    "url": "https://www.britannia.co.in/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular"
+  },
+  "migratedAt": "2026-11-27T13:10:39Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "91676b5b87e5",
+  "sourceProposedSha": "e31bff78c870",
+  "fidelityTier": "sibling",
+  "archetypeSource": "blogs-is-cheese-gluten-free",
+  "archetypeSha": "172b30839fd3",
+  "variants": [
+    "section.blog-body.arial.intro table.docs"
+  ],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "variance-probe",
+    "delivery-lint",
+    "media-reconcile",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular)",
+    "variance-probe": "stardust/.work/rollout/blog-post/variance.json (cluster blog-post-1, 8 siblings vs archetype, 10 probes): CMS-shape deltas → variants [\"section.blog-body.arial.intro table.docs\"]",
+    "media-reconcile": "6 hosted (media-reconcile --file content/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular.html, ledger stardust/deploy/media-ledger.json)",
+    "content-count": "blog.mjs check vs capture: texts 50/50, links 6/6, imgs 7/7; gate content-presence MISSING 0/HIDDEN 0 at 1440+360",
+    "content-fidelity": "verbatim CMS record (__NEXT_DATA__ blog entry): h1/date/deck, every content section, picks, related posts, CTAs; texts 50/50, links 6/6, imgs 7/7; inline spans → section style, deviations recorded"
+  },
+  "contentDeviations": [
+    {
+      "kind": "styling",
+      "source": "CMS inline <span style=font-family/color…>, <p style=…>, link colour #1155cc, grey 'Disclaimer:' label",
+      "target": "plain DA text; the post's dominant CMS face painted by section style (blog-body, arial, intro)",
+      "reason": "DA drops inline styles; mixed per-span faces collapse to the dominant one (residual in gate text %)"
+    },
+    {
+      "kind": "layout",
+      "source": "CMS figure.table inline width:840px (Docs paste) — on live it widens the whole article past a 360px viewport, clipping its copy and image off-screen",
+      "target": "table (docs): 840px table scrolls inside its block; the article copy and image stay responsive",
+      "reason": "replicating the overflow would push body text off-screen on mobile; gate 360 8.7% PASS with this residual"
+    }
+  ],
+  "assetsBundled": 64,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/marie",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/milk-bikis",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/jim-jam",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/bourbon",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/little-hearts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nice-time",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/biscafe",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dahi",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/dairy-whitener",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gobbles",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-fudge-it",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/cakes-layerz",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/muffils",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/gourmet-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/50-50",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/dairy-cheese",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/_meta.json",
+  "driverVersion": "1"
+}

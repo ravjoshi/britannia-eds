@@ -1,0 +1,6799 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T18:02:16.539Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/",
+  "at": "2026-11-27T18:02:15.395Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5012,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.h-3.w-40 > li.britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 28,
+    "y": 23,
+    "w": 160,
+    "h": 61,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 28,
+    "y": 23,
+    "w": 160,
+    "h": 53,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 28,
+    "y": 23,
+    "w": 160,
+    "h": 53,
+    "text": "britannia",
+    "file": "image"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 298,
+    "y": 0,
+    "w": 69,
+    "h": 100,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.Products./# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 367,
+    "y": 0,
+    "w": 99,
+    "h": 100,
+    "text": "products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 466,
+    "y": 0,
+    "w": 74,
+    "h": 100,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.Investor.Relations > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 540,
+    "y": 0,
+    "w": 182,
+    "h": 100,
+    "text": "investor relations"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.WiseBite./wisebite > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 722,
+    "y": 0,
+    "w": 90,
+    "h": 100,
+    "text": "wisebite"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 813,
+    "y": 0,
+    "w": 87,
+    "h": 100,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 900,
+    "y": 0,
+    "w": 131,
+    "h": 100,
+    "text": "news & media"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.Header_nav__w1xkI.flex > li.Contact./contact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 1031,
+    "y": 0,
+    "w": 88,
+    "h": 100,
+    "text": "contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.h-8.w-8 > a",
+    "x": 1272,
+    "y": 53,
+    "w": 32,
+    "h": 17,
+    "text": "",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1272,
+    "y": 34,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "a > span > img",
+    "x": 1272,
+    "y": 34,
+    "w": 32,
+    "h": 32,
+    "text": "global icon",
+    "file": "GlobalIcon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > div.Header_shop-now__5162x > a.h-full.w-full",
+    "x": 1339,
+    "y": 25,
+    "w": 101,
+    "h": 45,
+    "text": "shop now",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.relative.h-auto > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 20,
+    "y": 420,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.md:h-[calc(100vh-100px)].h-[calc(100svh-83px)] > picture > img.absolute.inset-0",
+    "x": 0,
+    "y": 100,
+    "w": 1440,
+    "h": 800,
+    "text": "exciting",
+    "file": "Banner_3_1440_x_768_px_eb2824f90c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.w-full > div.absolute.md:top-[23vh] > h2.font-TankerComplete.uppercase",
+    "x": 0,
+    "y": 307,
+    "w": 265,
+    "h": 55,
+    "level": 2,
+    "text": "exciting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.absolute.md:top-[23vh] > div.text-white.md:text-[1.6rem] > p",
+    "x": 86,
+    "y": 410,
+    "w": 467,
+    "h": 56,
+    "text": "We craft experiences that and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative.w-full > div.absolute.md:top-[23vh] > div.cursor-pointer.md:text-lg",
+    "x": 86,
+    "y": 514,
+    "w": 146,
+    "h": 52,
+    "text": "Know More"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.relative.h-auto > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 1376,
+    "y": 420,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 692,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "1"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li > button",
+    "x": 714,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "2"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.slick-dots > li.slick-active > button",
+    "x": 736,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.text-center.OurBrands_heading-wrapper__kfri_ > p#exciting_goodness",
+    "x": 0,
+    "y": 980,
+    "w": 1440,
+    "h": 30,
+    "text": "EXCITING GOODNESS IN EVERY BITE"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.text-center.OurBrands_heading-wrapper__kfri_ > h2#ourbrand",
+    "x": 0,
+    "y": 1032,
+    "w": 1440,
+    "h": 68,
+    "level": 2,
+    "text": "our brands"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > button#Biscuits",
+    "x": 238,
+    "y": 1124,
+    "w": 128,
+    "h": 53,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > button#Dairy",
+    "x": 376,
+    "y": 1124,
+    "w": 102,
+    "h": 53,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > button#Snacking",
+    "x": 488,
+    "y": 1124,
+    "w": 138,
+    "h": 53,
+    "text": "snacking"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > button#Cakes",
+    "x": 636,
+    "y": 1124,
+    "w": 109,
+    "h": 53,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > button#Rusk",
+    "x": 754,
+    "y": 1124,
+    "w": 99,
+    "h": 53,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > button#Breads",
+    "x": 863,
+    "y": 1124,
+    "w": 120,
+    "h": 53,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.flex.justify-center > button#NUTRITIOUS BARS",
+    "x": 993,
+    "y": 1124,
+    "w": 199,
+    "h": 53,
+    "text": "nutritious bars"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 20,
+    "y": 1307,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BrandsCard_brands-card__VTtEV.OurBrands_brands-carousel-item__37NqG > div.aspect-square.flex > a",
+    "x": 36,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "jim jam",
+    "href": "/product/jim-jam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 46,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span > img.object-contain",
+    "x": 46,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "jim jam pops cream filled fun biscuits for kids",
+    "file": "image"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BrandsCard_brands-card__VTtEV.OurBrands_brands-carousel-item__37NqG > div.aspect-square.flex > a",
+    "x": 324,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "britannia bourbon",
+    "href": "/product/bourbon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 334,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span > img.object-contain",
+    "x": 334,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "bourbon biscuits rich chocolate cream sandwich cookies",
+    "file": "image"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BrandsCard_brands-card__VTtEV.OurBrands_brands-carousel-item__37NqG > div.aspect-square.flex > a",
+    "x": 612,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "treat",
+    "href": "/product/treat"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 622,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span > img.object-contain",
+    "x": 622,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "treat orange crème biscuits fruity cream filled cookies",
+    "file": "image"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BrandsCard_brands-card__VTtEV.OurBrands_brands-carousel-item__37NqG > div.aspect-square.flex > a",
+    "x": 900,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "little hearts",
+    "href": "/product/little-hearts"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 910,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span > img.object-contain",
+    "x": 910,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "britannia little hearts biscuits heart-shaped buttery snack ",
+    "file": "image"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.BrandsCard_brands-card__VTtEV.OurBrands_brands-carousel-item__37NqG > div.aspect-square.flex > a",
+    "x": 1188,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "pure magic",
+    "href": "/product/pure-magic"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1198,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > span > img.object-contain",
+    "x": 1198,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "britannia pure magic choco lush cookies",
+    "file": "image"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.OurBrands_brands-content__9Al9o > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 1376,
+    "y": 1307,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Intiavtes_brands-content__3DSBr > div.text-center.Intiavtes_heading-wrapper__Zc43A > h2#ourbrand",
+    "x": 0,
+    "y": 1597,
+    "w": 1440,
+    "h": 68,
+    "level": 2,
+    "text": "initiatives"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Intiavtes_brands-content__3DSBr > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 20,
+    "y": 1884,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slide.slick-active > div > a",
+    "x": 10,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "nutriplus get fit and get rewarded for it. only with the nutriplus app by britan",
+    "href": "/campaign/nutri-plus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 10,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > span > img.object-cover",
+    "x": 10,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-[100%].flex-col > div.flex.flex-col > h3.font-TankerComplete.uppercase",
+    "x": 42,
+    "y": 1929,
+    "w": 276,
+    "h": 36,
+    "level": 3,
+    "text": "nutriplus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 266,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ml-auto > span > img",
+    "x": 266,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaignButton"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slide.slick-active > div > a",
+    "x": 370,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "nutrichoice's diet planning chatbot get a free, personalised diet plan from cele",
+    "href": "/campaign/personalized-diet-charts-by-nutri-choice"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 370,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > span > img.object-cover",
+    "x": 370,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-[100%].flex-col > div.flex.flex-col > h3.font-TankerComplete.uppercase",
+    "x": 402,
+    "y": 1929,
+    "w": 276,
+    "h": 72,
+    "level": 3,
+    "text": "nutrichoice's diet planning chatbot"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 626,
+    "y": 2102,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ml-auto > span > img",
+    "x": 626,
+    "y": 2102,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaignButton"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slide.slick-active > div > a",
+    "x": 730,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "britannia snackinc party-starter alert! we love helping you snack and now we’d l",
+    "href": "/campaign/britannia-snackinc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 730,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > span > img.object-cover",
+    "x": 730,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-[100%].flex-col > div.flex.flex-col > h3.font-TankerComplete.uppercase",
+    "x": 762,
+    "y": 1929,
+    "w": 276,
+    "h": 36,
+    "level": 3,
+    "text": "britannia snackinc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 986,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ml-auto > span > img",
+    "x": 986,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaignButton"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.slick-slide.slick-active > div > a",
+    "x": 1090,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "cheese it up! it’s not easy being really cheesy. but we tried, just for you! dis",
+    "href": "/campaign/cheese-it-up"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1090,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > span > img.object-cover",
+    "x": 1090,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-[100%].flex-col > div.flex.flex-col > h3.font-TankerComplete.uppercase",
+    "x": 1122,
+    "y": 1929,
+    "w": 276,
+    "h": 36,
+    "level": 3,
+    "text": "cheese it up!"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1346,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ml-auto > span > img",
+    "x": 1346,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaignButton"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.Intiavtes_brands-content__3DSBr > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 1376,
+    "y": 1884,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 589,
+    "y": 2274,
+    "w": 263,
+    "h": 273,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_heading-image__5Mvyt > span > img.object-cover",
+    "x": 589,
+    "y": 2274,
+    "w": 263,
+    "h": 273,
+    "text": "cookies",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_container__V2_qb > div.text-center.CulturePillars_heading-wrapper__D3PkB > p.CulturePillars_sub-heading__Hxc9C",
+    "x": 20,
+    "y": 2565,
+    "w": 1400,
+    "h": 30,
+    "text": "OUR EXCITING LIFE AT BRITANNIA"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_container__V2_qb > div.text-center.CulturePillars_heading-wrapper__D3PkB > h2.font-TankerComplete.uppercase",
+    "x": 20,
+    "y": 2617,
+    "w": 1400,
+    "h": 70,
+    "level": 2,
+    "text": "we make t i )ngs happen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-center.CulturePillars_heading-wrapper__D3PkB > h2.font-TankerComplete.uppercase > span",
+    "x": 505,
+    "y": 2619,
+    "w": 429,
+    "h": 62,
+    "text": "WE MAKE T )NGS HAPPEN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CulturePillars_container__V2_qb > div.text-center.CulturePillars_heading-wrapper__D3PkB > p.CulturePillars_description__yqwDg",
+    "x": 120,
+    "y": 2711,
+    "w": 1200,
+    "h": 129,
+    "text": "If there were a soundtrack for life, whenever something cool happens, the backgr"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 20,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 52,
+    "y": 3249,
+    "w": 78,
+    "h": 41,
+    "level": 3,
+    "text": "invi ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 89,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 378,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 378,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 410,
+    "y": 3249,
+    "w": 79,
+    "h": 41,
+    "level": 3,
+    "text": "igni ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 447,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 735,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 735,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 768,
+    "y": 3249,
+    "w": 87,
+    "h": 41,
+    "level": 3,
+    "text": "crea ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 813,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1093,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.aspect-square.md:aspect-auto > span > img.object-cover",
+    "x": 1093,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_card__CPZd3 > span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase",
+    "x": 1125,
+    "y": 3249,
+    "w": 110,
+    "h": 41,
+    "level": 3,
+    "text": "respec ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.Card_content__Pv6sZ > h3.font-TankerComplete.uppercase > span",
+    "x": 1194,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.text-center.NewsAndMedia_heading-wrapper__KRKWP > h2.font-TankerComplete.uppercase",
+    "x": 0,
+    "y": 3580,
+    "w": 1440,
+    "h": 68,
+    "level": 2,
+    "text": "britannia in the news"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-prev",
+    "x": 20,
+    "y": 3849,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > a.NewsCard_link-overlay__LKmOf",
+    "x": 48,
+    "y": 3692,
+    "w": 385,
+    "h": 403,
+    "text": "britannia bourbon & bombay sweet shop bring back bourbon chocolate modak",
+    "href": "/post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > span > img.object-cover.rounded-[25px_25px_0_0]",
+    "x": 48,
+    "y": 3692,
+    "w": 385,
+    "h": 195,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > h3.font-TankerComplete.uppercase",
+    "x": 66,
+    "y": 3899,
+    "w": 348,
+    "h": 67,
+    "level": 3,
+    "text": "britannia bourbon & bombay sweet shop bring back bourbon chocolate modak"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > p.NewsCard_copy__v7WR5",
+    "x": 66,
+    "y": 3975,
+    "w": 348,
+    "h": 63,
+    "text": "After winning over chocolate and mithai lovers last Ganesh Chaturthi, Britannia "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid.NewsCard_content__40Lh8 > div.flex.items-center > a.NewsCard_link__3E7xi",
+    "x": 66,
+    "y": 4046,
+    "w": 32,
+    "h": 30,
+    "text": "britannia bourbon & bombay sweet shop bring back bourbon chocolate modak",
+    "href": "/post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > div.flex.items-center > p.uppercase.mr-3",
+    "x": 333,
+    "y": 4053,
+    "w": 69,
+    "h": 17,
+    "text": "14-Sep-2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > a.NewsCard_link-overlay__LKmOf",
+    "x": 528,
+    "y": 3692,
+    "w": 385,
+    "h": 403,
+    "text": "culture, not code: britannia's puneet das on what really builds brand love",
+    "href": "/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > span > img.object-cover.rounded-[25px_25px_0_0]",
+    "x": 528,
+    "y": 3692,
+    "w": 385,
+    "h": 195,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > h3.font-TankerComplete.uppercase",
+    "x": 546,
+    "y": 3899,
+    "w": 348,
+    "h": 67,
+    "level": 3,
+    "text": "culture, not code: britannia's puneet das on what really builds brand love"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > p.NewsCard_copy__v7WR5",
+    "x": 546,
+    "y": 3975,
+    "w": 348,
+    "h": 63,
+    "text": "At the Pitch CMO Summit 2026, the Britannia CMO emphasised that technology may e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid.NewsCard_content__40Lh8 > div.flex.items-center > a.NewsCard_link__3E7xi",
+    "x": 546,
+    "y": 4046,
+    "w": 32,
+    "h": 30,
+    "text": "culture, not code: britannia's puneet das on what really builds brand love",
+    "href": "/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > div.flex.items-center > p.uppercase.mr-3",
+    "x": 811,
+    "y": 4053,
+    "w": 71,
+    "h": 17,
+    "text": "09-Sep-2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > a.NewsCard_link-overlay__LKmOf",
+    "x": 1008,
+    "y": 3692,
+    "w": 385,
+    "h": 403,
+    "text": "britannia milk bikis explores tamil nadu’s ‘poo potta’ biscuit ritual",
+    "href": "/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > span > img.object-cover.rounded-[25px_25px_0_0]",
+    "x": 1008,
+    "y": 3692,
+    "w": 385,
+    "h": 195,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > h3.font-TankerComplete.uppercase",
+    "x": 1026,
+    "y": 3899,
+    "w": 348,
+    "h": 67,
+    "level": 3,
+    "text": "britannia milk bikis explores tamil nadu’s ‘poo potta’ biscuit ritual"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > p.NewsCard_copy__v7WR5",
+    "x": 1026,
+    "y": 3975,
+    "w": 348,
+    "h": 63,
+    "text": "The ritual has led consumers to call it ‘Poo Potta Border Biscuit’. Talented’s c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid.NewsCard_content__40Lh8 > div.flex.items-center > a.NewsCard_link__3E7xi",
+    "x": 1026,
+    "y": 4046,
+    "w": 32,
+    "h": 30,
+    "text": "britannia milk bikis explores tamil nadu’s ‘poo potta’ biscuit ritual",
+    "href": "/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.flex.items-center > div.flex.items-center > p.uppercase.mr-3",
+    "x": 1291,
+    "y": 4053,
+    "w": 71,
+    "h": 17,
+    "text": "09-Sep-2026"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.slick-slider.CarouselSlick_carousel__CZnDi > button.slick-arrow.slick-next",
+    "x": 1376,
+    "y": 3849,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.NewsAndMedia_news-and-media__IPcim > div.text-center.mt-8 > a.uppercase.Cta_cta__rlphv",
+    "x": 542,
+    "y": 4195,
+    "w": 355,
+    "h": 70,
+    "text": "view all news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 590,
+    "y": 4321,
+    "w": 260,
+    "h": 205,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-illus-image__HgGKq > span > img",
+    "x": 590,
+    "y": 4321,
+    "w": 260,
+    "h": 205,
+    "text": "",
+    "file": "image"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 1222,
+    "y": 4426,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1222,
+    "y": 4426,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 1222,
+    "y": 4426,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 4536,
+    "w": 87,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4584,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4632,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4680,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4728,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4776,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 4824,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 418,
+    "y": 4536,
+    "w": 121,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 418,
+    "y": 4584,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 418,
+    "y": 4632,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 418,
+    "y": 4680,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 418,
+    "y": 4728,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 418,
+    "y": 4776,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 690,
+    "y": 4536,
+    "w": 159,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 690,
+    "y": 4584,
+    "w": 159,
+    "h": 24,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 690,
+    "y": 4632,
+    "w": 146,
+    "h": 24,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 690,
+    "y": 4680,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 690,
+    "y": 4728,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 690,
+    "y": 4776,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 690,
+    "y": 4824,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 690,
+    "y": 4872,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 1001,
+    "y": 4536,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 1001,
+    "y": 4576,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 1001,
+    "y": 4619,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 1001,
+    "y": 4684,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 1001,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1001,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 1001,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 1055,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1055,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 1055,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 1110,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1110,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 1110,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 1164,
+    "y": 4732,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1164,
+    "y": 4732,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 1164,
+    "y": 4732,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 1220,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 1220,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 1220,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 40,
+    "y": 4972,
+    "w": 381,
+    "h": 21,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 986,
+    "y": 4975,
+    "w": 77,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1088,
+    "y": 4975,
+    "w": 90,
+    "h": 14,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1201,
+    "y": 4975,
+    "w": 86,
+    "h": 14,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1312,
+    "y": 4975,
+    "w": 88,
+    "h": 14,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 3,
+    "controlHidden": 3,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 88,
+    "textNodes": 138,
+    "controls": 115,
+    "total": 6
+   },
+   "groups": [
+    {
+     "kind": "CONTROL HIDDEN",
+     "advisory": false,
+     "n": 3,
+     "clipper": "section.relative.h-auto",
+     "path": "div.slick-slider.CarouselSlick_carousel__CZnDi > ul.slick-dots > li > button",
+     "text": "1",
+     "cutMin": 12,
+     "cutMax": 12
+    },
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 3,
+     "clipper": "p.NewsCard_copy__v7WR5",
+     "path": "div > div.NewsCard_news-card__CteZF.NewsAndMedia_news-card-item__ZOhK6 > div.grid.NewsCard_content__40Lh8 > p.NewsCard_copy__v7WR5",
+     "text": "after winning over chocolate and mithai lovers last ganesh c",
+     "cutMin": 15,
+     "cutMax": 15
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/",
+  "at": "2026-11-27T18:02:16.448Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5012,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.hdr-bar > div.hdr-logo > a",
+    "x": 28,
+    "y": 23,
+    "w": 160,
+    "h": 53,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 28,
+    "y": 23,
+    "w": 160,
+    "h": 53,
+    "text": "britannia",
+    "file": "media_1a24ac90f9c29ab2c2728129121e33dc29"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item > a.hdr-nav-link",
+    "x": 298,
+    "y": 0,
+    "w": 69,
+    "h": 100,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item.has-mega > button.hdr-nav-link",
+    "x": 367,
+    "y": 0,
+    "w": 99,
+    "h": 100,
+    "text": "products"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item.has-mega > button.hdr-nav-link",
+    "x": 367,
+    "y": 0,
+    "w": 99,
+    "h": 100,
+    "label": "trigger",
+    "value": "products",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item > a.hdr-nav-link",
+    "x": 466,
+    "y": 0,
+    "w": 74,
+    "h": 100,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item > a.hdr-nav-link",
+    "x": 540,
+    "y": 0,
+    "w": 182,
+    "h": 100,
+    "text": "investor relations",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item > a.hdr-nav-link",
+    "x": 722,
+    "y": 0,
+    "w": 90,
+    "h": 100,
+    "text": "wisebite",
+    "href": "/wisebite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item > a.hdr-nav-link",
+    "x": 813,
+    "y": 0,
+    "w": 87,
+    "h": 100,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item > a.hdr-nav-link",
+    "x": 900,
+    "y": 0,
+    "w": 131,
+    "h": 100,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-nav > li.hdr-nav-item > a.hdr-nav-link",
+    "x": 1031,
+    "y": 0,
+    "w": 88,
+    "h": 100,
+    "text": "contact",
+    "href": "/contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-tools > li.hdr-tools-search > button.js-search-toggle",
+    "x": 1238,
+    "y": 43,
+    "w": 15,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-tools > li.hdr-tools-search > button.js-search-toggle",
+    "x": 1238,
+    "y": 43,
+    "w": 15,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-tools > li.hdr-tools-global > a",
+    "x": 1272,
+    "y": 34,
+    "w": 32,
+    "h": 32,
+    "text": "global icon",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-global-icon > img",
+    "x": 1272,
+    "y": 34,
+    "w": 32,
+    "h": 32,
+    "text": "global icon",
+    "file": "global-icon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > div.hdr-shop > a",
+    "x": 1339,
+    "y": 25,
+    "w": 101,
+    "h": 45,
+    "text": "shop now",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero.block > div.home-hero-carousel > button.home-hero-arrow.home-hero-arrow-prev",
+    "x": 20,
+    "y": 420,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-desktop > picture > img",
+    "x": 0,
+    "y": 100,
+    "w": 1440,
+    "h": 800,
+    "text": "sustainable",
+    "file": "media_1c69c7f4f80b0ecf3f9d01820f0751359a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-title > h1#sustainable",
+    "x": 86,
+    "y": 315,
+    "w": 192,
+    "h": 39,
+    "level": 1,
+    "text": "sustainable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-text > p",
+    "x": 86,
+    "y": 410,
+    "w": 467,
+    "h": 56,
+    "text": "We care for and we share"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-slide > div.home-hero-caption > div.home-hero-cta",
+    "x": 86,
+    "y": 514,
+    "w": 146,
+    "h": 52,
+    "text": "know more"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-desktop > picture > img",
+    "x": 0,
+    "y": 100,
+    "w": 1440,
+    "h": 800,
+    "text": "wholesome",
+    "file": "media_15708933e1dfdb60acdb07c274a0caada3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-title > h2#wholesome",
+    "x": 86,
+    "y": 315,
+    "w": 183,
+    "h": 39,
+    "level": 2,
+    "text": "wholesome"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-caption > div.home-hero-text > p",
+    "x": 86,
+    "y": 410,
+    "w": 467,
+    "h": 56,
+    "text": "Every recipe is designed to make your and"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero-slide.is-active > div.home-hero-caption > div.home-hero-cta",
+    "x": 86,
+    "y": 514,
+    "w": 146,
+    "h": 52,
+    "text": "know more"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.home-hero.block > div.home-hero-carousel > button.home-hero-arrow.home-hero-arrow-next",
+    "x": 1376,
+    "y": 420,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.home-hero-dots > li > button",
+    "x": 692,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "1"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.home-hero-dots > li.is-active > button",
+    "x": 714,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "2"
+   },
+   {
+    "kind": "button",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.home-hero-dots > li > button",
+    "x": 736,
+    "y": 936,
+    "w": 12,
+    "h": 12,
+    "text": "3"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-sec-head > div.brands-eyebrow > p",
+    "x": 0,
+    "y": 980,
+    "w": 1440,
+    "h": 30,
+    "text": "EXCITING GOODNESS IN EVERY BITE"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-sec-head > div.brands-title > h2#our-brands",
+    "x": 0,
+    "y": 1032,
+    "w": 1440,
+    "h": 68,
+    "level": 2,
+    "text": "our brands"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > div.brands-cat.is-active",
+    "x": 238,
+    "y": 1124,
+    "w": 128,
+    "h": 53,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > div.brands-cat",
+    "x": 376,
+    "y": 1124,
+    "w": 102,
+    "h": 53,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > div.brands-cat",
+    "x": 488,
+    "y": 1124,
+    "w": 138,
+    "h": 53,
+    "text": "snacking"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > div.brands-cat",
+    "x": 636,
+    "y": 1124,
+    "w": 109,
+    "h": 53,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > div.brands-cat",
+    "x": 754,
+    "y": 1124,
+    "w": 99,
+    "h": 53,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > div.brands-cat",
+    "x": 863,
+    "y": 1124,
+    "w": 120,
+    "h": 53,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-filter > div.brands-cat",
+    "x": 993,
+    "y": 1124,
+    "w": 199,
+    "h": 53,
+    "text": "nutritious bars"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-carousel > button.brands-arrow.brands-arrow-prev",
+    "x": 20,
+    "y": 1307,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-slide > div.brand-card > a",
+    "x": 36,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "50-50 sweet and salty biscuits classic snack crackers",
+    "href": "/product/50-50"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brand-card-media > picture > img",
+    "x": 46,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "50-50 sweet and salty biscuits classic snack crackers",
+    "file": "media_1b49a11f5019d006dbbf054ae876083dcb"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-slide > div.brand-card > a",
+    "x": 324,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "jim jam pops cream filled fun biscuits for kids",
+    "href": "/product/jim-jam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brand-card-media > picture > img",
+    "x": 334,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "jim jam pops cream filled fun biscuits for kids",
+    "file": "media_1b4fd91402027be284817506289c891775"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-slide > div.brand-card > a",
+    "x": 612,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "bourbon biscuits rich chocolate cream sandwich cookies",
+    "href": "/product/bourbon"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brand-card-media > picture > img",
+    "x": 622,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "bourbon biscuits rich chocolate cream sandwich cookies",
+    "file": "media_12812a70752c3b5ca90d65bb4999ddd3e2"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-slide > div.brand-card > a",
+    "x": 900,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "treat orange crème biscuits fruity cream filled cookies",
+    "href": "/product/treat"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brand-card-media > picture > img",
+    "x": 910,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "treat orange crème biscuits fruity cream filled cookies",
+    "file": "media_1c54b8f1541c8fa4fe646bfb512d6f12e9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-slide > div.brand-card > a",
+    "x": 1188,
+    "y": 1221,
+    "w": 216,
+    "h": 216,
+    "text": "britannia little hearts biscuits heart-shaped buttery snack cookies",
+    "href": "/product/little-hearts"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brand-card-media > picture > img",
+    "x": 1198,
+    "y": 1231,
+    "w": 196,
+    "h": 196,
+    "text": "britannia little hearts biscuits heart-shaped buttery snack ",
+    "file": "media_15e37dd593f83ba79ad5697c06fd7e3ac7"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.brands-content > div.brands-carousel > button.brands-arrow.brands-arrow-next",
+    "x": 1376,
+    "y": 1307,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-sec-head > div.initiatives-title > h2#initiatives",
+    "x": 0,
+    "y": 1597,
+    "w": 1440,
+    "h": 68,
+    "level": 2,
+    "text": "initiatives"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-content > div.initiatives-carousel > button.initiatives-arrow.initiatives-arrow-prev",
+    "x": 20,
+    "y": 1884,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-track > div.initiatives-slide > a.campaign-card",
+    "x": 10,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "nutriplus get fit and get rewarded for it. only with the nutriplus app by britan",
+    "href": "/campaign/nutri-plus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-frame > picture > img",
+    "x": 10,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "media_1b91601435dbc68b4858d4cd310d6adc8b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-text > div.campaign-card-title > h3#nutriplus",
+    "x": 42,
+    "y": 1929,
+    "w": 276,
+    "h": 36,
+    "level": 3,
+    "text": "nutriplus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-foot > div.campaign-card-go > img",
+    "x": 266,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaign-button"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-track > div.initiatives-slide > a.campaign-card",
+    "x": 370,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "nutrichoice's diet planning chatbot get a free, personalised diet plan from cele",
+    "href": "/campaign/personalized-diet-charts-by-nutri-choice"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-frame > picture > img",
+    "x": 370,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "media_12f7667bfbd70a09ff82c3108873aa2364"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-text > div.campaign-card-title > h3#nutrichoices-diet-planning-chatbot",
+    "x": 402,
+    "y": 1929,
+    "w": 276,
+    "h": 72,
+    "level": 3,
+    "text": "nutrichoice's diet planning chatbot"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-foot > div.campaign-card-go > img",
+    "x": 626,
+    "y": 2102,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaign-button"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-track > div.initiatives-slide > a.campaign-card",
+    "x": 730,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "britannia snackinc party-starter alert! we love helping you snack and now we’d l",
+    "href": "/campaign/britannia-snackinc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-frame > picture > img",
+    "x": 730,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "media_18e82d97ced8d29ffe545e351d5d91cd97"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-text > div.campaign-card-title > h3#britannia-snackinc",
+    "x": 762,
+    "y": 1929,
+    "w": 276,
+    "h": 36,
+    "level": 3,
+    "text": "britannia snackinc"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-foot > div.campaign-card-go > img",
+    "x": 986,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaign-button"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-track > div.initiatives-slide > a.campaign-card",
+    "x": 1090,
+    "y": 1688,
+    "w": 340,
+    "h": 490,
+    "text": "cheese it up! it’s not easy being really cheesy. but we tried, just for you! dis",
+    "href": "/campaign/cheese-it-up"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-frame > picture > img",
+    "x": 1090,
+    "y": 1688,
+    "w": 340,
+    "h": 209,
+    "text": "",
+    "file": "media_11c993e534ccf57bd0842574a0e5bff12f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-text > div.campaign-card-title > h3#cheese-it-up",
+    "x": 1122,
+    "y": 1929,
+    "w": 276,
+    "h": 36,
+    "level": 3,
+    "text": "cheese it up!"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.campaign-card-foot > div.campaign-card-go > img",
+    "x": 1346,
+    "y": 2098,
+    "w": 40,
+    "h": 40,
+    "text": "back to top",
+    "file": "campaign-button"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.initiatives-content > div.initiatives-carousel > button.initiatives-arrow.initiatives-arrow-next",
+    "x": 1376,
+    "y": 1884,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-cookie > picture > img",
+    "x": 589,
+    "y": 2274,
+    "w": 263,
+    "h": 273,
+    "text": "cookies",
+    "file": "media_15f972ce0383cce7ff2b9e4d53bda1da11"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-head > div.pillars-eyebrow > p",
+    "x": 20,
+    "y": 2565,
+    "w": 1400,
+    "h": 30,
+    "text": "OUR EXCITING LIFE AT BRITANNIA"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-head > div.pillars-title > h2#we-make-tings-happen",
+    "x": 20,
+    "y": 2617,
+    "w": 1400,
+    "h": 70,
+    "level": 2,
+    "text": "we make t i )ngs happen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-title > h2#we-make-tings-happen > span",
+    "x": 505,
+    "y": 2619,
+    "w": 429,
+    "h": 62,
+    "text": "WE MAKE T )NGS HAPPEN"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillars-head > div.pillars-desc > p",
+    "x": 120,
+    "y": 2711,
+    "w": 1200,
+    "h": 129,
+    "text": "If there were a soundtrack for life, whenever something cool happens, the backgr"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 20,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "media_1ffc338a0f12c4cc649262947c963bb545"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#inviting",
+    "x": 52,
+    "y": 3249,
+    "w": 78,
+    "h": 41,
+    "level": 3,
+    "text": "invi ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#inviting > strong",
+    "x": 89,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 378,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "media_1e0b522fedf7653d836a9dc1abe72cdfa3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#igniting",
+    "x": 410,
+    "y": 3249,
+    "w": 79,
+    "h": 41,
+    "level": 3,
+    "text": "igni ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#igniting > strong",
+    "x": 447,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 735,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "media_18f7483986b2ef329c0aea46499a3f89c8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#creating",
+    "x": 768,
+    "y": 3249,
+    "w": 87,
+    "h": 41,
+    "level": 3,
+    "text": "crea ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#creating > strong",
+    "x": 813,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-img > picture > img",
+    "x": 1093,
+    "y": 2883,
+    "w": 327,
+    "h": 431,
+    "text": "",
+    "file": "media_1fa13258f93876f0731b74458c4242b4ad"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-body > div.pillar-title > h3#respecting",
+    "x": 1125,
+    "y": 3249,
+    "w": 110,
+    "h": 41,
+    "level": 3,
+    "text": "respec ting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.pillar-title > h3#respecting > strong",
+    "x": 1194,
+    "y": 3252,
+    "w": 42,
+    "h": 33,
+    "text": "TING"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-head > div.news-carousel-title > h2#britannia-in-the-news",
+    "x": 0,
+    "y": 3580,
+    "w": 1440,
+    "h": 68,
+    "level": 2,
+    "text": "britannia in the news"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel.block > div.news-carousel-carousel > button.news-carousel-arrow.news-carousel-arrow-prev",
+    "x": 20,
+    "y": 3849,
+    "w": 44,
+    "h": 44,
+    "text": "previous slide"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-slide > article.news-card > a.news-card-overlay",
+    "x": -289,
+    "y": 3692,
+    "w": 385,
+    "h": 403,
+    "text": "britannia treat croissant & havmor blockbuster team up for ice cream sandwich",
+    "href": "/news/mktg/britannia-treat-croissant-havmor-blockbuster-team-up-for-ice-cream-sandwich-12575446"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-img > picture > img",
+    "x": -289,
+    "y": 3692,
+    "w": 385,
+    "h": 195,
+    "text": "",
+    "file": "media_1ade17fbc657af550563789e114b68ce5f"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-title > h3#britannia-treat-croissant--havmor-blockbuster-team-up-for-ice-cream-sandwich",
+    "x": -270,
+    "y": 3902,
+    "w": 291,
+    "h": 90,
+    "level": 3,
+    "text": "britannia treat croissant & havmor blockbuster team up for ice cream sandwich"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-copy > p",
+    "x": -270,
+    "y": 3975,
+    "w": 348,
+    "h": 84,
+    "text": "The collaboration builds on the trending croissant-and-ice-cream pairing, with a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-details > div.news-card-date > p",
+    "x": -4,
+    "y": 4053,
+    "w": 71,
+    "h": 17,
+    "text": "25-Sep-2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-slide > article.news-card > a.news-card-overlay",
+    "x": 191,
+    "y": 3692,
+    "w": 385,
+    "h": 403,
+    "text": "from the planner to the foodie, 7 road trip personalities & their snack matches!",
+    "href": "/india/food/from-the-planner-to-the-foodie-road-trip-personalities-their-snack-matches/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-img > picture > img",
+    "x": 191,
+    "y": 3692,
+    "w": 385,
+    "h": 195,
+    "text": "",
+    "file": "media_116371552584355e3b83fca7e453aaf0f4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-title > h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+    "x": 210,
+    "y": 3902,
+    "w": 342,
+    "h": 57,
+    "level": 3,
+    "text": "from the planner to the foodie, 7 road trip personalities & their snack matches!"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-copy > p",
+    "x": 210,
+    "y": 3975,
+    "w": 348,
+    "h": 84,
+    "text": "Every friend group has its own road-trip personalities, from the planner to the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-details > a.news-card-link",
+    "x": 210,
+    "y": 4046,
+    "w": 32,
+    "h": 30,
+    "text": "read more about from the planner to the foodie, 7 road trip personalities & thei",
+    "href": "/india/food/from-the-planner-to-the-foodie-road-trip-personalities-their-snack-matches/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-details > div.news-card-date > p",
+    "x": 476,
+    "y": 4053,
+    "w": 70,
+    "h": 17,
+    "text": "22-Sep-2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-slide > article.news-card > a.news-card-overlay",
+    "x": 671,
+    "y": 3692,
+    "w": 385,
+    "h": 403,
+    "text": "ganeshotsav 2026: chocolate lovers can indulge in this unique version of the cla",
+    "href": "/mumbai-guide/things-to-do/article/ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak-at-bombay-sweet-shop-23651167"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-img > picture > img",
+    "x": 671,
+    "y": 3692,
+    "w": 385,
+    "h": 195,
+    "text": "",
+    "file": "media_16b3a1b5824b7c39ac4021de9900af87c2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+    "x": 690,
+    "y": 3902,
+    "w": 324,
+    "h": 90,
+    "level": 3,
+    "text": "ganeshotsav 2026: chocolate lovers can indulge in this unique version of the classic modak"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-copy > p",
+    "x": 690,
+    "y": 3975,
+    "w": 348,
+    "h": 63,
+    "text": "During this indulgence, we relished the soft, fudgy interior that had the distin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-details > a.news-card-link",
+    "x": 690,
+    "y": 4046,
+    "w": 32,
+    "h": 30,
+    "text": "read more about ganeshotsav 2026: chocolate lovers can indulge in this unique ve",
+    "href": "/mumbai-guide/things-to-do/article/ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak-at-bombay-sweet-shop-23651167"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-details > div.news-card-date > p",
+    "x": 956,
+    "y": 4053,
+    "w": 70,
+    "h": 17,
+    "text": "22-Sep-2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-slide > article.news-card > a.news-card-overlay",
+    "x": 1151,
+    "y": 3692,
+    "w": 385,
+    "h": 403,
+    "text": "britannia treat croissant and havmor blockbuster come together",
+    "href": "/industry-briefing-news/britannia-treat-croissant-and-havmor-blockbuster-come-together-158437.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-img > picture > img",
+    "x": 1151,
+    "y": 3692,
+    "w": 385,
+    "h": 195,
+    "text": "",
+    "file": "media_10ee54253b549392db5dc29b6b44a588cf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-title > h3#britannia-treat-croissant-and-havmor-blockbuster-come-together",
+    "x": 1170,
+    "y": 3902,
+    "w": 306,
+    "h": 57,
+    "level": 3,
+    "text": "britannia treat croissant and havmor blockbuster come together"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-copy > p",
+    "x": 1170,
+    "y": 3975,
+    "w": 348,
+    "h": 84,
+    "text": "The limited-period collaboration brings the Croissant Blockbuster ice cream sand"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-content > div.news-card-details > a.news-card-link",
+    "x": 1170,
+    "y": 4046,
+    "w": 32,
+    "h": 30,
+    "text": "read more about britannia treat croissant and havmor blockbuster come together",
+    "href": "/industry-briefing-news/britannia-treat-croissant-and-havmor-blockbuster-come-together-158437.html"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-card-details > div.news-card-date > p",
+    "x": 1438,
+    "y": 4053,
+    "w": 68,
+    "h": 17,
+    "text": "21-Sep-2026"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel.block > div.news-carousel-carousel > button.news-carousel-arrow.news-carousel-arrow-next",
+    "x": 1376,
+    "y": 3849,
+    "w": 44,
+    "h": 44,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.news-carousel-cta > p.button-wrapper > a.button.primary",
+    "x": 542,
+    "y": 4195,
+    "w": 355,
+    "h": 70,
+    "text": "view all news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-illus > img",
+    "x": 590,
+    "y": 4325,
+    "w": 260,
+    "h": 204,
+    "text": "",
+    "file": "little-heart-duo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 1222,
+    "y": 4426,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 1222,
+    "y": 4426,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 4536,
+    "w": 87,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4584,
+    "w": 87,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4632,
+    "w": 87,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4680,
+    "w": 87,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4728,
+    "w": 87,
+    "h": 24,
+    "text": "rusk",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4776,
+    "w": 87,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 4824,
+    "w": 87,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 418,
+    "y": 4536,
+    "w": 121,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 418,
+    "y": 4584,
+    "w": 121,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 418,
+    "y": 4632,
+    "w": 121,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 418,
+    "y": 4680,
+    "w": 121,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 418,
+    "y": 4728,
+    "w": 121,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 418,
+    "y": 4776,
+    "w": 121,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 691,
+    "y": 4536,
+    "w": 159,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 691,
+    "y": 4584,
+    "w": 159,
+    "h": 24,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 691,
+    "y": 4632,
+    "w": 159,
+    "h": 24,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 691,
+    "y": 4680,
+    "w": 159,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 691,
+    "y": 4728,
+    "w": 159,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 691,
+    "y": 4776,
+    "w": 159,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 691,
+    "y": 4824,
+    "w": 159,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 691,
+    "y": 4872,
+    "w": 159,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 1002,
+    "y": 4536,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 1002,
+    "y": 4576,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 1002,
+    "y": 4619,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 1002,
+    "y": 4684,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 1002,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 1002,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 1056,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 1056,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 1111,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 1111,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 1165,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 1165,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 1220,
+    "y": 4732,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 1220,
+    "y": 4732,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 40,
+    "y": 4972,
+    "w": 381,
+    "h": 21,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 986,
+    "y": 4975,
+    "w": 77,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1088,
+    "y": 4975,
+    "w": 90,
+    "h": 14,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1201,
+    "y": 4975,
+    "w": 86,
+    "h": 14,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1312,
+    "y": 4975,
+    "w": 88,
+    "h": 14,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 2,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 3,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 38,
+    "textNodes": 128,
+    "controls": 98,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 2,
+     "clipper": "div.news-card-copy",
+     "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+     "text": "every friend group has its own road-trip personalities, from",
+     "cutMin": 15,
+     "cutMax": 15
+    },
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "n": 3,
+     "clipper": "div.home-hero.block",
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+     "text": "1",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.news-card-title",
+     "path": "article.news-card > div.news-card-content > div.news-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+     "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+     "text": "1",
+     "clipper": "div.home-hero.block",
+     "rect": {
+      "l": 692,
+      "t": 936,
+      "r": 704,
+      "b": 948,
+      "w": 12,
+      "h": 12
+     },
+     "clip": {
+      "l": 0,
+      "t": 100,
+      "r": 1440,
+      "b": 900,
+      "w": 1440,
+      "h": 800
+     }
+    },
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li.is-active > button",
+     "text": "2",
+     "clipper": "div.home-hero.block",
+     "rect": {
+      "l": 714,
+      "t": 936,
+      "r": 726,
+      "b": 948,
+      "w": 12,
+      "h": 12
+     },
+     "clip": {
+      "l": 0,
+      "t": 100,
+      "r": 1440,
+      "b": 900,
+      "w": 1440,
+      "h": 800
+     }
+    },
+    {
+     "kind": "CONTROL COLLAPSED",
+     "advisory": true,
+     "path": "div.home-hero-carousel > ul.home-hero-dots > li > button",
+     "text": "3",
+     "clipper": "div.home-hero.block",
+     "rect": {
+      "l": 736,
+      "t": 936,
+      "r": 748,
+      "b": 948,
+      "w": 12,
+      "h": 12
+     },
+     "clip": {
+      "l": 0,
+      "t": 100,
+      "r": 1440,
+      "b": 900,
+      "w": 1440,
+      "h": 800
+     }
+    },
+    {
+     "kind": "TEXT HIDDEN",
+     "hiddenLines": 1,
+     "cut": 15,
+     "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+     "text": "every friend group has its own road-trip personalities, from",
+     "clipper": "div.news-card-copy",
+     "rect": {
+      "l": 66,
+      "t": 3978,
+      "r": 341,
+      "b": 3993,
+      "w": 275,
+      "h": 15
+     },
+     "clip": {
+      "l": 66,
+      "t": 3975,
+      "r": 414,
+      "b": 4038,
+      "w": 348,
+      "h": 63
+     },
+     "lines": 4
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "article.news-card > div.news-card-content > div.news-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+     "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+     "clipper": "div.news-card-title",
+     "rect": {
+      "l": 546,
+      "t": 3902,
+      "r": 870,
+      "b": 3927,
+      "w": 324,
+      "h": 25
+     },
+     "clip": {
+      "l": 546,
+      "t": 3899,
+      "r": 894,
+      "b": 3966,
+      "w": 348,
+      "h": 67
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT HIDDEN",
+     "hiddenLines": 1,
+     "cut": 15,
+     "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+     "text": "the limited-period collaboration brings the croissant blockb",
+     "clipper": "div.news-card-copy",
+     "rect": {
+      "l": 1026,
+      "t": 3978,
+      "r": 1322,
+      "b": 3993,
+      "w": 296,
+      "h": 15
+     },
+     "clip": {
+      "l": 1026,
+      "t": 3975,
+      "r": 1374,
+      "b": 4038,
+      "w": 348,
+      "h": 63
+     },
+     "lines": 4
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 3,
+    "text": 3,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING HEADING",
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "our brands",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 9,
+    "text": 0,
+    "image": 10
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 0,
+    "button": 9,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING LINK",
+    "MISSING LINK",
+    "MISSING LINK",
+    "MISSING LINK",
+    "MISSING LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "initiatives",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 2,
+    "text": 0,
+    "image": 8
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "nutriplus",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "nutrichoice's diet planning chatbot",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "britannia snackinc",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "cheese it up!",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 10
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 7,
+   "heading": "we make t i )ngs happen",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 8
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 8,
+   "heading": "invi ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "igni ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "crea ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "respec ting",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "britannia in the news",
+   "variable": false,
+   "origin": {
+    "link": 7,
+    "button": 2,
+    "text": 6,
+    "image": 3
+   },
+   "eds": {
+    "link": 7,
+    "linkHidden": 1,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 2,
+    "image": 3,
+    "imageHidden": 1
+   },
+   "findings": [
+    "MISSING LINK",
+    "MISSING LINK",
+    "MISSING LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h2 \"exciting\" (origin y 307) has no served heading",
+   "band": 0,
+   "text": "exciting"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h3 \"britannia bourbon & bombay sweet shop bring back bourbon chocolate modak\" (origin y 3899) has no served heading",
+   "band": 13,
+   "text": "britannia bourbon & bombay sweet shop bring back bourbon chocolate modak"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h3 \"culture, not code: britannia's puneet das on what really builds brand love\" (origin y 3899) has no served heading",
+   "band": 14,
+   "text": "culture, not code: britannia's puneet das on what really builds brand love"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h3 \"britannia milk bikis explores tamil nadu’s ‘poo potta’ biscuit ritual\" (origin y 3899) has no served heading",
+   "band": 15,
+   "text": "britannia milk bikis explores tamil nadu’s ‘poo potta’ biscuit ritual"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"jim jam\" → /product/jim-jam in band \"our brands\" (origin y 1221) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "jim jam",
+   "href": "/product/jim-jam"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"britannia bourbon\" → /product/bourbon in band \"our brands\" (origin y 1221) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "britannia bourbon",
+   "href": "/product/bourbon"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"treat\" → /product/treat in band \"our brands\" (origin y 1221) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "treat",
+   "href": "/product/treat"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"little hearts\" → /product/little-hearts in band \"our brands\" (origin y 1221) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "little hearts",
+   "href": "/product/little-hearts"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"pure magic\" → /product/pure-magic in band \"our brands\" (origin y 1221) not on the served page",
+   "band": 1,
+   "n": 1,
+   "text": "pure magic",
+   "href": "/product/pure-magic"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "×2 \"britannia bourbon & bombay sweet shop bring back bourbon chocolate modak\" → /post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak in band \"britannia in the news\" (origin y 3692) not on the served page",
+   "band": 12,
+   "n": 2,
+   "text": "britannia bourbon & bombay sweet shop bring back bourbon chocolate modak",
+   "href": "/post/20531/britannia-bourbon-bombay-sweet-shop-bring-back-bourbon-chocolate-modak"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "×2 \"culture, not code: britannia's puneet das on what really builds brand love\" → /pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html in band \"britannia in the news\" (origin y 3692) not on the served page",
+   "band": 12,
+   "n": 2,
+   "text": "culture, not code: britannia's puneet das on what really builds brand love",
+   "href": "/pitch-feature/culture-not-code-britannias-puneet-das-on-what-really-builds-brand-love-40728.html"
+  },
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "×2 \"britannia milk bikis explores tamil nadu’s ‘poo potta’ biscuit ritual\" → /news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732 in band \"britannia in the news\" (origin y 3692) not on the served page",
+   "band": 12,
+   "n": 2,
+   "text": "britannia milk bikis explores tamil nadu’s ‘poo potta’ biscuit ritual",
+   "href": "/news/advertising/britannia-milk-bikis-explores-tamil-nadus-poo-potta-biscuit-ritual-12510732"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"sustainable\" (y 315) has no origin heading",
+   "text": "sustainable"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"wholesome\" (y 315) has no origin heading",
+   "text": "wholesome"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"from the planner to the foodie, 7 road trip personalities & their snack matches!\" (y 3902) has no origin heading",
+   "text": "from the planner to the foodie, 7 road trip personalities & their snack matches!"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"ganeshotsav 2026: chocolate lovers can indulge in this unique version of the classic modak\" (y 3902) has no origin heading",
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this unique version of the classic modak"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"britannia treat croissant and havmor blockbuster come together\" (y 3902) has no origin heading",
+   "text": "britannia treat croissant and havmor blockbuster come together"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×2 \"know more\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 2,
+   "text": "know more"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"50-50 sweet and salty biscuits classic snack crackers\" served in band \"our brands\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "50-50 sweet and salty biscuits classic snack crackers"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"jim jam pops cream filled fun biscuits for kids\" served in band \"our brands\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "jim jam pops cream filled fun biscuits for kids"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"bourbon biscuits rich chocolate cream sandwich cookies\" served in band \"our brands\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "bourbon biscuits rich chocolate cream sandwich cookies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"treat orange crème biscuits fruity cream filled cookies\" served in band \"our brands\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "treat orange crème biscuits fruity cream filled cookies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"britannia little hearts biscuits heart-shaped buttery snack cookies\" served in band \"our brands\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "britannia little hearts biscuits heart-shaped buttery snack cookies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"our brands\": 10 origin → 5 served visible",
+   "band": 1,
+   "origin": 10,
+   "eds": 5,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"initiatives\": 8 origin → 4 served visible",
+   "band": 2,
+   "origin": 8,
+   "eds": 4,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"cheese it up!\": 10 origin → 5 served visible",
+   "band": 6,
+   "origin": 10,
+   "eds": 5,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"we make t i )ngs happen\": 8 origin → 4 served visible",
+   "band": 7,
+   "origin": 8,
+   "eds": 4,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"from the planner to the foodie, 7 road trip personalities & their snack matches!\" served in band \"britannia in the news\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "from the planner to the foodie, 7 road trip personalities & their snack matches!"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"read more about from the planner to the foodie, 7 road trip personalities & thei\" served in band \"britannia in the news\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "read more about from the planner to the foodie, 7 road trip personalities & thei"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"ganeshotsav 2026: chocolate lovers can indulge in this unique version of the cla\" served in band \"britannia in the news\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this unique version of the cla"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"read more about ganeshotsav 2026: chocolate lovers can indulge in this unique ve\" served in band \"britannia in the news\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "read more about ganeshotsav 2026: chocolate lovers can indulge in this unique ve"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"britannia treat croissant and havmor blockbuster come together\" served in band \"britannia in the news\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "britannia treat croissant and havmor blockbuster come together"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"read more about britannia treat croissant and havmor blockbuster come together\" served in band \"britannia in the news\", no origin link or button",
+   "band": 12,
+   "n": 1,
+   "text": "read more about britannia treat croissant and havmor blockbuster come together"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 4,
+  "hiddenHeadings": 0,
+  "extraHeadings": 5,
+  "missingLinks": 11,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 13,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 4,
+  "findings": 33,
+  "structural": 12,
+  "missing": 15,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 307,
+    "y": 42,
+    "w": 51,
+    "h": 15
+   },
+   {
+    "x": 376,
+    "y": 42,
+    "w": 81,
+    "h": 15
+   },
+   {
+    "x": 475,
+    "y": 42,
+    "w": 56,
+    "h": 15
+   },
+   {
+    "x": 549,
+    "y": 42,
+    "w": 164,
+    "h": 15
+   },
+   {
+    "x": 731,
+    "y": 42,
+    "w": 72,
+    "h": 15
+   },
+   {
+    "x": 822,
+    "y": 42,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 909,
+    "y": 42,
+    "w": 113,
+    "h": 15
+   },
+   {
+    "x": 1040,
+    "y": 42,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 1349,
+    "y": 42,
+    "w": 60,
+    "h": 13
+   },
+   {
+    "x": 86,
+    "y": 308,
+    "w": 130,
+    "h": 52
+   },
+   {
+    "x": 86,
+    "y": 410,
+    "w": 332,
+    "h": 27
+   },
+   {
+    "x": 418,
+    "y": 410,
+    "w": 81,
+    "h": 27
+   },
+   {
+    "x": 86,
+    "y": 438,
+    "w": 109,
+    "h": 27
+   },
+   {
+    "x": 196,
+    "y": 438,
+    "w": 55,
+    "h": 27
+   },
+   {
+    "x": 251,
+    "y": 438,
+    "w": 84,
+    "h": 27
+   },
+   {
+    "x": 110,
+    "y": 530,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 540,
+    "y": 984,
+    "w": 360,
+    "h": 21
+   },
+   {
+    "x": 610,
+    "y": 1034,
+    "w": 220,
+    "h": 62
+   },
+   {
+    "x": 266,
+    "y": 1141,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 404,
+    "y": 1141,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 516,
+    "y": 1141,
+    "w": 82,
+    "h": 17
+   },
+   {
+    "x": 664,
+    "y": 1141,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 782,
+    "y": 1141,
+    "w": 43,
+    "h": 17
+   },
+   {
+    "x": 891,
+    "y": 1141,
+    "w": 64,
+    "h": 17
+   },
+   {
+    "x": 1021,
+    "y": 1141,
+    "w": 143,
+    "h": 17
+   },
+   {
+    "x": 624,
+    "y": 1599,
+    "w": 193,
+    "h": 62
+   },
+   {
+    "x": 42,
+    "y": 1932,
+    "w": 89,
+    "h": 29
+   },
+   {
+    "x": 42,
+    "y": 1966,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 1985,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 2005,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 2024,
+    "w": 258,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 2043,
+    "w": 206,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 1932,
+    "w": 247,
+    "h": 29
+   },
+   {
+    "x": 402,
+    "y": 1968,
+    "w": 71,
+    "h": 29
+   },
+   {
+    "x": 402,
+    "y": 2002,
+    "w": 261,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2021,
+    "w": 246,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2041,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2060,
+    "w": 225,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2079,
+    "w": 96,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 1932,
+    "w": 172,
+    "h": 29
+   },
+   {
+    "x": 762,
+    "y": 1966,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 1985,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 2005,
+    "w": 251,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 2024,
+    "w": 213,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 2043,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 1932,
+    "w": 110,
+    "h": 29
+   },
+   {
+    "x": 1122,
+    "y": 1966,
+    "w": 251,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 1985,
+    "w": 271,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 2005,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 2024,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 2043,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 553,
+    "y": 2569,
+    "w": 334,
+    "h": 21
+   },
+   {
+    "x": 505,
+    "y": 2619,
+    "w": 187,
+    "h": 62
+   },
+   {
+    "x": 693,
+    "y": 2625,
+    "w": 14,
+    "h": 54
+   },
+   {
+    "x": 707,
+    "y": 2619,
+    "w": 228,
+    "h": 62
+   },
+   {
+    "x": 145,
+    "y": 2715,
+    "w": 1150,
+    "h": 23
+   },
+   {
+    "x": 140,
+    "y": 2747,
+    "w": 1160,
+    "h": 23
+   },
+   {
+    "x": 138,
+    "y": 2779,
+    "w": 1163,
+    "h": 23
+   },
+   {
+    "x": 630,
+    "y": 2811,
+    "w": 180,
+    "h": 23
+   },
+   {
+    "x": 52,
+    "y": 3252,
+    "w": 37,
+    "h": 33
+   },
+   {
+    "x": 89,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 410,
+    "y": 3252,
+    "w": 38,
+    "h": 33
+   },
+   {
+    "x": 447,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 768,
+    "y": 3252,
+    "w": 46,
+    "h": 33
+   },
+   {
+    "x": 813,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 1125,
+    "y": 3252,
+    "w": 69,
+    "h": 33
+   },
+   {
+    "x": 1194,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 515,
+    "y": 3582,
+    "w": 410,
+    "h": 62
+   },
+   {
+    "x": 66,
+    "y": 3902,
+    "w": 323,
+    "h": 25
+   },
+   {
+    "x": 66,
+    "y": 3934,
+    "w": 302,
+    "h": 25
+   },
+   {
+    "x": 66,
+    "y": 3978,
+    "w": 320,
+    "h": 15
+   },
+   {
+    "x": 66,
+    "y": 3999,
+    "w": 312,
+    "h": 15
+   },
+   {
+    "x": 66,
+    "y": 4020,
+    "w": 316,
+    "h": 15
+   },
+   {
+    "x": 333,
+    "y": 4055,
+    "w": 69,
+    "h": 11
+   },
+   {
+    "x": 546,
+    "y": 3902,
+    "w": 327,
+    "h": 25
+   },
+   {
+    "x": 546,
+    "y": 3934,
+    "w": 266,
+    "h": 25
+   },
+   {
+    "x": 546,
+    "y": 3978,
+    "w": 311,
+    "h": 15
+   },
+   {
+    "x": 546,
+    "y": 3999,
+    "w": 314,
+    "h": 15
+   },
+   {
+    "x": 546,
+    "y": 4020,
+    "w": 318,
+    "h": 15
+   },
+   {
+    "x": 811,
+    "y": 4055,
+    "w": 71,
+    "h": 11
+   },
+   {
+    "x": 1026,
+    "y": 3902,
+    "w": 337,
+    "h": 25
+   },
+   {
+    "x": 1026,
+    "y": 3934,
+    "w": 197,
+    "h": 25
+   },
+   {
+    "x": 1026,
+    "y": 3978,
+    "w": 335,
+    "h": 15
+   },
+   {
+    "x": 1026,
+    "y": 3999,
+    "w": 320,
+    "h": 15
+   },
+   {
+    "x": 1026,
+    "y": 4020,
+    "w": 301,
+    "h": 15
+   },
+   {
+    "x": 1291,
+    "y": 4055,
+    "w": 71,
+    "h": 11
+   },
+   {
+    "x": 612,
+    "y": 4221,
+    "w": 216,
+    "h": 18
+   },
+   {
+    "x": 1238,
+    "y": 4434,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 1239,
+    "y": 4447,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 180,
+    "y": 4539,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4587,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4635,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4683,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4731,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4779,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4827,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4539,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4587,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4635,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4683,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4731,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4779,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4539,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4587,
+    "w": 159,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4635,
+    "w": 146,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4683,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4731,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4779,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4827,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 690,
+    "y": 4875,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 1001,
+    "y": 4539,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 1001,
+    "y": 4579,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 1001,
+    "y": 4619,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 1001,
+    "y": 4687,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 4975,
+    "w": 381,
+    "h": 14
+   },
+   {
+    "x": 986,
+    "y": 4975,
+    "w": 77,
+    "h": 14
+   },
+   {
+    "x": 1088,
+    "y": 4975,
+    "w": 90,
+    "h": 14
+   },
+   {
+    "x": 1201,
+    "y": 4975,
+    "w": 86,
+    "h": 14
+   },
+   {
+    "x": 1312,
+    "y": 4975,
+    "w": 88,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 307,
+    "y": 42,
+    "w": 51,
+    "h": 15
+   },
+   {
+    "x": 376,
+    "y": 42,
+    "w": 81,
+    "h": 15
+   },
+   {
+    "x": 475,
+    "y": 42,
+    "w": 56,
+    "h": 15
+   },
+   {
+    "x": 549,
+    "y": 42,
+    "w": 164,
+    "h": 15
+   },
+   {
+    "x": 731,
+    "y": 42,
+    "w": 72,
+    "h": 15
+   },
+   {
+    "x": 822,
+    "y": 42,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 909,
+    "y": 42,
+    "w": 113,
+    "h": 15
+   },
+   {
+    "x": 1040,
+    "y": 42,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 1349,
+    "y": 42,
+    "w": 60,
+    "h": 13
+   },
+   {
+    "x": 86,
+    "y": 308,
+    "w": 192,
+    "h": 52
+   },
+   {
+    "x": 86,
+    "y": 410,
+    "w": 153,
+    "h": 27
+   },
+   {
+    "x": 239,
+    "y": 410,
+    "w": 229,
+    "h": 27
+   },
+   {
+    "x": 468,
+    "y": 410,
+    "w": 55,
+    "h": 27
+   },
+   {
+    "x": 86,
+    "y": 438,
+    "w": 129,
+    "h": 27
+   },
+   {
+    "x": 216,
+    "y": 438,
+    "w": 121,
+    "h": 27
+   },
+   {
+    "x": 110,
+    "y": 530,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 86,
+    "y": 308,
+    "w": 183,
+    "h": 52
+   },
+   {
+    "x": 86,
+    "y": 410,
+    "w": 412,
+    "h": 27
+   },
+   {
+    "x": 86,
+    "y": 438,
+    "w": 63,
+    "h": 27
+   },
+   {
+    "x": 149,
+    "y": 438,
+    "w": 160,
+    "h": 27
+   },
+   {
+    "x": 310,
+    "y": 438,
+    "w": 64,
+    "h": 27
+   },
+   {
+    "x": 374,
+    "y": 438,
+    "w": 111,
+    "h": 27
+   },
+   {
+    "x": 110,
+    "y": 530,
+    "w": 98,
+    "h": 19
+   },
+   {
+    "x": 540,
+    "y": 984,
+    "w": 360,
+    "h": 21
+   },
+   {
+    "x": 610,
+    "y": 1034,
+    "w": 220,
+    "h": 62
+   },
+   {
+    "x": 266,
+    "y": 1141,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 404,
+    "y": 1141,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 516,
+    "y": 1141,
+    "w": 82,
+    "h": 17
+   },
+   {
+    "x": 664,
+    "y": 1141,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 782,
+    "y": 1141,
+    "w": 43,
+    "h": 17
+   },
+   {
+    "x": 891,
+    "y": 1141,
+    "w": 64,
+    "h": 17
+   },
+   {
+    "x": 1021,
+    "y": 1141,
+    "w": 143,
+    "h": 17
+   },
+   {
+    "x": 624,
+    "y": 1599,
+    "w": 193,
+    "h": 62
+   },
+   {
+    "x": 42,
+    "y": 1932,
+    "w": 89,
+    "h": 29
+   },
+   {
+    "x": 42,
+    "y": 1966,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 1985,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 2005,
+    "w": 265,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 2024,
+    "w": 258,
+    "h": 17
+   },
+   {
+    "x": 42,
+    "y": 2043,
+    "w": 206,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 1932,
+    "w": 247,
+    "h": 29
+   },
+   {
+    "x": 402,
+    "y": 1968,
+    "w": 71,
+    "h": 29
+   },
+   {
+    "x": 402,
+    "y": 2002,
+    "w": 261,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2021,
+    "w": 246,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2041,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2060,
+    "w": 225,
+    "h": 17
+   },
+   {
+    "x": 402,
+    "y": 2079,
+    "w": 96,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 1932,
+    "w": 172,
+    "h": 29
+   },
+   {
+    "x": 762,
+    "y": 1966,
+    "w": 275,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 1985,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 2005,
+    "w": 251,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 2024,
+    "w": 213,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 2043,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 1932,
+    "w": 110,
+    "h": 29
+   },
+   {
+    "x": 1122,
+    "y": 1966,
+    "w": 251,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 1985,
+    "w": 271,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 2005,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 2024,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 1122,
+    "y": 2043,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 553,
+    "y": 2569,
+    "w": 334,
+    "h": 21
+   },
+   {
+    "x": 505,
+    "y": 2619,
+    "w": 187,
+    "h": 62
+   },
+   {
+    "x": 693,
+    "y": 2625,
+    "w": 14,
+    "h": 54
+   },
+   {
+    "x": 707,
+    "y": 2619,
+    "w": 228,
+    "h": 62
+   },
+   {
+    "x": 145,
+    "y": 2715,
+    "w": 1150,
+    "h": 23
+   },
+   {
+    "x": 140,
+    "y": 2747,
+    "w": 1160,
+    "h": 23
+   },
+   {
+    "x": 138,
+    "y": 2779,
+    "w": 1163,
+    "h": 23
+   },
+   {
+    "x": 630,
+    "y": 2811,
+    "w": 180,
+    "h": 23
+   },
+   {
+    "x": 52,
+    "y": 3252,
+    "w": 37,
+    "h": 33
+   },
+   {
+    "x": 89,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 410,
+    "y": 3252,
+    "w": 38,
+    "h": 33
+   },
+   {
+    "x": 447,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 768,
+    "y": 3252,
+    "w": 46,
+    "h": 33
+   },
+   {
+    "x": 813,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 1125,
+    "y": 3252,
+    "w": 69,
+    "h": 33
+   },
+   {
+    "x": 1194,
+    "y": 3252,
+    "w": 42,
+    "h": 33
+   },
+   {
+    "x": 515,
+    "y": 3582,
+    "w": 410,
+    "h": 62
+   },
+   {
+    "x": 66,
+    "y": 3902,
+    "w": 342,
+    "h": 25
+   },
+   {
+    "x": 66,
+    "y": 3934,
+    "w": 296,
+    "h": 25
+   },
+   {
+    "x": 66,
+    "y": 3978,
+    "w": 275,
+    "h": 15
+   },
+   {
+    "x": 66,
+    "y": 3999,
+    "w": 339,
+    "h": 15
+   },
+   {
+    "x": 66,
+    "y": 4020,
+    "w": 313,
+    "h": 15
+   },
+   {
+    "x": 332,
+    "y": 4055,
+    "w": 70,
+    "h": 11
+   },
+   {
+    "x": 546,
+    "y": 3902,
+    "w": 324,
+    "h": 25
+   },
+   {
+    "x": 546,
+    "y": 3934,
+    "w": 292,
+    "h": 25
+   },
+   {
+    "x": 546,
+    "y": 3978,
+    "w": 344,
+    "h": 15
+   },
+   {
+    "x": 546,
+    "y": 3999,
+    "w": 328,
+    "h": 15
+   },
+   {
+    "x": 546,
+    "y": 4020,
+    "w": 196,
+    "h": 15
+   },
+   {
+    "x": 812,
+    "y": 4055,
+    "w": 70,
+    "h": 11
+   },
+   {
+    "x": 1026,
+    "y": 3902,
+    "w": 306,
+    "h": 25
+   },
+   {
+    "x": 1026,
+    "y": 3934,
+    "w": 222,
+    "h": 25
+   },
+   {
+    "x": 1026,
+    "y": 3978,
+    "w": 296,
+    "h": 15
+   },
+   {
+    "x": 1026,
+    "y": 3999,
+    "w": 311,
+    "h": 15
+   },
+   {
+    "x": 1026,
+    "y": 4020,
+    "w": 328,
+    "h": 15
+   },
+   {
+    "x": 1294,
+    "y": 4055,
+    "w": 68,
+    "h": 11
+   },
+   {
+    "x": 612,
+    "y": 4221,
+    "w": 216,
+    "h": 18
+   },
+   {
+    "x": 1238,
+    "y": 4434,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 1239,
+    "y": 4447,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 180,
+    "y": 4539,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4587,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4635,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4683,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4731,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4779,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 4827,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4539,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4587,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4635,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4683,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4731,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 418,
+    "y": 4779,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4539,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4587,
+    "w": 159,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4635,
+    "w": 146,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4683,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4731,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4779,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4827,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 691,
+    "y": 4875,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 1002,
+    "y": 4539,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 1002,
+    "y": 4579,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 1002,
+    "y": 4619,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 1002,
+    "y": 4687,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 4975,
+    "w": 381,
+    "h": 14
+   },
+   {
+    "x": 986,
+    "y": 4975,
+    "w": 77,
+    "h": 14
+   },
+   {
+    "x": 1088,
+    "y": 4975,
+    "w": 90,
+    "h": 14
+   },
+   {
+    "x": 1201,
+    "y": 4975,
+    "w": 86,
+    "h": 14
+   },
+   {
+    "x": 1312,
+    "y": 4975,
+    "w": 88,
+    "h": 14
+   }
+  ]
+ }
+}

@@ -1,0 +1,565 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T09:06:40.587Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/distributor",
+      "http://localhost:8791/distributor-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/distributor",
+    "http://localhost:8791/distributor-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 21,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 960,
+        "via": "fixed",
+        "selector": "div > div.main-wrapper > div > div",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 960,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f",
+        "tier": 5,
+        "share": 0.05,
+        "section": 3,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.main-wrapper > div > div > h1.font-TankerComplete.uppercase",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div.main-wrapper > div > div > p.text-right",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div.main-wrapper > div > div > div",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "div.main-wrapper > div > div > form",
+        "px": 442,
+        "capSelector": "div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f"
+      }
+    ],
+    "shellMaxWidth": 960,
+    "contentMaxWidth": 960,
+    "contentFrom": "shell",
+    "maxCap": 960,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 71
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 62,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 960,
+        "via": "fixed",
+        "selector": "body > div.main-wrapper > div > div.partner-form",
+        "tier": 3,
+        "share": 0.34,
+        "section": 1,
+        "w1": 960,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 442,
+        "via": "fixed",
+        "selector": "div.partner-form > form > div.partner-form__group > div.partner-form__field",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 442,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 2,
+        "share": 0,
+        "section": 2,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 4,
+        "share": 0.06,
+        "section": 2,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > header.site-header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div.main-wrapper",
+        "px": 960,
+        "capSelector": "body > div.main-wrapper > div > div.partner-form"
+      },
+      {
+        "index": 2,
+        "selector": "body > div.site-footer",
+        "px": 260,
+        "capSelector": "body > div.site-footer > div.ftr-illus"
+      },
+      {
+        "index": 3,
+        "selector": "body > div.site-copyright",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 960,
+    "contentFrom": "module",
+    "maxCap": 960,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 67
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": false,
+        "label": "wrapper cap",
+        "detail": "live 960px (shell, div > div.main-wrapper > div > div) → build NONE: content runs 2575px wide at 2575 (module caps only: 960px ×1, 260px ×1) — fix the sizing rule, not pixels — deploy Step 3 scaffold: main { max-width: 960px; margin: 0 auto }",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": false,
+        "label": "module 2/4",
+        "detail": "live full-bleed (div.main-wrapper > div > div > p.text-right) → build 960px (body > div.main-wrapper > div > div.partner-form)",
+        "advisory": false
+      },
+      {
+        "ok": false,
+        "label": "module 3/4",
+        "detail": "live full-bleed (div.main-wrapper > div > div > div) → build 260px (body > div.site-footer > div.ftr-illus)",
+        "advisory": false
+      },
+      {
+        "ok": false,
+        "label": "module 4/4",
+        "detail": "live 442px (div > form > div.ComapnyForm_form-group__cc7yR > div.ComapnyForm_form-field__05S4O.ComapnyForm_col-2__0hP9f) → build full-bleed (body > div.site-copyright)",
+        "advisory": false
+      }
+    ],
+    "fails": 4,
+    "pass": false
+  },
+  "evidence": "stardust/replica/gates/distributor-2575/cap-iter.json"
+}

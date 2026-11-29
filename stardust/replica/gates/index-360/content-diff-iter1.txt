@@ -1,0 +1,305 @@
+
+Content diff @ 360px (profile "generic", roots: .main-wrapper, header, footer)
+root ".main-wrapper"
+  source: 91 text nodes — 27 headings, 28 eyebrows, 1 CTAs, 35 body; 100 img
+  build: 124 text nodes — 38 headings, 39 eyebrows, 1 CTAs, 46 body; 78 img
+  editable texts (outermost h*/p/ul/ol): source 60 / build 93
+  attributes (placeholder/aria-label/title): source 60 / build 31; icons: source 34 / build 28
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 106 text nodes — 0 headings, 2 eyebrows, 88 CTAs, 16 body; 81 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 4; icons: source 0 / build 6
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 289 (24 structural 🔴)
+Tiers: looks-same 🔴 24 · nothing-lost 🟡 1 · accepted 🟢 0 (owner 0, auto 0) · advisory 264
+  🔴 MISSING HEADING [.main-wrapper]: source heading "Two Indulgences. One Delicious Bite: Britannia T" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [.main-wrapper]: source eyebrow "27-Sep-2026" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [.main-wrapper]: source heading "Britannia Treat Croissant & Havmor Blockbuster t" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [.main-wrapper]: source eyebrow "25-Sep-2026" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [.main-wrapper]: source heading "From The Planner To The Foodie, 7 Road Trip Pers" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [.main-wrapper]: source eyebrow "22-Sep-2026" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING HEADING [.main-wrapper]: source heading "Ganeshotsav 2026: Chocolate lovers can indulge i" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING EYEBROW [.main-wrapper]: source eyebrow "22-Sep-2026" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (40×40) at "bourbonit season 2" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (40×40) at "bourbonit season 2" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (40×40) at "wisebite" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (40×40) at "wisebite" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (40×40) at "britannia a-eye" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (40×40) at "britannia a-eye" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (40×40) at "britannia snackinc" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (40×40) at "cheese it up!" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (40×40) at "cheese it up!" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (12×10) at "two indulgences. one delicious bite: bri" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (12×10) at "two indulgences. one delicious bite: bri" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (12×10) at "britannia treat croissant & havmor block" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (12×10) at "britannia treat croissant & havmor block" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (12×10) at "from the planner to the foodie, 7 road t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/gif… (12×10) at "from the planner to the foodie, 7 road t" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [.main-wrapper]: source image data:image/svg+xml… (12×10) at "ganeshotsav 2026: chocolate lovers can i" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia Treat Croissant and Havmor Blockbuster" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "21-Sep-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia Bourbon & Bombay Sweet Shop bring back" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "14-Sep-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Culture, not code: Britannia's Puneet Das on wha" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "09-Sep-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia Milk Bikis explores Tamil Nadu’s ‘Poo " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "09-Sep-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia Milk Bikis and Talented set out to sol" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "09-Sep-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Effective Personalization is about balancing dat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "26-Aug-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "https://www.exchange4media.com/marketing-news/pi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "26-Aug-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "At 90% household penetration, why Britannia's Mi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "25-Aug-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "தினசரி அத்தியாவசியப் பொருட்களில் பிரிமியமாக்கல்:" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "31-Jul-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "तूपही झाले 'प्रीमियम'! शुद्ध गायीच्या तुपाला पसं" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "29-Jul-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia sharpening regional playbook to take o" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "20-Jul-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia 50-50 Cheeze Dipped celebrates Onam’s " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "18-Jul-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Exclusive | How changing consumption occasions a" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "18-Jul-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia Little Hearts rolls out AR, AI-powered" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "18-Jul-2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Britannia Little Hearts marks World Emoji Day wi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "18-Jul-2026" has no source source — Unexpected node with no source.
+  🟠 FONT FORK [.main-wrapper]: 1 matched line(s) render a DIFFERENT face: body "A first for women in India, ": source Segoe UI→sys vs build Liberation Sans (15%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Products" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Submit" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [.main-wrapper]: source body "The collaboration builds on the trending croissa"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.main-wrapper]: source body "Every friend group has its own road-trip persona"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.main-wrapper]: source body "During this indulgence, we relished the soft, fu"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [.main-wrapper]: build body "After winning over chocolate and mithai lovers l" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "At the Pitch CMO Summit 2026, the Britannia CMO " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "The ritual has led consumers to call it ‘Poo Pot" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "For decades, Tamil Nadu has had a very particula" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "The new rules of consumer connection" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "https://www.exchange4media.com/marketing-news/pi" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "In Tamil Nadu, few biscuit brands can claim the " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "தினசரி அத்தியாவசியப் பொருட்களில் பிரிமியமாக்கல்:" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Premiumisation: दैनंदिन अत्यावश्यक वस्तूंच्या ‘प" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Britannia Industries is strengthening its region" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "This Onam, Britannia 50-50 Cheeze Dipped has par" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "In a MediaBrief exclusive, Subhashis Basu, Chief" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Britannia showcased its 'Share the OG Heart' cam" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "The campaign lets consumers scan a QR code on a " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Good Day" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Marie Gold" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Nutrichoice" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Milk Bikis" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Tiger" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="50-50" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Jim Jam" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Britannia Bourbon" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Treat" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="LITTLE HEARTS" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Pure Magic" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Nice Time" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Biscafe" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="BourbonIT Season 2" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="WiseBite" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Britannia A-Eye" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Har Pocket Ab Dustbin" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Herstore" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="NutriPlus" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="NutriChoice's Diet Planning Chatbot" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Britannia Snackinc" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Cheese It Up!" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="INVI" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="IGNI" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="CREA" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="RESPEC" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Two Indulgences. One Delicious Bite: Britannia T" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Two Indulgences. One Delicious Bite: Britannia T" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-27" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Britannia Treat Croissant & Havmor Blockbuster t" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Britannia Treat Croissant & Havmor Blockbuster t" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-25" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="From The Planner To The Foodie, 7 Road Trip Pers" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="From The Planner To The Foodie, 7 Road Trip Pers" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Ganeshotsav 2026: Chocolate lovers can indulge i" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Ganeshotsav 2026: Chocolate lovers can indulge i" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Two Indulgences. One Delicious Bite: Britannia T" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Two Indulgences. One Delicious Bite: Britannia T" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-27" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Britannia Treat Croissant & Havmor Blockbuster t" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Britannia Treat Croissant & Havmor Blockbuster t" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-25" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="From The Planner To The Foodie, 7 Road Trip Pers" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="From The Planner To The Foodie, 7 Road Trip Pers" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Ganeshotsav 2026: Chocolate lovers can indulge i" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <a> title="Ganeshotsav 2026: Chocolate lovers can indulge i" has no build <a> with that title (build <a> titles: "Opens all news and Media"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.main-wrapper]: source <p> title="2026-09-22" has no build <p> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.main-wrapper]: source <a> aria-label="Opens all news and Media" has no build <a> with that aria-label (build <a> aria-labels: "Two Indulgences. One Delicious Bite: Bri", "Britannia Treat Croissant & Havmor Block", "From The Planner To The Foodie, 7 Road T"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <section> aria-label="Highlights" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <div> aria-label="Product categories" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <select> aria-label="Product category" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Two Indulgences. One Delicious Bite: Britannia T" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia Treat Croissant & Havmor Blockbuster t" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="From The Planner To The Foodie, 7 Road Trip Pers" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Ganeshotsav 2026: Chocolate lovers can indulge i" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia Treat Croissant and Havmor Blockbuster" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia Bourbon & Bombay Sweet Shop bring back" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Culture, not code: Britannia's Puneet Das on wha" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia Milk Bikis explores Tamil Nadu’s ‘Poo " has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia Milk Bikis and Talented set out to sol" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Effective Personalization is about balancing dat" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="https://www.exchange4media.com/marketing-news/pi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="At 90% household penetration, why Britannia's Mi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="தினசரி அத்தியாவசியப் பொருட்களில் பிரிமியமாக்கல்:" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="तूपही झाले 'प्रीमियम'! शुद्ध गायीच्या तुपाला पसं" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia sharpening regional playbook to take o" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia 50-50 Cheeze Dipped celebrates Onam’s " has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Exclusive | How changing consumption occasions a" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia Little Hearts rolls out AR, AI-powered" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Britannia Little Hearts marks World Emoji Day wi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (40×40) at "har pocket ab dustbin" is at "bourbonit season 2 it’s baking time! jum" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image campaignButton.svg (40×40) at "har pocket ab dustbin" is at "wisebite not all delightful things are b" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (40×40) at "herstore" is at "britannia a-eye this helps users to scan" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/gif… (40×40) at "herstore" is at "har pocket ab dustbin get your hands dir" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (40×40) at "nutriplus" is at "herstore a first for women in india, wit" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/gif… (40×40) at "nutriplus" is at "nutriplus get fit and get rewarded for i" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (40×40) at "nutrichoice's diet planning chatbot" is at "nutrichoice's diet planning chatbot get " in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/gif… (40×40) at "nutrichoice's diet planning chatbot" is at "britannia snackinc party-starter alert! " in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (40×40) at "britannia snackinc" is at "cheese it up! it’s not easy being really" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image arrow-right.svg (12×10) at "ganeshotsav 2026: chocolate lovers can i" is at "/two-indulgences-one-delicious-bite-brit" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (12×10) at "two indulgences. one delicious bite: bri" is at "/news/mktg/britannia-treat-croissant-hav" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/gif… (12×10) at "two indulgences. one delicious bite: bri" is at "/india/food/from-the-planner-to-the-food" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (12×10) at "britannia treat croissant & havmor block" is at "/mumbai-guide/things-to-do/article/ganes" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/gif… (12×10) at "britannia treat croissant & havmor block" is at "/industry-briefing-news/britannia-treat-" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (12×10) at "from the planner to the foodie, 7 road t" is at "/post/20531/britannia-bourbon-bombay-swe" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/gif… (12×10) at "from the planner to the foodie, 7 road t" is at "/pitch-feature/culture-not-code-britanni" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/svg+xml… (12×10) at "ganeshotsav 2026: chocolate lovers can i" is at "/news/advertising/britannia-milk-bikis-e" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [.main-wrapper]: source image data:image/gif… (12×10) at "ganeshotsav 2026: chocolate lovers can i" is at "/2026/09/09/britannia-milk-bikis-and-tal" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/drive/folders/1w5guya4zlznz7umt6whp96xt" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/marketing-news/pitch-cmo-summit-britann" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/news/mktg/at-90-household-penetration-w" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/news/premiumisation-fmcgsector-growthtr" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/food/premium-cow-ghee-gains-popularity-" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/news/food-entertainment/personal-care-p" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/britannia-50-50-cheeze-dipped-celebrate" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/exclusive-how-britannias-winkin-cow-is-" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/brand-marketing/britannia-little-hearts" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build image arrow-right.svg (12×10) at "/news/advertising/britannia-little-heart" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Products" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "< Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="britannia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="SEARCH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image humburger.svg (36×36) at "button#1" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image search.svg (22×36) at "button#2" has no source source. Build-only icon — confirm it is intended.

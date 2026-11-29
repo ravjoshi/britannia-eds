@@ -1,0 +1,47 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/product/veg-cake",
+ "at": "2026-11-27T18:17:35.243Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 1,
+  "offPage": 3,
+  "textNodes": 48,
+  "controls": 45,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.carousel-list",
+   "path": "div.pdp-brand > div.pdp-brand-link > p > a",
+   "text": "fudge it",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 3,
+   "textNodes": 48,
+   "controls": 45,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,189 @@
+/* pillars — lifted from stardust/prototypes/index.css (CulturePillars) + canon sec-head,
+   scoped under the block class. Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.pillars {
+  position: relative;
+  padding: clamp(90px, calc(90px + ((1vw - 3.75px) * 4.7896440129)), 164px) 1.25rem;
+  background-color: #fff;
+}
+
+.pillars .pillars-container {
+  position: relative;
+  max-width: 107.5rem;
+  margin: auto;
+}
+
+.pillars .pillars-head {
+  position: relative;
+  text-align: center;
+}
+
+.pillars .pillars-cookie {
+  position: absolute;
+  top: clamp(-177px, calc(-90px + ((1vw - 3.75px) * -5.6310679612)), -90px);
+  left: 50%;
+  width: clamp(180px, calc(180px + ((1vw - 3.75px) * 7.7669902913)), 300px);
+  transform: translate(-50%, -50%);
+}
+
+.pillars .pillars-cookie img {
+  display: inline-block;
+  width: 100%;
+  height: auto;
+  vertical-align: baseline;
+  object-fit: cover;
+}
+
+.pillars .pillars-eyebrow {
+  margin-bottom: var(--mb-eyebrow);
+  font-family: var(--f-medium);
+  font-size: var(--fs-eyebrow);
+  text-transform: uppercase;
+}
+
+.pillars .pillars-title {
+  margin-bottom: 1.5rem;
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: var(--fs-title);
+  line-height: var(--lh-title);
+  text-transform: uppercase;
+}
+
+.pillars .pillars-eyebrow p,
+.pillars .pillars-title :is(h1, h2, h3),
+.pillars .pillars-desc p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+/* the lowercase semibold "i" of T-i-NGS (authored as emphasis) */
+.pillars .pillars-title em {
+  font-family: var(--f-semibold);
+  font-style: normal;
+  text-transform: lowercase;
+}
+
+.pillars .pillars-desc {
+  max-width: 75rem;
+  margin: 0 auto clamp(30px, calc(30px + ((1vw - 3.75px) * 1.2944983819)), 50px);
+  color: var(--c-ink);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5177993528)), 24px);
+}
+
+.pillars .pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: clamp(10px, calc(10px + ((1vw - 3.75px) * 1.9417475728)), 40px);
+  overflow: hidden;
+}
+
+@media (width >= 640px) {
+  .pillars .pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1024px) {
+  .pillars .pillars-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.pillars .pillar {
+  position: relative;
+  display: flex;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  color: inherit;
+  box-shadow: 0 5px 7px rgb(0 0 0 / 10%);
+  cursor: pointer;
+  transition: all 0.1s ease-in-out;
+}
+
+.pillars .pillar:hover {
+  border: 0;
+  transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pillars .pillar {
+    transition: none;
+  }
+}
+
+.pillars .pillar::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(180deg, transparent, #000);
+}
+
+/* < 768 the live image fills an aspect-square box; >= 768 it sits on its 400x527 sizer */
+.pillars .pillar-img {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.pillars .pillar-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 768px) {
+  .pillars .pillar-img {
+    position: static;
+    aspect-ratio: auto;
+  }
+
+  .pillars .pillar-img picture {
+    display: inline;
+  }
+
+  .pillars .pillar-img img {
+    position: static;
+    display: inline-block;
+    height: auto;
+    aspect-ratio: 400 / 527;
+    vertical-align: baseline;
+  }
+}
+
+.pillars .pillar-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  padding: clamp(24px, calc(24px + ((1vw - 3.75px) * 0.7766990291)), 36px);
+  color: #fff;
+}
+
+.pillars .pillar-title {
+  font-family: var(--f-display);
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 1.0355987055)), 32px);
+  text-transform: uppercase;
+}
+
+.pillars .pillar-title :is(h2, h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.pillars .pillar-title strong {
+  color: var(--c-red);
+  font-weight: inherit;
+}

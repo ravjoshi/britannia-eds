@@ -1,0 +1,210 @@
+{
+  "a": "stardust/replica/gates/all-1440/product-dahi/origin.png",
+  "b": "stardust/replica/gates/all-1440/product-dahi/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2324,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 255311,
+  "pct": 7.63,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/product-dahi/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.8,
+  "textBoxes": 63,
+  "textPixels": 221773,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 10.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 12.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2324,
+      "pct": 5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.24,
+    "differingPixels": 41656,
+    "compared": {
+      "width": 1440,
+      "height": 2332,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 135,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 633,
+        "shift": -4,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 8,
+    "insertedRows": 0,
+    "deletedRows": 8,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.4,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.1,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2332,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/product-dahi/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 23,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/dahi",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/dahi",
+      "source": "https://www.britannia.co.in/product/dahi",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "8a9d0203c520c6bb",
+      "reference": "aaa9765622229703",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "dcfd6af87252dd76",
+      "instruments": "19645e9845285b49",
+      "page content": "05f8bc78a8d46988",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 3,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 4,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 56,
+          "controls": 48,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 56,
+          "controls": 47,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 2,
+          "within": 4,
+          "off": 2,
+          "hidden": 0,
+          "missing": 2,
+          "errors": 1,
+          "requiredOff": 4
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:05:13.606Z"
+  }
+}

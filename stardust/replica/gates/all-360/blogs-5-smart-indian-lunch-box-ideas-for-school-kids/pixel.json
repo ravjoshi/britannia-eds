@@ -1,0 +1,243 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6398,
+    "mode": "overlap"
+  },
+  "heightDelta": 147,
+  "differingPixels": 654544,
+  "pct": 28.42,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 25.69,
+  "textBoxes": 144,
+  "textPixels": 409613,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 15.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 46.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 37.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 48.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 48.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 41.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 13.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 31.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 41
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6398,
+      "pct": 39.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.72,
+    "differingPixels": 87707,
+    "compared": {
+      "width": 360,
+      "height": 6545,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 980,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 1593,
+        "shift": -27,
+        "cumulative": -31
+      },
+      {
+        "y": 1983,
+        "shift": -23,
+        "cumulative": -54
+      },
+      {
+        "y": 2196,
+        "shift": -2,
+        "cumulative": -56
+      },
+      {
+        "y": 2585,
+        "shift": -15,
+        "cumulative": -71
+      },
+      {
+        "y": 3160,
+        "shift": -23,
+        "cumulative": -94
+      },
+      {
+        "y": 3342,
+        "shift": -2,
+        "cumulative": -96
+      },
+      {
+        "y": 3725,
+        "shift": -23,
+        "cumulative": -119
+      },
+      {
+        "y": 4168,
+        "shift": -28,
+        "cumulative": -147
+      }
+    ],
+    "maxOffset": 147,
+    "totalShift": 147,
+    "insertedRows": 0,
+    "deletedRows": 147,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.5,
+        "unaligned": 15.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 10.8,
+        "unaligned": 46.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.4,
+        "unaligned": 37.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3,
+        "unaligned": 48.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.4,
+        "unaligned": 48.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.6,
+        "unaligned": 41.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 11.2,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 31.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 41
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": null
+      },
+      {
+        "y0": 6500,
+        "y1": 6545,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 147,
+    "pass": false
+  },
+  "reason": "offsets: 9 step(s), 147px total — −4px at y=980, −27px at y=1593, −23px at y=1983, −2px at y=2196, −15px at y=2585, −23px at y=3160, … 3 more (bound 65px)"
+}

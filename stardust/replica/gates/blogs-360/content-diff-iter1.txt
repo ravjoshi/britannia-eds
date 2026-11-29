@@ -1,0 +1,203 @@
+[live-session] waiting to pace live navigations to www.britannia.co.in (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 650 ms
+
+Content diff @ 360px (profile "generic", roots: .main-wrapper, header, footer)
+root ".main-wrapper"
+  source: 30 text nodes — 7 headings, 11 eyebrows, 5 CTAs, 7 body; 8 img
+  build: 74 text nodes — 17 headings, 31 eyebrows, 9 CTAs, 17 body; 17 img
+  editable texts (outermost h*/p/ul/ol): source 23 / build 64
+  attributes (placeholder/aria-label/title): source 9 / build 21; icons: source 10 / build 21
+  accepted (invisible, nothing lost): 3 SAME IMAGE — "data:image/svg+xml… ↔ wb_logo.svg", "0 0 10 20 / 2 shape(s) ↔ 0 0 10 20 / 1 shape(s)", "0 0 10 20 / 2 shape(s) ↔ 0 0 10 20 / 1 shape(s)"
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 106 text nodes — 0 headings, 2 eyebrows, 88 CTAs, 16 body; 81 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 4; icons: source 0 / build 6
+root "footer": absent on both sides (no <footer> / [role="contentinfo"] outside the main root(s)) — not compared
+
+Findings: 185 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 185
+  🟠 EXTRA [.main-wrapper]: build eyebrow "04 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Can You Add Cheese to Your Diet? Everyday Ways t" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "04 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "04 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Understanding Processed Cheese: Smooth, Melty & " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "04 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "04 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "How to Add Cheese to Your Diet?" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "04 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "03 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Consuming Cheese While Eating Smarter? What You " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "03 Aug 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "21 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Picking the Right Packaged Bread for Sandwiches:" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "21 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "21 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Is Multigrain Bread Nutritious? What You Should " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "21 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "21 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Does Brown Bread Contain Maida? Understanding Wh" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "21 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "20 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "What Does Cheese Contain? Proteins, Fats & More" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "20 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "20 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Is Cheese Good Fat? What You Should Know" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "20 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "20 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build heading "Does Bread Contain Eggs? Here’s What You Should " has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build eyebrow "20 Jul 2026" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build cta "4" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build cta "1" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build cta "2" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.main-wrapper]: build cta "3" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Products" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build eyebrow "Submit" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "About" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Good Day" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Marie Gold" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nutrichoice" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Milk Bikis" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiger" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "50-50" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jim Jam" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Britannia Bourbon" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "LITTLE HEARTS" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Pure Magic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nice Time" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Biscafe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cheese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Winkin' Cow" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Paneer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Come Alive Dahi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghee" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dairy Whitener" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Time Pass Salted Snacks" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Croissant" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Treat Creme Wafers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gobbles" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Fudge It" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Layerz" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiffin Fun" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Roll Yo!" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Veg Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nuts & Raisin Romance Cake" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Muffils" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Toastea" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gourmet Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Wheat flour Breads" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "White Bread" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You PROTEIN BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Be You NUTRITION BAR" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Impact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Investor Relations" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "WiseBite" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Careers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "News & Media" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Contact" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Shop Now" has no source source — Unexpected node with no source.
+  🟡 EXTRA [.main-wrapper]: build body "Yes, you can add cheese to your diet without mak" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Processed cheese is made using carefully designe" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Cheese works well in a variety of meals when use" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "When you’re trying to eat mindfully, it’s easy t" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Choosing bread for sandwiches often happens duri" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Yes, multigrain bread can be a nutritious option" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "In India, in accordance with FSSAI regulations, " has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Cheese is primarily made from milk, and its comp" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "Cheese has a mix of saturated and unsaturated fa" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.main-wrapper]: build body "No, breads in general do not contain eggs. Slice" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Can You Add Cheese to Your Diet? Everyday W" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Understanding Processed Cheese: Smooth, Mel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read How to Add Cheese to Your Diet? blog" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Consuming Cheese While Eating Smarter? What" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Picking the Right Packaged Bread for Sandwi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Is Multigrain Bread Nutritious? What You Sh" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Does Brown Bread Contain Maida? Understandi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read What Does Cheese Contain? Proteins, Fats & " has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Is Cheese Good Fat? What You Should Know bl" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Read Does Bread Contain Eggs? Here’s What You Sh" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <span> aria-label="Previous" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.main-wrapper]: build <a> aria-label="Next" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [.main-wrapper]: source image wb_logo.svg (56×46) at "featured blog 5 smart indian lunch box i" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read can you add cheese to your diet? ev" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read understanding processed cheese: smo" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read how to add cheese to your diet? blo" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read consuming cheese while eating smart" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read picking the right packaged bread fo" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read is multigrain bread nutritious? wha" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read does brown bread contain maida? und" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read what does cheese contain? proteins," has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read is cheese good fat? what you should" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 16 16 / 2 shape(s) (0×0) at "read does bread contain eggs? here’s wha" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 10 20 / 1 shape(s) (0×0) at "1 2 3 4" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.main-wrapper]: build inline svg 0 0 10 20 / 1 shape(s) (0×0) at "next" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Products" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "< Back" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Biscuits" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Dairy" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Snacking" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Cakes" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Rusk" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Breads" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "NUTRITIOUS BARS" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="britannia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="SEARCH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image humburger.svg (36×36) at "button#1" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image GlobalIcon.svg (36×36) at "/" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image linkto.svg (13×13) at "shop now" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build image search.svg (22×36) at "button#2" has no source source. Build-only icon — confirm it is intended.

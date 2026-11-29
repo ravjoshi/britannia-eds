@@ -1,0 +1,202 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-50-50/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-50-50/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 3380,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 151635,
+  "pct": 1.74,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/product-50-50/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3380,
+      "pct": 0.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.74,
+    "differingPixels": 151635,
+    "compared": {
+      "width": 2575,
+      "height": 3380,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7,
+        "unaligned": 7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.7,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3380,
+        "pct": 0.2,
+        "unaligned": 0.2
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 1.74,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/50-50",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/50-50",
+      "source": "https://www.britannia.co.in/product/50-50",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "b1d2ee445f456a47",
+      "reference": "c0cbffcfb74af027",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "bb8820ad15bdf86c",
+      "instruments": "19645e9845285b49",
+      "page content": "bd409a3246da3192",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 12,
+          "textNodes": 81,
+          "controls": 66,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 4,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 6,
+          "off": 3,
+          "hidden": 0,
+          "missing": 3,
+          "errors": 1,
+          "requiredOff": 6
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T19:48:05.808Z"
+  }
+}

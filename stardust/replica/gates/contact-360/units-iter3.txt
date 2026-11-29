@@ -1,0 +1,53 @@
+[live-session] waiting to pace live navigations to www.britannia.co.in (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 360px, tol 4px — https://www.britannia.co.in/contact vs http://localhost:8791/contact-proposed.html
+unit 1 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,280 284×129 vs served 38,280 284×129 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "registered office" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "5/1a hungerford street, kolkata -700" | 10,31 264×54 | 10,31 264×54 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 033 - 2287 2439 / 2287 2057" | 10,101 264×18 | 10,101 264×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,429 284×165 vs served 38,429 284×165 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "executive office" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "britannia industries limited prestig" | 10,31 264×90 | 10,31 264×90 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 080-37687100" | 10,137 264×18 | 10,137 264×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,614 284×147 vs served 38,614 284×147 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "research & development centre" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "plot # 23 bidadi industrial area, bi" | 10,31 264×72 | 10,31 264×72 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 080-37688200/8300" | 10,119 264×18 | 10,119 264×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,781 284×129 vs served 38,781 284×129 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "international business" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "strategic foods international co llc" | 10,31 264×54 | 10,31 264×54 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 0097143389009" | 10,101 264×18 | 10,101 264×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,930 284×183 vs served 38,930 284×183 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "chennai" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "britannia industries limited 3rd flo" | 10,31 264×108 | 10,31 264×108 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 044-71536000" | 10,155 264×18 | 10,155 264×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,1133 284×111 vs served 38,1133 284×111 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "delhi" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "33, lawrence road, britannia chowk n" | 10,31 264×36 | 10,31 264×36 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 011-71568000" | 10,83 264×18 | 10,83 264×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 7 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,1264 284×129 vs served 38,1264 284×129 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "kolkata" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "15, taratola road, kolkata - 700 088" | 10,31 264×54 | 10,31 264×54 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 033-71157041/7069" | 10,101 264×18 | 10,101 264×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 8 of contact-office-card (required) .OurOffices_our-office-ul__efGOB > .OurOffices_our-office-li__RJfAb=.offices__list > .offices__item: origin 38,1413 284×129 vs served 38,1413 284×129 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "mumbai" | 10,10 264×21 | 10,10 264×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "reay road east, mazgaon mumbai - 400" | 10,31 264×54 | 10,31 264×54 | 0 | 0 | 0 | 0 | ✓ |
+| text "ph: 022-71848500/8585" | 10,101 264×18 | 10,101 264×18 | 0 | 0 | 0 | 0 | ✓ |
+.Contact_tab-header__g8Sgc > a=.contact__tabs > .contact__tab: no visible unit on the origin side (3 / 3 DOM matches)
+Units: 8 compared; elements within 24, off 0, hidden 0, missing 0; 1 selector error(s) → FAIL
+json → stardust/replica/gates/contact-360/units-iter3.json

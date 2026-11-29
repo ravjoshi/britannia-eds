@@ -1,0 +1,303 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:31:30.900Z",
+  "url": "https://www.britannia.co.in/impact",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/impact",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 4571,
+  "scrollWidth": 1545,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "TankerComplete",
+    "n": 29
+   },
+   {
+    "stack": "WorkSans-Bold",
+    "n": 16
+   },
+   {
+    "stack": "WorkSans-Regular",
+    "n": 13
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "28.27/28.27 400 TankerComplete",
+    "fontSize": 28.27,
+    "lineHeight": 28.27,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "none",
+    "n": 16,
+    "roles": {
+     "span": 16
+    },
+    "sample": "35%"
+   },
+   {
+    "key": "16/24 400 WorkSans-Bold",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Bold",
+    "textTransform": "none",
+    "n": 16,
+    "roles": {
+     "p": 16
+    },
+    "sample": "Renewable electricity"
+   },
+   {
+    "key": "51.3/51.3 400 TankerComplete uppercase",
+    "fontSize": 51.3,
+    "lineHeight": 51.3,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "h2": 5
+    },
+    "sample": "We look after things that look after us"
+   },
+   {
+    "key": "40.89/44.89 400 TankerComplete uppercase",
+    "fontSize": 40.89,
+    "lineHeight": 44.89,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "Governance"
+   },
+   {
+    "key": "32/32 400 TankerComplete uppercase",
+    "fontSize": 32,
+    "lineHeight": 32,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h2": 4
+    },
+    "sample": "RESOURCES"
+   },
+   {
+    "key": "16/24 600 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Read More"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 4
+    },
+    "sample": "Note: FY 2025–26 figures; year-on-year changes are versus FY 2024–25."
+   },
+   {
+    "key": "21.51/32.27 400 WorkSans-Regular",
+    "fontSize": 21.51,
+    "lineHeight": 32.27,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Our Sustainability Vision is to be a Responsible Global Total Foods Company dri…"
+   },
+   {
+    "key": "16/24 700 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "a": 2
+    },
+    "sample": "Sustainability reports"
+   },
+   {
+    "key": "27.03/40.54 400 WorkSans-Regular",
+    "fontSize": 27.03,
+    "lineHeight": 40.54,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "At Britannia, we believe that sustainability is the key to ensuring a safe envi…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 24
+   },
+   {
+    "color": "rgb(145, 145, 145)",
+    "n": 16
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 13
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 5
+   }
+  ],
+  "container": {
+   "left": 20,
+   "right": 20,
+   "content": 1400,
+   "leftCommon": {
+    "x": 54,
+    "n": 8
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":99,"h":1,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"h1.font-TankerComplete.uppercase","firstText":""},
+  {"i":1,"region":"main","y":160,"h":599,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.flex.justify-center","firstText":"We look after things that look after us"},
+  {"i":2,"region":"main","y":759,"h":217,"background":"none","paddingTop":43.79,"paddingBottom":0,"selectorHint":"div.RichTextContainer_pillars__UpNMX","firstText":"OUR APPROACH"},
+  {"i":3,"region":"main","y":1008,"h":772,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Pillars_pillars__CFL1Q","firstText":"4 pillars of Responsible Goodness"},
+  {"i":4,"region":"main","y":1848,"h":1622,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Highlights_highlights__xFKuv","firstText":"KEY HIGHLIGHTS"},
+  {"i":5,"region":"main","y":3549,"h":658,"background":"none","paddingTop":0,"paddingBottom":190,"selectorHint":"div.flex.justify-center","firstText":"Download our past sustainability Reports"}
+ ],
+ "nodes": [
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":160,"w":1440,"h":551,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,734],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%27734%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":160,"w":1440,"h":599,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1638,975],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_1008530026_1_2_beaeb9bb2d.jpg&w=1920&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"We look after things that look after us","x":342,"y":329,"w":757,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"At Britannia, we believe that sustainability is the key to ensuring a safe envi…","x":386,"y":406,"w":668,"h":81,"fontFamily":"WorkSans-Regular","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":null,"text":"Sustainability reports","x":606,"y":514,"w":228,"h":44,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":799,"y":528,"w":15,"h":15,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[15,15],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2715%27%20height=%2715%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":799,"y":528,"w":15,"h":15,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[113,150],"src":"https://www.britannia.co.in/svg/angle-down.svg"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"OUR APPROACH","x":20,"y":803,"w":1400,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our Sustainability Vision is to be a Responsible Global Total Foods Company dri…","x":295,"y":879,"w":850,"h":97,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"4 pillars of Responsible Goodness","x":20,"y":1008,"w":1400,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"We have developed a strategic framework for our Sustainability Vision which res…","x":20,"y":1083,"w":1400,"h":32,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":32.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":20,"y":1164,"w":350,"h":719,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"shutterstock_2082745618 (1).jpg","x":20,"y":1164,"w":350,"h":616,"fit":"cover","shape":{"pos":"50% 0%","r":"30px","by":[1400,616]},"natural":[640,405],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_2082745618_1_6fc53ec99c.jpg&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Governance","x":57,"y":1605,"w":182,"h":45,"fontFamily":"TankerComplete","fontSize":40.89,"lineHeight":44.89,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":57,"y":1674,"w":170,"h":56,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/impact/governance"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":370,"y":1164,"w":350,"h":719,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"NutriChoice_1000x1000_18-08-2022.jpg","x":370,"y":1164,"w":350,"h":616,"fit":"cover","shape":{"pos":"50% 0%","r":"30px","by":[1400,616]},"natural":[640,640],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FNutri_Choice_1000x1000_18_08_2022_5899b0e4c7.jpg&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"People","x":407,"y":1605,"w":101,"h":45,"fontFamily":"TankerComplete","fontSize":40.89,"lineHeight":44.89,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":407,"y":1674,"w":170,"h":56,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/impact/people"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":720,"y":1164,"w":350,"h":719,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"shutterstock_727265005 (1).jpg","x":720,"y":1164,"w":350,"h":616,"fit":"cover","shape":{"pos":"50% 0%","r":"30px","by":[1400,616]},"natural":[640,426],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_727265005_1_ea15d3b193.jpg&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Resources","x":757,"y":1605,"w":160,"h":45,"fontFamily":"TankerComplete","fontSize":40.89,"lineHeight":44.89,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":757,"y":1674,"w":170,"h":56,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/impact/resources"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1070,"y":1164,"w":350,"h":719,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"shutterstock_1732057171 (1).jpg","x":1070,"y":1164,"w":350,"h":616,"fit":"cover","shape":{"pos":"50% 0%","r":"30px","by":[1400,616]},"natural":[640,426],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_1732057171_1_b61c7aaad7.jpg&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Growth","x":1107,"y":1605,"w":117,"h":45,"fontFamily":"TankerComplete","fontSize":40.89,"lineHeight":44.89,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Read More","x":1107,"y":1674,"w":170,"h":56,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/impact/growth"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"KEY HIGHLIGHTS","x":20,"y":1848,"w":1400,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":54,"y":1970,"w":377,"h":238,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,1215],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271215%27/%3e"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"FINAL (1).png","x":54,"y":1970,"w":377,"h":238,"fit":"contain","shape":{"pos":"0% 50%"},"natural":[1920,1215],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FFINAL_1_d939a86261.png&w=1920&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"RESOURCES","x":54,"y":2224,"w":377,"h":75,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"35%","x":123,"y":2311,"w":44,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Renewable electricity","x":54,"y":2346,"w":183,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"0.180 tCO₂e/ton","x":258,"y":2311,"w":161,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Scope 1 & 2 GHG emissions intensity","x":247,"y":2346,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"0.80 kL/ton","x":85,"y":2435,"w":120,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Freshwater consumption intensity","x":54,"y":2470,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"85%","x":317,"y":2435,"w":44,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Laminate waste recycled","x":247,"y":2470,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Note: FY 2025–26 figures; year-on-year changes are versus FY 2024–25.","x":54,"y":2575,"w":377,"h":48,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":532,"y":1970,"w":377,"h":238,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,1215],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271215%27/%3e"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Factory-(1).png","x":532,"y":1970,"w":377,"h":238,"fit":"contain","shape":{"pos":"0% 50%"},"natural":[1920,1215],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FFactory_1_c236724d29.png&w=1920&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"PEOPLE","x":532,"y":2224,"w":377,"h":75,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"44.74%","x":586,"y":2311,"w":75,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Gender diversity among workmen","x":532,"y":2346,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"19 of 20","x":777,"y":2311,"w":79,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"sites ISO 45001 certified","x":725,"y":2346,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Zero","x":600,"y":2435,"w":47,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Fatalities","x":532,"y":2470,"w":183,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"5,10,025","x":776,"y":2435,"w":81,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Beneficiaries reached through BNF","x":725,"y":2470,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Note: FY 2025–26 figures; year-on-year changes are versus FY 2024–25.","x":532,"y":2575,"w":377,"h":48,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1010,"y":1970,"w":377,"h":238,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,1215],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271215%27/%3e"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Organic-food-(1).png","x":1010,"y":1970,"w":377,"h":238,"fit":"contain","shape":{"pos":"0% 50%"},"natural":[1920,1215],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FOrganic_food_1_f6b0bf35bf.png&w=1920&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"GROWTH","x":1010,"y":2224,"w":377,"h":75,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"3.5%","x":1077,"y":2311,"w":49,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Reduction in sugar per serving","x":1010,"y":2346,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"12.23%","x":1260,"y":2311,"w":69,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Reduction in sodium per serving","x":1203,"y":2346,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"269.47%","x":1058,"y":2435,"w":86,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Increase in whole grain per serving","x":1010,"y":2470,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"~99%","x":1267,"y":2435,"w":56,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Consumer satisfaction sustained","x":1203,"y":2470,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Note: FY 2025–26 figures. Changes in sugar, sodium and whole grain per serving …","x":1010,"y":2575,"w":377,"h":120,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":5},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":54,"y":2783,"w":377,"h":238,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,1215],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%271215%27/%3e"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"ESG.png","x":54,"y":2783,"w":377,"h":238,"fit":"contain","shape":{"pos":"0% 50%"},"natural":[1920,1215],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FESG_73e086a3c2.png&w=1920&q=100"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"GOVERNANCE","x":54,"y":3037,"w":377,"h":75,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"60","x":132,"y":3124,"w":26,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"S&P Global CSA Score","x":54,"y":3159,"w":183,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"B","x":332,"y":3124,"w":13,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"CDP Climate Change & Water Security","x":247,"y":3159,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"6.45%","x":114,"y":3248,"w":63,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Women in top management","x":54,"y":3283,"w":183,"h":48,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":null,"text":"Zero","x":315,"y":3248,"w":47,"h":34,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(145, 145, 145)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Data privacy breaches","x":247,"y":3283,"w":183,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Note: FY 2025–26 figures; year-on-year changes are versus FY 2024–25.","x":54,"y":3388,"w":377,"h":48,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":3549,"w":1440,"h":551,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,734],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%27734%27/%3e"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":3549,"w":1440,"h":658,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1638,975],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_1008530026_1_2_beaeb9bb2d.jpg&w=1920&q=100"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Download our past sustainability Reports","x":315,"y":3691,"w":810,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":null,"text":"Sustainability reports","x":606,"y":3798,"w":228,"h":44,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":799,"y":3813,"w":15,"h":15,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[15,15],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2715%27%20height=%2715%27/%3e"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":799,"y":3813,"w":15,"h":15,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[113,150],"src":"https://www.britannia.co.in/svg/angle-down.svg"}
+ ]
+}

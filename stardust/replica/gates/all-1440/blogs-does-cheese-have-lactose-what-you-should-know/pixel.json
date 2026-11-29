@@ -1,0 +1,262 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-does-cheese-have-lactose-what-you-should-know/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-does-cheese-have-lactose-what-you-should-know/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4138,
+    "mode": "overlap"
+  },
+  "heightDelta": 34,
+  "differingPixels": 749286,
+  "pct": 12.57,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/blogs-does-cheese-have-lactose-what-you-should-know/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.02,
+  "textBoxes": 111,
+  "textPixels": 586244,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 22.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 14.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4138,
+      "pct": 24.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.23,
+    "differingPixels": 134429,
+    "compared": {
+      "width": 1440,
+      "height": 4177,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1052,
+        "shift": -38,
+        "cumulative": -38
+      },
+      {
+        "y": 2307,
+        "shift": 4,
+        "cumulative": -34
+      },
+      {
+        "y": 2694,
+        "shift": 1,
+        "cumulative": -33
+      },
+      {
+        "y": 2958,
+        "shift": -1,
+        "cumulative": -34
+      }
+    ],
+    "maxOffset": 38,
+    "totalShift": 44,
+    "insertedRows": 5,
+    "deletedRows": 39,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 9.5,
+        "unaligned": 21.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.7,
+        "unaligned": 22.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.7,
+        "unaligned": 12.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 14.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.1,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4172,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-does-cheese-have-lactose-what-you-should-know/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 42,
+    "totalShift": 44,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 44px total — −38px at y=1052, +4px at y=2307, +1px at y=2694, −1px at y=2958 (bound 42px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-lactose-what-you-should-know",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-lactose-what-you-should-know",
+      "source": "https://www.britannia.co.in/blogs/does-cheese-have-lactose-what-you-should-know",
+      "masks": "74234e98afe7498f",
+      "presence": "710791edabfb28cc",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "8a9d0203c520c6bb",
+      "reference": "73a23a8917936173",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "db19e1374d93482f",
+      "instruments": "19645e9845285b49",
+      "page content": "a434cb6da15fbb67",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 90,
+          "controls": 61,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 90,
+          "controls": 48,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 22,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:46:35.760Z"
+  }
+}

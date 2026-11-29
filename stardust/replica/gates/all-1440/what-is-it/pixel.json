@@ -1,0 +1,231 @@
+{
+  "a": "stardust/replica/gates/all-1440/what-is-it/origin.png",
+  "b": "stardust/replica/gates/all-1440/what-is-it/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3068,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 88996,
+  "pct": 2.01,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/what-is-it/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.89,
+  "textBoxes": 57,
+  "textPixels": 195826,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3068,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.44,
+    "differingPixels": 63567,
+    "compared": {
+      "width": 1440,
+      "height": 3069,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 817,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3068,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.2,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.6,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.1,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.3,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3068,
+        "pct": 1.5,
+        "unaligned": 3.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/what-is-it/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 31,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/what-is-it",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/what-is-it",
+      "source": "https://www.britannia.co.in/what-is-it",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "2ee70926245c32fd",
+      "options": "8a9d0203c520c6bb",
+      "reference": "d2cd9875517dbb84",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0abd0aedb9f5a115",
+      "instruments": "19645e9845285b49",
+      "page content": "973beb94163bc2ba",
+      "shared code": "e320954b41e01340",
+      "block wisebite-banner": "9c6ebe8c07a00770",
+      "block wisebite-cards": "8a11b7785792630d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 58,
+          "controls": 54,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 55,
+          "controls": 43,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 0,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 1,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": [
+          ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:15:45.850Z"
+  }
+}

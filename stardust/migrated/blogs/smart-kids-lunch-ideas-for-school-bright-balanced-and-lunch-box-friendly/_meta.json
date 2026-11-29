@@ -1,0 +1,263 @@
+{
+  "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+  "type": "blog-post",
+  "renderBranch": "A'",
+  "template": "blogs-is-cheese-gluten-free",
+  "modules": [
+    "blog-progress",
+    "blog-post-hero",
+    "blog-more"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "blog-progress",
+    "blog-hero",
+    "blog-body",
+    "blog-more"
+  ],
+  "canonShas": {
+    "header": "6142bc6c9d4f",
+    "footer": null,
+    "css": "1a8083af6fa2"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Easy Kids Lunch Ideas They’ll Love |",
+    "description": "Tired of the same lunch daily? Try these quick, tasty kids lunch ideas that are easy to make, filling, and pair well with biscuits or snacks from Britannia.",
+    "canonical": "https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Easy Kids Lunch Ideas They’ll Love |",
+    "description": "Tired of the same lunch daily? Try these quick, tasty kids lunch ideas that are easy to make, filling, and pair well with biscuits or snacks from Britannia.",
+    "url": "https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly"
+  },
+  "migratedAt": "2026-11-27T15:44:15Z",
+  "designMdSha": "962cfc18b1aa",
+  "designJsonSha": "eefcd1828e89",
+  "sourceCurrentSha": "e52fa6de8348",
+  "sourceProposedSha": "353b1ab3eddb",
+  "fidelityTier": "sibling",
+  "archetypeSource": "blogs-is-cheese-gluten-free",
+  "archetypeSha": "172b30839fd3",
+  "variants": [
+    "section.blog-body"
+  ],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile",
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "FAIL: 0 P0 · 2 P1 · 1 P2 (delivery-lint --path /blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly)",
+    "media-reconcile": "13 hosted (media-reconcile --file content/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly.html, ledger stardust/deploy/media-ledger.json)",
+    "variance-probe": "stardust/.work/rollout/blog-post/variance.json (cluster blog-post-1 probe, reused per brief): CMS-shape deltas → section styles [blog-body]",
+    "content-count": "blog.mjs check vs capture: texts 58/58, links 10/10, imgs 13/13; gate content-presence MISSING 0/HIDDEN 0 at 1440+360",
+    "content-fidelity": "verbatim CMS record (__NEXT_DATA__ blog entry): h1/date/deck, every content section, picks (CMS chip alts), related posts, CTAs; texts 58/58, links 10/10, imgs 13/13; inline spans → section style, deviation recorded"
+  },
+  "contentDeviations": [
+    {
+      "kind": "styling",
+      "source": "CMS inline <span style=font-family/color…>, <p style=…>, link colour #1155cc",
+      "target": "plain DA text; the post's dominant CMS face painted by section style (blog-body)",
+      "reason": "DA drops inline styles; mixed per-span faces collapse to the dominant one (residual in gate text %)"
+    }
+  ],
+  "assetsBundled": 75,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/nutrichoice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiger",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-magic",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/paneer",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/pure-cow-ghee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/timepass-salted-snacks",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/treat-croissant",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/treat-creme-wafers",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/tiffin-fun",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/veg-cake",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/nuts-and-raisin",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/toastearusk",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/white-bread",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/product/be-you-protein-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/product/be-you-nutrition-bar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/wheat-flour-breads",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/winkin-cow",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/product/roll-yo",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.britannia.co.in/investors/financial-performance/financial-results",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly/_meta.json",
+  "driverVersion": "1"
+}

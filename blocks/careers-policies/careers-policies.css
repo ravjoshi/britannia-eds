@@ -1,0 +1,156 @@
+/* careers-policies — live Policies + ColorfulCard (lifted from stardust/prototypes/careers.css § Our Philosophy) */
+.careers-policies {
+  display: flex;
+  flex-direction: column;
+  max-width: 102.5rem;
+  margin: 0 auto;
+  padding: clamp(0px, calc(0px + ((1vw - 3.75px) * 3.2362)), 50px) 20px clamp(62px, calc(121px + ((1vw - 3.75px) * -3.8188)), 121px);
+}
+
+.careers-policies .careers-policies-title :is(h1, h2) {
+  margin: clamp(27.4px, calc(27.4px + ((1vw - 3.75px) * 0.8155)), 40px) auto clamp(14px, calc(14px + ((1vw - 3.75px) * 4.1424)), 78px);
+  color: var(--c-ink);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8123)), 60px);
+  letter-spacing: 0.05em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.careers-policies .careers-policies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2945)), 40px);
+  justify-content: center;
+}
+
+.careers-policies .cc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 288px;
+  border-radius: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.6472)), 30px);
+  box-shadow: 0 5px 7px rgb(0 0 0 / 10%);
+  transition: all 0.1s ease-in-out;
+}
+
+.careers-policies .cc-card:hover {
+  transform: scale(1.04);
+}
+
+.careers-policies .cc-card-head {
+  position: relative;
+}
+
+.careers-policies .cc-card-head::before,
+.careers-policies .cc-card-head::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.careers-policies .cc-card-img {
+  height: 17.5rem;
+}
+
+.careers-policies .nimg {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.careers-policies .nimg-sizer,
+.careers-policies .nimg-sizer img {
+  display: block;
+  max-width: 100%;
+}
+
+.careers-policies .nimg picture img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 0;
+  height: 0;
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  object-fit: cover;
+}
+
+.careers-policies .cc-card-title :is(h3, h4, h5, h6) {
+  margin-bottom: 0.375rem;
+  font-family: var(--f-display);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7767)), 32px);
+  line-height: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7767)), 32px);
+  text-transform: uppercase;
+}
+
+.careers-policies .cc-card-head .cc-card-title {
+  position: absolute;
+  right: 1.125rem;
+  bottom: 1.25rem;
+  left: 1.5625rem;
+  z-index: 2;
+  margin: 0;
+  color: #fff;
+}
+
+.careers-policies .cc-card-head .cc-card-title :is(h3, h4, h5, h6) {
+  margin: 0;
+}
+
+.careers-policies .cc-card-title-desk {
+  display: none;
+}
+
+.careers-policies .cc-card-content {
+  display: flex;
+  flex: 2;
+  flex-direction: column;
+  height: 100%;
+  max-height: 10.125rem;
+  padding: 0.875rem 1.25rem clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5825)), 25px) clamp(16px, calc(16px + ((1vw - 3.75px) * 0.5825)), 25px);
+  background-color: #fff;
+}
+
+.careers-policies .cc-card-copy {
+  font-size: clamp(14px, calc(14px + ((1vw - 3.75px) * 0.1294)), 16px);
+  line-height: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.1294)), 20px);
+}
+
+@media (width >= 640px) {
+  .careers-policies .cc-card-head::before {
+    background: transparent linear-gradient(180deg, transparent, #000) 0 0 no-repeat padding-box;
+  }
+
+  .careers-policies .cc-card:hover .cc-card-head::before {
+    background: none;
+  }
+
+  .careers-policies .cc-card-title-desk {
+    display: block;
+  }
+
+  .careers-policies .cc-card-title-mob {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .careers-policies .cc-card {
+    transition: none;
+  }
+}

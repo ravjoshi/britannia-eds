@@ -1,0 +1,47 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/product/tiger",
+ "at": "2026-11-27T18:12:13.115Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 6,
+  "textNodes": 77,
+  "controls": 64,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "a",
+   "path": "div.pdp-banner-social > ul > li > a",
+   "text": "facebook",
+   "cutMin": 0,
+   "cutMax": 0
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 6,
+   "textNodes": 74,
+   "controls": 62,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,300 @@
+/* leadership — lifted from stardust/prototypes/about-us.css (Leadership + Card + Tabs + Select +
+   CarouselSlick), scoped under the block class (.ld-leadership on live). Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.leadership {
+  padding: 0 2% 20px;
+  scroll-margin-top: 100px;
+}
+
+.leadership .tw-w-full {
+  width: 100%;
+}
+
+.leadership .tw-pointer {
+  cursor: pointer;
+}
+
+.leadership .ld-heading {
+  margin: 30px 0 0;
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ---- tabs (>= 768px) ---- */
+.leadership .tabs-tab-header-nav {
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  border-bottom: 1px solid hsl(0deg 0% 44% / 20%);
+  font-size: 1rem;
+}
+
+.leadership .tabs-tab-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 10px 15px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.leadership .tabs-title {
+  margin-top: 20px;
+  line-height: 15px;
+  text-transform: uppercase;
+}
+
+.leadership .tabs-tab-nav-item.tabs-active {
+  padding: 10px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.leadership .tabs-tab-nav-item.tabs-active.tabs-border-red {
+  border-bottom: 4px solid #e1141e;
+  color: #e1141e;
+}
+
+/* ---- select (< 768px) ---- */
+.leadership .ld-select-wrap {
+  display: flex;
+}
+
+.leadership .sel-select {
+  height: 3.125rem;
+  border-radius: 0.25rem;
+  padding: 0 3.4375rem 0 1.25rem;
+  background-position: 100%;
+  background-repeat: no-repeat;
+  background-size: 3.125rem;
+  appearance: none;
+  cursor: pointer;
+}
+
+.leadership .sel-select.sel-dark {
+  background-color: #2b2b2b;
+  background-image: url("select-icon-dark.svg");
+  color: #fff;
+}
+
+/* ---- leader card ---- */
+.leadership .lc-leader-card {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  max-width: 255px;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+}
+
+.leadership .lc-leader-image {
+  width: 255px;
+  height: 250px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.leadership .nimg {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.leadership .nimg-sz,
+.leadership .nimg-sz img {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.leadership .nimg img:not(.nimg-sz img) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  height: 0;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  border-radius: 10px;
+  padding: 0;
+  transition: transform 0.5s;
+}
+
+.leadership .lc-leader-image:hover .nimg img:not(.nimg-sz img) {
+  transform: scale(1.04);
+}
+
+.leadership .lc-leader-info {
+  position: absolute;
+  bottom: 10px;
+  width: 78%;
+  border-radius: 10px;
+  padding-inline: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.leadership .lc-leader-name {
+  margin: 10px 0 0;
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.2588996764)), 20px);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.leadership .lc-leader-title {
+  margin-bottom: 10px;
+  color: #a00e15;
+  font-size: clamp(12px, calc(12px + ((1vw - 3.75px) * 0.1294498382)), 14px);
+  text-transform: uppercase;
+}
+
+/* ---- desktop grid / mobile slider ---- */
+.leadership .ld-content-wrapper {
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 20px 0;
+}
+
+.leadership .ld-content-wrapper-mobile {
+  display: block;
+  margin-top: 20px;
+}
+
+.leadership .cs-carousel {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.leadership .ld-list {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.leadership .ld-track {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+
+.leadership .ld-slide {
+  display: flex;
+  flex: 0 0 100%;
+  justify-content: center;
+  width: 100%;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+.leadership .ld-slide-in {
+  display: inline-block;
+  width: 100%;
+  vertical-align: baseline;
+}
+
+.leadership .cs-slick-arrows {
+  display: block;
+  position: absolute;
+  top: 40% !important;
+  z-index: 2;
+  width: 2.5rem !important;
+  height: 2.5rem !important;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  transform: none;
+  cursor: pointer;
+}
+
+.leadership .cs-slick-arrows::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #2b2b2b;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.leadership .cs-slick-arrows.is-disabled::before {
+  opacity: 0.25;
+}
+
+.leadership .cs-prev-button {
+  left: 10px;
+}
+
+.leadership .cs-prev-button::before {
+  background-image: url("angle-left.svg");
+}
+
+.leadership .cs-next-button {
+  right: 10px;
+}
+
+.leadership .cs-next-button::before {
+  background-image: url("angle-right.svg");
+}
+
+@media (width >= 640px) {
+  .leadership .lc-leader-info {
+    position: relative;
+    bottom: 0;
+    width: 85%;
+    border-radius: 0;
+    padding: 0;
+    background: none;
+  }
+}
+
+@media (width >= 768px) {
+  .leadership .tabs-tab-header-nav {
+    display: flex;
+  }
+
+  .leadership .ld-select-wrap {
+    display: none;
+  }
+
+  .leadership .ld-content-wrapper {
+    display: flex;
+  }
+
+  .leadership .ld-content-wrapper-mobile {
+    display: none;
+  }
+}

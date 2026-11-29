@@ -1,0 +1,49 @@
+[live-session] waiting to pace live navigations to www.britannia.co.in (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 1440px, tol 4px — https://www.britannia.co.in/blogs vs http://localhost:8791/blogs-proposed.html
+unit 1 of blog-list-card (required) a[aria-label^="Read "][href^="/blogs/"]=.bl-list__grid > .blog-card: origin 140,706 371×525 vs served 140,706 371×525 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "popular biscuit choices in india: ou" | 0,0 371×220 | 0,0 371×220 | 0 | 0 | 0 | 0 | ✓ |
+| text "11 sept 2026" | 24,240 323×17 | 24,240 323×17 | 0 | 0 | 0 | 0 | ✓ |
+| heading "popular biscuit choices in india: ou" | 24,261 323×67 | 24,261 323×67 | 0 | 0 | 0 | 0 | ✓ |
+| text "popular biscuit choices in india ran" | 24,332 323×90 | 24,332 323×90 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.flex.h-10#1" | 307,449 40×40 | 307,449 40×40 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 319,461 16×16 | 319,461 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of blog-list-card (required) a[aria-label^="Read "][href^="/blogs/"]=.bl-list__grid > .blog-card: origin 535,706 371×525 vs served 535,706 371×525 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "are britannia biscuits vegetarian? l" | 0,0 371×220 | 0,0 371×220 | 0 | 0 | 0 | 0 | ✓ |
+| text "09 sept 2026" | 24,240 323×17 | 24,240 323×17 | 0 | 0 | 0 | 0 | ✓ |
+| heading "are britannia biscuits vegetarian? l" | 24,261 323×101 | 24,261 323×101 | 0 | 0 | 0 | 0 | ✓ |
+| text "most britannia biscuits sold in indi" | 24,365 323×90 | 24,365 323×90 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.flex.h-10#1" | 307,465 40×40 | 307,465 40×40 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 319,477 16×16 | 319,477 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of blog-list-card (required) a[aria-label^="Read "][href^="/blogs/"]=.bl-list__grid > .blog-card: origin 929,706 371×525 vs served 929,706 371×525 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "assorted biscuits for everyday snack" | 0,0 371×220 | 0,0 371×220 | 0 | 0 | 0 | 0 | ✓ |
+| text "04 sept 2026" | 24,240 323×17 | 24,240 323×17 | 0 | 0 | 0 | 0 | ✓ |
+| heading "how biscuits fit into snacking habit" | 24,261 323×67 | 24,261 323×67 | 0 | 0 | 0 | 0 | ✓ |
+| text "biscuits are a deeply ingrained part" | 24,332 323×90 | 24,332 323×90 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.flex.h-10#1" | 307,449 40×40 | 307,449 40×40 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 319,461 16×16 | 319,461 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of blog-list-card (required) a[aria-label^="Read "][href^="/blogs/"]=.bl-list__grid > .blog-card: origin 140,1255 371×525 vs served 140,1255 371×525 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "britannia nutrichoice sugar-free cra" | 0,0 371×220 | 0,0 371×220 | 0 | 0 | 0 | 0 | ✓ |
+| text "02 sept 2026" | 24,240 323×17 | 24,240 323×17 | 0 | 0 | 0 | 0 | ✓ |
+| heading "what you need to know about sugar-fr" | 24,261 323×101 | 24,261 323×101 | 0 | 0 | 0 | 0 | ✓ |
+| text "sugar-free cookies can be an option " | 24,365 323×90 | 24,365 323×90 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.flex.h-10#1" | 307,465 40×40 | 307,465 40×40 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 319,477 16×16 | 319,477 16×16 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of blog-list-card (required) a[aria-label^="Read "][href^="/blogs/"]=.bl-list__grid > .blog-card: origin 535,1255 371×525 vs served 535,1255 371×525 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "oats-based cookies and regular biscu" | 0,0 371×220 | 0,0 371×220 | 0 | 0 | 0 | 0 | ✓ |
+| text "01 sept 2026" | 24,240 323×17 | 24,240 323×17 | 0 | 0 | 0 | 0 | ✓ |
+| heading "oats-based cookies and regular biscu" | 24,261 323×101 | 24,261 323×101 | 0 | 0 | 0 | 0 | ✓ |
+| text "oat-based cookies are not automatica" | 24,365 323×90 | 24,365 323×90 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.flex.h-10#1" | 307,465 40×40 | 307,465 40×40 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 319,477 16×16 | 319,477 16×16 | 0 | 0 | 0 | 0 | ✓ |
+Units: 5 compared; elements within 30, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/blogs-1440/units-iter2.json

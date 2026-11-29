@@ -1,0 +1,147 @@
+/* wisebite-facts — Snack Trap fact tiles (live: bg-[#EDEDED] px/py-mTobo lg:px-28 lg:py-tobo;
+   grid lg:grid-cols-2 gap-4 max-w-[1200px] mx-auto; Gotham faces fall back to Work Sans) */
+.wisebite-facts {
+  padding: 35px;
+  background-color: #ededed;
+}
+
+.wisebite-facts .wb-facts-grid {
+  display: grid;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* next/image responsive frame inside an inline span: the tile is the art + an 8px baseline gap */
+.wisebite-facts .wb-fact {
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.wisebite-facts .wb-fact-art picture,
+.wisebite-facts .wb-fact-art img {
+  display: block;
+  width: 100%;
+}
+
+.wisebite-facts .wb-fact-art img {
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: fill;
+}
+
+.wisebite-facts .wb-fact-text {
+  position: absolute;
+  z-index: 1;
+  width: 60%;
+  color: #fff;
+  text-align: left;
+}
+
+.wisebite-facts .wb-fact:nth-child(4n + 1) .wb-fact-text {
+  top: 54%;
+  right: 9%;
+  color: #e12726;
+}
+
+.wisebite-facts .wb-fact:nth-child(4n + 2) .wb-fact-text {
+  top: 54%;
+  left: 10%;
+}
+
+.wisebite-facts .wb-fact:nth-child(4n + 3) .wb-fact-text {
+  top: 8%;
+  right: 6%;
+}
+
+.wisebite-facts .wb-fact:nth-child(4n) .wb-fact-text {
+  top: 8%;
+  left: 10%;
+  color: #e12726;
+}
+
+/* title: text-xs pb-2 (tile 3: text-sm, tile 2: no pb) → lg:text-[15px] leading-5 pb-0 → xl:text-[20px] pb-2 */
+.wisebite-facts .wb-fact-title {
+  margin: 0;
+  padding: 0;
+  font-family: Gotham-Bold, var(--f-bold), sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1rem;
+  text-transform: uppercase;
+}
+
+.wisebite-facts .wb-fact:nth-child(odd) .wb-fact-title {
+  padding-bottom: 8px;
+}
+
+.wisebite-facts .wb-fact:nth-child(4n + 3) .wb-fact-title {
+  padding-bottom: 0;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+/* copy: text-[8px] font-bold → lg:text-[11px] font-normal → xl:text-[14px] (line-height 1.5) */
+.wisebite-facts .wb-fact-body {
+  margin: 0;
+  font-family: Gotham-Book, var(--f-body), sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.wisebite-facts sup {
+  position: relative;
+  top: -0.5em;
+  font-size: 75%;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+@media (width >= 768px) {
+  .wisebite-facts .wb-fact-title {
+    line-height: 1.75rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .wisebite-facts {
+    padding: 75px 112px;
+  }
+
+  .wisebite-facts .wb-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wisebite-facts .wb-fact:nth-child(4n + 1) .wb-fact-text,
+  .wisebite-facts .wb-fact:nth-child(4n + 2) .wb-fact-text {
+    top: 60%;
+  }
+
+  .wisebite-facts .wb-fact:nth-child(4n + 3) .wb-fact-text,
+  .wisebite-facts .wb-fact:nth-child(4n) .wb-fact-text {
+    top: 10%;
+  }
+
+  .wisebite-facts .wb-fact:nth-child(n) .wb-fact-title {
+    padding-bottom: 0;
+    font-size: 15px;
+    line-height: 1.25rem;
+  }
+
+  .wisebite-facts .wb-fact-body {
+    font-size: 11px;
+    font-weight: 400;
+  }
+}
+
+@media (width >= 1280px) {
+  .wisebite-facts .wb-fact:nth-child(n) .wb-fact-title {
+    padding-bottom: 8px;
+    font-size: 20px;
+  }
+
+  .wisebite-facts .wb-fact-body {
+    font-size: 14px;
+  }
+}

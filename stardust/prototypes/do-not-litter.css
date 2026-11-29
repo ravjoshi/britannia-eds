@@ -1,0 +1,71 @@
+/* pledge archetype (do-not-litter, "Earth Day") — values lifted from the live EarthDay CSS module
+   (7b9e3da554f0e015.css) + Tailwind utilities used in the markup (text-center, pb-[40px], mt-[-6%],
+   z-[4] absolute top-[2%] flex gap-[8px], w-[36px] h-[69px], text-[36px] font-bold, pt-[100px]
+   text-[20px] leading-none text-[#315F95]). Imports canon/canon.css. Fonts: the source's own
+   Chaloops / Raleway / Raleway-Bold files (live @font-face, no overrides), self-hosted in canon/fonts. */
+@font-face{font-family:Chaloops;src:url(canon/fonts/Chaloops.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Raleway;src:url(canon/fonts/Raleway-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Raleway-Bold;src:url(canon/fonts/Raleway-Bold.woff2) format("woff2");font-display:swap}
+
+@media (max-width:767px){.pledge-web{display:none}}
+@media (min-width:768px){.pledge-mobile{display:none}}
+
+.pledge-anim-btn{position:relative;background:transparent;border:0;cursor:pointer}
+.pledge-anim-btn.is-active{animation:pledge-btn-click .5s ease}
+@keyframes pledge-btn-click{0%{transform:scale(1)}50%{transform:scale(1.1)}to{transform:scale(1)}}
+
+/* hero (container1) */
+.pledge-hero{height:calc(100vh - 100px);display:flex;flex-direction:row;background-image:url(assets/do-not-litter/hero-banner.svg)}
+.pledge-hero__left,.pledge-hero__right{width:50%}
+.pledge-hero__inner{display:flex;flex-direction:column;align-items:center;padding-top:25px}
+.pledge-hero__support{text-align:center;padding-bottom:40px}
+.pledge-hero__support1{color:#fff7d8;font-family:Raleway;font-size:18px;font-style:normal;font-weight:500;line-height:normal}
+.pledge-hero__support2{color:#fff7d8;font-family:Raleway-Bold;font-size:24px;font-style:normal;font-weight:800;line-height:normal}
+.pledge-hero__anim{margin-top:-6%}
+.pledge-lottie{overflow:hidden;margin:0 auto;outline:none}
+.pledge-hero__btnwrap{position:relative}
+.pledge-hero__btntext{position:absolute;top:20%;left:13%;color:#117a42;font-family:Raleway;font-size:18px;font-style:normal;font-weight:700;line-height:150%}
+@media screen and (max-width:768px){
+  .pledge-hero{flex-direction:column-reverse;height:100vh}
+  .pledge-hero .pledge-hero__left{width:100%;display:flex;justify-content:center}
+  .pledge-hero .pledge-hero__left .pledge-hero__pocket{width:293px;height:308px}
+  .pledge-hero .pledge-hero__right{width:100%;height:60%}
+  .pledge-hero .pledge-hero__logo{height:50px;width:100px}
+  .pledge-hero .pledge-hero__btnimg{width:140px;height:50px}
+  .pledge-hero .pledge-hero__btntext{font-size:14px;white-space:nowrap}
+  .pledge-hero .pledge-hero__support{padding-bottom:10px}
+  .pledge-hero .pledge-hero__support .pledge-hero__support1{font-size:14px}
+  .pledge-hero .pledge-hero__support .pledge-hero__support2{font-size:18px}
+}
+
+/* pledge section (container2) */
+.pledge{display:flex;flex-direction:row;padding-top:120px;background-image:url(assets/do-not-litter/dustbin-section.svg);background-repeat:no-repeat;background-size:cover}
+.pledge .pledge__left,.pledge .pledge__right{width:100%}
+.pledge .pledge__left{width:50%;display:flex;justify-content:center}
+.pledge .pledge__right{width:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;position:relative}
+.pledge .pledge__text{width:448px}
+.pledge .pledge__text h1{color:#0e8550;font-family:Chaloops;font-size:44px;font-style:normal;font-weight:400;line-height:normal;padding-bottom:30px}
+.pledge .pledge__text p{color:#0e8550;font-family:Raleway;font-size:18px;font-style:normal;font-weight:600;line-height:normal;letter-spacing:1px;padding-bottom:30px}
+.pledge .pledge__text h4{position:absolute;left:13%;top:17%;color:#fff8d9;font-family:Raleway;font-size:20px;font-style:normal;font-weight:700;line-height:150%}
+.pledge .pledge__text p.pledge__status{padding:8px 0 0;font-size:14px}
+.pledge .pledge__text p.pledge__status:empty{display:none}
+.pledge__counter{z-index:4;position:absolute;top:2%;display:flex;gap:8px}
+.pledge__digit{position:relative;width:36px;height:69px}
+.pledge__digit svg{width:100%;height:100%}
+.pledge__digit span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fcf5d5;font-size:36px;font-weight:700}
+.pledge__counted{padding-top:100px;text-align:left;font-size:20px;font-weight:400;line-height:1;color:#315f95}
+@media screen and (max-width:768px){
+  .pledge{flex-direction:column}
+  .pledge .pledge__left{width:100%;padding:0 20px}
+  .pledge .pledge__left .pledge__text h1{font-size:32px}
+  .pledge .pledge__left .pledge__text p{font-size:14px}
+  .pledge .pledge__right{width:100%;padding:0 20px}
+  .pledge .pledge__right .pledge__dustbin{padding-top:50px}
+}
+
+/* video */
+.pledge-video{padding:80px 120px;display:flex;justify-content:center}
+@media screen and (max-width:768px){
+  .pledge-video{padding:50px 20px 40px}
+  .pledge-video iframe{width:100%;height:100%}
+}

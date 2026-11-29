@@ -1,0 +1,770 @@
+{
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-11-27T08:19:54.666Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 5733,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 1,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 3,
+  "scrollHidden": 0,
+  "horizontal": 3,
+  "offPage": 59,
+  "textNodes": 92,
+  "controls": 82,
+  "total": 1
+ },
+ "findings": [
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+   "text": "1",
+   "clipper": "section.home-hero",
+   "rect": {
+    "l": 152,
+    "t": 936,
+    "r": 164,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 83,
+    "r": 360,
+    "b": 900,
+    "w": 360,
+    "h": 817
+   }
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+   "text": "2",
+   "clipper": "section.home-hero",
+   "rect": {
+    "l": 174,
+    "t": 936,
+    "r": 186,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 83,
+    "r": 360,
+    "b": 900,
+    "w": 360,
+    "h": 817
+   }
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li.is-active > button",
+   "text": "3",
+   "clipper": "section.home-hero",
+   "rect": {
+    "l": 196,
+    "t": 936,
+    "r": 208,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 83,
+    "r": 360,
+    "b": 900,
+    "w": 360,
+    "h": 817
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 285,
+   "path": "div.carousel__list > div.carousel__track > div.carousel__slide.initiatives__slide > a.campaign-card",
+   "text": "wisebitenot all delightful things are bad for you! smart sna",
+   "clipper": "div.carousel__list",
+   "rect": {
+    "l": 337,
+    "t": 1423,
+    "r": 645,
+    "b": 1893,
+    "w": 307,
+    "h": 470
+   },
+   "clip": {
+    "l": 0,
+    "t": 1423,
+    "r": 360,
+    "b": 1893,
+    "w": 360,
+    "h": 470
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 72,
+   "path": "a.campaign-card > span.campaign-card__body > span.campaign-card__text > h3.campaign-card__title",
+   "text": "wisebite",
+   "clipper": "a.campaign-card",
+   "rect": {
+    "l": 357,
+    "t": 1635,
+    "r": 432,
+    "b": 1664,
+    "w": 75,
+    "h": 29
+   },
+   "clip": {
+    "l": 337,
+    "t": 1423,
+    "r": 644,
+    "b": 1893,
+    "w": 307,
+    "h": 470
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 255,
+   "path": "a.campaign-card > span.campaign-card__body > span.campaign-card__text > p.campaign-card__copy",
+   "text": "not all delightful things are bad for you! smart snacking ca",
+   "clipper": "a.campaign-card",
+   "rect": {
+    "l": 357,
+    "t": 1669,
+    "r": 605,
+    "b": 1686,
+    "w": 248,
+    "h": 17
+   },
+   "clip": {
+    "l": 337,
+    "t": 1423,
+    "r": 644,
+    "b": 1893,
+    "w": 307,
+    "h": 470
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 3,
+   "cut": 15,
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+   "text": "after winning over chocolate and mithai lovers last ganesh c",
+   "clipper": "p.news-card__copy",
+   "rect": {
+    "l": 55,
+    "t": 4302,
+    "r": 281,
+    "b": 4317,
+    "w": 226,
+    "h": 15
+   },
+   "clip": {
+    "l": 55,
+    "t": 4299,
+    "r": 305,
+    "b": 4362,
+    "w": 250,
+    "h": 63
+   },
+   "lines": 6
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 18,
+   "y": 144,
+   "w": 106,
+   "h": 42
+  },
+  {
+   "x": 14,
+   "y": 217,
+   "w": 249,
+   "h": 20
+  },
+  {
+   "x": 263,
+   "y": 217,
+   "w": 61,
+   "h": 20
+  },
+  {
+   "x": 14,
+   "y": 238,
+   "w": 82,
+   "h": 20
+  },
+  {
+   "x": 96,
+   "y": 238,
+   "w": 41,
+   "h": 20
+  },
+  {
+   "x": 138,
+   "y": 238,
+   "w": 63,
+   "h": 20
+  },
+  {
+   "x": 34,
+   "y": 294,
+   "w": 87,
+   "h": 17
+  },
+  {
+   "x": 37,
+   "y": 939,
+   "w": 286,
+   "h": 17
+  },
+  {
+   "x": 111,
+   "y": 981,
+   "w": 137,
+   "h": 38
+  },
+  {
+   "x": 120,
+   "y": 1360,
+   "w": 120,
+   "h": 38
+  },
+  {
+   "x": 30,
+   "y": 1635,
+   "w": 174,
+   "h": 29
+  },
+  {
+   "x": 30,
+   "y": 1669,
+   "w": 209,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 1688,
+   "w": 258,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 1707,
+   "w": 234,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 1726,
+   "w": 224,
+   "h": 17
+  },
+  {
+   "x": 357,
+   "y": 1635,
+   "w": 75,
+   "h": 29
+  },
+  {
+   "x": 357,
+   "y": 1669,
+   "w": 248,
+   "h": 17
+  },
+  {
+   "x": 357,
+   "y": 1688,
+   "w": 258,
+   "h": 17
+  },
+  {
+   "x": 357,
+   "y": 1707,
+   "w": 251,
+   "h": 17
+  },
+  {
+   "x": 47,
+   "y": 2144,
+   "w": 265,
+   "h": 17
+  },
+  {
+   "x": 46,
+   "y": 2186,
+   "w": 117,
+   "h": 38
+  },
+  {
+   "x": 163,
+   "y": 2189,
+   "w": 9,
+   "h": 34
+  },
+  {
+   "x": 172,
+   "y": 2186,
+   "w": 142,
+   "h": 38
+  },
+  {
+   "x": 46,
+   "y": 2253,
+   "w": 268,
+   "h": 17
+  },
+  {
+   "x": 26,
+   "y": 2277,
+   "w": 307,
+   "h": 17
+  },
+  {
+   "x": 45,
+   "y": 2301,
+   "w": 270,
+   "h": 17
+  },
+  {
+   "x": 35,
+   "y": 2325,
+   "w": 290,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 2349,
+   "w": 299,
+   "h": 17
+  },
+  {
+   "x": 29,
+   "y": 2373,
+   "w": 301,
+   "h": 17
+  },
+  {
+   "x": 35,
+   "y": 2397,
+   "w": 290,
+   "h": 17
+  },
+  {
+   "x": 23,
+   "y": 2421,
+   "w": 313,
+   "h": 17
+  },
+  {
+   "x": 28,
+   "y": 2445,
+   "w": 305,
+   "h": 17
+  },
+  {
+   "x": 158,
+   "y": 2469,
+   "w": 45,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 2794,
+   "w": 22,
+   "h": 19
+  },
+  {
+   "x": 66,
+   "y": 2794,
+   "w": 25,
+   "h": 19
+  },
+  {
+   "x": 44,
+   "y": 3124,
+   "w": 22,
+   "h": 19
+  },
+  {
+   "x": 66,
+   "y": 3124,
+   "w": 25,
+   "h": 19
+  },
+  {
+   "x": 44,
+   "y": 3454,
+   "w": 27,
+   "h": 19
+  },
+  {
+   "x": 71,
+   "y": 3454,
+   "w": 25,
+   "h": 19
+  },
+  {
+   "x": 44,
+   "y": 3784,
+   "w": 41,
+   "h": 19
+  },
+  {
+   "x": 85,
+   "y": 3784,
+   "w": 25,
+   "h": 19
+  },
+  {
+   "x": 52,
+   "y": 4009,
+   "w": 256,
+   "h": 38
+  },
+  {
+   "x": 55,
+   "y": 4245,
+   "w": 241,
+   "h": 19
+  },
+  {
+   "x": 55,
+   "y": 4269,
+   "w": 225,
+   "h": 19
+  },
+  {
+   "x": 55,
+   "y": 4302,
+   "w": 226,
+   "h": 15
+  },
+  {
+   "x": 55,
+   "y": 4323,
+   "w": 247,
+   "h": 15
+  },
+  {
+   "x": 55,
+   "y": 4344,
+   "w": 213,
+   "h": 15
+  },
+  {
+   "x": 237,
+   "y": 4378,
+   "w": 56,
+   "h": 9
+  },
+  {
+   "x": 80,
+   "y": 4484,
+   "w": 199,
+   "h": 17
+  },
+  {
+   "x": 159,
+   "y": 4570,
+   "w": 43,
+   "h": 10
+  },
+  {
+   "x": 160,
+   "y": 4583,
+   "w": 41,
+   "h": 38
+  },
+  {
+   "x": 30,
+   "y": 4710,
+   "w": 87,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 4758,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 4806,
+   "w": 40,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 4854,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 4902,
+   "w": 38,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 4950,
+   "w": 46,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 4998,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4710,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4758,
+   "w": 47,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4806,
+   "w": 55,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4854,
+   "w": 59,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4902,
+   "w": 121,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4950,
+   "w": 109,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5058,
+   "w": 75,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5106,
+   "w": 79,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5130,
+   "w": 75,
+   "h": 17
+  },
+  {
+   "x": 186,
+   "y": 5106,
+   "w": 107,
+   "h": 17
+  },
+  {
+   "x": 186,
+   "y": 5130,
+   "w": 34,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5178,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 186,
+   "y": 5178,
+   "w": 140,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5226,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 186,
+   "y": 5226,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5274,
+   "w": 89,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5314,
+   "w": 145,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5354,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5394,
+   "w": 237,
+   "h": 21
+  },
+  {
+   "x": 30,
+   "y": 5462,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 30,
+   "y": 5617,
+   "w": 299,
+   "h": 14
+  },
+  {
+   "x": 151,
+   "y": 5636,
+   "w": 58,
+   "h": 14
+  },
+  {
+   "x": 14,
+   "y": 5676,
+   "w": 73,
+   "h": 14
+  },
+  {
+   "x": 111,
+   "y": 5676,
+   "w": 44,
+   "h": 14
+  },
+  {
+   "x": 111,
+   "y": 5695,
+   "w": 37,
+   "h": 14
+  },
+  {
+   "x": 199,
+   "y": 5676,
+   "w": 56,
+   "h": 14
+  },
+  {
+   "x": 199,
+   "y": 5695,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 284,
+   "y": 5676,
+   "w": 43,
+   "h": 14
+  },
+  {
+   "x": 284,
+   "y": 5695,
+   "w": 37,
+   "h": 14
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 1,
+   "clipper": "p.news-card__copy",
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+   "text": "after winning over chocolate and mithai lovers last ganesh c",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "section.home-hero",
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+   "text": "1",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.carousel__list",
+   "path": "div.carousel__list > div.carousel__track > div.carousel__slide.initiatives__slide > a.campaign-card",
+   "text": "wisebitenot all delightful things are bad for you! smart sna",
+   "cutMin": 285,
+   "cutMax": 285
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a.campaign-card",
+   "path": "a.campaign-card > span.campaign-card__body > span.campaign-card__text > h3.campaign-card__title",
+   "text": "wisebite",
+   "cutMin": 72,
+   "cutMax": 72
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a.campaign-card",
+   "path": "a.campaign-card > span.campaign-card__body > span.campaign-card__text > p.campaign-card__copy",
+   "text": "not all delightful things are bad for you! smart snacking ca",
+   "cutMin": 255,
+   "cutMax": 255
+  }
+ ],
+ "tier": "chrome"
+}

@@ -1,0 +1,28 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.britannia.co.in/impact",
+  "width": 360,
+  "vh": 900,
+  "height": 6165,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 15,
+    "intervals": 3,
+    "chains": 12,
+    "delays": [
+      3800,
+      86400000
+    ]
+  },
+  "at": "2026-11-27T09:34:18.735Z"
+}

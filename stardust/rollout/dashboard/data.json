@@ -1,0 +1,1097 @@
+{
+  "generatedAt": "2026-11-27T21:06:55.569Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.britannia.co.in/",
+    "liveHost": "main--ca56cd07--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 100,
+    "prototyped": 100,
+    "deployed": 100,
+    "optimised": 100
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 100
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "stage": "optimised",
+      "templateId": "index",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "stage": "optimised",
+      "templateId": "about-us",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "path": "/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "stage": "optimised",
+      "templateId": "news-article",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "path": "/article/britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "stage": "optimised",
+      "templateId": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "article-britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "path": "/article/britannia-cakes-turns-love-s-little-slip-ups-into-a-fudge-it-moment",
+      "stage": "optimised",
+      "templateId": "news-article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs",
+      "path": "/blogs",
+      "stage": "optimised",
+      "templateId": "blogs",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "path": "/blogs/5-smart-indian-lunch-box-ideas-for-school-kids",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "path": "/blogs/are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "path": "/blogs/are-britannia-the-laughing-cow-cheese-slices-cheddar-cheese-let-s-slice-into-the-truth",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "path": "/blogs/can-britannia-nutri-choice-oat-biscuits-be-included-in-a-diet",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "path": "/blogs/can-good-day-biscuits-be-consumed-on-a-diet-here-s-what-to-know",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-cheese-vs-paneer-what-s-the-difference",
+      "path": "/blogs/cheese-vs-paneer-what-s-the-difference",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-cookies-vs-biscuits-what-s-the-real-difference",
+      "path": "/blogs/cookies-vs-biscuits-what-s-the-real-difference",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "path": "/blogs/do-biscuits-contain-eggs-here-is-what-you-should-know",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "path": "/blogs/does-britannia-bread-contain-egg-here-is-what-you-should-know",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "path": "/blogs/does-britannia-bread-contain-maida-a-simple-ingredient-guide",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-does-cheese-have-lactose-what-you-should-know",
+      "path": "/blogs/does-cheese-have-lactose-what-you-should-know",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "path": "/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "path": "/blogs/does-good-day-biscuit-contain-salt-a-closer-look-at-what-s-inside-your-favourite-snack",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "path": "/blogs/does-good-day-biscuits-contain-egg-here-s-what-the-pack-really-says",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "path": "/blogs/does-nutri-choice-contain-salt-here-s-what-you-should-know-before-your-next-bite",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "path": "/blogs/feeling-the-love-are-little-hearts-biscuits-vegetarian",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "path": "/blogs/gym-snack-talk-is-nutri-choice-5-grain-good-for-workouts",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "path": "/blogs/how-much-protein-is-in-cheese-a-look-at-britannia-the-laughing-cow-cheese-range",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "path": "/blogs/how-to-make-easy-snacks-with-bread-simple-ideas-for-every-craving",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "path": "/blogs/how-to-use-britannia-the-laughing-cow-spread-in-everyday-meals",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "path": "/blogs/is-britannia-bread-vegetarian-a-quick-taste-friendly-look",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "path": "/blogs/is-britannia-rusk-better-than-bread-here-s-the-truth",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "path": "/blogs/is-britannia-the-laughing-cow-cheese-vegetarian-here-s-what-you-should-know",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-cheese-gluten-free",
+      "path": "/blogs/is-cheese-gluten-free",
+      "stage": "optimised",
+      "templateId": "blogs-is-cheese-gluten-free",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "path": "/blogs/is-cheese-good-for-kids-a-quick-guide-for-parents",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-cheese-protein-or-fat-understanding-its-duality",
+      "path": "/blogs/is-cheese-protein-or-fat-understanding-its-duality",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-cottage-cheese-the-same-as-paneer",
+      "path": "/blogs/is-cottage-cheese-the-same-as-paneer",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-good-day-biscuit-vegetarian",
+      "path": "/blogs/is-good-day-biscuit-vegetarian",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "path": "/blogs/is-jim-jam-biscuit-veg-or-non-veg-let-s-get-to-the-jam-of-it",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "path": "/blogs/is-nutri-choice-biscuit-made-of-maida-let-s-talk-ingredients",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "path": "/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-nutri-choice-made-without-all-purpose-flour",
+      "path": "/blogs/is-nutri-choice-made-without-all-purpose-flour",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "path": "/blogs/is-nutri-choice-sugar-free-what-you-should-know-before-your-next-bite",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "path": "/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-tasty-little-bites-simple-kids-tiffin-ideas",
+      "path": "/blogs/tasty-little-bites-simple-kids-tiffin-ideas",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-what-are-smart-snacks-and-why-your-choice-matters",
+      "path": "/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "path": "/blogs/what-kind-of-cheese-is-britannia-the-laughing-cow-cheese",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "path": "/blogs/what-to-eat-for-evening-snacks-easy-and-tasty-ideas",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "blogs-which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "path": "/blogs/which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+      "stage": "optimised",
+      "templateId": "blog-post",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-bourbon-it-season-2",
+      "path": "/campaign/bourbon-it-season-2",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-britannia-a-eye",
+      "path": "/campaign/britannia-a-eye",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-britannia-snackinc",
+      "path": "/campaign/britannia-snackinc",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-cheese-it-up",
+      "path": "/campaign/cheese-it-up",
+      "stage": "optimised",
+      "templateId": "campaign-cheese-it-up",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-har-pocket-ab-dustbin",
+      "path": "/campaign/har-pocket-ab-dustbin",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-her-store",
+      "path": "/campaign/her-store",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-nutri-plus",
+      "path": "/campaign/nutri-plus",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-personalized-diet-charts-by-nutri-choice",
+      "path": "/campaign/personalized-diet-charts-by-nutri-choice",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "campaign-wise-bite",
+      "path": "/campaign/wise-bite",
+      "stage": "optimised",
+      "templateId": "campaign",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "careers",
+      "path": "/careers",
+      "stage": "optimised",
+      "templateId": "careers",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "contact",
+      "path": "/contact",
+      "stage": "optimised",
+      "templateId": "contact",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "disclaimer",
+      "path": "/disclaimer",
+      "stage": "optimised",
+      "templateId": "legal",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "distributor",
+      "path": "/distributor",
+      "stage": "optimised",
+      "templateId": "distributor",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "do-not-litter",
+      "path": "/do-not-litter",
+      "stage": "optimised",
+      "templateId": "do-not-litter",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "impact",
+      "path": "/impact",
+      "stage": "optimised",
+      "templateId": "impact",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "india-love-snacking",
+      "path": "/india-love-snacking",
+      "stage": "optimised",
+      "templateId": "india-love-snacking",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "news-and-media",
+      "path": "/news-and-media",
+      "stage": "optimised",
+      "templateId": "news-and-media",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "privacy-policy",
+      "path": "/privacy-policy",
+      "stage": "optimised",
+      "templateId": "privacy-policy",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-50-50",
+      "path": "/product/50-50",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-biscafe",
+      "path": "/product/biscafe",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-bourbon",
+      "path": "/product/bourbon",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-cakes-fudge-it",
+      "path": "/product/cakes-fudge-it",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-cakes-layerz",
+      "path": "/product/cakes-layerz",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-dahi",
+      "path": "/product/dahi",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-dairy-cheese",
+      "path": "/product/dairy-cheese",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-dairy-whitener",
+      "path": "/product/dairy-whitener",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-gobbles",
+      "path": "/product/gobbles",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-good-day",
+      "path": "/product/good-day",
+      "stage": "optimised",
+      "templateId": "product-good-day",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-gourmet-breads",
+      "path": "/product/gourmet-breads",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-jim-jam",
+      "path": "/product/jim-jam",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-little-hearts",
+      "path": "/product/little-hearts",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-marie",
+      "path": "/product/marie",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-milk-bikis",
+      "path": "/product/milk-bikis",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-muffils",
+      "path": "/product/muffils",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-nice-time",
+      "path": "/product/nice-time",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-nutrichoice",
+      "path": "/product/nutrichoice",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-nuts-and-raisin",
+      "path": "/product/nuts-and-raisin",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-paneer",
+      "path": "/product/paneer",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-pure-magic",
+      "path": "/product/pure-magic",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-roll-yo",
+      "path": "/product/roll-yo",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-tiffin-fun",
+      "path": "/product/tiffin-fun",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-tiger",
+      "path": "/product/tiger",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-toastearusk",
+      "path": "/product/toastearusk",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-treat",
+      "path": "/product/treat",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-treat-creme-wafers",
+      "path": "/product/treat-creme-wafers",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-treat-croissant",
+      "path": "/product/treat-croissant",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-veg-cake",
+      "path": "/product/veg-cake",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-wheat-flour-breads",
+      "path": "/product/wheat-flour-breads",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-white-bread",
+      "path": "/product/white-bread",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "product-winkin-cow",
+      "path": "/product/winkin-cow",
+      "stage": "optimised",
+      "templateId": "product",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "suppliers",
+      "path": "/suppliers",
+      "stage": "optimised",
+      "templateId": "partner-form",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "terms-of-use",
+      "path": "/terms-of-use",
+      "stage": "optimised",
+      "templateId": "legal",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "the-snack-trap",
+      "path": "/the-snack-trap",
+      "stage": "optimised",
+      "templateId": "wisebite",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "what-is-it",
+      "path": "/what-is-it",
+      "stage": "optimised",
+      "templateId": "wisebite",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "wisebite",
+      "path": "/wisebite",
+      "stage": "optimised",
+      "templateId": "wisebite",
+      "isTemplate": true,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "about-us",
+      "archetype": "about-us",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "archetype": "article-britannia-cake-elevates-special-moments-making-them-truly-unforgettable",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "blog-post",
+      "archetype": "blogs-5-smart-indian-lunch-box-ideas-for-school-kids",
+      "pageCount": 38,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 38
+      }
+    },
+    {
+      "id": "blogs",
+      "archetype": "blogs",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "blogs-is-cheese-gluten-free",
+      "archetype": "blogs-is-cheese-gluten-free",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "campaign",
+      "archetype": "campaign-bourbon-it-season-2",
+      "pageCount": 8,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 8
+      }
+    },
+    {
+      "id": "campaign-cheese-it-up",
+      "archetype": "campaign-cheese-it-up",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "careers",
+      "archetype": "careers",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "contact",
+      "archetype": "contact",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "distributor",
+      "archetype": "distributor",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "do-not-litter",
+      "archetype": "do-not-litter",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "impact",
+      "archetype": "impact",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "index",
+      "archetype": "index",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "india-love-snacking",
+      "archetype": "india-love-snacking",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "legal",
+      "archetype": "disclaimer",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    },
+    {
+      "id": "news-and-media",
+      "archetype": "news-and-media",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "news-article",
+      "archetype": "article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    },
+    {
+      "id": "partner-form",
+      "archetype": "suppliers",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "archetype": "privacy-policy",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "product",
+      "archetype": "product-50-50",
+      "pageCount": 31,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 31
+      }
+    },
+    {
+      "id": "product-good-day",
+      "archetype": "product-good-day",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "wisebite",
+      "archetype": "wisebite",
+      "pageCount": 3,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 3
+      }
+    }
+  ],
+  "blocks": {
+    "total": 42,
+    "converted": 42
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      54,
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 64
+    },
+    "byAutofix": {}
+  }
+}

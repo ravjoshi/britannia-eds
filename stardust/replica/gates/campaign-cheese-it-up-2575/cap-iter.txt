@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/campaign/cheese-it-up
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  2 sections: none capped · full-bleed ×2
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/campaign-cheese-it-up-proposed.html
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div.site-footer > div.ftr-illus
+  modules  2 sections: none capped · full-bleed ×2
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > main.main-wrapper
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✓ module 1/2: full-bleed on both
+  ✓ module 2/2: full-bleed on both
+cap-probe: PASS at 2575 — 0 of 3 rows failed (evidence stardust/replica/gates/campaign-cheese-it-up-2575/cap-iter.json)

@@ -1,0 +1,207 @@
+{
+  "a": "stardust/replica/gates/wide-2575/product-bourbon/origin.png",
+  "b": "stardust/replica/gates/wide-2575/product-bourbon/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 3354,
+    "mode": "overlap"
+  },
+  "heightDelta": -113,
+  "differingPixels": 2256944,
+  "pct": 26.13,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/product-bourbon/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 19.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 30.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 27.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 30.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 28.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3354,
+      "pct": 19.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.73,
+    "differingPixels": 422601,
+    "compared": {
+      "width": 2575,
+      "height": 3467,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 152,
+        "shift": 57,
+        "cumulative": 57
+      },
+      {
+        "y": 820,
+        "shift": 56,
+        "cumulative": 113
+      }
+    ],
+    "maxOffset": 113,
+    "totalShift": 113,
+    "insertedRows": 113,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 13.7,
+        "unaligned": 19.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.3,
+        "unaligned": 30.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 27.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 30.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.3,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.1,
+        "unaligned": 28.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3354,
+        "pct": 0.2,
+        "unaligned": 19.1
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/product-bourbon/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 113,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 113px total — +57px at y=152, +56px at y=820 (bound 34px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/bourbon",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/bourbon",
+      "source": "https://www.britannia.co.in/product/bourbon",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "b1d2ee445f456a47",
+      "reference": "d66383ac0ef848be",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c14b05dd4f8ff3b7",
+      "instruments": "19645e9845285b49",
+      "page content": "be71b357216e438c",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb",
+      "block pdp-tales": "3448170119c2bd5d"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 2,
+          "textNodes": 64,
+          "controls": 58,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 4,
+            "clipper": "a",
+            "path": "div.pdp-banner-social > ul > li > a",
+            "text": "facebook",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 4,
+          "within": 8,
+          "off": 5,
+          "hidden": 0,
+          "missing": 4,
+          "errors": 0,
+          "requiredOff": 9
+        },
+        "required": false,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T19:51:29.446Z"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "a": "stardust/replica/gates/wide-2575/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/origin.png",
+  "b": "stardust/replica/gates/wide-2575/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 5475,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 151213,
+  "pct": 1.07,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2575/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5475,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.59,
+    "differingPixels": 82582,
+    "compared": {
+      "width": 2575,
+      "height": 5477,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3306,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4398,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 4887,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 3,
+    "insertedRows": 1,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.6,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.1,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5476,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/article-britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 55,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "source": "https://www.britannia.co.in/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "1aab7d1d1ff0fdf6",
+      "options": "b1d2ee445f456a47",
+      "reference": "db24fff53912a6a8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c2d3b8d46ecfee34",
+      "instruments": "19645e9845285b49",
+      "page content": "b1db74131422d59d",
+      "shared code": "e320954b41e01340",
+      "block news-article": "85494f42d827c2cf"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 63,
+          "controls": 49,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 0,
+          "within": 0,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 1,
+          "requiredOff": 0
+        },
+        "required": false,
+        "errors": [
+          ".Article_social-share-icons____KZC .SocialShare_share-icon__m9Ckp=.article-share — no visible unit on the served side (6 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:22:51.308Z"
+  }
+}

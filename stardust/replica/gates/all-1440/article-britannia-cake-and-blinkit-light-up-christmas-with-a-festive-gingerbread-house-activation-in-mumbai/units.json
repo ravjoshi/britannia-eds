@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T17:39:08.115Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+  "at": "2026-11-27T17:38:47.946Z",
+  "docH": 4259
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/article/britannia-cake-and-blinkit-light-up-christmas-with-a-festive-gingerbread-house-activation-in-mumbai",
+  "at": "2026-11-27T17:39:07.998Z",
+  "docH": 4258
+ },
+ "results": [
+  {
+   "sel": ".Article_social-share-icons____KZC .SocialShare_share-icon__m9Ckp=.article-share__icons .share-icon",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (6 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

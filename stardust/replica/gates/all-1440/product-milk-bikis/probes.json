@@ -1,0 +1,102 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T18:08:39.443Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 9,
+   "missingButtons": 4,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 5,
+   "findings": 16,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 0,
+   "textNodes": 77,
+   "controls": 64,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 3,
+    "clipper": "a",
+    "path": "div.pdp-banner-social > ul > li > a",
+    "text": "facebook",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-list",
+    "path": "div.carousel-track > div.carousel-slide > div.pdp-tale > div.pdp-tale-thumb",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-list",
+    "path": "div.carousel-slide > div.pdp-tale > div.pdp-tale-desc > p",
+    "text": "milk bikis | hindi",
+    "cutMin": 159,
+    "cutMax": 159
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 0,
+   "textNodes": 75,
+   "controls": 59,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 6,
+   "within": 12,
+   "off": 9,
+   "hidden": 0,
+   "missing": 6,
+   "errors": 0,
+   "requiredOff": 15
+  },
+  "required": false,
+  "errors": []
+ }
+}

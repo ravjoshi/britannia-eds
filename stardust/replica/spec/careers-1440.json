@@ -1,0 +1,316 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T09:16:15.347Z",
+  "url": "https://www.britannia.co.in/careers",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/careers",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3948,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "TankerComplete",
+    "n": 14
+   },
+   {
+    "stack": "WorkSans-Regular",
+    "n": 13
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "27.03/40.54 400 TankerComplete uppercase",
+    "fontSize": 27.03,
+    "lineHeight": 40.54,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "INVITING"
+   },
+   {
+    "key": "21.51/34.96 400 WorkSans-Regular",
+    "fontSize": 21.51,
+    "lineHeight": 34.96,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 4
+    },
+    "sample": "If there were a soundtrack for life, whenever something cool happens, the backg…"
+   },
+   {
+    "key": "14.76/24.14 400 WorkSans-Regular",
+    "fontSize": 14.76,
+    "lineHeight": 24.14,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "button": 4
+    },
+    "sample": "Welcome to a culture of warm professionalism"
+   },
+   {
+    "key": "28.27/28.27 400 TankerComplete uppercase",
+    "fontSize": 28.27,
+    "lineHeight": 28.27,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "h4": 3
+    },
+    "sample": "ADDRESSING MALNUTRITION IN OUR COMMUNITIES"
+   },
+   {
+    "key": "26.89/40.34 400 TankerComplete",
+    "fontSize": 26.89,
+    "lineHeight": 40.34,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "span": 3
+    },
+    "sample": "OWNERSHIP AND ACCOUNTABILITY"
+   },
+   {
+    "key": "15.38/19.38 400 WorkSans-Regular",
+    "fontSize": 15.38,
+    "lineHeight": 19.38,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Our Britannia Nutrition Foundation (BNF) holistically addresses malnutrition in…"
+   },
+   {
+    "key": "65.09/75.09 400 TankerComplete uppercase",
+    "fontSize": 65.09,
+    "lineHeight": 75.09,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "WE GROW WHEN OUR PEOPLE GROW"
+   },
+   {
+    "key": "51.3/64.82 400 TankerComplete lowercase",
+    "fontSize": 51.3,
+    "lineHeight": 64.82,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "lowercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "WE MAKE Ti)NGS HAPPEN"
+   },
+   {
+    "key": "51.3/76.95 400 TankerComplete uppercase",
+    "fontSize": 51.3,
+    "lineHeight": 76.95,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Our Philosophy"
+   },
+   {
+    "key": "28.27/35.34 400 WorkSans-Regular",
+    "fontSize": 28.27,
+    "lineHeight": 35.34,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "COME HOME TO BRITANNIA"
+   },
+   {
+    "key": "28.27/35.34 400 TankerComplete uppercase",
+    "fontSize": 28.27,
+    "lineHeight": 35.34,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h4": 1
+    },
+    "sample": "BRITANNIA IS ALWAYS ABOUT BRITANNIANS."
+   },
+   {
+    "key": "21.51/34.27 400 WorkSans-Regular",
+    "fontSize": 21.51,
+    "lineHeight": 34.27,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "We bring exciting goodness to life, as we explore growth opportunities together."
+   },
+   {
+    "key": "18/27 400 WorkSans-Medium uppercase",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "WE'RE HIRING"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 13
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 8
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 3
+   },
+   {
+    "color": "rgba(255, 255, 255, 0.9)",
+    "n": 3
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 1440,
+   "leftCommon": {
+    "x": 315,
+    "n": 4
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":100,"h":443,"background":"none","paddingTop":73.28,"paddingBottom":99.89,"selectorHint":"div.flex.justify-center","firstText":"WE GROW WHEN OUR PEOPLE GROW"},
+  {"i":1,"region":"main","y":543,"h":828,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div#our-values.Career_ourValues__9ejji.cursor-pointer","firstText":"WE MAKE Ti)NGS HAPPEN"},
+  {"i":2,"region":"main","y":1412,"h":1151,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.flex.flex-col","firstText":"INVITING"},
+  {"i":3,"region":"main","y":2563,"h":680,"background":"none","paddingTop":34.47,"paddingBottom":80.33,"selectorHint":"div.flex.flex-col","firstText":"Our Philosophy"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":100,"w":1440,"h":551,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1920,734],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%271920%27%20height=%27734%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"Party_22-08-2022 (2) (1).jpg","x":0,"y":100,"w":1440,"h":443,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1100,522],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FParty_22_08_2022_2_1_2a1c4d21cc.jpg&w=1920&q=100"},
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"WE GROW WHEN OUR PEOPLE GROW","x":336,"y":173,"w":767,"h":75,"fontFamily":"TankerComplete","fontSize":65.09,"lineHeight":75.09,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"We bring exciting goodness to life, as we explore growth opportunities together.","x":317,"y":273,"w":806,"h":69,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":34.27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":0,"region":"main","kind":"control","tag":"a","role":"link","text":"WE'RE HIRING","x":609,"y":358,"w":222,"h":69,"fontFamily":"WorkSans-Medium","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0.9,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://britannia.turbohire.co/careerpage/c143932d-0df7-4856-9dc5-0a9f1ca26dc5"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"WE MAKE Ti)NGS HAPPEN","x":0,"y":543,"w":1440,"h":67,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":64.82,"fontWeight":"400","letterSpacing":2.57,"textTransform":"lowercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"If there were a soundtrack for life, whenever something cool happens, the backg…","x":315,"y":610,"w":810,"h":70,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":34.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Curious about how we make Ti)NGS happen?","x":315,"y":713,"w":810,"h":35,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":34.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":350,"y":780,"w":740,"h":416,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[1280,720],"src":"https://media.britannia.co.in/Britannia_Video_Finnal_v3_1_1_8574a27a77.mp4?updated_at=2025-08-29T10:02:34.247Z"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Life at Britannia is about chasing the TINGs. Our vision is to be a Responsible…","x":315,"y":1196,"w":810,"h":175,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":34.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":4},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":26,"y":1412,"w":332,"h":437,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"INVITING","x":26,"y":1412,"w":332,"h":437,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[640,597],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FInviting_1_1_0fdc1d6247.jpg&w=640&q=100"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"INVITING","x":48,"y":1738,"w":85,"h":42,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0.8,"textTransform":"uppercase","textAlign":"left","color":"rgb(225, 20, 30)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"button","text":"Welcome to a culture of warm professionalism","x":48,"y":1788,"w":289,"h":48,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":24.14,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":378,"y":1412,"w":332,"h":437,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"IGNITING","x":378,"y":1412,"w":332,"h":437,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[640,531],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FIgniting_1_1_acd4e7afb3.jpg&w=640&q=100"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"IGNITING","x":400,"y":1738,"w":86,"h":42,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0.8,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"button","text":"Be at the top of the game & set new standards","x":400,"y":1788,"w":289,"h":48,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":24.14,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":730,"y":1412,"w":332,"h":437,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"CREATING","x":730,"y":1412,"w":332,"h":437,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[640,480],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FCreating_1_1_1a1b7f3fa1.jpg&w=640&q=100"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"CREATING","x":752,"y":1738,"w":94,"h":42,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0.8,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"button","text":"Create value beyond the expectations of your role","x":752,"y":1788,"w":289,"h":48,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":24.14,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1082,"y":1412,"w":332,"h":437,"fit":"fill","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[400,527],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27400%27%20height=%27527%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"RESPECTING","x":1082,"y":1412,"w":332,"h":437,"fit":"cover","shape":{"pos":"50% 50%","r":"25px","by":[332,455]},"natural":[640,451],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FRespecting_1_d209df0555.jpg&w=640&q=100"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"RESPECTING","x":1104,"y":1738,"w":118,"h":42,"fontFamily":"TankerComplete","fontSize":27.03,"lineHeight":40.54,"fontWeight":"400","letterSpacing":0.8,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"button","text":"Contribute to the communities and environment we operate in","x":1104,"y":1788,"w":289,"h":48,"fontFamily":"WorkSans-Regular","fontSize":14.76,"lineHeight":24.14,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"COME HOME TO BRITANNIA","x":27,"y":1924,"w":1386,"h":35,"fontFamily":"WorkSans-Regular","fontSize":28.27,"lineHeight":35.34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"A place that feels like home, Britannia exudes warm professionalism and is a wo…","x":315,"y":1983,"w":810,"h":105,"fontFamily":"WorkSans-Regular","fontSize":21.51,"lineHeight":34.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"BRITANNIA IS ALWAYS ABOUT BRITANNIANS.","x":27,"y":2121,"w":1386,"h":35,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":35.34,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":210,"y":2180,"w":327,"h":219,"fit":"fill","shape":{"pos":"50% 50%","r":"25.3398px","by":[327,336]},"natural":[380,254],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27380%27%20height=%27254%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"IMG-20190607-WA0052.jpg","x":210,"y":2180,"w":327,"h":219,"fit":"cover","shape":{"pos":"50% 50%","r":"25.3398px","by":[327,336]},"natural":[384,288],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FIMG_20190607_WA_0052_e4f469c983.jpg&w=384&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"OWNERSHIP AND ACCOUNTABILITY","x":210,"y":2406,"w":327,"h":109,"fontFamily":"TankerComplete","fontSize":26.89,"lineHeight":40.34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(255, 255, 255, 0.9)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"a","role":null,"text":"","x":509,"y":2475,"w":44,"h":44,"bg":true,"fit":"18.1px auto","src":"https://www.britannia.co.in/svg/plus.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":557,"y":2180,"w":327,"h":219,"fit":"fill","shape":{"pos":"50% 50%","r":"25.3398px","by":[327,336]},"natural":[380,254],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27380%27%20height=%27254%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"IMG_20190605_WA_0020_b1dcbb4e53 (1).jpeg","x":557,"y":2180,"w":327,"h":219,"fit":"cover","shape":{"pos":"50% 50%","r":"25.3398px","by":[327,336]},"natural":[384,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FIMG_20190605_WA_0020_b1dcbb4e53_1_9c5cc8d08c.jpeg&w=384&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"DIVERSITY & INCLUSION","x":557,"y":2406,"w":327,"h":109,"fontFamily":"TankerComplete","fontSize":26.89,"lineHeight":40.34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(255, 255, 255, 0.9)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"a","role":null,"text":"","x":856,"y":2475,"w":44,"h":44,"bg":true,"fit":"18.1px auto","src":"https://www.britannia.co.in/svg/plus.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":904,"y":2180,"w":327,"h":219,"fit":"fill","shape":{"pos":"50% 50%","r":"25.3398px","by":[327,336]},"natural":[380,254],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27380%27%20height=%27254%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Britannia R&D-376.jpg","x":904,"y":2180,"w":327,"h":219,"fit":"cover","shape":{"pos":"50% 50%","r":"25.3398px","by":[327,336]},"natural":[384,256],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FBritannia_R_and_D_376_3c0fe502b8.jpg&w=384&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"ADVOCACY","x":904,"y":2406,"w":327,"h":109,"fontFamily":"TankerComplete","fontSize":26.89,"lineHeight":40.34,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(255, 255, 255, 0.9)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"a","role":null,"text":"","x":1203,"y":2475,"w":44,"h":44,"bg":true,"fit":"18.1px auto","src":"https://www.britannia.co.in/svg/plus.svg"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our Philosophy","x":555,"y":2634,"w":329,"h":77,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":76.95,"fontWeight":"400","letterSpacing":2.57,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":254,"y":2769,"w":288,"h":592,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":254,"y":2769,"w":288,"h":280,"fit":"cover","shape":{"pos":"50% 50%","r":"26.8932px","by":[288,394]},"natural":[640,480],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2F64953402_348880476009490_1173637149782704128_n_d0af2a64d1.jpg&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"ADDRESSING MALNUTRITION IN OUR COMMUNITIES","x":279,"y":2944,"w":245,"h":85,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Our Britannia Nutrition Foundation (BNF) holistically addresses malnutrition in…","x":276,"y":3063,"w":246,"h":78,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":19.38,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":576,"y":2769,"w":288,"h":592,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":576,"y":2769,"w":288,"h":280,"fit":"cover","shape":{"pos":"50% 50%","r":"26.8932px","by":[288,394]},"natural":[640,427],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_2066562635_1_5bddb19d79.jpg&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"HUMAN CAPITAL DEVELOPMENT","x":601,"y":2972,"w":245,"h":57,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"We focus on protecting, respecting, and remediating human rights.","x":598,"y":3063,"w":246,"h":58,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":19.38,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":898,"y":2769,"w":288,"h":592,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[413,849],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27413%27%20height=%27849%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":898,"y":2769,"w":288,"h":280,"fit":"cover","shape":{"pos":"50% 50%","r":"26.8932px","by":[288,394]},"natural":[640,427],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fshutterstock_1715071423_1_1ed513a6fd.jpg&w=640&q=100"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"OCCUPATIONAL HEALTH SAFETY","x":923,"y":2972,"w":245,"h":57,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":28.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"We are committed to creating a safe & healthy working environment for everyone.","x":920,"y":3063,"w":246,"h":58,"fontFamily":"WorkSans-Regular","fontSize":15.38,"lineHeight":19.38,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3}
+ ]
+}

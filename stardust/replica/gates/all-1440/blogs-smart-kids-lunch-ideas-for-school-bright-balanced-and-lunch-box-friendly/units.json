@@ -1,0 +1,1366 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T17:56:05.506Z",
+  "tol": 4,
+  "n": 5,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+  "at": "2026-11-27T15:48:26.848Z",
+  "docH": 4779
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/smart-kids-lunch-ideas-for-school-bright-balanced-and-lunch-box-friendly",
+  "at": "2026-11-27T17:56:05.393Z",
+  "docH": 4696
+ },
+ "results": [
+  {
+   "sel": "div.bg-white:has(a[class*=\"shopNowLink\"])=.blog-picks__list > .pick-card:has(.pick-card__shop), .bm-picks-list > .pick-card:has(.pc-shop a)",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:rollyo_swissroll_choco_pack.png",
+       "role": "image",
+       "text": "rollyo_swissroll_choco_pack.png",
+       "edsText": "rollyo_swissroll_choco_pack.png",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 132,
+        "h": 132
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 132,
+        "h": 132,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:roll yo! choco swiss roll",
+       "role": "heading",
+       "text": "roll yo! choco swiss roll",
+       "edsText": "roll yo! choco swiss roll",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 10,
+        "w": 259,
+        "h": 26
+       },
+       "eds": {
+        "x": 156,
+        "y": 10,
+        "w": 259,
+        "h": 26,
+        "sel": "h3#roll-yo-choco-swiss-roll",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/26/500",
+        "eds": "20/26/500"
+       }
+      },
+      {
+       "key": "text:contains egg",
+       "role": "text",
+       "text": "contains egg",
+       "edsText": "contains egg",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 41,
+        "w": 104,
+        "h": 18
+       },
+       "eds": {
+        "x": 178,
+        "y": 41,
+        "w": 104,
+        "h": 18,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/500",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "image:contains_egg.png",
+       "role": "image",
+       "text": "contains_egg.png",
+       "edsText": "contains_egg.png",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 42,
+        "w": 17,
+        "h": 17
+       },
+       "eds": {
+        "x": 156,
+        "y": 42,
+        "w": 17,
+        "h": 17,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "text:rich vanilla flavoured crème",
+       "role": "text",
+       "text": "rich vanilla flavoured crème",
+       "edsText": "rich vanilla flavoured crème",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 64,
+        "w": 196,
+        "h": 18
+       },
+       "eds": {
+        "x": 178,
+        "y": 64,
+        "w": 196,
+        "h": 18,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/500",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "image:m_britannia_vanilla (2).png",
+       "role": "image",
+       "text": "m_britannia_vanilla (2).png",
+       "edsText": "m_britannia_vanilla (2).png",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 65,
+        "w": 17,
+        "h": 17
+       },
+       "eds": {
+        "x": 156,
+        "y": 65,
+        "w": 17,
+        "h": 17,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "text:yummy choco creme",
+       "role": "text",
+       "text": "yummy choco creme",
+       "edsText": "yummy choco creme",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 87,
+        "w": 159,
+        "h": 18
+       },
+       "eds": {
+        "x": 178,
+        "y": 87,
+        "w": 159,
+        "h": 18,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/500",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "image:m_britannia_chocolate.png",
+       "role": "image",
+       "text": "m_britannia_chocolate.png",
+       "edsText": "m_britannia_chocolate.png",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 88,
+        "w": 17,
+        "h": 17
+       },
+       "eds": {
+        "x": 156,
+        "y": 88,
+        "w": 17,
+        "h": 17,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 116,
+        "w": 259,
+        "h": 26
+       },
+       "eds": {
+        "x": 156,
+        "y": 116,
+        "w": 259,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/500",
+        "eds": "16/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 10,
+       "y": 10,
+       "w": 132,
+       "h": 132,
+       "absY": 3514,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 156,
+       "y": 42,
+       "w": 17,
+       "h": 17,
+       "absY": 3546,
+       "hidden": false,
+       "fs": 14,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 156,
+       "y": 65,
+       "w": 17,
+       "h": 17,
+       "absY": 3569,
+       "hidden": false,
+       "fs": 14,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 156,
+       "y": 88,
+       "w": 17,
+       "h": 17,
+       "absY": 3592,
+       "hidden": false,
+       "fs": 14,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 295,
+       "y": 3587,
+       "w": 425,
+       "h": 152
+      },
+      "eds": {
+       "x": 295,
+       "y": 3504,
+       "w": 425,
+       "h": 152
+      },
+      "dx": 0,
+      "dy": -83,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 9,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 4,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:winkin’ cow vanillicious thick shake",
+       "role": "image",
+       "text": "winkin’ cow vanillicious thick shake",
+       "edsText": "winkin’ cow vanillicious thick shake",
+       "byPosition": false,
+       "origin": {
+        "x": 10,
+        "y": 10,
+        "w": 132,
+        "h": 132
+       },
+       "eds": {
+        "x": 10,
+        "y": 10,
+        "w": 132,
+        "h": 132,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:winkin’ cow vanillicious thick shake",
+       "role": "heading",
+       "text": "winkin’ cow vanillicious thick shake",
+       "edsText": "winkin’ cow vanillicious thick shake",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 10,
+        "w": 259,
+        "h": 53
+       },
+       "eds": {
+        "x": 156,
+        "y": 10,
+        "w": 259,
+        "h": 53,
+        "sel": "h3#winkin-cow-vanillicious-thick-shake",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/26/500",
+        "eds": "20/26/500"
+       }
+      },
+      {
+       "key": "image:veg.png",
+       "role": "image",
+       "text": "veg.png",
+       "edsText": "veg.png",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 68,
+        "w": 17,
+        "h": 17
+       },
+       "eds": {
+        "x": 156,
+        "y": 68,
+        "w": 17,
+        "h": 17,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "text:vegetarian",
+       "role": "text",
+       "text": "vegetarian",
+       "edsText": "vegetarian",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 68,
+        "w": 87,
+        "h": 18
+       },
+       "eds": {
+        "x": 178,
+        "y": 68,
+        "w": 87,
+        "h": 18,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/500",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "image:m_britannia_milk (2).png",
+       "role": "image",
+       "text": "m_britannia_milk (2).png",
+       "edsText": "m_britannia_milk (2).png",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 91,
+        "w": 17,
+        "h": 17
+       },
+       "eds": {
+        "x": 156,
+        "y": 91,
+        "w": 17,
+        "h": 17,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "text:goodness of milk",
+       "role": "text",
+       "text": "goodness of milk",
+       "edsText": "goodness of milk",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 91,
+        "w": 140,
+        "h": 18
+       },
+       "eds": {
+        "x": 178,
+        "y": 91,
+        "w": 140,
+        "h": 18,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/500",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "image:m_britannia_vanilla (3).png",
+       "role": "image",
+       "text": "m_britannia_vanilla (3).png",
+       "edsText": "m_britannia_vanilla (3).png",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 114,
+        "w": 17,
+        "h": 17
+       },
+       "eds": {
+        "x": 156,
+        "y": 114,
+        "w": 17,
+        "h": 17,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "text:vanilla delight",
+       "role": "text",
+       "text": "vanilla delight",
+       "edsText": "vanilla delight",
+       "byPosition": false,
+       "origin": {
+        "x": 178,
+        "y": 114,
+        "w": 123,
+        "h": 18
+       },
+       "eds": {
+        "x": 178,
+        "y": 114,
+        "w": 123,
+        "h": 18,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/500",
+        "eds": "14/18/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 156,
+        "y": 142,
+        "w": 259,
+        "h": 26
+       },
+       "eds": {
+        "x": 156,
+        "y": 142,
+        "w": 259,
+        "h": 26,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/500",
+        "eds": "16/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 10,
+       "y": 10,
+       "w": 132,
+       "h": 132,
+       "absY": 3682,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 156,
+       "y": 68,
+       "w": 17,
+       "h": 17,
+       "absY": 3740,
+       "hidden": false,
+       "fs": 14,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 156,
+       "y": 91,
+       "w": 17,
+       "h": 17,
+       "absY": 3763,
+       "hidden": false,
+       "fs": 14,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 156,
+       "y": 114,
+       "w": 17,
+       "h": 17,
+       "absY": 3786,
+       "hidden": false,
+       "fs": 14,
+       "lh": 18,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 295,
+       "y": 3755,
+       "w": 425,
+       "h": 178
+      },
+      "eds": {
+       "x": 295,
+       "y": 3672,
+       "w": 425,
+       "h": 178
+      },
+      "dx": 0,
+      "dy": -83,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 9,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 4,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div:has(> h3[class*=\"blogLink\"])=.blog-munch__list > .munch-item, .bm-munch-list > .munch-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:5 smart indian lunch box ideas for schoo",
+       "role": "heading",
+       "text": "5 smart indian lunch box ideas for school kids",
+       "edsText": "5 smart indian lunch box ideas for school kids",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48,
+        "sel": "h3#smart-indian-lunch-box-ideas-for-school-kids",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:01",
+       "role": "text",
+       "text": "01",
+       "edsText": "01",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 776,
+       "y": 3595,
+       "w": 369,
+       "h": 48
+      },
+      "eds": {
+       "x": 776,
+       "y": 3512,
+       "w": 369,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": -83,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:do biscuits contain eggs? here is what y",
+       "role": "heading",
+       "text": "do biscuits contain eggs? here is what you should know",
+       "edsText": "do biscuits contain eggs? here is what you should know",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48,
+        "sel": "h3#do-biscuits-contain-eggs-here-is-what-you-should-know",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:02",
+       "role": "text",
+       "text": "02",
+       "edsText": "02",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 776,
+       "y": 3663,
+       "w": 369,
+       "h": 48
+      },
+      "eds": {
+       "x": 776,
+       "y": 3580,
+       "w": 369,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": -83,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:does good day biscuit contain salt? a cl",
+       "role": "heading",
+       "text": "does good day biscuit contain salt? a closer look at what’s ",
+       "edsText": "does good day biscuit contain salt? a closer look at what’s ",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 72,
+        "sel": "h3#does-good-day-biscuit-contain-salt-a-closer-look-at-whats-inside-your-favourite-snack",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:03",
+       "role": "text",
+       "text": "03",
+       "edsText": "03",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 776,
+       "y": 3731,
+       "w": 369,
+       "h": 72
+      },
+      "eds": {
+       "x": 776,
+       "y": 3648,
+       "w": 369,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": -83,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:are 50-50 biscuits a good snack? here’s ",
+       "role": "heading",
+       "text": "are 50-50 biscuits a good snack? here’s what makes them so p",
+       "edsText": "are 50-50 biscuits a good snack? here’s what makes them so p",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48,
+        "sel": "h3#are-50-50-biscuits-a-good-snack-heres-what-makes-them-so-popular",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:04",
+       "role": "text",
+       "text": "04",
+       "edsText": "04",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 776,
+       "y": 3823,
+       "w": 369,
+       "h": 48
+      },
+      "eds": {
+       "x": 776,
+       "y": 3740,
+       "w": 369,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": -83,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:feeling the love: are little hearts bisc",
+       "role": "heading",
+       "text": "feeling the love: are little hearts biscuits vegetarian?",
+       "edsText": "feeling the love: are little hearts biscuits vegetarian?",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 331,
+        "h": 48,
+        "sel": "h3#feeling-the-love-are-little-hearts-biscuits-vegetarian",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:05",
+       "role": "text",
+       "text": "05",
+       "edsText": "05",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 776,
+       "y": 3891,
+       "w": 369,
+       "h": 48
+      },
+      "eds": {
+       "x": 776,
+       "y": 3808,
+       "w": 369,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": -83,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 7,
+  "within": 28,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

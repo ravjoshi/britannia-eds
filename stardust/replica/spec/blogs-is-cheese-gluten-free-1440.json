@@ -1,0 +1,557 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T08:36:38.436Z",
+  "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 4601,
+  "scrollWidth": 1440,
+  "root": "body",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 51
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 18
+   },
+   {
+    "stack": "WorkSans-SemiBold",
+    "n": 12
+   },
+   {
+    "stack": "Arial, sans-serif",
+    "n": 8
+   },
+   {
+    "stack": "WorkSans-Bold",
+    "n": 2
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 26,
+    "roles": {
+     "td": 8,
+     "button": 18
+    },
+    "sample": "Britannia The Laughing Cow Cheese Slices"
+   },
+   {
+    "key": "16/22 400 Arial",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "p": 8
+    },
+    "sample": "Gluten is a protein found in grains such as wheat, rye, and barley, whereas che…"
+   },
+   {
+    "key": "16/24 700 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 6,
+    "roles": {
+     "div": 3,
+     "span": 2,
+     "p": 1
+    },
+    "sample": "About"
+   },
+   {
+    "key": "14/18 500 WorkSans-Medium",
+    "fontSize": 14,
+    "lineHeight": 18,
+    "fontWeight": "500",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "span": 6
+    },
+    "sample": "GOODNESS OF MILK"
+   },
+   {
+    "key": "24/22 400 WorkSans-Regular",
+    "fontSize": 24,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "span": 5
+    },
+    "sample": "01"
+   },
+   {
+    "key": "16/24 500 WorkSans-Medium",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese? Let’s Slice Into t…"
+   },
+   {
+    "key": "13.69/20.53 400 WorkSans-Regular",
+    "fontSize": 13.69,
+    "lineHeight": 20.53,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 1,
+     "link": 4
+    },
+    "sample": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "key": "16/22 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 2,
+     "link": 2
+    },
+    "sample": "Here are a few convenient Britannia The Laughing Cow Cheese Britannia Cheese op…"
+   },
+   {
+    "key": "32/48 600 WorkSans-Medium",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "When you should double-check the label"
+   },
+   {
+    "key": "16/24 400 WorkSans-SemiBold uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Products"
+   },
+   {
+    "key": "28/42 600 WorkSans-SemiBold",
+    "fontSize": 28,
+    "lineHeight": 42,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "td": 2
+    },
+    "sample": "Britannia The Laughing Cow Cheese"
+   },
+   {
+    "key": "24/36 600 WorkSans-SemiBold",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Britannia Picks"
+   },
+   {
+    "key": "20/26.4 500 WorkSans-Medium",
+    "fontSize": 20,
+    "lineHeight": 26.4,
+    "fontWeight": "500",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Cheese Block"
+   },
+   {
+    "key": "18/26 600 WorkSans-SemiBold uppercase",
+    "fontSize": 18,
+    "lineHeight": 26,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "View Related Products"
+   },
+   {
+    "key": "16/26.4 500 WorkSans-Medium",
+    "fontSize": 16,
+    "lineHeight": 26.4,
+    "fontWeight": "500",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "SHOP NOW"
+   },
+   {
+    "key": "16/24 400 WorkSans-Bold",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Bold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "1-800-4254449"
+   },
+   {
+    "key": "9/13.5 600 WorkSans-SemiBold uppercase",
+    "fontSize": 9,
+    "lineHeight": 13.5,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "span": 2
+    },
+    "sample": "Processed Cheese"
+   },
+   {
+    "key": "48/55.2 600 WorkSans-Regular",
+    "fontSize": 48,
+    "lineHeight": 55.2,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Is Cheese Gluten-Free?"
+   },
+   {
+    "key": "32/48 400 TankerComplete uppercase",
+    "fontSize": 32,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Top"
+   },
+   {
+    "key": "20/32 400 WorkSans-Regular",
+    "fontSize": 20,
+    "lineHeight": 32,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Yes, most natural cheeses are inherently gluten-free, as they’re made using sim…"
+   },
+   {
+    "key": "20/28 400 WorkSans-Regular",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "feedback@britindia.com"
+   },
+   {
+    "key": "16/24 600 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "26 JUN 2026"
+   },
+   {
+    "key": "16/22 600 WorkSans-SemiBold",
+    "fontSize": 16,
+    "lineHeight": 22,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-SemiBold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Disclaimer: All images displayed in the blog are AI-generated."
+   },
+   {
+    "key": "10/15 400 WorkSans-Regular uppercase",
+    "fontSize": 10,
+    "lineHeight": 15,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "back to"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 68
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 11
+   },
+   {
+    "color": "rgb(107, 107, 107)",
+    "n": 6
+   },
+   {
+    "color": "rgb(225, 39, 38)",
+    "n": 2
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 2
+   },
+   {
+    "color": "rgb(158, 158, 158)",
+    "n": 1
+   },
+   {
+    "color": "rgb(239, 68, 68)",
+    "n": 1
+   },
+   {
+    "color": "rgb(255, 217, 0)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 40,
+   "right": 40,
+   "content": 1360,
+   "leftCommon": {
+    "x": 300,
+    "n": 14
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":0,"h":60,"background":"rgb(237, 237, 237)","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"About"},
+  {"i":1,"region":"main","y":60,"h":3836,"background":"none","paddingTop":100,"paddingBottom":0,"selectorHint":"div.main-wrapper","firstText":"26 JUN 2026"},
+  {"i":2,"region":"main","y":3896,"h":645,"background":"none","paddingTop":168.93,"paddingBottom":0,"selectorHint":"div.Footer_footer-wrapper__vPZ0E","firstText":"back to"},
+  {"i":3,"region":"main","y":4541,"h":61,"background":"rgb(51, 51, 51)","paddingTop":20,"paddingBottom":20,"selectorHint":"div.Footer_copyright__nZB6a","firstText":"©Copyright 2026 Britannia Industries, All rights reserved."}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"div","role":null,"text":"About","x":203,"y":118,"w":54,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"div","role":null,"text":"Blogs","x":337,"y":118,"w":53,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(239, 68, 68)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"div","role":null,"text":"India Loves Snacking","x":471,"y":118,"w":187,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"span","role":null,"text":"The Snack Trap","x":738,"y":118,"w":136,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":918,"y":126,"w":13,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[38,23],"src":"https://www.britannia.co.in/images/snack-ride/dropDown-arrow.webp"},
+  {"section":0,"region":"main","kind":"text","tag":"span","role":null,"text":"The Wisebite Program","x":1011,"y":118,"w":197,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1224,"y":126,"w":13,"h":8,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[38,23],"src":"https://www.britannia.co.in/images/snack-ride/dropDown-arrow.webp"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Wisebite logo","x":40,"y":170,"w":120,"h":120,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[218,150],"src":"https://www.britannia.co.in/images/wisebite/wb_logo.svg"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Cheese Platter","x":80,"y":210,"w":600,"h":480,"fit":"cover","shape":{"pos":"50% 50%","r":"16px"},"natural":[2092,1556],"src":"https://media.britannia.co.in/image_3_0297cc9260.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"26 JUN 2026","x":720,"y":479,"w":640,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":1.6,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Is Cheese Gluten-Free?","x":720,"y":507,"w":640,"h":55,"fontFamily":"WorkSans-Regular","fontSize":48,"lineHeight":55.2,"fontWeight":"600","letterSpacing":-0.96,"textTransform":"none","textAlign":"start","color":"rgb(255, 217, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Yes, most natural cheeses are inherently gluten-free, as they’re made using sim…","x":720,"y":578,"w":640,"h":96,"fontFamily":"WorkSans-Regular","fontSize":20,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"section","role":null,"text":"","x":0,"y":730,"w":1440,"h":2566,"bg":true,"fit":"auto","src":"https://www.britannia.co.in/images/wisebite/bg_texture.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Gluten is a protein found in grains such as wheat, rye, and barley, whereas che…","x":300,"y":814,"w":840,"h":46,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"That said, trace amounts can occasionally occur due to cross-contamination duri…","x":300,"y":876,"w":840,"h":46,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Extra caution is needed with processed or flavoured cheeses, as they may contai…","x":300,"y":938,"w":840,"h":46,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"When you should double-check the label","x":300,"y":1040,"w":840,"h":48,"fontFamily":"WorkSans-Medium","fontSize":32,"lineHeight":48,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Britannia Laughing cow cheese","x":300,"y":1088,"w":840,"h":378,"fit":"cover","shape":{"pos":"50% 50%","r":"13px"},"natural":[1440,648],"src":"https://media.britannia.co.in/large_Frame_1_73ebfd44d8.webp"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Vegetarian","x":1056,"y":1386,"w":43,"h":43,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[43,43],"src":"https://www.britannia.co.in/images/wisebite/veg_icon.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Processed Cheese","x":1031,"y":1429,"w":93,"h":14,"fontFamily":"WorkSans-SemiBold","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Some varieties may include ingredients that introduce gluten during processing.…","x":300,"y":1474,"w":840,"h":46,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Many cheese options are quite simple in composition, but labels help confirm wh…","x":300,"y":1536,"w":840,"h":23,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Cheese options you can try in everyday meals","x":300,"y":1615,"w":840,"h":48,"fontFamily":"WorkSans-Medium","fontSize":32,"lineHeight":48,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"When you’re putting together quick meals at home, having a few versatile cheese…","x":300,"y":1663,"w":840,"h":69,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Cheese options for everyday meals","x":300,"y":1748,"w":840,"h":390,"fit":"cover","shape":{"pos":"50% 50%","r":"13px"},"natural":[1440,668],"src":"https://media.britannia.co.in/large_Frame_2_eb3a2c36e1.webp"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Vegetarian","x":1056,"y":2058,"w":43,"h":43,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[43,43],"src":"https://www.britannia.co.in/images/wisebite/veg_icon.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Processed Cheese","x":1031,"y":2100,"w":93,"h":14,"fontFamily":"WorkSans-SemiBold","fontSize":9,"lineHeight":13.5,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Here are a few convenient Britannia The Laughing Cow Cheese Britannia Cheese op…","x":300,"y":2186,"w":840,"h":22,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Britannia The Laughing Cow Cheese Britannia Cheese","x":510,"y":2188,"w":417,"h":17,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.britannia.co.in/product/dairy-cheese"},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Britannia The Laughing Cow Cheese","x":301,"y":2245,"w":419,"h":121,"fontFamily":"WorkSans-SemiBold","fontSize":28,"lineHeight":42,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Best Way to Enjoy","x":720,"y":2245,"w":419,"h":121,"fontFamily":"WorkSans-SemiBold","fontSize":28,"lineHeight":42,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Britannia The Laughing Cow Cheese Slices","x":301,"y":2366,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Layer into sandwiches or melt over warm toast with tomatoes and capsicum.","x":720,"y":2366,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Britannia The Laughing Cow Cheese Block Cheese","x":301,"y":2462,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Grate over pasta or melt into homemade cheese toasties.","x":720,"y":2462,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Britannia The Laughing Cow Garlic Cheese Spread","x":301,"y":2558,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Spread over toast, crackers, or use in quick veggie sandwiches for a garlicky t…","x":720,"y":2558,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Britannia The Laughing Cow Diced Cheese- Pizza Blend","x":301,"y":2654,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"td","role":null,"text":"Sprinkle generously over homemade pizzas, garlic bread, or baked pasta for a me…","x":720,"y":2654,"w":419,"h":96,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Also read : Cheese vs Paneer: Understanding the difference","x":300,"y":2789,"w":840,"h":22,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Cheese vs Paneer: Understanding the difference","x":389,"y":2791,"w":377,"h":17,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.britannia.co.in/blogs/cheese-vs-paneer-what-s-the-difference"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"The Bottom Line on Cheese and Gluten","x":300,"y":2943,"w":840,"h":48,"fontFamily":"WorkSans-Medium","fontSize":32,"lineHeight":48,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Many natural cheeses are typically gluten-free because they are made from milk,…","x":300,"y":2991,"w":840,"h":69,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Checking the ingredient list on packaged cheese products is always recommended,…","x":300,"y":3076,"w":840,"h":46,"fontFamily":"Arial","fontSize":16,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Disclaimer: All images displayed in the blog are AI-generated.","x":300,"y":3176,"w":840,"h":22,"fontFamily":"WorkSans-SemiBold","fontSize":16,"lineHeight":22,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(158, 158, 158)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Britannia Picks","x":295,"y":3347,"w":425,"h":36,"fontFamily":"WorkSans-SemiBold","fontSize":24,"lineHeight":36,"fontWeight":"600","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Cheese Block","x":305,"y":3417,"w":132,"h":132,"fit":"cover","shape":{"pos":"50% 50%","r":"19px"},"natural":[5584,3360],"src":"https://media.britannia.co.in/Cheese_Blocks_200g_42546fd41f.png"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Cheese Block","x":451,"y":3417,"w":259,"h":26,"fontFamily":"WorkSans-Medium","fontSize":20,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"GOODNESS OF MILK","x":451,"y":3449,"w":17,"h":17,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://media.britannia.co.in/Goodness_of_Cow_Milk_3c0c02a644.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"GOODNESS OF MILK","x":473,"y":3448,"w":140,"h":18,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":18,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(107, 107, 107)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Source of Protein","x":451,"y":3472,"w":17,"h":17,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://media.britannia.co.in/Source_Of_Protein_7e6a9d1b4c.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Source of Protein","x":473,"y":3471,"w":119,"h":18,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":18,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(107, 107, 107)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Creamy Richness","x":451,"y":3495,"w":17,"h":17,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://media.britannia.co.in/Creame_Richness_7b4cd1d2a4.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Creamy Richness","x":473,"y":3494,"w":117,"h":18,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":18,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(107, 107, 107)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"SHOP NOW","x":451,"y":3522,"w":259,"h":26,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(225, 39, 38)","lines":1,"href":"https://www.zeptonow.com/pn/boat-stone-1010-14w-bluetooth-speaker-with-8-hours-playback-bluetooth-v50-ipx5-navy-blue/pvid/90aaf877-560e-4b74-a3d0-376c4356269b"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Cheese Cubes","x":305,"y":3585,"w":132,"h":132,"fit":"cover","shape":{"pos":"50% 50%","r":"19px"},"natural":[5088,2314],"src":"https://media.britannia.co.in/Cheese_Cubes_200g_e307b8e17b.png"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Cheese Cubes","x":451,"y":3585,"w":259,"h":26,"fontFamily":"WorkSans-Medium","fontSize":20,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"GOODNESS OF MILK","x":451,"y":3617,"w":17,"h":17,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://media.britannia.co.in/Goodness_of_Cow_Milk_3c0c02a644.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"GOODNESS OF MILK","x":473,"y":3616,"w":140,"h":18,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":18,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(107, 107, 107)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"NATURALLY RICH IN PROTEIN","x":451,"y":3640,"w":17,"h":17,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://media.britannia.co.in/Source_Of_Protein_7e6a9d1b4c.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"NATURALLY RICH IN PROTEIN","x":473,"y":3639,"w":201,"h":18,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":18,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(107, 107, 107)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Creamy Richness","x":451,"y":3663,"w":17,"h":17,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://media.britannia.co.in/Creame_Richness_7b4cd1d2a4.webp"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Creamy Richness","x":473,"y":3662,"w":117,"h":18,"fontFamily":"WorkSans-Medium","fontSize":14,"lineHeight":18,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(107, 107, 107)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"SHOP NOW","x":451,"y":3690,"w":259,"h":26,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(225, 39, 38)","lines":1,"href":"https://www.zeptonow.com/pn/britannia-cheese-cubes/pvid/08933994-11dd-4bcb-b40b-526dbf3b9b14"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"View Related Products","x":330,"y":3793,"w":356,"h":52,"fontFamily":"WorkSans-SemiBold","fontSize":18,"lineHeight":26,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/product/dairy-cheese"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"More to Munch On","x":776,"y":3347,"w":369,"h":36,"fontFamily":"WorkSans-SemiBold","fontSize":24,"lineHeight":36,"fontWeight":"600","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"01","x":776,"y":3419,"w":30,"h":22,"fontFamily":"WorkSans-Regular","fontSize":24,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Are Britannia The Laughing Cow Cheese Slices Cheddar Cheese? Let’s Slice Into t…","x":814,"y":3415,"w":331,"h":72,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"02","x":776,"y":3511,"w":30,"h":22,"fontFamily":"WorkSans-Regular","fontSize":24,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Does Cheese Have Lactose? What You Should Know","x":814,"y":3507,"w":331,"h":48,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"03","x":776,"y":3579,"w":30,"h":22,"fontFamily":"WorkSans-Regular","fontSize":24,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Does Cheese Have Protein? The Truth About How Protein Works in Cheese","x":814,"y":3575,"w":331,"h":48,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"04","x":776,"y":3647,"w":30,"h":22,"fontFamily":"WorkSans-Regular","fontSize":24,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Is Britannia The Laughing Cow Cheese Vegetarian? Here’s What You Should Know","x":814,"y":3643,"w":331,"h":72,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"05","x":776,"y":3739,"w":30,"h":22,"fontFamily":"WorkSans-Regular","fontSize":24,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Is Cottage Cheese the Same as Paneer?","x":814,"y":3735,"w":331,"h":24,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"View All Blogs","x":776,"y":3793,"w":369,"h":52,"fontFamily":"WorkSans-SemiBold","fontSize":18,"lineHeight":26,"fontWeight":"600","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/blogs"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":590,"y":3910,"w":260,"h":205,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[260,205],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27260%27%20height=%27205%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":590,"y":3910,"w":260,"h":205,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[384,302],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2FLittle_heart_Duo.png&w=384&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1222,"y":4015,"w":74,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[74,70],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2774%27%20height=%2770%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Back to top","x":1222,"y":4015,"w":74,"h":70,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[74,70],"src":"https://www.britannia.co.in/images/back-to-top-bg.svg"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"button","text":"back to","x":1237,"y":4021,"w":44,"h":15,"fontFamily":"WorkSans-Regular","fontSize":10,"lineHeight":15,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"button","text":"Top","x":1239,"y":4031,"w":41,"h":48,"fontFamily":"TankerComplete","fontSize":32,"lineHeight":48,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Products","x":180,"y":4125,"w":87,"h":24,"fontFamily":"WorkSans-SemiBold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Biscuits","x":180,"y":4173,"w":61,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Dairy","x":180,"y":4221,"w":40,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Breads","x":180,"y":4269,"w":53,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Rusk","x":180,"y":4317,"w":38,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Cakes","x":180,"y":4365,"w":46,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Snacking","x":180,"y":4413,"w":70,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Explore","x":418,"y":4125,"w":121,"h":24,"fontFamily":"WorkSans-SemiBold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"About","x":418,"y":4173,"w":47,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Impact","x":418,"y":4221,"w":55,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Careers","x":418,"y":4269,"w":59,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Investor Center","x":418,"y":4317,"w":121,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"News & Media","x":418,"y":4365,"w":109,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Contact","x":690,"y":4125,"w":159,"h":24,"fontFamily":"WorkSans-SemiBold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Consumer Feedback","x":690,"y":4173,"w":159,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Link to Smart ODR","x":690,"y":4221,"w":146,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Link to Scores 2.0","x":690,"y":4269,"w":141,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Complaints Policy","x":690,"y":4317,"w":140,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Suppliers","x":690,"y":4365,"w":73,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Distributors","x":690,"y":4413,"w":92,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Our Offices","x":690,"y":4461,"w":89,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"1-800-4254449","x":1001,"y":4125,"w":259,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":1.6,"textTransform":"none","textAlign":"left","color":"rgb(43, 43, 43)","lines":1,"href":"tel:1-800-4254449"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"1-800-30004530","x":1001,"y":4165,"w":259,"h":24,"fontFamily":"WorkSans-Bold","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":1.6,"textTransform":"none","textAlign":"left","color":"rgb(43, 43, 43)","lines":1,"href":"tel:1-800-30004530"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"feedback@britindia.com","x":1001,"y":4208,"w":237,"h":21,"fontFamily":"WorkSans-Regular","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:feedback@britindia.com"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Connect with us","x":1001,"y":4273,"w":259,"h":24,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1001,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"LinkedIn","x":1001,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/linkedin_1fdbd0007b_a668639b24.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1055,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Facebook","x":1055,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/facebook_1630e87315_9f3e152171.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1110,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Twitter","x":1110,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/twitter_46a38eab55_c0d17d8d5c.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1164,"y":4321,"w":41,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[41,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2741%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Instagram","x":1164,"y":4321,"w":41,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[41,40],"src":"https://media.britannia.co.in/instagram_f62a8e8548_9b002b98a0.svg"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1220,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"button","text":"Youtube","x":1220,"y":4321,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://media.britannia.co.in/youtube_c3f02620c9_1abf92b884.svg"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"©Copyright 2026 Britannia Industries, All rights reserved.","x":40,"y":4561,"w":381,"h":21,"fontFamily":"WorkSans-Regular","fontSize":13.69,"lineHeight":20.53,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Disclaimers","x":986,"y":4564,"w":77,"h":14,"fontFamily":"WorkSans-Regular","fontSize":13.69,"lineHeight":20.53,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/disclaimer"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":1088,"y":4564,"w":90,"h":14,"fontFamily":"WorkSans-Regular","fontSize":13.69,"lineHeight":20.53,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/privacy-policy"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Terms of use","x":1201,"y":4564,"w":86,"h":14,"fontFamily":"WorkSans-Regular","fontSize":13.69,"lineHeight":20.53,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/terms-of-use"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Cookie Policy","x":1312,"y":4564,"w":88,"h":14,"fontFamily":"WorkSans-Regular","fontSize":13.69,"lineHeight":20.53,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/privacy-policy"}
+ ]
+}

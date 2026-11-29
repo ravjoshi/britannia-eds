@@ -1,0 +1,135 @@
+/* impact-nav — lifted from stardust/prototypes/impact.css (live Navigation_*), scoped under the
+   block class. Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+/* live sr-only page title (Tailwind sr-only on the TankerComplete h1) */
+.impact-nav .impact-nav-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border-width: 0;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  font-family: var(--f-display);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.impact-nav .impact-nav-title :is(h1, h2, h3) {
+  margin: 0;
+  font: inherit;
+}
+
+/* fixed bar (>= 640px) */
+.impact-nav .impact-nav-bar ul {
+  display: none;
+  position: fixed;
+  z-index: 4;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 1.25rem;
+  background-color: #2b2b2b;
+  color: #fff;
+}
+
+.impact-nav .impact-nav-bar li {
+  margin: 0 0 0.625rem;
+  transition: 0.3s ease;
+}
+
+.impact-nav .impact-nav-bar li:last-child {
+  margin-bottom: 0;
+}
+
+.impact-nav .impact-nav-bar li.is-active {
+  color: #fdd700;
+  font-weight: 600;
+}
+
+.impact-nav .impact-nav-bar li:hover {
+  opacity: 0.7;
+}
+
+/* collapsed mobile list (< 640px) */
+.impact-nav .impact-nav-m {
+  display: block;
+  margin-top: 5px;
+  padding: 10px;
+  background: rgb(0 0 0 / 10%);
+}
+
+.impact-nav .impact-nav-m ul {
+  position: relative;
+  height: 50px;
+  border-radius: 4px;
+  background: #2b2b2b;
+  color: #fff;
+  overflow: hidden;
+}
+
+.impact-nav .impact-nav-m ul.is-shown {
+  height: auto;
+}
+
+.impact-nav .impact-nav-m li a {
+  display: block;
+  padding: 13px 20px;
+}
+
+.impact-nav .impact-nav-m li:not(:first-child) {
+  background: #fff;
+  color: #000;
+}
+
+.impact-nav .impact-nav-m li:not(:first-child):hover {
+  background: #2b2b2b;
+  color: #fff;
+}
+
+.impact-nav .impact-nav-arrow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 13px 20px;
+  background: #000;
+  cursor: pointer;
+}
+
+.impact-nav .impact-nav-arrow::after {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(45deg);
+}
+
+.impact-nav .impact-nav-arrow.is-up::after {
+  transform: rotate(-135deg);
+}
+
+@media (width >= 640px) {
+  .impact-nav .impact-nav-bar ul {
+    display: flex;
+    flex-direction: row;
+    height: 3.75rem;
+  }
+
+  .impact-nav .impact-nav-bar li {
+    margin: 0 clamp(20px, calc(20px + ((1vw - 3.75px) * 1.9417475728)), 50px) 0 0;
+  }
+
+  .impact-nav .impact-nav-bar li:last-child {
+    margin: 0;
+  }
+
+  .impact-nav .impact-nav-m {
+    display: none;
+  }
+}

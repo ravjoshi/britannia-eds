@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-11-27T10:51:45.320Z",
+        "reason": "replica migration: the live source page (campaign/her-store) sets Arial inline via its CMS; the design is preserved verbatim"
+      }
+    ]
+  }
+}

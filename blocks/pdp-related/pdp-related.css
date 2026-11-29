@@ -1,0 +1,189 @@
+/* pdp-related — live RelatedBrand ("More goodness for you"); values lifted by the gated
+   prototype stardust/prototypes/product-good-day.css, rewritten mobile-first */
+/* stylelint-disable number-max-precision */
+
+/* section: the authored title + "Related brands" line are default content above the block */
+main .section.pdp-related-container {
+  position: relative;
+  margin: 2rem 0;
+  padding: 0 30px;
+  overflow: hidden;
+}
+
+main .section.pdp-related-container .default-content-wrapper :is(h2, h3) {
+  margin: 0;
+  font-family: var(--f-display);
+  font-size: clamp(25px, calc(25px + ((1vw - 3.75px) * 0.9708737864)), 40px);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+main .section.pdp-related-container .default-content-wrapper p {
+  margin-bottom: 40px;
+  font-size: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.4530744337)), 25px);
+  text-align: center;
+}
+
+/* ---------- carousel (slick geometry, as on live) ---------- */
+.pdp-related .carousel {
+  display: block;
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.pdp-related .carousel-list {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.pdp-related .carousel-track {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+  column-gap: 0;
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.pdp-related .carousel-slide {
+  display: flex;
+  flex: 0 0 100%;
+  justify-content: center;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+.pdp-related .carousel-arrow {
+  display: block;
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.pdp-related .carousel-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.pdp-related .carousel-arrow:hover::before,
+.pdp-related .carousel-arrow:focus::before {
+  opacity: 1;
+}
+
+.pdp-related .carousel-arrow.is-disabled::before {
+  opacity: 0.25;
+}
+
+.pdp-related .carousel-prev {
+  left: 0;
+}
+
+.pdp-related .carousel-next {
+  right: 0;
+}
+
+.pdp-related .carousel-prev::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 512' fill='%23fff'%3E%3Cpath d='M192 448c-8.188 0-16.38-3.125-22.62-9.375l-160-160c-12.5-12.5-12.5-32.75 0-45.25l160-160c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25L77.25 256l137.4 137.4c12.5 12.5 12.5 32.75 0 45.25C208.4 444.9 200.2 448 192 448z'/%3E%3C/svg%3E");
+}
+
+.pdp-related .carousel-next::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 512' fill='%23fff'%3E%3Cpath d='M64 448c-8.188 0-16.38-3.125-22.62-9.375c-12.5-12.5-12.5-32.75 0-45.25L178.8 256L41.38 118.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0l160 160c12.5 12.5 12.5 32.75 0 45.25l-160 160C80.38 444.9 72.19 448 64 448z'/%3E%3C/svg%3E");
+}
+
+/* ---------- brand cards (the whole card is the link) ---------- */
+.pdp-related .pdp-brand {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  padding: 1rem;
+  border: 2px solid #fff;
+  border-radius: 30px;
+  background: #fff;
+}
+
+.pdp-related .pdp-brand-name {
+  height: clamp(16px, calc(16px + ((1vw - 3.75px) * 2.4595469256)), 54px);
+  margin-bottom: 12px;
+  font-family: var(--f-display);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.9708737864)), 35px);
+  line-height: clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2944983819)), 40px);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pdp-related .pdp-brand-name :is(h2, h3, h4) {
+  margin: 0;
+  font: inherit;
+}
+
+.pdp-related .pdp-brand-img picture {
+  display: inline-block;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  vertical-align: baseline;
+}
+
+.pdp-related .pdp-brand-img img {
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+}
+
+.pdp-related .pdp-brand-link a:any-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  color: transparent;
+  font-size: 0;
+}
+
+@media (width >= 768px) {
+  .pdp-related .carousel-slide {
+    flex-basis: 33.3333%;
+  }
+}
+
+/* all slides in view (slick: slideCount <= slidesToShow): no arrows, the track centres */
+.pdp-related .carousel.is-static .carousel-arrow {
+  display: none;
+}
+
+.pdp-related .carousel.is-static .carousel-track {
+  justify-content: center;
+}

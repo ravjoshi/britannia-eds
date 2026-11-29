@@ -1,0 +1,58 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T19:42:51.971Z",
+  "tol": 4,
+  "n": 4,
+  "width": 2575,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/",
+  "at": "2026-11-27T19:42:30.763Z",
+  "docH": 5435
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/",
+  "at": "2026-11-27T19:42:51.893Z",
+  "docH": 5435
+ },
+ "results": [
+  {
+   "sel": ".Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (9 / 0 DOM matches)"
+  },
+  {
+   "sel": ".CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (4 / 0 DOM matches)"
+  },
+  {
+   "sel": ".NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_news-card__CteZF=.news__carousel .news-card",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (9 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 3,
+  "requiredOff": 0
+ }
+}

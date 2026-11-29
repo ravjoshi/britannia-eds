@@ -1,0 +1,198 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/do-not-litter/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/do-not-litter/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3121,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 22552,
+  "pct": 0.64,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/do-not-litter/diff.png",
+  "masks": [
+    {
+      "yA": 392,
+      "h": 76,
+      "yB": 392
+    },
+    {
+      "yA": 1732,
+      "h": 616,
+      "yB": 1732
+    }
+  ],
+  "maskedRows": 692,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3121,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.64,
+    "differingPixels": 22552,
+    "compared": {
+      "width": 1440,
+      "height": 3121,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3121,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.64,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 11.87%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/do-not-litter-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/do-not-litter-proposed.html",
+      "source": "https://www.britannia.co.in/do-not-litter",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "d03edbbf10eb74aa",
+      "options": "faf5acd1dd9e54c8",
+      "reference": "54c044fa446eaaa4",
+      "archetype": "dfa0786dbd0d5a5f",
+      "captures": "cf66743e14b76ca4",
+      "instruments": "19645e9845285b49",
+      "prototype": "dc19e855f639c3f1",
+      "page content": "73ad8810a0d50bb0"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 60,
+          "controls": 47,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 16,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T10:00:25.664Z"
+  }
+}

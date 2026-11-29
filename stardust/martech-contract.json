@@ -1,0 +1,521 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-11-27T07:44:27.575Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.britannia.co.in"
+ ],
+ "consent": {
+  "cmp": null,
+  "model": "owner-decision",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": {
+   "pages": 0,
+   "of": 15,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-P4HP4X8",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: session replay",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "dataLayer"
+ ],
+ "tagNotes": {
+  "Google Tag Manager": {
+   "rules": [
+    {
+     "name": "Google tag G-HGDV969M3E (config)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "page view (gtm.js)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[0] → tags tag_id 5 (__googtag)"
+    },
+    {
+     "name": "Microsoft Clarity (custom template, projectId y5cahus0h5)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "page view (gtm.js)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[0] → tags tag_id 68 (__cvt_MQDKZ)"
+    },
+    {
+     "name": "GA4 event all_clicks",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[1] → tags tag_id 7 (__gaawe)"
+    },
+    {
+     "name": "GA4 event scroll_depth",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "scroll depth 25/50/75/90%"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[2] → tags tag_id 9 (__gaawe)"
+    },
+    {
+     "name": "GA4 event supplier_form_submit",
+     "paths": [
+      "Page PATH equals /suppliers"
+     ],
+     "selectors": [],
+     "events": [
+      "dataLayer push formSubmission"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[3] → tags tag_id 11 (__gaawe)"
+    },
+    {
+     "name": "GA4 event shop_now_click",
+     "paths": [],
+     "selectors": [
+      "div.Header_shop-now__5162x > a > span.mr-2"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[4] → tags tag_id 14 (__gaawe)"
+    },
+    {
+     "name": "GA4 event shop_now_click",
+     "paths": [],
+     "selectors": [
+      "div.Header_shop-now__5162x > a"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[5] → tags tag_id 14 (__gaawe)"
+    },
+    {
+     "name": "GA4 event {{Click Text}}_menu_navigation",
+     "paths": [],
+     "selectors": [
+      "li > a"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[6] → tags tag_id 16 (__gaawe)"
+    },
+    {
+     "name": "GA4 event search_bar_clicks",
+     "paths": [],
+     "selectors": [
+      "[class=\"search-icon Header_search-icon__BdlCS\"]"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[7] → tags tag_id 18 (__gaawe)"
+    },
+    {
+     "name": "GA4 event shop_now_{{Click Text}}",
+     "paths": [],
+     "selectors": [
+      "li > a > span.underline"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[8] → tags tag_id 20 (__gaawe)"
+    },
+    {
+     "name": "GA4 event footer_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://www.facebook.com/BritanniaIndustriesLimited/"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[9] → tags tag_id 27 (__gaawe)"
+    },
+    {
+     "name": "GA4 event footer_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://www.instagram.com/britanniasnackinc/"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[10] → tags tag_id 27 (__gaawe)"
+    },
+    {
+     "name": "GA4 event footer_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://www.linkedin.com/company/britannia-industries-limited/"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[11] → tags tag_id 27 (__gaawe)"
+    },
+    {
+     "name": "GA4 event footer_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://twitter.com/britanniaindltd"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[12] → tags tag_id 27 (__gaawe)"
+    },
+    {
+     "name": "GA4 event footer_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[13] → tags tag_id 27 (__gaawe)"
+    },
+    {
+     "name": "GA4 event body_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://www.facebook.com/BritanniaGoodDay"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[14] → tags tag_id 32 (__gaawe)"
+    },
+    {
+     "name": "GA4 event body_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://www.instagram.com/britanniagoodday_/"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[15] → tags tag_id 32 (__gaawe)"
+    },
+    {
+     "name": "GA4 event body_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://twitter.com/GoodDayCookies"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[16] → tags tag_id 32 (__gaawe)"
+    },
+    {
+     "name": "GA4 event body_{{gtm.elementUrl}}",
+     "paths": [],
+     "selectors": [
+      "gtm.elementUrl equals https://www.youtube.com/c/BritanniaGoodDay"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[17] → tags tag_id 32 (__gaawe)"
+    },
+    {
+     "name": "GA4 event buy_now_{{Click Text}}",
+     "paths": [],
+     "selectors": [
+      "[class=\"uppercase Cta_cta__rlphv Tab_shop-online-links__n1NxA Cta_red__xHMo2 Cta_size-small__x_l9_\"]"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[18] → tags tag_id 34 (__gaawe)"
+    },
+    {
+     "name": "GA4 event media_and_blogs",
+     "paths": [],
+     "selectors": [
+      "[class=\"NewsCard_link-overlay__LKmOf\"]"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[19] → tags tag_id 36 (__gaawe)"
+    },
+    {
+     "name": "GA4 event distributor_form_submit",
+     "paths": [
+      "Page PATH equals /distributor"
+     ],
+     "selectors": [],
+     "events": [
+      "dataLayer push formSubmission"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[20] → tags tag_id 37 (__gaawe)"
+    },
+    {
+     "name": "GA4 event consumer_feedback_form_submit",
+     "paths": [],
+     "selectors": [
+      "[class=\"SubmitFeedback_submit-btn__eLOOD\"]"
+     ],
+     "events": [
+      "dataLayer push formSubmission"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[21] → tags tag_id 38 (__gaawe)"
+    },
+    {
+     "name": "GA4 event international_business_form_submit",
+     "paths": [],
+     "selectors": [
+      "[class=\"BusinessInquiry_submit-btn__GIM31\"]"
+     ],
+     "events": [
+      "dataLayer push formSubmission"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[22] → tags tag_id 42 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Earth-Day-Join_the_mission",
+     "paths": [],
+     "selectors": [
+      "[class=\"EarthDay_animationButton__BGplp\"]"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[23] → tags tag_id 44 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Earth-Day-Join_the_mission",
+     "paths": [],
+     "selectors": [
+      "Click Text contains Join the Mission"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[24] → tags tag_id 44 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Earth-Day-5Sec",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "timer"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[25] → tags tag_id 51 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Earth-Day-Take_Pledge",
+     "paths": [],
+     "selectors": [
+      "#increment_btn"
+     ],
+     "events": [
+      "link click"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[26] → tags tag_id 54 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Earth-Day-Take_Pledge",
+     "paths": [],
+     "selectors": [
+      "[class=\"EarthDay_animationButton__BGplp\"]"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[27] → tags tag_id 54 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Earth-Day-Take_Pledge",
+     "paths": [],
+     "selectors": [
+      "Click Text contains Take the Pledge"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[28] → tags tag_id 54 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Earth-Day-10Sec",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "timer"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[29] → tags tag_id 59 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Annual Report 2023-24 DownloadCTA",
+     "paths": [],
+     "selectors": [
+      "#annualreport2023_24"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[30] → tags tag_id 63 (__gaawe)"
+    },
+    {
+     "name": "GA4 event Annual Report 2023-24 FlipBookCTA",
+     "paths": [],
+     "selectors": [
+      "#annualreport2023_24_flipbook"
+     ],
+     "events": [
+      "click (all elements)"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.rules[31] → tags tag_id 65 (__gaawe)"
+    }
+   ],
+   "dataElements": [
+    {
+     "name": "GA4 measurement id",
+     "selectors": [],
+     "source": "constant G-HGDV969M3E",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.macros[1], macros[10] (__c)"
+    },
+    {
+     "name": "Page Path",
+     "selectors": [],
+     "source": "URL path (used by /suppliers, /distributor form triggers)",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.macros[5] (__u PATH)"
+    },
+    {
+     "name": "Click Text",
+     "selectors": [],
+     "source": "gtm.element text (event_label, menu/shop-now event names)",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.macros[2] (__aev TEXT)"
+    },
+    {
+     "name": "Click URL",
+     "selectors": [],
+     "source": "gtm.elementUrl (social links, click_url param)",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.macros[7] (__v gtm.elementUrl)"
+    },
+    {
+     "name": "Click Classes",
+     "selectors": [
+      "Header_search-icon__BdlCS",
+      "NewsCard_link-overlay__LKmOf",
+      "SubmitFeedback_submit-btn__eLOOD",
+      "BusinessInquiry_submit-btn__GIM31",
+      "EarthDay_animationButton__BGplp",
+      "Tab_shop-online-links__n1NxA"
+     ],
+     "source": "gtm.elementClasses — Next.js CSS-module hashed class names that will not exist on EDS",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.macros[9] (__v gtm.elementClasses)"
+    },
+    {
+     "name": "Click ID",
+     "selectors": [
+      "#increment_btn",
+      "#annualreport2023_24",
+      "#annualreport2023_24_flipbook"
+     ],
+     "source": "gtm.elementId",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.macros[11] (__v gtm.elementId)"
+    },
+    {
+     "name": "GA session_id / client_id",
+     "selectors": [],
+     "source": "analytics_storage (fed to Clarity template)",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.macros[12], macros[13] (__analytics_storage)"
+    }
+   ],
+   "notes": [
+    {
+     "text": "Container version 13: 1 Google tag (G-HGDV969M3E), 20 GA4 event tags, 1 Microsoft Clarity custom-template tag (projectId y5cahus0h5); triggers are click/link-click/scroll/timer/formSubmission listeners.",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.version, resource.tags"
+    },
+    {
+     "text": "No consent checks configured on any tag (no consent settings in tag definitions); pages set no Google Consent Mode default (gcd=13l3l3l3l1l1 on collect hits = not set). Consent model stays owner-decision.",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.tags; stardust/martech/consent-mode.json"
+    },
+    {
+     "text": "Form-submit events (supplier_form_submit, distributor_form_submit, consumer_feedback_form_submit, international_business_form_submit) fire on a dataLayer push `formSubmission` combined with path or submit-button class; the rebuilt form widgets must push { event: \"formSubmission\" } on successful submit and the owner must re-key the class-based conditions.",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-P4HP4X8.js — resource.predicates[5,34,35,36]"
+    },
+    {
+     "text": "Hotjar (hjid 4953478, static.hotjar.com/c/hotjar-4953478.js?sv=6) is loaded by an inline snippet in the page HTML, not by GTM; not carried as a contract route — owner adds it as a GTM tag (or a route) when enabling.",
+     "from": "stardust/current/pages/index.html — inline <script> hjid:4953478"
+    },
+    {
+     "text": "doubleclick (googleads/static.doubleclick.net) seen only on /do-not-litter alongside the YouTube embed — attributed to the YouTube player, not a separate ad pixel.",
+     "from": "stardust/current/_dynamics.json — t-marketing-ad-retargeting-pixel (1/15, /do-not-litter)"
+    }
+   ]
+  }
+ },
+ "rewrite": {
+  "library": null,
+  "rules": [],
+  "dataElements": [],
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": null
+}

@@ -1,0 +1,998 @@
+{
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-11-27T08:09:52.500Z",
+ "width": 1440,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 5012,
+ "pageW": 1440,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 3,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 2,
+  "collapsed": 3,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 103,
+  "textNodes": 153,
+  "controls": 124,
+  "total": 3
+ },
+ "findings": [
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+   "text": "1",
+   "clipper": "section.home-hero",
+   "rect": {
+    "l": 692,
+    "t": 936,
+    "r": 704,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 100,
+    "r": 1440,
+    "b": 900,
+    "w": 1440,
+    "h": 800
+   }
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+   "text": "2",
+   "clipper": "section.home-hero",
+   "rect": {
+    "l": 714,
+    "t": 936,
+    "r": 726,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 100,
+    "r": 1440,
+    "b": 900,
+    "w": 1440,
+    "h": 800
+   }
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li.is-active > button",
+   "text": "3",
+   "clipper": "section.home-hero",
+   "rect": {
+    "l": 736,
+    "t": 936,
+    "r": 748,
+    "b": 948,
+    "w": 12,
+    "h": 12
+   },
+   "clip": {
+    "l": 0,
+    "t": 100,
+    "r": 1440,
+    "b": 900,
+    "w": 1440,
+    "h": 800
+   }
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 3,
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > h3.news-card__title",
+   "text": "two indulgences. one delicious bite: britannia treat croissa",
+   "clipper": "h3.news-card__title",
+   "rect": {
+    "l": 66,
+    "t": 3902,
+    "r": 353,
+    "b": 3927,
+    "w": 287,
+    "h": 25
+   },
+   "clip": {
+    "l": 66,
+    "t": 3899,
+    "r": 414,
+    "b": 3966,
+    "w": 348,
+    "h": 67
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "clipper": "p.news-card__copy",
+   "rect": {
+    "l": 66,
+    "t": 3978,
+    "r": 362,
+    "b": 3993,
+    "w": 296,
+    "h": 15
+   },
+   "clip": {
+    "l": 66,
+    "t": 3975,
+    "r": 414,
+    "b": 4038,
+    "w": 348,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > h3.news-card__title",
+   "text": "britannia treat croissant & havmor blockbuster team up for i",
+   "clipper": "h3.news-card__title",
+   "rect": {
+    "l": 546,
+    "t": 3902,
+    "r": 832,
+    "b": 3927,
+    "w": 286,
+    "h": 25
+   },
+   "clip": {
+    "l": 546,
+    "t": 3899,
+    "r": 894,
+    "b": 3966,
+    "w": 348,
+    "h": 67
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+   "text": "the collaboration builds on the trending croissant-and-ice-c",
+   "clipper": "p.news-card__copy",
+   "rect": {
+    "l": 546,
+    "t": 3978,
+    "r": 822,
+    "b": 3993,
+    "w": 276,
+    "h": 15
+   },
+   "clip": {
+    "l": 546,
+    "t": 3975,
+    "r": 894,
+    "b": 4038,
+    "w": 348,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+   "text": "every friend group has its own road-trip personalities, from",
+   "clipper": "p.news-card__copy",
+   "rect": {
+    "l": 1026,
+    "t": 3978,
+    "r": 1301,
+    "b": 3993,
+    "w": 275,
+    "h": 15
+   },
+   "clip": {
+    "l": 1026,
+    "t": 3975,
+    "r": 1374,
+    "b": 4038,
+    "w": 348,
+    "h": 63
+   },
+   "lines": 4
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 307,
+   "y": 42,
+   "w": 51,
+   "h": 15
+  },
+  {
+   "x": 376,
+   "y": 42,
+   "w": 81,
+   "h": 15
+  },
+  {
+   "x": 475,
+   "y": 42,
+   "w": 56,
+   "h": 15
+  },
+  {
+   "x": 549,
+   "y": 42,
+   "w": 164,
+   "h": 15
+  },
+  {
+   "x": 731,
+   "y": 42,
+   "w": 72,
+   "h": 15
+  },
+  {
+   "x": 822,
+   "y": 42,
+   "w": 69,
+   "h": 15
+  },
+  {
+   "x": 909,
+   "y": 42,
+   "w": 113,
+   "h": 15
+  },
+  {
+   "x": 1040,
+   "y": 42,
+   "w": 70,
+   "h": 15
+  },
+  {
+   "x": 1349,
+   "y": 42,
+   "w": 60,
+   "h": 13
+  },
+  {
+   "x": 86,
+   "y": 308,
+   "w": 183,
+   "h": 52
+  },
+  {
+   "x": 86,
+   "y": 410,
+   "w": 412,
+   "h": 27
+  },
+  {
+   "x": 86,
+   "y": 438,
+   "w": 63,
+   "h": 27
+  },
+  {
+   "x": 149,
+   "y": 438,
+   "w": 160,
+   "h": 27
+  },
+  {
+   "x": 310,
+   "y": 438,
+   "w": 64,
+   "h": 27
+  },
+  {
+   "x": 374,
+   "y": 438,
+   "w": 111,
+   "h": 27
+  },
+  {
+   "x": 110,
+   "y": 530,
+   "w": 98,
+   "h": 19
+  },
+  {
+   "x": 86,
+   "y": 308,
+   "w": 130,
+   "h": 52
+  },
+  {
+   "x": 86,
+   "y": 410,
+   "w": 332,
+   "h": 27
+  },
+  {
+   "x": 418,
+   "y": 410,
+   "w": 81,
+   "h": 27
+  },
+  {
+   "x": 86,
+   "y": 438,
+   "w": 109,
+   "h": 27
+  },
+  {
+   "x": 196,
+   "y": 438,
+   "w": 55,
+   "h": 27
+  },
+  {
+   "x": 251,
+   "y": 438,
+   "w": 84,
+   "h": 27
+  },
+  {
+   "x": 110,
+   "y": 530,
+   "w": 98,
+   "h": 19
+  },
+  {
+   "x": 540,
+   "y": 984,
+   "w": 360,
+   "h": 21
+  },
+  {
+   "x": 610,
+   "y": 1034,
+   "w": 220,
+   "h": 62
+  },
+  {
+   "x": 266,
+   "y": 1141,
+   "w": 72,
+   "h": 17
+  },
+  {
+   "x": 404,
+   "y": 1141,
+   "w": 46,
+   "h": 17
+  },
+  {
+   "x": 516,
+   "y": 1141,
+   "w": 82,
+   "h": 17
+  },
+  {
+   "x": 664,
+   "y": 1141,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 782,
+   "y": 1141,
+   "w": 43,
+   "h": 17
+  },
+  {
+   "x": 891,
+   "y": 1141,
+   "w": 64,
+   "h": 17
+  },
+  {
+   "x": 1021,
+   "y": 1141,
+   "w": 143,
+   "h": 17
+  },
+  {
+   "x": 624,
+   "y": 1599,
+   "w": 193,
+   "h": 62
+  },
+  {
+   "x": 42,
+   "y": 1932,
+   "w": 174,
+   "h": 29
+  },
+  {
+   "x": 42,
+   "y": 1966,
+   "w": 271,
+   "h": 17
+  },
+  {
+   "x": 42,
+   "y": 1985,
+   "w": 243,
+   "h": 17
+  },
+  {
+   "x": 42,
+   "y": 2005,
+   "w": 245,
+   "h": 17
+  },
+  {
+   "x": 42,
+   "y": 2024,
+   "w": 165,
+   "h": 17
+  },
+  {
+   "x": 402,
+   "y": 1932,
+   "w": 75,
+   "h": 29
+  },
+  {
+   "x": 402,
+   "y": 1966,
+   "w": 275,
+   "h": 17
+  },
+  {
+   "x": 402,
+   "y": 1985,
+   "w": 264,
+   "h": 17
+  },
+  {
+   "x": 402,
+   "y": 2005,
+   "w": 218,
+   "h": 17
+  },
+  {
+   "x": 762,
+   "y": 1932,
+   "w": 136,
+   "h": 29
+  },
+  {
+   "x": 762,
+   "y": 1966,
+   "w": 232,
+   "h": 17
+  },
+  {
+   "x": 762,
+   "y": 1985,
+   "w": 253,
+   "h": 17
+  },
+  {
+   "x": 762,
+   "y": 2005,
+   "w": 273,
+   "h": 17
+  },
+  {
+   "x": 762,
+   "y": 2024,
+   "w": 239,
+   "h": 17
+  },
+  {
+   "x": 762,
+   "y": 2043,
+   "w": 201,
+   "h": 17
+  },
+  {
+   "x": 762,
+   "y": 2062,
+   "w": 76,
+   "h": 17
+  },
+  {
+   "x": 1122,
+   "y": 1932,
+   "w": 198,
+   "h": 29
+  },
+  {
+   "x": 1122,
+   "y": 1966,
+   "w": 217,
+   "h": 17
+  },
+  {
+   "x": 1122,
+   "y": 1985,
+   "w": 221,
+   "h": 17
+  },
+  {
+   "x": 1122,
+   "y": 2005,
+   "w": 229,
+   "h": 17
+  },
+  {
+   "x": 1122,
+   "y": 2024,
+   "w": 236,
+   "h": 17
+  },
+  {
+   "x": 1122,
+   "y": 2043,
+   "w": 247,
+   "h": 17
+  },
+  {
+   "x": 1122,
+   "y": 2062,
+   "w": 57,
+   "h": 17
+  },
+  {
+   "x": 553,
+   "y": 2569,
+   "w": 334,
+   "h": 21
+  },
+  {
+   "x": 505,
+   "y": 2619,
+   "w": 187,
+   "h": 62
+  },
+  {
+   "x": 693,
+   "y": 2625,
+   "w": 14,
+   "h": 54
+  },
+  {
+   "x": 707,
+   "y": 2619,
+   "w": 228,
+   "h": 62
+  },
+  {
+   "x": 145,
+   "y": 2715,
+   "w": 1150,
+   "h": 23
+  },
+  {
+   "x": 140,
+   "y": 2747,
+   "w": 1160,
+   "h": 23
+  },
+  {
+   "x": 138,
+   "y": 2779,
+   "w": 1163,
+   "h": 23
+  },
+  {
+   "x": 630,
+   "y": 2811,
+   "w": 180,
+   "h": 23
+  },
+  {
+   "x": 52,
+   "y": 3252,
+   "w": 37,
+   "h": 33
+  },
+  {
+   "x": 89,
+   "y": 3252,
+   "w": 42,
+   "h": 33
+  },
+  {
+   "x": 410,
+   "y": 3252,
+   "w": 38,
+   "h": 33
+  },
+  {
+   "x": 447,
+   "y": 3252,
+   "w": 42,
+   "h": 33
+  },
+  {
+   "x": 768,
+   "y": 3252,
+   "w": 46,
+   "h": 33
+  },
+  {
+   "x": 813,
+   "y": 3252,
+   "w": 42,
+   "h": 33
+  },
+  {
+   "x": 1125,
+   "y": 3252,
+   "w": 69,
+   "h": 33
+  },
+  {
+   "x": 1194,
+   "y": 3252,
+   "w": 42,
+   "h": 33
+  },
+  {
+   "x": 515,
+   "y": 3582,
+   "w": 410,
+   "h": 62
+  },
+  {
+   "x": 66,
+   "y": 3902,
+   "w": 287,
+   "h": 25
+  },
+  {
+   "x": 66,
+   "y": 3934,
+   "w": 306,
+   "h": 25
+  },
+  {
+   "x": 66,
+   "y": 3978,
+   "w": 296,
+   "h": 15
+  },
+  {
+   "x": 66,
+   "y": 3999,
+   "w": 311,
+   "h": 15
+  },
+  {
+   "x": 66,
+   "y": 4020,
+   "w": 328,
+   "h": 15
+  },
+  {
+   "x": 333,
+   "y": 4055,
+   "w": 69,
+   "h": 11
+  },
+  {
+   "x": 546,
+   "y": 3902,
+   "w": 286,
+   "h": 25
+  },
+  {
+   "x": 546,
+   "y": 3934,
+   "w": 279,
+   "h": 25
+  },
+  {
+   "x": 546,
+   "y": 3978,
+   "w": 276,
+   "h": 15
+  },
+  {
+   "x": 546,
+   "y": 3999,
+   "w": 319,
+   "h": 15
+  },
+  {
+   "x": 546,
+   "y": 4020,
+   "w": 320,
+   "h": 15
+  },
+  {
+   "x": 812,
+   "y": 4055,
+   "w": 71,
+   "h": 11
+  },
+  {
+   "x": 1026,
+   "y": 3902,
+   "w": 342,
+   "h": 25
+  },
+  {
+   "x": 1026,
+   "y": 3934,
+   "w": 296,
+   "h": 25
+  },
+  {
+   "x": 1026,
+   "y": 3978,
+   "w": 275,
+   "h": 15
+  },
+  {
+   "x": 1026,
+   "y": 3999,
+   "w": 339,
+   "h": 15
+  },
+  {
+   "x": 1026,
+   "y": 4020,
+   "w": 313,
+   "h": 15
+  },
+  {
+   "x": 1292,
+   "y": 4055,
+   "w": 70,
+   "h": 11
+  },
+  {
+   "x": 612,
+   "y": 4221,
+   "w": 216,
+   "h": 18
+  },
+  {
+   "x": 1238,
+   "y": 4434,
+   "w": 43,
+   "h": 10
+  },
+  {
+   "x": 1239,
+   "y": 4447,
+   "w": 41,
+   "h": 38
+  },
+  {
+   "x": 180,
+   "y": 4539,
+   "w": 87,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4587,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4635,
+   "w": 40,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4683,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4731,
+   "w": 38,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4779,
+   "w": 46,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 4827,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 4539,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 4587,
+   "w": 47,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 4635,
+   "w": 55,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 4683,
+   "w": 59,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 4731,
+   "w": 121,
+   "h": 17
+  },
+  {
+   "x": 418,
+   "y": 4779,
+   "w": 109,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4539,
+   "w": 75,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4587,
+   "w": 159,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4635,
+   "w": 146,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4683,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4731,
+   "w": 140,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4779,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4827,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 4875,
+   "w": 89,
+   "h": 17
+  },
+  {
+   "x": 1001,
+   "y": 4539,
+   "w": 145,
+   "h": 17
+  },
+  {
+   "x": 1001,
+   "y": 4579,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 1001,
+   "y": 4619,
+   "w": 237,
+   "h": 21
+  },
+  {
+   "x": 1001,
+   "y": 4687,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 40,
+   "y": 4975,
+   "w": 381,
+   "h": 14
+  },
+  {
+   "x": 986,
+   "y": 4975,
+   "w": 77,
+   "h": 14
+  },
+  {
+   "x": 1088,
+   "y": 4975,
+   "w": 90,
+   "h": 14
+  },
+  {
+   "x": 1201,
+   "y": 4975,
+   "w": 86,
+   "h": 14
+  },
+  {
+   "x": 1312,
+   "y": 4975,
+   "w": 88,
+   "h": 14
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 3,
+   "clipper": "p.news-card__copy",
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > p.news-card__copy",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "CONTROL COLLAPSED",
+   "advisory": true,
+   "n": 3,
+   "clipper": "section.home-hero",
+   "path": "div.carousel.home-hero__carousel > ul.carousel__dots > li > button",
+   "text": "1",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 2,
+   "clipper": "h3.news-card__title",
+   "path": "div.carousel__slide.news__slide > article.news-card > div.news-card__content > h3.news-card__title",
+   "text": "two indulgences. one delicious bite: britannia treat croissa",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "tier": "chrome"
+}

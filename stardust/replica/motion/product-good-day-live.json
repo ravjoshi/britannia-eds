@@ -1,0 +1,178 @@
+{
+  "url": "https://www.britannia.co.in/product/good-day",
+  "width": 1440,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".slick-next",
+      "frames": [
+        {
+          "t": 20551.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20755.20000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20958.90000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 21162.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".Tab_tab-header-button__vggnC",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(255, 255, 255)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.object-contain",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(255, 255, 255)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "img.object-contain",
+            "transform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    }
+  ],
+  "media": {
+    "videos": [
+      {
+        "src": "https://media.britannia.co.in/Good_Day_Cinemagraph_12e5034cce.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "paused": false,
+        "currentTime": 0.461451,
+        "readyState": 4,
+        "inViewport": true,
+        "currentTimeAfter": 1.966586,
+        "playing": true
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "opacity",
+        "el": "div.main-wrapper > div.Tab_tabs__OakUg > div.Tab_tab-header__5Lf5W > div.slick-slider.CarouselSlick_carousel__CZnDi.Tab_tab-header-carousel__o9L4o > button.slick-arrow.slick-prev.CarouselSlick_slick-arrows__FpNmj",
+        "y": 417,
+        "dur": "0s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.Tab_tabs__OakUg > div.Tab_tab-header__5Lf5W > div.slick-slider.CarouselSlick_carousel__CZnDi.Tab_tab-header-carousel__o9L4o > div.slick-list > div.slick-track",
+        "y": 417,
+        "dur": "0.5s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "slick-current"
+        ],
+        "el": "div.Tab_tab-header__5Lf5W > div.slick-slider.CarouselSlick_carousel__CZnDi.Tab_tab-header-carousel__o9L4o > div.slick-list > div.slick-track > div.slick-slide.slick-active.slick-current",
+        "y": 417
+      },
+      {
+        "added": [
+          "slick-active"
+        ],
+        "el": "div.Tab_tab-header__5Lf5W > div.slick-slider.CarouselSlick_carousel__CZnDi.Tab_tab-header-carousel__o9L4o > div.slick-list > div.slick-track > div.slick-slide.slick-active",
+        "y": 417
+      }
+    ]
+  }
+}

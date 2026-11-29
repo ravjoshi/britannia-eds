@@ -1,0 +1,331 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T09:50:02.737Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/contact",
+      "http://localhost:8791/contact-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/contact",
+    "http://localhost:8791/contact-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body.Contact_contact__xI6wR > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 32,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body.Contact_contact__xI6wR > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div > div.main-wrapper > div.Contact_main-wrapper__KVkx_ > h1.font-TankerComplete.uppercase",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div > div.main-wrapper > div.Contact_main-wrapper__KVkx_ > div",
+        "px": 350,
+        "capSelector": "div.OurOffices_our-offices__J1n5h > div > ul.OurOffices_our-office-ul__efGOB > li.OurOffices_our-office-li__RJfAb"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 350,
+    "contentFrom": "module",
+    "maxCap": 350,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 60
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div.main-wrapper",
+      "isBody": false,
+      "leaves": 32,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 350,
+        "via": "fixed",
+        "selector": "div.offices > div > ul.offices__list > li.offices__item",
+        "tier": 8,
+        "share": 0.09,
+        "section": 1,
+        "w1": 350,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > div.main-wrapper > div.contact > h1.contact__heading",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div.main-wrapper > div.contact > div",
+        "px": 350,
+        "capSelector": "div.offices > div > ul.offices__list > li.offices__item"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 350,
+    "contentFrom": "module",
+    "maxCap": 350,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 56
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 350px = build 350px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "350px = 350px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/contact-2575/cap-iter.json"
+}

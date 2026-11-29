@@ -1,0 +1,136 @@
+{
+  "a": "stardust/replica/gates/all-1440/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know/origin.png",
+  "b": "stardust/replica/gates/all-1440/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3366,
+    "mode": "overlap"
+  },
+  "heightDelta": 42,
+  "differingPixels": 351135,
+  "pct": 7.24,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.12,
+  "textBoxes": 105,
+  "textPixels": 459487,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 20
+    },
+    {
+      "y0": 3000,
+      "y1": 3366,
+      "pct": 14.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.35,
+    "differingPixels": 115181,
+    "compared": {
+      "width": 1440,
+      "height": 3409,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 866,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2027,
+        "shift": -43,
+        "cumulative": -42
+      }
+    ],
+    "maxOffset": 42,
+    "totalShift": 44,
+    "insertedRows": 1,
+    "deletedRows": 43,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.8,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 8.6,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.9,
+        "unaligned": 20
+      },
+      {
+        "y0": 3000,
+        "y1": 3408,
+        "pct": 0.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/blogs-do-biscuits-contain-eggs-here-is-what-you-should-know/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 44,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 44px total — +1px at y=866, −43px at y=2027 (bound 34px)"
+}

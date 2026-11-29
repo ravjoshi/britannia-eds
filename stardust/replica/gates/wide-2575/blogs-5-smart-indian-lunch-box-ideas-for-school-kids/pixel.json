@@ -1,0 +1,216 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 5585,
+    "mode": "overlap"
+  },
+  "heightDelta": 137,
+  "differingPixels": 1581113,
+  "pct": 10.99,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 29.6
+    },
+    {
+      "y0": 5500,
+      "y1": 5585,
+      "pct": 70.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.93,
+    "differingPixels": 431665,
+    "compared": {
+      "width": 2575,
+      "height": 5722,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1112,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 1635,
+        "shift": -25,
+        "cumulative": -27
+      },
+      {
+        "y": 2241,
+        "shift": -24,
+        "cumulative": -51
+      },
+      {
+        "y": 2833,
+        "shift": -15,
+        "cumulative": -66
+      },
+      {
+        "y": 3403,
+        "shift": -24,
+        "cumulative": -90
+      },
+      {
+        "y": 3999,
+        "shift": -23,
+        "cumulative": -113
+      },
+      {
+        "y": 4260,
+        "shift": -24,
+        "cumulative": -137
+      }
+    ],
+    "maxOffset": 137,
+    "totalShift": 137,
+    "insertedRows": 0,
+    "deletedRows": 137,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.8,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.6,
+        "unaligned": 9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 5.3,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.2,
+        "unaligned": 16.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 9.9,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 29.6
+      },
+      {
+        "y0": 5500,
+        "y1": 5722,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-5-smart-indian-lunch-box-ideas-for-school-kids/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 57,
+    "totalShift": 137,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 137px total — −2px at y=1112, −25px at y=1635, −24px at y=2241, −15px at y=2833, −24px at y=3403, −23px at y=3999, … 1 more (bound 57px)"
+}

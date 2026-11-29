@@ -1,0 +1,57 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/does-cheese-have-protein-the-truth-about-how-protein-works-in-cheese",
+ "at": "2026-11-27T17:48:32.151Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 2,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 77,
+  "controls": 45,
+  "total": 2
+ },
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 1,
+   "clipper": "p",
+   "path": "div.blog-body.pimg > div.default-content-wrapper > p > strong",
+   "text": "convenient dairy option:",
+   "cutMin": 17,
+   "cutMax": 17
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 1,
+   "clipper": "p",
+   "path": "main > div.blog-body.pimg > div.default-content-wrapper > p",
+   "text": "cheese is a ready-to-eat dairy product that can be incorpora",
+   "cutMin": 17,
+   "cutMax": 17
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 2,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 77,
+   "controls": 39,
+   "total": 2
+  }
+ }
+}

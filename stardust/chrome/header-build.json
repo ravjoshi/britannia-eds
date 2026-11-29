@@ -1,0 +1,3203 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-11-27T08:22:04.198Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "360": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Britannia menu",
+     "key": "britannia menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>header>div:nth-of-type(2)>ul>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      20,
+      24,
+      36,
+      44
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About",
+          "href": "http://localhost:8791/about-us"
+         },
+         {
+          "text": "Impact",
+          "href": "http://localhost:8791/impact"
+         },
+         {
+          "text": "Investor Relations",
+          "href": "http://localhost:8791/investors/financial-performance/financial-results"
+         },
+         {
+          "text": "WiseBite",
+          "href": "http://localhost:8791/wisebite"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/careers"
+         },
+         {
+          "text": "News & Media",
+          "href": "http://localhost:8791/news-and-media"
+         },
+         {
+          "text": "Contact",
+          "href": "http://localhost:8791/contact"
+         },
+         {
+          "text": "",
+          "href": "https://britannia-international.com/"
+         },
+         {
+          "text": "Shop Now",
+          "href": "http://localhost:8791/#"
+         }
+        ],
+        "headings": [],
+        "images": 3,
+        "inputs": [],
+        "buttons": [
+         "Products"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         79,
+         360,
+         761
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-001-Britannia-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About",
+          "href": "http://localhost:8791/about-us"
+         },
+         {
+          "text": "Impact",
+          "href": "http://localhost:8791/impact"
+         },
+         {
+          "text": "Investor Relations",
+          "href": "http://localhost:8791/investors/financial-performance/financial-results"
+         },
+         {
+          "text": "WiseBite",
+          "href": "http://localhost:8791/wisebite"
+         },
+         {
+          "text": "Careers",
+          "href": "http://localhost:8791/careers"
+         },
+         {
+          "text": "News & Media",
+          "href": "http://localhost:8791/news-and-media"
+         },
+         {
+          "text": "Contact",
+          "href": "http://localhost:8791/contact"
+         },
+         {
+          "text": "",
+          "href": "https://britannia-international.com/"
+         },
+         {
+          "text": "Shop Now",
+          "href": "http://localhost:8791/#"
+         }
+        ],
+        "headings": [],
+        "images": 3,
+        "inputs": [],
+        "buttons": [
+         "Products"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         79,
+         360,
+         761
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-002-Britannia-menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Products",
+       "key": "products",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-m-panel>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        20,
+        103,
+        320,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 3,
+          "inputs": [],
+          "buttons": [
+           "Biscuits",
+           "Dairy",
+           "Snacking"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           79,
+           360,
+           761
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "left",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hdr-m__sub"
+          }
+         ],
+         "shot": "360-003-Products-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 3,
+          "inputs": [],
+          "buttons": [
+           "Biscuits",
+           "Dairy",
+           "Snacking"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           79,
+           360,
+           761
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "left",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hdr-m__sub"
+          }
+         ],
+         "shot": "360-004-Products-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Biscuits",
+         "key": "biscuits",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hdr-m-products>ul>li:nth-of-type(2)>button",
+         "expanded": "false",
+         "rect": [
+          20,
+          105,
+          320,
+          64
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Good Day",
+              "href": "http://localhost:8791/product/good-day"
+             },
+             {
+              "text": "Marie Gold",
+              "href": "http://localhost:8791/product/marie"
+             },
+             {
+              "text": "Nutrichoice",
+              "href": "http://localhost:8791/product/nutrichoice"
+             }
+            ],
+            "headings": [],
+            "images": 3,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             20,
+             169,
+             320,
+             675
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-005-Biscuits-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 4,
+           "panel": {
+            "links": [
+             {
+              "text": "Good Day",
+              "href": "http://localhost:8791/product/good-day"
+             },
+             {
+              "text": "Marie Gold",
+              "href": "http://localhost:8791/product/marie"
+             },
+             {
+              "text": "Nutrichoice",
+              "href": "http://localhost:8791/product/nutrichoice"
+             }
+            ],
+            "headings": [],
+            "images": 3,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             20,
+             169,
+             320,
+             675
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-006-Biscuits-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Dairy",
+         "key": "dairy",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hdr-m-products>ul>li:nth-of-type(3)>button",
+         "expanded": "false",
+         "rect": [
+          20,
+          169,
+          320,
+          64
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 2,
+           "panel": {
+            "links": [
+             {
+              "text": "Cheese",
+              "href": "http://localhost:8791/product/dairy-cheese"
+             }
+            ],
+            "headings": [],
+            "images": 1,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             20,
+             233,
+             320,
+             310
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-007-Dairy-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 2,
+           "panel": {
+            "links": [
+             {
+              "text": "Cheese",
+              "href": "http://localhost:8791/product/dairy-cheese"
+             }
+            ],
+            "headings": [],
+            "images": 1,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             20,
+             233,
+             320,
+             310
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "360-008-Dairy-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Snacking",
+         "key": "snacking",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#hdr-m-products>ul>li:nth-of-type(4)>button",
+         "expanded": "false",
+         "rect": [
+          20,
+          233,
+          320,
+          64
+         ],
+         "actions": {
+          "click": null,
+          "key": null
+         }
+        }
+       ]
+      },
+      {
+       "name": "Shop Now",
+       "key": "shop now",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-m-panel>a",
+       "href": "http://localhost:8791/#",
+       "expanded": null,
+       "rect": [
+        30,
+        700,
+        300,
+        45
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Britannia",
+     "key": "britannia",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+     "href": "http://localhost:8791/",
+     "expanded": null,
+     "rect": [
+      104,
+      0,
+      150,
+      91
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      310,
+      42,
+      22,
+      14
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Submit"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         77,
+         360,
+         45
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-009-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Submit"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         77,
+         360,
+         45
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-010-Search-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#hdr-search>form>input",
+       "expanded": null,
+       "rect": [
+        0,
+        77,
+        252,
+        45
+       ],
+       "actions": {},
+       "search": {
+        "probe": "submit",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": null
+       }
+      },
+      {
+       "name": "Submit",
+       "key": "submit",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-search>form>button",
+       "expanded": null,
+       "rect": [
+        252,
+        77,
+        108,
+        45
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 91,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 10,
+   "truncated": null,
+   "loads": 21,
+   "requests": 1583,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "britannia",
+     "key": "britannia",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>div>a",
+     "href": "http://localhost:8791/",
+     "expanded": null,
+     "rect": [
+      28,
+      23,
+      160,
+      53
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About",
+     "key": "about",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(1)>a",
+     "href": "http://localhost:8791/about-us",
+     "expanded": null,
+     "rect": [
+      298,
+      0,
+      69,
+      100
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Products",
+     "key": "products",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      367,
+      0,
+      99,
+      100
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Good Day",
+          "href": "http://localhost:8791/product/good-day"
+         },
+         {
+          "text": "Marie Gold",
+          "href": "http://localhost:8791/product/marie"
+         },
+         {
+          "text": "Nutrichoice",
+          "href": "http://localhost:8791/product/nutrichoice"
+         },
+         {
+          "text": "Milk Bikis",
+          "href": "http://localhost:8791/product/milk-bikis"
+         },
+         {
+          "text": "Tiger",
+          "href": "http://localhost:8791/product/tiger"
+         },
+         {
+          "text": "50-50",
+          "href": "http://localhost:8791/product/50-50"
+         },
+         {
+          "text": "Jim Jam",
+          "href": "http://localhost:8791/product/jim-jam"
+         },
+         {
+          "text": "Britannia Bourbon",
+          "href": "http://localhost:8791/product/bourbon"
+         },
+         {
+          "text": "Treat",
+          "href": "http://localhost:8791/product/treat"
+         },
+         {
+          "text": "LITTLE HEARTS",
+          "href": "http://localhost:8791/product/little-hearts"
+         },
+         {
+          "text": "Pure Magic",
+          "href": "http://localhost:8791/product/pure-magic"
+         },
+         {
+          "text": "Nice Time",
+          "href": "http://localhost:8791/product/nice-time"
+         },
+         {
+          "text": "Biscafe",
+          "href": "http://localhost:8791/product/biscafe"
+         }
+        ],
+        "headings": [],
+        "images": 13,
+        "inputs": [],
+        "buttons": [
+         "Biscuits",
+         "Dairy",
+         "Snacking",
+         "Cakes",
+         "Rusk",
+         "Breads",
+         "NUTRITIOUS BARS"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         100,
+         1440,
+         800
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-Products-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Good Day",
+          "href": "http://localhost:8791/product/good-day"
+         },
+         {
+          "text": "Marie Gold",
+          "href": "http://localhost:8791/product/marie"
+         },
+         {
+          "text": "Nutrichoice",
+          "href": "http://localhost:8791/product/nutrichoice"
+         },
+         {
+          "text": "Milk Bikis",
+          "href": "http://localhost:8791/product/milk-bikis"
+         },
+         {
+          "text": "Tiger",
+          "href": "http://localhost:8791/product/tiger"
+         },
+         {
+          "text": "50-50",
+          "href": "http://localhost:8791/product/50-50"
+         },
+         {
+          "text": "Jim Jam",
+          "href": "http://localhost:8791/product/jim-jam"
+         },
+         {
+          "text": "Britannia Bourbon",
+          "href": "http://localhost:8791/product/bourbon"
+         },
+         {
+          "text": "Treat",
+          "href": "http://localhost:8791/product/treat"
+         },
+         {
+          "text": "LITTLE HEARTS",
+          "href": "http://localhost:8791/product/little-hearts"
+         },
+         {
+          "text": "Pure Magic",
+          "href": "http://localhost:8791/product/pure-magic"
+         },
+         {
+          "text": "Nice Time",
+          "href": "http://localhost:8791/product/nice-time"
+         },
+         {
+          "text": "Biscafe",
+          "href": "http://localhost:8791/product/biscafe"
+         }
+        ],
+        "headings": [],
+        "images": 13,
+        "inputs": [],
+        "buttons": [
+         "Biscuits",
+         "Dairy",
+         "Snacking",
+         "Cakes",
+         "Rusk",
+         "Breads",
+         "NUTRITIOUS BARS"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         100,
+         1440,
+         800
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-Products-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Good Day",
+          "href": "http://localhost:8791/product/good-day"
+         },
+         {
+          "text": "Marie Gold",
+          "href": "http://localhost:8791/product/marie"
+         },
+         {
+          "text": "Nutrichoice",
+          "href": "http://localhost:8791/product/nutrichoice"
+         },
+         {
+          "text": "Milk Bikis",
+          "href": "http://localhost:8791/product/milk-bikis"
+         },
+         {
+          "text": "Tiger",
+          "href": "http://localhost:8791/product/tiger"
+         },
+         {
+          "text": "50-50",
+          "href": "http://localhost:8791/product/50-50"
+         },
+         {
+          "text": "Jim Jam",
+          "href": "http://localhost:8791/product/jim-jam"
+         },
+         {
+          "text": "Britannia Bourbon",
+          "href": "http://localhost:8791/product/bourbon"
+         },
+         {
+          "text": "Treat",
+          "href": "http://localhost:8791/product/treat"
+         },
+         {
+          "text": "LITTLE HEARTS",
+          "href": "http://localhost:8791/product/little-hearts"
+         },
+         {
+          "text": "Pure Magic",
+          "href": "http://localhost:8791/product/pure-magic"
+         },
+         {
+          "text": "Nice Time",
+          "href": "http://localhost:8791/product/nice-time"
+         },
+         {
+          "text": "Biscafe",
+          "href": "http://localhost:8791/product/biscafe"
+         }
+        ],
+        "headings": [],
+        "images": 13,
+        "inputs": [],
+        "buttons": [
+         "Biscuits",
+         "Dairy",
+         "Snacking",
+         "Cakes",
+         "Rusk",
+         "Breads",
+         "NUTRITIOUS BARS"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         100,
+         1440,
+         800
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-003-Products-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Biscuits",
+       "key": "biscuits",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-mega>div:nth-of-type(1)>div>button:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        50,
+        140,
+        186,
+        48
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Dairy",
+       "key": "dairy",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-mega>div:nth-of-type(1)>div>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        50,
+        205,
+        186,
+        48
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Cheese",
+            "href": "http://localhost:8791/product/dairy-cheese"
+           },
+           {
+            "text": "Winkin' Cow",
+            "href": "http://localhost:8791/product/winkin-cow"
+           },
+           {
+            "text": "Come Alive Paneer",
+            "href": "http://localhost:8791/product/paneer"
+           },
+           {
+            "text": "Come Alive Dahi",
+            "href": "http://localhost:8791/product/dahi"
+           },
+           {
+            "text": "Ghee",
+            "href": "http://localhost:8791/product/pure-cow-ghee"
+           },
+           {
+            "text": "Dairy Whitener",
+            "href": "http://localhost:8791/product/dairy-whitener"
+           }
+          ],
+          "headings": [],
+          "images": 5,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-004-Dairy-hover.png"
+        },
+        "click": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Cheese",
+            "href": "http://localhost:8791/product/dairy-cheese"
+           },
+           {
+            "text": "Winkin' Cow",
+            "href": "http://localhost:8791/product/winkin-cow"
+           },
+           {
+            "text": "Come Alive Paneer",
+            "href": "http://localhost:8791/product/paneer"
+           },
+           {
+            "text": "Come Alive Dahi",
+            "href": "http://localhost:8791/product/dahi"
+           },
+           {
+            "text": "Ghee",
+            "href": "http://localhost:8791/product/pure-cow-ghee"
+           },
+           {
+            "text": "Dairy Whitener",
+            "href": "http://localhost:8791/product/dairy-whitener"
+           }
+          ],
+          "headings": [],
+          "images": 5,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-005-Dairy-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Cheese",
+            "href": "http://localhost:8791/product/dairy-cheese"
+           },
+           {
+            "text": "Winkin' Cow",
+            "href": "http://localhost:8791/product/winkin-cow"
+           },
+           {
+            "text": "Come Alive Paneer",
+            "href": "http://localhost:8791/product/paneer"
+           },
+           {
+            "text": "Come Alive Dahi",
+            "href": "http://localhost:8791/product/dahi"
+           },
+           {
+            "text": "Ghee",
+            "href": "http://localhost:8791/product/pure-cow-ghee"
+           },
+           {
+            "text": "Dairy Whitener",
+            "href": "http://localhost:8791/product/dairy-whitener"
+           }
+          ],
+          "headings": [],
+          "images": 5,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-006-Dairy-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Cheese",
+         "key": "cheese",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(2)>a:nth-of-type(1)",
+         "href": "http://localhost:8791/product/dairy-cheese",
+         "expanded": null,
+         "rect": [
+          318,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Winkin' Cow",
+         "key": "winkin cow",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(2)>a:nth-of-type(2)",
+         "href": "http://localhost:8791/product/winkin-cow",
+         "expanded": null,
+         "rect": [
+          665,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Come Alive Paneer",
+         "key": "come alive paneer",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(2)>a:nth-of-type(3)",
+         "href": "http://localhost:8791/product/paneer",
+         "expanded": null,
+         "rect": [
+          1013,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Come Alive Dahi",
+         "key": "come alive dahi",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(2)>a:nth-of-type(4)",
+         "href": "http://localhost:8791/product/dahi",
+         "expanded": null,
+         "rect": [
+          318,
+          316,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Ghee",
+         "key": "ghee",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(2)>a:nth-of-type(5)",
+         "href": "http://localhost:8791/product/pure-cow-ghee",
+         "expanded": null,
+         "rect": [
+          665,
+          316,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Dairy Whitener",
+         "key": "dairy whitener",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(2)>a:nth-of-type(6)",
+         "href": "http://localhost:8791/product/dairy-whitener",
+         "expanded": null,
+         "rect": [
+          1013,
+          316,
+          321,
+          150
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Snacking",
+       "key": "snacking",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-mega>div:nth-of-type(1)>div>button:nth-of-type(3)",
+       "expanded": null,
+       "rect": [
+        50,
+        270,
+        186,
+        48
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Time Pass Salted Snacks",
+            "href": "http://localhost:8791/product/timepass-salted-snacks"
+           },
+           {
+            "text": "Treat Croissant",
+            "href": "http://localhost:8791/product/treat-croissant"
+           },
+           {
+            "text": "Treat Creme Wafers",
+            "href": "http://localhost:8791/product/treat-creme-wafers"
+           }
+          ],
+          "headings": [],
+          "images": 3,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-007-Snacking-hover.png"
+        },
+        "click": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Time Pass Salted Snacks",
+            "href": "http://localhost:8791/product/timepass-salted-snacks"
+           },
+           {
+            "text": "Treat Croissant",
+            "href": "http://localhost:8791/product/treat-croissant"
+           },
+           {
+            "text": "Treat Creme Wafers",
+            "href": "http://localhost:8791/product/treat-creme-wafers"
+           }
+          ],
+          "headings": [],
+          "images": 3,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-008-Snacking-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Time Pass Salted Snacks",
+            "href": "http://localhost:8791/product/timepass-salted-snacks"
+           },
+           {
+            "text": "Treat Croissant",
+            "href": "http://localhost:8791/product/treat-croissant"
+           },
+           {
+            "text": "Treat Creme Wafers",
+            "href": "http://localhost:8791/product/treat-creme-wafers"
+           }
+          ],
+          "headings": [],
+          "images": 3,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-009-Snacking-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Time Pass Salted Snacks",
+         "key": "time pass salted snacks",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(3)>a:nth-of-type(1)",
+         "href": "http://localhost:8791/product/timepass-salted-snacks",
+         "expanded": null,
+         "rect": [
+          318,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Treat Croissant",
+         "key": "treat croissant",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(3)>a:nth-of-type(2)",
+         "href": "http://localhost:8791/product/treat-croissant",
+         "expanded": null,
+         "rect": [
+          665,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Treat Creme Wafers",
+         "key": "treat creme wafers",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(3)>a:nth-of-type(3)",
+         "href": "http://localhost:8791/product/treat-creme-wafers",
+         "expanded": null,
+         "rect": [
+          1013,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Cakes",
+       "key": "cakes",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-mega>div:nth-of-type(1)>div>button:nth-of-type(4)",
+       "expanded": null,
+       "rect": [
+        50,
+        335,
+        186,
+        48
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Gobbles",
+            "href": "http://localhost:8791/product/gobbles"
+           },
+           {
+            "text": "Fudge It",
+            "href": "http://localhost:8791/product/cakes-fudge-it"
+           },
+           {
+            "text": "Layerz",
+            "href": "http://localhost:8791/product/cakes-layerz"
+           },
+           {
+            "text": "Tiffin Fun",
+            "href": "http://localhost:8791/product/tiffin-fun"
+           },
+           {
+            "text": "Roll Yo!",
+            "href": "http://localhost:8791/product/roll-yo"
+           },
+           {
+            "text": "Veg Cake",
+            "href": "http://localhost:8791/product/veg-cake"
+           },
+           {
+            "text": "Nuts & Raisin Romance Cake",
+            "href": "http://localhost:8791/product/nuts-and-raisin"
+           },
+           {
+            "text": "Muffils",
+            "href": "http://localhost:8791/product/muffils"
+           }
+          ],
+          "headings": [],
+          "images": 8,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-010-Cakes-hover.png"
+        },
+        "click": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Gobbles",
+            "href": "http://localhost:8791/product/gobbles"
+           },
+           {
+            "text": "Fudge It",
+            "href": "http://localhost:8791/product/cakes-fudge-it"
+           },
+           {
+            "text": "Layerz",
+            "href": "http://localhost:8791/product/cakes-layerz"
+           },
+           {
+            "text": "Tiffin Fun",
+            "href": "http://localhost:8791/product/tiffin-fun"
+           },
+           {
+            "text": "Roll Yo!",
+            "href": "http://localhost:8791/product/roll-yo"
+           },
+           {
+            "text": "Veg Cake",
+            "href": "http://localhost:8791/product/veg-cake"
+           },
+           {
+            "text": "Nuts & Raisin Romance Cake",
+            "href": "http://localhost:8791/product/nuts-and-raisin"
+           },
+           {
+            "text": "Muffils",
+            "href": "http://localhost:8791/product/muffils"
+           }
+          ],
+          "headings": [],
+          "images": 8,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-011-Cakes-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Gobbles",
+            "href": "http://localhost:8791/product/gobbles"
+           },
+           {
+            "text": "Fudge It",
+            "href": "http://localhost:8791/product/cakes-fudge-it"
+           },
+           {
+            "text": "Layerz",
+            "href": "http://localhost:8791/product/cakes-layerz"
+           },
+           {
+            "text": "Tiffin Fun",
+            "href": "http://localhost:8791/product/tiffin-fun"
+           },
+           {
+            "text": "Roll Yo!",
+            "href": "http://localhost:8791/product/roll-yo"
+           },
+           {
+            "text": "Veg Cake",
+            "href": "http://localhost:8791/product/veg-cake"
+           },
+           {
+            "text": "Nuts & Raisin Romance Cake",
+            "href": "http://localhost:8791/product/nuts-and-raisin"
+           },
+           {
+            "text": "Muffils",
+            "href": "http://localhost:8791/product/muffils"
+           }
+          ],
+          "headings": [],
+          "images": 8,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-012-Cakes-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Gobbles",
+         "key": "gobbles",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(1)",
+         "href": "http://localhost:8791/product/gobbles",
+         "expanded": null,
+         "rect": [
+          318,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Fudge It",
+         "key": "fudge it",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(2)",
+         "href": "http://localhost:8791/product/cakes-fudge-it",
+         "expanded": null,
+         "rect": [
+          665,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Layerz",
+         "key": "layerz",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(3)",
+         "href": "http://localhost:8791/product/cakes-layerz",
+         "expanded": null,
+         "rect": [
+          1013,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Tiffin Fun",
+         "key": "tiffin fun",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(4)",
+         "href": "http://localhost:8791/product/tiffin-fun",
+         "expanded": null,
+         "rect": [
+          318,
+          316,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Roll Yo!",
+         "key": "roll yo",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(5)",
+         "href": "http://localhost:8791/product/roll-yo",
+         "expanded": null,
+         "rect": [
+          665,
+          316,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Veg Cake",
+         "key": "veg cake",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(6)",
+         "href": "http://localhost:8791/product/veg-cake",
+         "expanded": null,
+         "rect": [
+          1013,
+          316,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "Nuts & Raisin Romance Cake",
+         "key": "nuts raisin romance cake",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(7)",
+         "href": "http://localhost:8791/product/nuts-and-raisin",
+         "expanded": null,
+         "rect": [
+          318,
+          491,
+          321,
+          150
+         ],
+         "actions": {
+          "hover": {
+           "opened": true,
+           "hidden": 16,
+           "panel": {
+            "links": [
+             {
+              "text": "Toastea",
+              "href": "http://localhost:8791/product/toastearusk"
+             }
+            ],
+            "headings": [],
+            "images": 1,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             318,
+             140,
+             1016,
+             150
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [],
+           "shot": "1440-013-Nuts-Raisin-Romance-Cake-hover.png"
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": true,
+          "leave": false
+         },
+         "children": [
+          {
+           "name": "Toastea",
+           "key": "toastea",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(5)>a",
+           "href": "http://localhost:8791/product/toastearusk",
+           "expanded": null,
+           "rect": [
+            318,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          }
+         ]
+        },
+        {
+         "name": "Muffils",
+         "key": "muffils",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(8)",
+         "href": "http://localhost:8791/product/muffils",
+         "expanded": null,
+         "rect": [
+          665,
+          491,
+          321,
+          150
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Rusk",
+       "key": "rusk",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-mega>div:nth-of-type(1)>div>button:nth-of-type(5)",
+       "expanded": null,
+       "rect": [
+        50,
+        400,
+        186,
+        48
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Toastea",
+            "href": "http://localhost:8791/product/toastearusk"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.hdr-mega__product"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "img"
+          }
+         ],
+         "shot": "1440-014-Rusk-hover.png"
+        },
+        "click": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Toastea",
+            "href": "http://localhost:8791/product/toastearusk"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-015-Rusk-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Toastea",
+            "href": "http://localhost:8791/product/toastearusk"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-016-Rusk-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Toastea",
+         "key": "toastea",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(5)>a",
+         "href": "http://localhost:8791/product/toastearusk",
+         "expanded": null,
+         "rect": [
+          318,
+          140,
+          321,
+          150
+         ],
+         "actions": {
+          "hover": {
+           "opened": true,
+           "hidden": 2,
+           "panel": {
+            "links": [
+             {
+              "text": "Gobbles",
+              "href": "http://localhost:8791/product/gobbles"
+             },
+             {
+              "text": "Fudge It",
+              "href": "http://localhost:8791/product/cakes-fudge-it"
+             },
+             {
+              "text": "Layerz",
+              "href": "http://localhost:8791/product/cakes-layerz"
+             },
+             {
+              "text": "Tiffin Fun",
+              "href": "http://localhost:8791/product/tiffin-fun"
+             },
+             {
+              "text": "Roll Yo!",
+              "href": "http://localhost:8791/product/roll-yo"
+             },
+             {
+              "text": "Veg Cake",
+              "href": "http://localhost:8791/product/veg-cake"
+             },
+             {
+              "text": "Nuts & Raisin Romance Cake",
+              "href": "http://localhost:8791/product/nuts-and-raisin"
+             },
+             {
+              "text": "Muffils",
+              "href": "http://localhost:8791/product/muffils"
+             }
+            ],
+            "headings": [],
+            "images": 8,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             318,
+             140,
+             1016,
+             501
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.hdr-mega__product"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "img"
+            }
+           ],
+           "shot": "1440-017-Toastea-hover.png"
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": true,
+          "leave": false
+         },
+         "children": [
+          {
+           "name": "Gobbles",
+           "key": "gobbles",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(1)",
+           "href": "http://localhost:8791/product/gobbles",
+           "expanded": null,
+           "rect": [
+            318,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Fudge It",
+           "key": "fudge it",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(2)",
+           "href": "http://localhost:8791/product/cakes-fudge-it",
+           "expanded": null,
+           "rect": [
+            665,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Layerz",
+           "key": "layerz",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(3)",
+           "href": "http://localhost:8791/product/cakes-layerz",
+           "expanded": null,
+           "rect": [
+            1013,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Tiffin Fun",
+           "key": "tiffin fun",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(4)",
+           "href": "http://localhost:8791/product/tiffin-fun",
+           "expanded": null,
+           "rect": [
+            318,
+            316,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Roll Yo!",
+           "key": "roll yo",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(5)",
+           "href": "http://localhost:8791/product/roll-yo",
+           "expanded": null,
+           "rect": [
+            665,
+            316,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Veg Cake",
+           "key": "veg cake",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(6)",
+           "href": "http://localhost:8791/product/veg-cake",
+           "expanded": null,
+           "rect": [
+            1013,
+            316,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Nuts & Raisin Romance Cake",
+           "key": "nuts raisin romance cake",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(7)",
+           "href": "http://localhost:8791/product/nuts-and-raisin",
+           "expanded": null,
+           "rect": [
+            318,
+            491,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Muffils",
+           "key": "muffils",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(4)>a:nth-of-type(8)",
+           "href": "http://localhost:8791/product/muffils",
+           "expanded": null,
+           "rect": [
+            665,
+            491,
+            321,
+            150
+           ],
+           "actions": {}
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Breads",
+       "key": "breads",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-mega>div:nth-of-type(1)>div>button:nth-of-type(6)",
+       "expanded": null,
+       "rect": [
+        50,
+        464,
+        186,
+        48
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Gourmet Breads",
+            "href": "http://localhost:8791/product/gourmet-breads"
+           },
+           {
+            "text": "Wheat flour Breads",
+            "href": "http://localhost:8791/product/wheat-flour-breads"
+           },
+           {
+            "text": "White Bread",
+            "href": "http://localhost:8791/product/white-bread"
+           }
+          ],
+          "headings": [],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "img"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.hdr-mega__product"
+          }
+         ],
+         "shot": "1440-018-Breads-hover.png"
+        },
+        "click": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Gourmet Breads",
+            "href": "http://localhost:8791/product/gourmet-breads"
+           },
+           {
+            "text": "Wheat flour Breads",
+            "href": "http://localhost:8791/product/wheat-flour-breads"
+           },
+           {
+            "text": "White Bread",
+            "href": "http://localhost:8791/product/white-bread"
+           }
+          ],
+          "headings": [],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-019-Breads-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Gourmet Breads",
+            "href": "http://localhost:8791/product/gourmet-breads"
+           },
+           {
+            "text": "Wheat flour Breads",
+            "href": "http://localhost:8791/product/wheat-flour-breads"
+           },
+           {
+            "text": "White Bread",
+            "href": "http://localhost:8791/product/white-bread"
+           }
+          ],
+          "headings": [],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-020-Breads-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Gourmet Breads",
+         "key": "gourmet breads",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(6)>a:nth-of-type(1)",
+         "href": "http://localhost:8791/product/gourmet-breads",
+         "expanded": null,
+         "rect": [
+          318,
+          140,
+          321,
+          150
+         ],
+         "actions": {
+          "hover": {
+           "opened": true,
+           "hidden": 5,
+           "panel": {
+            "links": [
+             {
+              "text": "Toastea",
+              "href": "http://localhost:8791/product/toastearusk"
+             }
+            ],
+            "headings": [],
+            "images": 1,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             318,
+             140,
+             1016,
+             150
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "img"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.hdr-mega__product"
+            }
+           ],
+           "shot": "1440-021-Gourmet-Breads-hover.png"
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": true,
+          "leave": false
+         },
+         "children": [
+          {
+           "name": "Toastea",
+           "key": "toastea",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(5)>a",
+           "href": "http://localhost:8791/product/toastearusk",
+           "expanded": null,
+           "rect": [
+            318,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          }
+         ]
+        },
+        {
+         "name": "Wheat flour Breads",
+         "key": "wheat flour breads",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(6)>a:nth-of-type(2)",
+         "href": "http://localhost:8791/product/wheat-flour-breads",
+         "expanded": null,
+         "rect": [
+          665,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        },
+        {
+         "name": "White Bread",
+         "key": "white bread",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(6)>a:nth-of-type(3)",
+         "href": "http://localhost:8791/product/white-bread",
+         "expanded": null,
+         "rect": [
+          1013,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "NUTRITIOUS BARS",
+       "key": "nutritious bars",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-mega>div:nth-of-type(1)>div>button:nth-of-type(7)",
+       "expanded": null,
+       "rect": [
+        50,
+        529,
+        186,
+        72
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Be You PROTEIN BAR",
+            "href": "http://localhost:8791/product/be-you-protein-bar"
+           },
+           {
+            "text": "Be You NUTRITION BAR",
+            "href": "http://localhost:8791/product/be-you-nutrition-bar"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.hdr-mega__product"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "img"
+          }
+         ],
+         "shot": "1440-022-NUTRITIOUS-BARS-hover.png"
+        },
+        "click": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Be You PROTEIN BAR",
+            "href": "http://localhost:8791/product/be-you-protein-bar"
+           },
+           {
+            "text": "Be You NUTRITION BAR",
+            "href": "http://localhost:8791/product/be-you-nutrition-bar"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-023-NUTRITIOUS-BARS-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Be You PROTEIN BAR",
+            "href": "http://localhost:8791/product/be-you-protein-bar"
+           },
+           {
+            "text": "Be You NUTRITION BAR",
+            "href": "http://localhost:8791/product/be-you-nutrition-bar"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           286,
+           100,
+           1080,
+           550
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-024-NUTRITIOUS-BARS-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Be You PROTEIN BAR",
+         "key": "be you protein bar",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(7)>a:nth-of-type(1)",
+         "href": "http://localhost:8791/product/be-you-protein-bar",
+         "expanded": null,
+         "rect": [
+          318,
+          140,
+          321,
+          150
+         ],
+         "actions": {
+          "hover": {
+           "opened": true,
+           "hidden": 2,
+           "panel": {
+            "links": [
+             {
+              "text": "Gourmet Breads",
+              "href": "http://localhost:8791/product/gourmet-breads"
+             },
+             {
+              "text": "Wheat flour Breads",
+              "href": "http://localhost:8791/product/wheat-flour-breads"
+             },
+             {
+              "text": "White Bread",
+              "href": "http://localhost:8791/product/white-bread"
+             }
+            ],
+            "headings": [],
+            "images": 2,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             318,
+             140,
+             1016,
+             150
+            ]
+           },
+           "expanded": null,
+           "focus": "elsewhere",
+           "scrollLock": false,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "img"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.hdr-mega__product"
+            }
+           ],
+           "shot": "1440-025-Be-You-PROTEIN-BAR-hover.png"
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": true,
+          "leave": false
+         },
+         "children": [
+          {
+           "name": "Gourmet Breads",
+           "key": "gourmet breads",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(6)>a:nth-of-type(1)",
+           "href": "http://localhost:8791/product/gourmet-breads",
+           "expanded": null,
+           "rect": [
+            318,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "Wheat flour Breads",
+           "key": "wheat flour breads",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(6)>a:nth-of-type(2)",
+           "href": "http://localhost:8791/product/wheat-flour-breads",
+           "expanded": null,
+           "rect": [
+            665,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          },
+          {
+           "name": "White Bread",
+           "key": "white bread",
+           "role": "link",
+           "kind": "link",
+           "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(6)>a:nth-of-type(3)",
+           "href": "http://localhost:8791/product/white-bread",
+           "expanded": null,
+           "rect": [
+            1013,
+            140,
+            321,
+            150
+           ],
+           "actions": {}
+          }
+         ]
+        },
+        {
+         "name": "Be You NUTRITION BAR",
+         "key": "be you nutrition bar",
+         "role": "link",
+         "kind": "link",
+         "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(7)>a:nth-of-type(2)",
+         "href": "http://localhost:8791/product/be-you-nutrition-bar",
+         "expanded": null,
+         "rect": [
+          665,
+          140,
+          321,
+          150
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Good Day",
+       "key": "good day",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(1)",
+       "href": "http://localhost:8791/product/good-day",
+       "expanded": null,
+       "rect": [
+        318,
+        140,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Marie Gold",
+       "key": "marie gold",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(2)",
+       "href": "http://localhost:8791/product/marie",
+       "expanded": null,
+       "rect": [
+        665,
+        140,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Nutrichoice",
+       "key": "nutrichoice",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(3)",
+       "href": "http://localhost:8791/product/nutrichoice",
+       "expanded": null,
+       "rect": [
+        1013,
+        140,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Milk Bikis",
+       "key": "milk bikis",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(4)",
+       "href": "http://localhost:8791/product/milk-bikis",
+       "expanded": null,
+       "rect": [
+        318,
+        316,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Tiger",
+       "key": "tiger",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(5)",
+       "href": "http://localhost:8791/product/tiger",
+       "expanded": null,
+       "rect": [
+        665,
+        316,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "50-50",
+       "key": "5050",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(6)",
+       "href": "http://localhost:8791/product/50-50",
+       "expanded": null,
+       "rect": [
+        1013,
+        316,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Jim Jam",
+       "key": "jim jam",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(7)",
+       "href": "http://localhost:8791/product/jim-jam",
+       "expanded": null,
+       "rect": [
+        318,
+        491,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Britannia Bourbon",
+       "key": "britannia bourbon",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(8)",
+       "href": "http://localhost:8791/product/bourbon",
+       "expanded": null,
+       "rect": [
+        665,
+        491,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Treat",
+       "key": "treat",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(9)",
+       "href": "http://localhost:8791/product/treat",
+       "expanded": null,
+       "rect": [
+        1013,
+        491,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "LITTLE HEARTS",
+       "key": "little hearts",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(10)",
+       "href": "http://localhost:8791/product/little-hearts",
+       "expanded": null,
+       "rect": [
+        318,
+        667,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Pure Magic",
+       "key": "pure magic",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(11)",
+       "href": "http://localhost:8791/product/pure-magic",
+       "expanded": null,
+       "rect": [
+        665,
+        667,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Nice Time",
+       "key": "nice time",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(12)",
+       "href": "http://localhost:8791/product/nice-time",
+       "expanded": null,
+       "rect": [
+        1013,
+        667,
+        321,
+        150
+       ],
+       "actions": {}
+      },
+      {
+       "name": "Biscafe",
+       "key": "biscafe",
+       "role": "link",
+       "kind": "link",
+       "sel": "#hdr-mega>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(13)",
+       "href": "http://localhost:8791/product/biscafe",
+       "expanded": null,
+       "rect": [
+        318,
+        843,
+        321,
+        150
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Impact",
+     "key": "impact",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(3)>a",
+     "href": "http://localhost:8791/impact",
+     "expanded": null,
+     "rect": [
+      466,
+      0,
+      74,
+      100
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Investor Relations",
+     "key": "investor relations",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(4)>a",
+     "href": "http://localhost:8791/investors/financial-performance/financial-results",
+     "expanded": null,
+     "rect": [
+      540,
+      0,
+      182,
+      100
+     ],
+     "actions": {}
+    },
+    {
+     "name": "WiseBite",
+     "key": "wisebite",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(5)>a",
+     "href": "http://localhost:8791/wisebite",
+     "expanded": null,
+     "rect": [
+      722,
+      0,
+      90,
+      100
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(6)>a",
+     "href": "http://localhost:8791/careers",
+     "expanded": null,
+     "rect": [
+      813,
+      0,
+      87,
+      100
+     ],
+     "actions": {}
+    },
+    {
+     "name": "News & Media",
+     "key": "news media",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(7)>a",
+     "href": "http://localhost:8791/news-and-media",
+     "expanded": null,
+     "rect": [
+      900,
+      0,
+      131,
+      100
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Contact",
+     "key": "contact",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(1)>li:nth-of-type(8)>a",
+     "href": "http://localhost:8791/contact",
+     "expanded": null,
+     "rect": [
+      1031,
+      0,
+      88,
+      100
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>nav>ul:nth-of-type(2)>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      1238,
+      43,
+      15,
+      14
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Submit"
+        ],
+        "options": 0,
+        "rect": [
+         864,
+         77,
+         576,
+         65
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-026-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Submit"
+        ],
+        "options": 0,
+        "rect": [
+         864,
+         77,
+         576,
+         65
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-027-Search-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#hdr-search>form>input",
+       "expanded": null,
+       "rect": [
+        874,
+        87,
+        389,
+        45
+       ],
+       "actions": {},
+       "search": {
+        "probe": "submit",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": null
+       }
+      },
+      {
+       "name": "Submit",
+       "key": "submit",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#hdr-search>form>button",
+       "expanded": null,
+       "rect": [
+        1263,
+        87,
+        167,
+        45
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Global Icon",
+     "key": "global icon",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(2)>li:nth-of-type(2)>a",
+     "href": "https://britannia-international.com/",
+     "expanded": null,
+     "rect": [
+      1272,
+      34,
+      32,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Shop Now",
+     "key": "shop now",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>nav>ul:nth-of-type(2)>li:nth-of-type(3)>div>a",
+     "href": "http://localhost:8791/#",
+     "expanded": null,
+     "rect": [
+      1339,
+      25,
+      101,
+      45
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 100,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 27,
+   "truncated": null,
+   "loads": 95,
+   "requests": 7294,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "submit"
+}

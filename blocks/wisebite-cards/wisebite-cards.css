@@ -1,0 +1,231 @@
+/* wisebite-cards — the snack-ride cards (prototype .wb-card, .wb-cards--desk, .wb-cards-mob;
+   live: page chunk arbitrary values + react-slick globals) */
+
+/* ---------- mobile slider (< 768): bg-white py-[2rem]; 1 per view; arrows off-screen at ±25px ---------- */
+.wisebite-cards {
+  position: relative;
+  padding: 2rem 0;
+  overflow-x: clip; /* live: slick-next at right:-25px widens the live document to 385px; clipped here */
+  background: #fff;
+}
+
+.wisebite-cards .wb-slider {
+  position: relative;
+  width: 100vw;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.wisebite-cards .wb-list {
+  position: relative;
+  overflow: hidden;
+}
+
+.wisebite-cards .wb-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.wisebite-cards .wb-slide {
+  display: flex;
+  flex: 0 0 100%;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 10px;
+}
+
+/* live: slick-prev/next (left/right -25px, 20x20) */
+.wisebite-cards .wb-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  display: block;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.wisebite-cards .wb-arrow img {
+  width: 100%;
+  height: 100%;
+}
+
+.wisebite-cards .wb-arrow-prev {
+  left: -25px;
+}
+
+.wisebite-cards .wb-arrow-next {
+  right: -25px;
+}
+
+/* ---------- card (live component 41306) ---------- */
+.wisebite-cards .wb-card {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 275px;
+  height: 475px;
+  background: #fff;
+  transition-duration: 0.5s;
+  cursor: pointer;
+}
+
+.wisebite-cards .wb-card:hover {
+  transform: scale(1.005);
+}
+
+.wisebite-cards .wb-card-pill {
+  position: absolute;
+  top: 8px;
+  left: 28px;
+  width: 211px;
+  height: 40px;
+  border-radius: 9999px;
+  background: #80c242;
+}
+
+/* stylelint-disable number-max-precision */
+.wisebite-cards .wb-card-frame {
+  position: absolute;
+  top: 24px;
+  right: 0;
+  width: 275.05px;
+  height: 371.33px;
+}
+
+.wisebite-cards .wb-card-rel {
+  position: relative;
+}
+
+.wisebite-cards .wb-card-shadow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 266.05px;
+  height: 371.33px;
+}
+
+.wisebite-cards .wb-card-shadow img {
+  position: absolute;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: scale-down;
+}
+
+.wisebite-cards .wb-card-box {
+  position: absolute;
+  top: 0;
+  width: 263.7px;
+  height: 352.11px;
+}
+
+.wisebite-cards .wb-card-box picture,
+.wisebite-cards .wb-card-box img {
+  width: 100%;
+  height: 100%;
+}
+
+.wisebite-cards .wb-card-box img {
+  object-fit: cover;
+}
+
+.wisebite-cards .wb-card-dot {
+  position: absolute;
+  bottom: 44px;
+  left: 64px;
+  width: 129.96px;
+  height: 129.96px;
+  border-radius: 9999px;
+  background: #80c242;
+}
+
+.wisebite-cards .wb-card-btn {
+  position: absolute;
+  bottom: 0;
+  left: 56px;
+  width: 183.59px;
+  height: 160px;
+}
+/* stylelint-enable number-max-precision */
+
+.wisebite-cards .wb-card-btn img {
+  object-fit: cover;
+}
+
+/* the authored link text: the card's accessible name (live: art only, no visible text) */
+.wisebite-cards .wb-card-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- 768–1023: live shows no cards (hidden lg:flex + md:hidden) ---------- */
+@media (width >= 768px) {
+  .wisebite-cards {
+    display: none;
+  }
+}
+
+/* ---------- desktop row (>= 1024): flex items-center justify-center gap-10 pt-tobo ---------- */
+@media (width >= 1024px) {
+  .wisebite-cards {
+    display: block;
+    padding: 75px 0 0;
+    overflow-x: visible;
+  }
+
+  .wisebite-cards .wb-slider {
+    width: 100%;
+    user-select: auto;
+    touch-action: auto;
+  }
+
+  .wisebite-cards .wb-list {
+    overflow: visible;
+  }
+
+  .wisebite-cards .wb-track {
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    transform: none !important;
+    transition: none;
+  }
+
+  .wisebite-cards .wb-slide {
+    display: contents;
+  }
+
+  .wisebite-cards .wb-arrow {
+    display: none;
+  }
+}
+
+/* ---------- sibling variants (live: per-page section utilities) ---------- */
+
+/* tall (/wisebite): mobile slider py-[3rem] */
+@media (width < 768px) {
+  .wisebite-cards.tall {
+    padding: 3rem 0;
+  }
+}
+
+@media (width >= 1024px) {
+  /* bottom-gap (/the-snack-trap): pt-tobo pb-8 */
+  .wisebite-cards.bottom-gap {
+    padding-bottom: 32px;
+  }
+
+  /* framed (/what-is-it): md:py-tobo px-7 */
+  .wisebite-cards.framed {
+    padding: 75px 28px;
+  }
+}

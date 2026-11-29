@@ -1,0 +1,204 @@
+/* impact-highlights — lifted from stardust/prototypes/impact.css (live Highlights_*), scoped under
+   the block class. Live values, verbatim. */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+/* overflow-x: clip — the live right leaf (::after, right -6.5625rem) widens the document but is never
+   visible (body overflow-x hidden); clipping drops only that invisible overflow */
+.impact-highlights {
+  position: relative;
+  margin-bottom: clamp(40px, calc(40px + ((1vw - 3.75px) * 3.6245954693)), 96px);
+  padding: 0 20px;
+  overflow-x: clip;
+}
+
+.impact-highlights::before,
+.impact-highlights::after {
+  content: "";
+  display: none;
+  position: absolute;
+  z-index: -1;
+}
+
+.impact-highlights::before {
+  top: 24.375rem;
+  left: -10.3125rem;
+  width: 20.4375rem;
+  height: 22.9375rem;
+  background: url("pillar-leaf-1.png") no-repeat;
+  background-size: 20.4375rem 22.9375rem;
+  transform: scaleX(-1);
+}
+
+.impact-highlights::after {
+  right: -6.5625rem;
+  bottom: 12.5rem;
+  width: 12.625rem;
+  height: 11.625rem;
+  background: url("pillar-leaf-2.png") no-repeat;
+  background-size: 12.625rem 11.625rem;
+}
+
+.impact-highlights .impact-highlights-container {
+  max-width: 102.5rem;
+  margin: auto;
+}
+
+.impact-highlights .impact-highlights-title {
+  margin-bottom: clamp(30px, calc(30px + ((1vw - 3.75px) * 1.9417475728)), 60px);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  line-height: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.impact-highlights .impact-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2944983819)), 40px);
+}
+
+.impact-highlights .impact-highlights-item {
+  border-radius: 1.875rem;
+  padding: 1.25rem clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2944983819)), 40px) clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2944983819)), 40px);
+  background-color: #fff;
+  box-shadow: 0 5px 7px rgb(0 0 0 / 10%);
+  color: #2b2b2b;
+  transition: all 0.1s ease-in-out;
+}
+
+.impact-highlights .impact-highlights-item:hover {
+  border: 0;
+  transform: scale(1.04);
+}
+
+.impact-highlights .impact-highlights-image {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 1rem;
+}
+
+/* next/image layout=intrinsic frame */
+.impact-highlights .nimg {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  height: 100% !important;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.impact-highlights .nimg-sizer,
+.impact-highlights .nimg-sizer img {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.impact-highlights .nimg img:not(.nimg-sizer img) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  height: 0;
+  min-height: 100%;
+  max-height: 100%;
+  margin: auto;
+  padding: 0;
+  object-fit: contain;
+  object-position: left;
+}
+
+.impact-highlights .impact-highlights-heading {
+  margin-bottom: 0.9375rem;
+  font-family: var(--f-display);
+  font-size: 2rem;
+  line-height: 2rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.impact-highlights .impact-highlights-heading :is(h2, h3, h4) {
+  margin: 0;
+  font: inherit;
+}
+
+.impact-highlights .impact-highlights-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  height: auto;
+}
+
+.impact-highlights .impact-highlights-stat {
+  box-sizing: border-box;
+  flex: 1 1 calc(50% - clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2944983819)), 40px));
+  text-align: center;
+}
+
+/* the live value is an inline <span> on the stat's own line box: the authored paragraph renders inline */
+.impact-highlights .impact-highlights-value p {
+  display: inline;
+  color: #919191;
+  font-family: var(--f-display);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7766990291)), 32px);
+  line-height: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7766990291)), 32px);
+}
+
+.impact-highlights .impact-highlights-label {
+  font-family: var(--f-bold);
+}
+
+/* the live note opens with an empty paragraph: one 24px line */
+.impact-highlights .impact-highlights-note {
+  padding-top: 1.5rem;
+}
+
+@media (width >= 768px) {
+  .impact-highlights::before,
+  .impact-highlights::after {
+    display: block;
+  }
+
+  .impact-highlights .impact-highlights-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .impact-highlights .impact-highlights-image {
+    justify-content: center;
+  }
+
+  .impact-highlights .impact-highlights-item:first-child .impact-highlights-image,
+  .impact-highlights .impact-highlights-item:nth-child(2) .impact-highlights-image {
+    justify-content: flex-start;
+  }
+
+  .impact-highlights .impact-highlights-heading {
+    height: 75px;
+  }
+
+  .impact-highlights .impact-highlights-stats {
+    height: 237px;
+  }
+}
+
+@media (width >= 1280px) {
+  .impact-highlights .impact-highlights-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1560px) {
+  .impact-highlights .impact-highlights-grid {
+    gap: clamp(20px, calc(20px + ((1vw - 3.75px) * 2.5889967638)), 60px) clamp(20px, calc(20px + ((1vw - 3.75px) * 3.6245954693)), 76px);
+  }
+}

@@ -1,0 +1,276 @@
+/* brands — lifted from stardust/prototypes/index.css (Our Brands) + canon sec-head / carousel
+   modules, scoped under the block class. Values are the live site's (CSS modules + Tailwind). */
+/* stylelint-disable number-max-precision -- the live fluid clamps, verbatim */
+
+.brands {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--c-cream);
+}
+
+.brands .brands-content {
+  position: relative;
+  z-index: 2;
+  padding: clamp(36px, calc(36px + ((1vw - 3.75px) * 4.142394822)), 100px) 0 clamp(50px, calc(50px + ((1vw - 3.75px) * 3.2362459547)), 100px);
+}
+
+/* section head (canon sec-head) */
+.brands .brands-sec-head {
+  position: relative;
+  text-align: center;
+}
+
+.brands .brands-eyebrow {
+  margin-bottom: var(--mb-eyebrow);
+  font-family: var(--f-medium);
+  font-size: var(--fs-eyebrow);
+  text-transform: uppercase;
+}
+
+.brands .brands-title {
+  margin-bottom: 1.5rem;
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: var(--fs-title);
+  line-height: var(--lh-title);
+  text-transform: uppercase;
+}
+
+.brands .brands-eyebrow :is(p, h2, h3),
+.brands .brands-title :is(h1, h2, h3, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+/* category filter: pills >= 768, a select below */
+.brands .brands-filter {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: clamp(20px, calc(20px + ((1vw - 3.75px) * 1.2944983819)), 40px);
+  padding: 0 1.25rem;
+}
+
+.brands .brands-anchor {
+  position: absolute;
+  top: -80px;
+}
+
+.brands .brands-cat {
+  display: none;
+  margin: 0 0.625rem 0.625rem 0;
+  border: 0.0625rem solid var(--c-red);
+  border-radius: 9.375rem;
+  padding: clamp(8px, calc(8px + ((1vw - 3.75px) * 0.5177993528)), 16px) clamp(16px, calc(16px + ((1vw - 3.75px) * 1.0355987055)), 32px);
+  background-color: var(--c-red);
+  color: #fff;
+  font-family: var(--f-body);
+  line-height: 1.5rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.brands .brands-cat :is(p, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.brands .brands-cat.is-active {
+  background-color: #fff;
+  color: var(--c-ink);
+}
+
+.brands .brands-select {
+  display: block;
+  width: 100%;
+  height: 3.125rem;
+  border-radius: 9.375rem;
+  padding: 0 3.4375rem 0 1.25rem;
+  background: var(--c-ink) url("select-icon-dark.svg") 100% / 3.125rem no-repeat;
+  color: #fff;
+  line-height: 1.5rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  appearance: none;
+}
+
+@media (width >= 768px) {
+  .brands .brands-cat {
+    display: inline-block;
+  }
+
+  .brands .brands-select {
+    display: none;
+  }
+}
+
+/* carousel (canon carousel module, slick geometry) */
+.brands .brands-carousel {
+  position: relative;
+  display: block;
+  margin-bottom: clamp(28px, calc(28px + ((1vw - 3.75px) * 3.6893203883)), 85px);
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.brands .brands-list {
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.brands .brands-track {
+  position: relative;
+  top: 0;
+  left: 0;
+  display: flex;
+  margin-right: auto;
+  margin-left: 0;
+  transition: transform 0.5s ease;
+}
+
+.brands .brands-slide {
+  flex: 0 0 auto;
+  width: 50%;
+  min-height: 1px;
+  padding: 0 10px;
+}
+
+.brands .brands-slide[hidden] {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .brands .brands-slide {
+    width: 25%;
+  }
+}
+
+@media (width >= 1024px) {
+  .brands .brands-slide {
+    width: 20%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brands .brands-track {
+    transition: none;
+  }
+}
+
+.brands .brand-card {
+  position: relative;
+  width: clamp(162px, calc(162px + ((1vw - 3.75px) * 5.0485436893)), 240px);
+  margin: 0 auto;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.brands .brand-card a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+  padding: 0.625rem;
+}
+
+.brands .brand-card-media {
+  width: 100%;
+  height: 100%;
+}
+
+.brands .brand-card-media :is(picture, img) {
+  width: 100%;
+  height: 100%;
+}
+
+.brands .brand-card-media img {
+  border-radius: var(--radius-card);
+  object-fit: contain;
+}
+
+/* the product name: the card link's accessible label (the source shows the pack only) */
+.brands .brand-card-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* arrows */
+.brands .brands-arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  display: block;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.brands .brands-arrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--c-ink);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: 0.625rem;
+  opacity: 0.75;
+  transition: 0.3s ease;
+}
+
+.brands .brands-arrow:hover::before,
+.brands .brands-arrow:focus::before {
+  opacity: 1;
+}
+
+.brands .brands-arrow.is-disabled::before {
+  opacity: 0.25;
+}
+
+.brands .brands-arrow-prev {
+  left: 0;
+}
+
+.brands .brands-arrow-next {
+  right: 0;
+}
+
+.brands .brands-arrow-prev::before {
+  background-image: url("angle-left.svg");
+}
+
+.brands .brands-arrow-next::before {
+  background-image: url("angle-right.svg");
+}
+
+@media (width >= 768px) {
+  .brands .brands-arrow-prev {
+    left: 1.25rem;
+  }
+
+  .brands .brands-arrow-next {
+    right: 1.25rem;
+  }
+}

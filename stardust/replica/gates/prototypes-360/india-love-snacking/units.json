@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T10:02:52.921Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/india-love-snacking",
+  "at": "2026-11-27T10:02:41.244Z",
+  "docH": 2361
+ },
+ "eds": {
+  "url": "http://localhost:8791/india-love-snacking-proposed.html",
+  "at": "2026-11-27T10:02:52.860Z",
+  "docH": 2361
+ },
+ "results": [
+  {
+   "sel": ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [],
+   "error": "no visible unit on the origin side (3 / 3 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

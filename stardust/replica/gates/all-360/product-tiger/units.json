@@ -1,0 +1,611 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T18:16:03.980Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/product/tiger",
+  "at": "2026-11-27T16:39:18.355Z",
+  "docH": 4070
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/product/tiger",
+  "at": "2026-11-27T18:16:03.908Z",
+  "docH": 4044
+ },
+ "results": [
+  {
+   "sel": ".BrandCampaigns_card-item__7cXVj=.pdp-tale",
+   "family": null,
+   "required": true,
+   "originMatches": 1,
+   "edsMatches": 1,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.BrandCampaigns_card-item__7cXVj"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-tale"
+     },
+     "rows": [
+      {
+       "key": "image:img#3",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 236,
+        "h": 133
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 236,
+        "h": 140,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 7,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 108,
+        "y": 56,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 108,
+        "y": 56,
+        "w": 60,
+        "h": 60,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "image:play",
+       "role": "image",
+       "text": "play",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 108,
+        "y": 56,
+        "w": 60,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 236,
+        "h": 140,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -88,
+       "dy": -36,
+       "dw": 176,
+       "dh": 80,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "text:tiger krunch chocochip | hindi",
+       "role": "text",
+       "text": "tiger krunch chocochip | hindi",
+       "edsText": "tiger krunch chocochip | hindi",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 180,
+        "w": 236,
+        "h": 60
+       },
+       "eds": {
+        "x": 20,
+        "y": 180,
+        "w": 236,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 236,
+       "h": 140,
+       "absY": 2208,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "image:img#4"
+      }
+     ],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "div",
+       "sel": "div.pdp-tale-thumb",
+       "text": "",
+       "boxed": false,
+       "x": 20,
+       "y": 20,
+       "w": 236,
+       "h": 140,
+       "absY": 2182,
+       "hidden": false,
+       "fs": 20,
+       "lh": 30,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:div.pdp-tale-thumb#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 42,
+       "y": 2188,
+       "w": 276,
+       "h": 260
+      },
+      "eds": {
+       "x": 42,
+       "y": 2162,
+       "w": 276,
+       "h": 260
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".RelatedBrand_brand-item__FIBmH=.pdp-brand",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.slick-slide.slick-active > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:treat",
+       "role": "heading",
+       "text": "treat",
+       "edsText": "treat",
+       "byPosition": false,
+       "origin": {
+        "x": 105,
+        "y": 18,
+        "w": 40,
+        "h": 16
+       },
+       "eds": {
+        "x": 105,
+        "y": 18,
+        "w": 40,
+        "h": 20,
+        "sel": "h3#treat",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/20/400",
+        "eds": "20/20/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:britannia treat burst cookies",
+       "role": "image",
+       "text": "britannia treat burst cookies",
+       "edsText": "britannia treat burst cookies",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 168,
+       "absY": 2682,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "treat",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 168,
+       "absY": 2656,
+       "hidden": false,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:treat"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 55,
+       "y": 2680,
+       "w": 250,
+       "h": 172
+      },
+      "eds": {
+       "x": 55,
+       "y": 2654,
+       "w": 250,
+       "h": 172
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.slick-slide > div > div.RelatedBrand_brand-item__FIBmH"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide > div.pdp-brand"
+     },
+     "rows": [
+      {
+       "key": "heading:h3.font-TankerComplete.uppercase#1",
+       "role": "heading",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 92,
+        "y": 18,
+        "w": 66,
+        "h": 16
+       },
+       "eds": {
+        "x": 92,
+        "y": 18,
+        "w": 66,
+        "h": 20,
+        "sel": "h3#good-day",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "20/20/400",
+        "eds": "20/20/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-contain#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100
+       },
+       "eds": {
+        "x": 50,
+        "y": 46,
+        "w": 150,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.RelatedBrand_brand-link__ohN7P",
+       "text": "",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 168,
+       "absY": 2682,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:a.RelatedBrand_brand-link__ohN7P#1"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "good day",
+       "boxed": false,
+       "x": 2,
+       "y": 2,
+       "w": 246,
+       "h": 168,
+       "absY": 2656,
+       "hidden": true,
+       "fs": 0,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0)",
+       "bg": null,
+       "position": "absolute",
+       "key": "link:good day"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 2680,
+       "w": 250,
+       "h": 172
+      },
+      "eds": {
+       "x": 355,
+       "y": 2654,
+       "w": 250,
+       "h": 172
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 8,
+  "off": 2,
+  "hidden": 0,
+  "missing": 3,
+  "errors": 0,
+  "requiredOff": 5
+ }
+}

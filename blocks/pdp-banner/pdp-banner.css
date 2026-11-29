@@ -1,0 +1,165 @@
+/* pdp-banner — live ProductBanner (values lifted by the gated prototype
+   stardust/prototypes/product-good-day.css, rewritten mobile-first) */
+/* stylelint-disable number-max-precision */
+.pdp-banner {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 2% 5%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.pdp-banner .pdp-banner-content {
+  flex: 1;
+  padding-right: 1rem;
+  padding-left: 1.25rem;
+}
+
+.pdp-banner .pdp-banner-title {
+  color: var(--c-red);
+  font-family: var(--f-display);
+  font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.pdp-banner .pdp-banner-sub {
+  margin-bottom: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.5177993528)), 26px);
+  font-family: var(--f-display);
+  font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7766990291)), 32px);
+  text-transform: uppercase;
+}
+
+.pdp-banner .pdp-banner-title :is(h1, h2, h3),
+.pdp-banner .pdp-banner-sub :is(h1, h2, h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.pdp-banner .pdp-banner-text {
+  font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.2588996764)), 20px);
+  overflow-wrap: anywhere;
+}
+
+.pdp-banner .pdp-banner-social {
+  margin-top: 1.5rem;
+}
+
+.pdp-banner .pdp-banner-social :is(ul, ol) {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.pdp-banner .pdp-banner-social li {
+  min-width: 0;
+  margin-top: 0;
+  margin-right: 0.9125rem;
+}
+
+.pdp-banner .pdp-banner-social li:last-child {
+  margin-right: 0;
+}
+
+/* the icon is the visible target; the authored label is clipped out beside it */
+.pdp-banner .pdp-banner-social a:any-link {
+  display: block;
+  width: 78px;
+  max-width: 100%;
+  overflow: hidden;
+  color: transparent;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.pdp-banner .pdp-banner-social picture {
+  display: inline-block;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  vertical-align: baseline;
+}
+
+.pdp-banner .pdp-banner-social img {
+  display: block;
+  width: 78px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: fill;
+}
+
+.pdp-banner .pdp-banner-media {
+  flex: 2;
+  margin-bottom: 2rem;
+  border-radius: 1.875rem;
+}
+
+.pdp-banner .pdp-banner-media video,
+.pdp-banner .pdp-banner-media img {
+  width: 100%;
+  border-radius: 1.875rem;
+}
+
+/* a still in place of the cinemagraph: live next/image frame 1296x660, object-fit cover,
+   min-height 220px; inline like the live span frame (its baseline gap included) */
+.pdp-banner .pdp-banner-media img,
+.pdp-banner.framed .pdp-banner-media video {
+  min-height: 220px;
+  aspect-ratio: 1296 / 660;
+  object-fit: cover;
+}
+
+.pdp-banner .pdp-banner-source {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .pdp-banner .pdp-banner-social :is(ul, ol) {
+    justify-content: flex-start;
+  }
+}
+
+@media (width >= 1024px) {
+  .pdp-banner {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .pdp-banner .pdp-banner-title {
+    font-size: clamp(30px, calc(30px + ((1vw - 3.75px) * 0.6472491909)), 40px);
+  }
+
+  .pdp-banner .pdp-banner-sub {
+    margin-bottom: clamp(8px, calc(8px + ((1vw - 3.75px) * 0.1294498382)), 10px);
+    font-size: clamp(18px, calc(18px + ((1vw - 3.75px) * 0.1294498382)), 20px);
+  }
+
+  .pdp-banner .pdp-banner-text {
+    font-size: clamp(14px, calc(14px + ((1vw - 3.75px) * 0.2588996764)), 18px);
+  }
+
+  .pdp-banner .pdp-banner-media {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1320px) {
+  .pdp-banner .pdp-banner-content {
+    padding-left: 0;
+  }
+
+  .pdp-banner .pdp-banner-title {
+    font-size: clamp(32px, calc(32px + ((1vw - 3.75px) * 1.8122977346)), 60px);
+  }
+
+  .pdp-banner .pdp-banner-sub {
+    margin-bottom: clamp(24px, calc(24px + ((1vw - 3.75px) * 0.1294498382)), 26px);
+    font-size: clamp(20px, calc(20px + ((1vw - 3.75px) * 0.7766990291)), 32px);
+  }
+
+  .pdp-banner .pdp-banner-text {
+    font-size: clamp(16px, calc(16px + ((1vw - 3.75px) * 0.2588996764)), 20px);
+  }
+}

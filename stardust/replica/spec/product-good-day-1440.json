@@ -1,0 +1,398 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-27T08:37:59.927Z",
+  "url": "https://www.britannia.co.in/product/good-day",
+  "width": 1440,
+  "main": ".main-wrapper",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.britannia.co.in/product/good-day",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3222,
+  "scrollWidth": 1440,
+  "root": ".main-wrapper",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "WorkSans-Regular",
+    "n": 21
+   },
+   {
+    "stack": "TankerComplete",
+    "n": 9
+   },
+   {
+    "stack": "WorkSans-Bold",
+    "n": 2
+   },
+   {
+    "stack": "WorkSans-Medium",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "TankerComplete 400 normal",
+   "WorkSans-Regular normal normal",
+   "WorkSans-Medium normal normal",
+   "WorkSans-Bold normal normal",
+   "WorkSans-SemiBold normal normal",
+   "slick 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "15.07/22.6 600 WorkSans-Regular capitalize",
+    "fontSize": 15.07,
+    "lineHeight": 22.6,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "capitalize",
+    "n": 8,
+    "roles": {
+     "button": 8
+    },
+    "sample": "Good Day"
+   },
+   {
+    "key": "30.34/33.79 400 TankerComplete uppercase",
+    "fontSize": 30.34,
+    "lineHeight": 33.79,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "Milk Bikis"
+   },
+   {
+    "key": "20/30 400 WorkSans-Regular",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Good Day Chocochip Cookies | Hindi"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 1,
+     "link": 2
+    },
+    "sample": "Indulge in the tropical freshness of Good Day Chunkies Coconut, loaded with lus…"
+   },
+   {
+    "key": "16/24 400 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Blinkit"
+   },
+   {
+    "key": "35.34/53.01 400 TankerComplete uppercase",
+    "fontSize": 35.34,
+    "lineHeight": 53.01,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Good Day - Tales"
+   },
+   {
+    "key": "16/24 700 WorkSans-Regular uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "div": 2
+    },
+    "sample": "Vegetarian"
+   },
+   {
+    "key": "15.07/22.6 600 WorkSans-Bold capitalize",
+    "fontSize": 15.07,
+    "lineHeight": 22.6,
+    "fontWeight": "600",
+    "fontFamily": "WorkSans-Bold",
+    "textTransform": "capitalize",
+    "n": 2,
+    "roles": {
+     "button": 2
+    },
+    "sample": "Good Day"
+   },
+   {
+    "key": "51.3/51.3 400 TankerComplete uppercase",
+    "fontSize": 51.3,
+    "lineHeight": 51.3,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Good Day"
+   },
+   {
+    "key": "37.51/56.27 400 TankerComplete uppercase",
+    "fontSize": 37.51,
+    "lineHeight": 56.27,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "EXPLORE THE RANGE"
+   },
+   {
+    "key": "37.51/40 400 TankerComplete uppercase",
+    "fontSize": 37.51,
+    "lineHeight": 40,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Chunkies Coconut"
+   },
+   {
+    "key": "28.27/42.41 400 TankerComplete uppercase",
+    "fontSize": 28.27,
+    "lineHeight": 42.41,
+    "fontWeight": "400",
+    "fontFamily": "TankerComplete",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Taste the goodness"
+   },
+   {
+    "key": "22.83/34.24 400 WorkSans-Regular",
+    "fontSize": 22.83,
+    "lineHeight": 34.24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Related Brands"
+   },
+   {
+    "key": "18.76/28.14 400 WorkSans-Regular",
+    "fontSize": 18.76,
+    "lineHeight": 28.14,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Regular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "India’s renowned cookie, Britannia Good Day, has been a popular favorite since …"
+   },
+   {
+    "key": "17.38/26.07 400 WorkSans-Medium uppercase",
+    "fontSize": 17.38,
+    "lineHeight": 26.07,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "PRODUCT HIGHLIGHTS"
+   },
+   {
+    "key": "16/24 400 WorkSans-Medium uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "WorkSans-Medium",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "SHOP ONLINE"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 29
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 3
+   },
+   {
+    "color": "rgb(225, 20, 30)",
+    "n": 1
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 0,
+   "right": 0,
+   "content": 1440,
+   "leftCommon": {
+    "x": 811,
+    "n": 6
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":100,"h":538,"background":"rgb(255, 255, 255)","paddingTop":28.8,"paddingBottom":28.8,"selectorHint":"div.ProductBanner_product-banner__dMJZv.flex","firstText":"Good Day"},
+  {"i":1,"region":"main","y":638,"h":973,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.Tab_tabs__OakUg","firstText":"EXPLORE THE RANGE"},
+  {"i":2,"region":"main","y":1610,"h":517,"background":"image(Creamy_Blended_Greek_Yogurt_BG.svg)","paddingTop":16,"paddingBottom":0,"selectorHint":"div.BrandCampaigns_brand-container__c_GnP","firstText":"Good Day - Tales"},
+  {"i":3,"region":"main","y":2159,"h":325,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.RelatedBrand_related-brands__V1uJr","firstText":"More Goodness for You"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Good Day","x":72,"y":129,"w":427,"h":51,"fontFamily":"TankerComplete","fontSize":51.3,"lineHeight":51.3,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(225, 20, 30)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Taste the goodness","x":72,"y":180,"w":427,"h":42,"fontFamily":"TankerComplete","fontSize":28.27,"lineHeight":42.41,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"p","role":null,"text":"India’s renowned cookie, Britannia Good Day, has been a popular favorite since …","x":72,"y":248,"w":427,"h":197,"fontFamily":"WorkSans-Regular","fontSize":18.76,"lineHeight":28.14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":7},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":72,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2778%27%20height=%2778%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"Facebook","x":72,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"https://media.britannia.co.in/Facebook_New_ba9fbd07f0.svg"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":165,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2778%27%20height=%2778%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"Youtube","x":165,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"https://media.britannia.co.in/Youtube_New_44d43d789b.svg"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":257,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2778%27%20height=%2778%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"Instagram","x":257,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"https://media.britannia.co.in/Insta_New_44793a4289.svg"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":350,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2778%27%20height=%2778%27/%3e"},
+  {"section":0,"region":"main","kind":"image","tag":"img","role":"button","text":"Twitter","x":350,"y":469,"w":78,"h":78,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[78,78],"src":"https://media.britannia.co.in/Twitter_New_d1b847ef4d.svg"},
+  {"section":0,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":515,"y":129,"w":853,"h":480,"fit":"contain","shape":{"pos":"50% 50%","r":"30px"},"natural":[1920,1080],"src":"https://media.britannia.co.in/Good_Day_Cinemagraph_12e5034cce.mp4"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"EXPLORE THE RANGE","x":0,"y":638,"w":1440,"h":83,"fontFamily":"TankerComplete","fontSize":37.51,"lineHeight":56.27,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":85,"y":771,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":85,"y":771,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,171],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FUntitled_design_3_d40dd9df1c.webp&w=256&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Good Day","x":125,"y":884,"w":70,"h":23,"fontFamily":"WorkSans-Bold","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Chunkies Coconut","x":92,"y":907,"w":135,"h":23,"fontFamily":"WorkSans-Bold","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":365,"y":770,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":365,"y":770,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,171],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FUntitled_design_5_d8a2493818.webp&w=256&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Good Day","x":405,"y":883,"w":70,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Fruit & Nut","x":400,"y":906,"w":80,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":645,"y":770,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":645,"y":770,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,171],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FUntitled_design_3b582f0ba2.webp&w=256&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Good Day","x":685,"y":883,"w":70,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Cashew","x":691,"y":906,"w":57,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":925,"y":770,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":925,"y":770,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,171],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FUntitled_design_4_1e2b45bc6f.png&w=256&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Good Day","x":965,"y":883,"w":70,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Butter Jeera","x":955,"y":906,"w":90,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":1205,"y":770,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"Good Day Chocochip","x":1205,"y":770,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,171],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FUntitled_design_1_23697c6c89.webp&w=256&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Good Day","x":1245,"y":883,"w":70,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"button","text":"Chocochip","x":1241,"y":906,"w":77,"h":23,"fontFamily":"WorkSans-Regular","fontSize":15.07,"lineHeight":22.6,"fontWeight":"600","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":75,"y":1160,"w":110,"h":110,"fit":"fill","shape":{"pos":"50% 50%","r":"5px"},"natural":[116,116],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27116%27%20height=%27116%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":75,"y":1160,"w":110,"h":110,"fit":"contain","shape":{"pos":"50% 50%","r":"5px"},"natural":[128,128],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FTropical_Coconut_Cookie_Delight_5b28052688.webp&w=128&q=100"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"","x":75,"y":1296,"w":110,"h":110,"fit":"fill","shape":{"pos":"50% 50%","r":"5px"},"natural":[116,116],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27116%27%20height=%27116%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"button","text":"Coconut Chunkies","x":75,"y":1296,"w":110,"h":110,"fit":"contain","shape":{"pos":"50% 50%","r":"5px"},"natural":[128,131],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FGood_Day_Coconut_Chunkies_Drool_11ea09d4c3.jpg&w=128&q=100"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":240,"y":1014,"w":545,"h":545,"fit":"fill","shape":{"pos":"50% 50%","r":"30px"},"natural":[699,699],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27699%27%20height=%27699%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":240,"y":1014,"w":545,"h":545,"fit":"contain","shape":{"pos":"50% 50%","r":"30px"},"natural":[750,750],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FTropical_Coconut_Cookie_Delight_5b28052688.webp&w=750&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Chunkies Coconut","x":811,"y":1014,"w":557,"h":40,"fontFamily":"TankerComplete","fontSize":37.51,"lineHeight":40,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Indulge in the tropical freshness of Good Day Chunkies Coconut, loaded with lus…","x":811,"y":1075,"w":557,"h":120,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"PRODUCT HIGHLIGHTS","x":811,"y":1224,"w":557,"h":26,"fontFamily":"WorkSans-Medium","fontSize":17.38,"lineHeight":26.07,"fontWeight":"400","letterSpacing":1.6,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Vegetarian","x":811,"y":1286,"w":178,"h":68,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":1.4,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":811,"y":1286,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[60,60],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2760%27%20height=%2760%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"veg_sign.png","x":811,"y":1286,"w":60,"h":60,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fveg_sign_5a154f1991.png&w=64&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Zero Trans Fat","x":996,"y":1286,"w":218,"h":68,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":1.4,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":996,"y":1286,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[60,60],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2760%27%20height=%2760%27/%3e"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"M_Britannia_NoTransFat (3).png","x":996,"y":1286,"w":60,"h":60,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[64,64],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FM_Britannia_No_Trans_Fat_3_78fa54514f.png&w=64&q=100"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"SHOP ONLINE","x":811,"y":1378,"w":557,"h":24,"fontFamily":"WorkSans-Medium","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":1.6,"textTransform":"uppercase","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Blinkit","x":811,"y":1422,"w":130,"h":64,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://blinkit.com/prn/britannia-good-day-chunkies-tropical-coconut-cookies/prid/561527"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":823,"y":1434,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"https://blinkit.com/prn/britannia-good-day-chunkies-tropical-coconut-cookies/prid/561527"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":823,"y":1434,"w":40,"h":40,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fblinkit_ab4d562826.webp&w=48&q=100","href":"https://blinkit.com/prn/britannia-good-day-chunkies-tropical-coconut-cookies/prid/561527"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Zepto","x":951,"y":1422,"w":120,"h":64,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.zeptonow.com/pn/britannia-good-day-chunkies-coconut-cookies/pvid/386a7111-bfd7-4aa3-a779-fd6fd8a760ae"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":963,"y":1434,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"https://www.zeptonow.com/pn/britannia-good-day-chunkies-coconut-cookies/pvid/386a7111-bfd7-4aa3-a779-fd6fd8a760ae"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":963,"y":1434,"w":40,"h":40,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[48,16],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FZepto_Pink_Gradient_Logo_865ba71701.png&w=48&q=100","href":"https://www.zeptonow.com/pn/britannia-good-day-chunkies-coconut-cookies/pvid/386a7111-bfd7-4aa3-a779-fd6fd8a760ae"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Swiggy","x":1081,"y":1422,"w":131,"h":64,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.swiggy.com/instamart/item/PP9ET4PZCK?storeId=1400960"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1093,"y":1434,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2740%27%20height=%2740%27/%3e","href":"https://www.swiggy.com/instamart/item/PP9ET4PZCK?storeId=1400960"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1093,"y":1434,"w":40,"h":40,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[48,45],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FSocial_Media_Logos_04_d6c634871d.png&w=48&q=100","href":"https://www.swiggy.com/instamart/item/PP9ET4PZCK?storeId=1400960"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Good Day - Tales","x":0,"y":1626,"w":1440,"h":53,"fontFamily":"TankerComplete","fontSize":35.34,"lineHeight":53.01,"fontWeight":"400","letterSpacing":2,"textTransform":"uppercase","textAlign":"center","color":"rgb(43, 43, 43)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":-100,"y":1780,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[206,189],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27206%27%20height=%27189%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Biscuits Tilted","x":-100,"y":1780,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,252],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2FBiscuitTilted.png&w=256&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":390,"y":1750,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[206,189],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27206%27%20height=%27189%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Biscuits Tilted","x":390,"y":1750,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,252],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2FBiscuitTilted.png&w=256&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":1830,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[206,189],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27206%27%20height=%27189%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Biscuits Tilted","x":0,"y":1830,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,252],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2FBiscuitTilted.png&w=256&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1084,"y":1830,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[206,189],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27206%27%20height=%27189%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Biscuits Tilted","x":1084,"y":1830,"w":206,"h":189,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,252],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2FBiscuitTilted.png&w=256&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":232,"y":1812,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[60,60],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2760%27%20height=%2760%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"play","x":232,"y":1812,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[60,60],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2Fplayicon.png&w=64&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":62,"y":1731,"w":399,"h":299,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[480,360],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27480%27%20height=%27360%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":62,"y":1731,"w":399,"h":230,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[480,360],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2Fgd_chocochip_hindi_video_thumb_3b8bb19545.jpg&w=640&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Good Day Chocochip Cookies | Hindi","x":62,"y":1981,"w":399,"h":30,"fontFamily":"WorkSans-Regular","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":691,"y":1812,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[60,60],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2760%27%20height=%2760%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"play","x":691,"y":1812,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[60,60],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2Fplayicon.png&w=64&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":521,"y":1731,"w":399,"h":218,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[2880,1576],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272880%27%20height=%271576%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Screenshot 2022-08-11 at 12.07.23 AM.png","x":521,"y":1731,"w":399,"h":230,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[2880,1576],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FScreenshot_2022_08_11_at_12_07_23_AM_9fbfb12008.png&w=3840&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Good Day Cashew Cookies | Hindi","x":521,"y":1981,"w":399,"h":30,"fontFamily":"WorkSans-Regular","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1150,"y":1812,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[60,60],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%2760%27%20height=%2760%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"play","x":1150,"y":1812,"w":60,"h":60,"fit":"fill","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[60,60],"src":"https://www.britannia.co.in/_next/image?url=%2Fimages%2Fplayicon.png&w=64&q=75"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":980,"y":1731,"w":399,"h":215,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[2880,1552],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%272880%27%20height=%271552%27/%3e"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Screenshot 2022-08-11 at 12.09.00 AM.png","x":980,"y":1731,"w":399,"h":230,"fit":"cover","shape":{"pos":"50% 50%","r":"20px","by":[399,230]},"natural":[2880,1552],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FScreenshot_2022_08_11_at_12_09_00_AM_fe4a55c0e4.png&w=3840&q=75"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Good Day Cashew Cookies | Hindi","x":980,"y":1981,"w":399,"h":30,"fontFamily":"WorkSans-Regular","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"More Goodness for You","x":30,"y":2159,"w":1380,"h":53,"fontFamily":"TankerComplete","fontSize":35.34,"lineHeight":53.01,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Related Brands","x":30,"y":2212,"w":1380,"h":34,"fontFamily":"WorkSans-Regular","fontSize":22.83,"lineHeight":34.24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Milk Bikis","x":205,"y":2305,"w":110,"h":42,"fontFamily":"TankerComplete","fontSize":30.34,"lineHeight":33.79,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":185,"y":2359,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Britannia Milk Bikis Biscuits","x":185,"y":2359,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,125],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FMilk_Bikis_e8d2d3c4ff.png&w=256&q=75"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Milk Bikis","x":137,"y":2289,"w":246,"h":194,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/product/milk-bikis"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Marie Gold","x":659,"y":2305,"w":122,"h":42,"fontFamily":"TankerComplete","fontSize":30.34,"lineHeight":33.79,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":645,"y":2359,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Britannia Marie Gold Biscuit alt new","x":645,"y":2359,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,162],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FMarie_Marie_Gold_Pack_63a738e5fc.png&w=256&q=75"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Nutrichoice","x":1112,"y":2305,"w":135,"h":42,"fontFamily":"TankerComplete","fontSize":30.34,"lineHeight":33.79,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1105,"y":2359,"w":150,"h":100,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,100],"src":"data:image/svg+xml,%3csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20version=%271.1%27%20width=%27150%27%20height=%27100%27/%3e"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1105,"y":2359,"w":150,"h":100,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[256,171],"src":"https://www.britannia.co.in/_next/image?url=https%3A%2F%2Fmedia.britannia.co.in%2FUntitled_design_57_e2ee71476b.png&w=256&q=75"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Nutrichoice","x":1057,"y":2289,"w":246,"h":194,"fontFamily":"WorkSans-Regular","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/product/nutrichoice"}
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T18:19:11.618Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/the-snack-trap",
+  "at": "2026-11-27T12:25:09.235Z",
+  "docH": 3548
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/the-snack-trap",
+  "at": "2026-11-27T18:19:11.554Z",
+  "docH": 3548
+ },
+ "results": [
+  {
+   "sel": ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (4 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

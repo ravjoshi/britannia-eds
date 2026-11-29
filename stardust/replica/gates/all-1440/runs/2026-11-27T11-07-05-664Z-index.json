@@ -1,0 +1,153 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-27T11:07:05.664Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.britannia.co.in",
+    "eds": "https://main--ca56cd07--aemcoder.aem.page",
+    "edsHostOverride": "https://main--ca56cd07--aemcoder.aem.page",
+    "only": [
+      "index"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "index",
+      "path": "/",
+      "template": "index",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.77,
+      "textPct": 0.73,
+      "heightDelta": 0,
+      "originH": 5012,
+      "edsH": 5012,
+      "alignedPct": 2.77,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 2,
+      "clipPass": true,
+      "clipAllowance": 2,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 23 / HIDDEN 0"
+      ],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 2,
+          "clipper": "div.news-card-copy",
+          "path": "article.news-card > div.news-card-content > div.news-card-copy > p",
+          "text": "the collaboration builds on the trending croissant-and-ice-c",
+          "cutMin": 15,
+          "cutMax": 15
+        }
+      ],
+      "clipAllowReason": "designed truncation mirrored from live: NewsCard copy is height 3.9375rem + overflow:hidden (no line-clamp) on www.britannia.co.in — the 4th+ lines of the longer news summaries are hidden on live exactly the same way (lifted CSS, same text; origin probe: textHidden 3)",
+      "content": {
+        "missing": 23,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 47,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "delivered (content waived: carousel state + live drift)",
+        "waives": [
+          "content"
+        ],
+        "reason": "every MISSING row is carousel state or live drift, not lost content: the content probe runs UNHELD (timers live on both sides) so the hero fade (live 3 s), initiatives and news rails (live slick autoplaySpeed 2000, implemented) sit on different slides at probe time (hero exciting vs sustainable, initiatives cheese-it-up, news cards); the live news rail now carries items newer than the capture (Culture, not code / Milk Bikis poo potta — 19 live vs the 6 authored); brand-card links carry the same href with the pack alt as label (live: next/image sizer img alt=\"\" so the probe reads the title). Stitched pixel compare (held) 2.8% / 2.4%, Δh 0, buttons/select matched."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/index-1440",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:21.5%"
+      ],
+      "error": null
+    }
+  ]
+}

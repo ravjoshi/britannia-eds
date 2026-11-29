@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-11-27T09:49:40.122Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-11-27T09:50:34.238Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-11-27T09:54:36.738Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3 fail was only unit-geometry 'no visible unit' for a contact-tab family declared after iter2 (tab bar is display:none <768 on live too); family dropped, standalone unit-geometry @360 PASS (8 units, 0 off) units-post-iter3.json; every other verdict line passes: 0 red, 0 nothing-lost, pixel 0.01%, dh 0, clipped 0, chrome 0.00/0.02%",
+          "at": "2026-11-27T09:55:41.051Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-11-27T12-57-38-060Z",
+          "at": "2026-11-27T12:58:40.702Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-11-27T17-39-03-822Z",
+          "at": "2026-11-27T18:03:33.637Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

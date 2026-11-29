@@ -1,0 +1,136 @@
+{
+ "source": "file:///workspace/ca56cd07/stardust/.work/deploy/wisebite/proto-schema.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "wisebite-banner",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "About"
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "Blogs"
+    },
+    {
+     "role": "eyebrow",
+     "order": 2,
+     "text": "India Loves Snacking"
+    },
+    {
+     "role": "eyebrow",
+     "order": 3,
+     "text": "The Snack Trap"
+    },
+    {
+     "role": "eyebrow",
+     "order": 4,
+     "text": "The Wisebite Program"
+    },
+    {
+     "role": "eyebrow",
+     "order": 5,
+     "text": "India Loves Snacking"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Snacking isn't just a habit - it's a way of life in India! With new food options popping up every day and being just a tap away, the snacking scene in India is changing rapidly. Savoury snacks and sweet treats are popular options, with nearly 40% of people considering it as full meals. So snacking isn't going anywhere! The real change we need isn't in snacking itself but in our choices."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "[ ]"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "3",
+     "href": "https://godrejyummiez.in/pdf/the_india_snacking_report.pdf"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "[ ]"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "3",
+     "href": "https://godrejyummiez.in/pdf/the_india_snacking_report.pdf"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 0,
+   "repeats": [
+    {
+     "unitSelector": "DIV.wb-subnav__bar",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 5
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.wb-subnav__dd",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "SUP.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "wisebite-cards",
+   "items": [],
+   "imgCount": 9,
+   "editableTexts": 0,
+   "repeats": [
+    {
+     "unitSelector": "DIV.wb-card",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 3,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

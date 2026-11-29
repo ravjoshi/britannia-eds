@@ -1,0 +1,995 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/news-and-media",
+ "at": "2026-11-27T19:45:06.040Z",
+ "width": 2575,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 2405,
+ "pageW": 2575,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 7,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 6,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 69,
+  "controls": 62,
+  "total": 7
+ },
+ "findings": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 3,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+   "text": "two indulgences. one delicious bite: britannia treat croissa",
+   "clipper": "h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+   "rect": {
+    "l": 319,
+    "t": 925,
+    "r": 639,
+    "b": 954,
+    "w": 321,
+    "h": 29
+   },
+   "clip": {
+    "l": 319,
+    "t": 922,
+    "r": 649,
+    "b": 994,
+    "w": 330,
+    "h": 72
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "clipper": "p",
+   "rect": {
+    "l": 319,
+    "t": 1010,
+    "r": 615,
+    "b": 1025,
+    "w": 296,
+    "h": 15
+   },
+   "clip": {
+    "l": 319,
+    "t": 1007,
+    "r": 649,
+    "b": 1070,
+    "w": 330,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-treat-croissant--havmor-blockbuster-team-up-for-ice-cream-sandwich",
+   "text": "britannia treat croissant & havmor blockbuster team up for i",
+   "clipper": "h3#britannia-treat-croissant--havmor-blockbuster-team-up-for-ice-cream-sandwich",
+   "rect": {
+    "l": 721,
+    "t": 925,
+    "r": 1040,
+    "b": 954,
+    "w": 320,
+    "h": 29
+   },
+   "clip": {
+    "l": 721,
+    "t": 922,
+    "r": 1051,
+    "b": 994,
+    "w": 330,
+    "h": 72
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "the collaboration builds on the trending croissant-and-ice-c",
+   "clipper": "p",
+   "rect": {
+    "l": 721,
+    "t": 1010,
+    "r": 996,
+    "b": 1025,
+    "w": 276,
+    "h": 15
+   },
+   "clip": {
+    "l": 721,
+    "t": 1007,
+    "r": 1051,
+    "b": 1070,
+    "w": 330,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+   "clipper": "h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "rect": {
+    "l": 1123,
+    "t": 925,
+    "r": 1447,
+    "b": 954,
+    "w": 325,
+    "h": 29
+   },
+   "clip": {
+    "l": 1123,
+    "t": 922,
+    "r": 1453,
+    "b": 994,
+    "w": 330,
+    "h": 72
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+   "text": "from the planner to the foodie, 7 road trip personalities & ",
+   "clipper": "h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+   "rect": {
+    "l": 1525,
+    "t": 925,
+    "r": 1818,
+    "b": 954,
+    "w": 294,
+    "h": 29
+   },
+   "clip": {
+    "l": 1525,
+    "t": 922,
+    "r": 1855,
+    "b": 994,
+    "w": 330,
+    "h": 72
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "every friend group has its own road-trip personalities, from",
+   "clipper": "p",
+   "rect": {
+    "l": 1525,
+    "t": 1010,
+    "r": 1799,
+    "b": 1025,
+    "w": 275,
+    "h": 15
+   },
+   "clip": {
+    "l": 1525,
+    "t": 1007,
+    "r": 1855,
+    "b": 1070,
+    "w": 330,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "clipper": "p",
+   "rect": {
+    "l": 1927,
+    "t": 1010,
+    "r": 2223,
+    "b": 1025,
+    "w": 296,
+    "h": 15
+   },
+   "clip": {
+    "l": 1927,
+    "t": 1007,
+    "r": 2257,
+    "b": 1070,
+    "w": 330,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-bourbon--bombay-sweet-shop-bring-back-bourbon-chocolate-modak",
+   "text": "britannia bourbon & bombay sweet shop bring back bourbon cho",
+   "clipper": "h3#britannia-bourbon--bombay-sweet-shop-bring-back-bourbon-chocolate-modak",
+   "rect": {
+    "l": 721,
+    "t": 1367,
+    "r": 1034,
+    "b": 1396,
+    "w": 313,
+    "h": 29
+   },
+   "clip": {
+    "l": 721,
+    "t": 1364,
+    "r": 1051,
+    "b": 1436,
+    "w": 330,
+    "h": 72
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "after winning over chocolate and mithai lovers last ganesh c",
+   "clipper": "p",
+   "rect": {
+    "l": 721,
+    "t": 1452,
+    "r": 1040,
+    "b": 1467,
+    "w": 320,
+    "h": 15
+   },
+   "clip": {
+    "l": 721,
+    "t": 1449,
+    "r": 1051,
+    "b": 1512,
+    "w": 330,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 1,
+   "cut": 15,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "the ritual has led consumers to call it ‘poo potta border bi",
+   "clipper": "p",
+   "rect": {
+    "l": 1123,
+    "t": 1452,
+    "r": 1418,
+    "b": 1467,
+    "w": 295,
+    "h": 15
+   },
+   "clip": {
+    "l": 1123,
+    "t": 1449,
+    "r": 1453,
+    "b": 1512,
+    "w": 330,
+    "h": 63
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "hiddenLines": 1,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery",
+   "text": "britannia milk bikis and talented set out to solve tamil nad",
+   "clipper": "h3#britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery",
+   "rect": {
+    "l": 1525,
+    "t": 1367,
+    "r": 1853,
+    "b": 1396,
+    "w": 329,
+    "h": 29
+   },
+   "clip": {
+    "l": 1525,
+    "t": 1364,
+    "r": 1855,
+    "b": 1436,
+    "w": 330,
+    "h": 72
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT HIDDEN",
+   "hiddenLines": 4,
+   "cut": 15,
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "for decades, tamil nadu has had a very particular way of eat",
+   "clipper": "p",
+   "rect": {
+    "l": 1525,
+    "t": 1452,
+    "r": 1796,
+    "b": 1467,
+    "w": 271,
+    "h": 15
+   },
+   "clip": {
+    "l": 1525,
+    "t": 1449,
+    "r": 1855,
+    "b": 1512,
+    "w": 330,
+    "h": 63
+   },
+   "lines": 7
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 875,
+   "y": 42,
+   "w": 51,
+   "h": 15
+  },
+  {
+   "x": 944,
+   "y": 42,
+   "w": 81,
+   "h": 15
+  },
+  {
+   "x": 1043,
+   "y": 42,
+   "w": 56,
+   "h": 15
+  },
+  {
+   "x": 1117,
+   "y": 42,
+   "w": 164,
+   "h": 15
+  },
+  {
+   "x": 1299,
+   "y": 42,
+   "w": 72,
+   "h": 15
+  },
+  {
+   "x": 1389,
+   "y": 42,
+   "w": 69,
+   "h": 15
+  },
+  {
+   "x": 1477,
+   "y": 42,
+   "w": 113,
+   "h": 15
+  },
+  {
+   "x": 1607,
+   "y": 42,
+   "w": 70,
+   "h": 15
+  },
+  {
+   "x": 2484,
+   "y": 42,
+   "w": 60,
+   "h": 13
+  },
+  {
+   "x": 1113,
+   "y": 129,
+   "w": 350,
+   "h": 72
+  },
+  {
+   "x": 1164,
+   "y": 578,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 1357,
+   "y": 577,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 319,
+   "y": 925,
+   "w": 321,
+   "h": 29
+  },
+  {
+   "x": 319,
+   "y": 961,
+   "w": 269,
+   "h": 29
+  },
+  {
+   "x": 319,
+   "y": 1010,
+   "w": 296,
+   "h": 15
+  },
+  {
+   "x": 319,
+   "y": 1031,
+   "w": 311,
+   "h": 15
+  },
+  {
+   "x": 319,
+   "y": 1052,
+   "w": 328,
+   "h": 15
+  },
+  {
+   "x": 543,
+   "y": 1087,
+   "w": 75,
+   "h": 13
+  },
+  {
+   "x": 721,
+   "y": 925,
+   "w": 320,
+   "h": 29
+  },
+  {
+   "x": 721,
+   "y": 961,
+   "w": 311,
+   "h": 29
+  },
+  {
+   "x": 721,
+   "y": 1010,
+   "w": 276,
+   "h": 15
+  },
+  {
+   "x": 721,
+   "y": 1031,
+   "w": 319,
+   "h": 15
+  },
+  {
+   "x": 721,
+   "y": 1052,
+   "w": 320,
+   "h": 15
+  },
+  {
+   "x": 944,
+   "y": 1087,
+   "w": 77,
+   "h": 13
+  },
+  {
+   "x": 1123,
+   "y": 925,
+   "w": 325,
+   "h": 29
+  },
+  {
+   "x": 1123,
+   "y": 961,
+   "w": 328,
+   "h": 29
+  },
+  {
+   "x": 1123,
+   "y": 961,
+   "w": 308,
+   "h": 29
+  },
+  {
+   "x": 1123,
+   "y": 1010,
+   "w": 302,
+   "h": 15
+  },
+  {
+   "x": 1123,
+   "y": 1031,
+   "w": 308,
+   "h": 15
+  },
+  {
+   "x": 1123,
+   "y": 1052,
+   "w": 259,
+   "h": 15
+  },
+  {
+   "x": 1346,
+   "y": 1087,
+   "w": 76,
+   "h": 13
+  },
+  {
+   "x": 1525,
+   "y": 925,
+   "w": 294,
+   "h": 29
+  },
+  {
+   "x": 1525,
+   "y": 961,
+   "w": 275,
+   "h": 29
+  },
+  {
+   "x": 1525,
+   "y": 1010,
+   "w": 275,
+   "h": 15
+  },
+  {
+   "x": 1525,
+   "y": 1031,
+   "w": 258,
+   "h": 15
+  },
+  {
+   "x": 1525,
+   "y": 1052,
+   "w": 329,
+   "h": 15
+  },
+  {
+   "x": 1748,
+   "y": 1087,
+   "w": 76,
+   "h": 13
+  },
+  {
+   "x": 1927,
+   "y": 925,
+   "w": 269,
+   "h": 29
+  },
+  {
+   "x": 1927,
+   "y": 961,
+   "w": 321,
+   "h": 29
+  },
+  {
+   "x": 1927,
+   "y": 1010,
+   "w": 296,
+   "h": 15
+  },
+  {
+   "x": 1927,
+   "y": 1031,
+   "w": 311,
+   "h": 15
+  },
+  {
+   "x": 1927,
+   "y": 1052,
+   "w": 328,
+   "h": 15
+  },
+  {
+   "x": 2152,
+   "y": 1087,
+   "w": 74,
+   "h": 13
+  },
+  {
+   "x": 721,
+   "y": 1367,
+   "w": 313,
+   "h": 29
+  },
+  {
+   "x": 721,
+   "y": 1403,
+   "w": 323,
+   "h": 29
+  },
+  {
+   "x": 721,
+   "y": 1403,
+   "w": 313,
+   "h": 29
+  },
+  {
+   "x": 721,
+   "y": 1452,
+   "w": 320,
+   "h": 15
+  },
+  {
+   "x": 721,
+   "y": 1473,
+   "w": 312,
+   "h": 15
+  },
+  {
+   "x": 721,
+   "y": 1494,
+   "w": 316,
+   "h": 15
+  },
+  {
+   "x": 946,
+   "y": 1529,
+   "w": 75,
+   "h": 13
+  },
+  {
+   "x": 1123,
+   "y": 1367,
+   "w": 313,
+   "h": 29
+  },
+  {
+   "x": 1123,
+   "y": 1403,
+   "w": 283,
+   "h": 29
+  },
+  {
+   "x": 1123,
+   "y": 1452,
+   "w": 295,
+   "h": 15
+  },
+  {
+   "x": 1123,
+   "y": 1473,
+   "w": 285,
+   "h": 15
+  },
+  {
+   "x": 1123,
+   "y": 1494,
+   "w": 312,
+   "h": 15
+  },
+  {
+   "x": 1345,
+   "y": 1529,
+   "w": 77,
+   "h": 13
+  },
+  {
+   "x": 1525,
+   "y": 1367,
+   "w": 329,
+   "h": 29
+  },
+  {
+   "x": 1525,
+   "y": 1403,
+   "w": 293,
+   "h": 29
+  },
+  {
+   "x": 1525,
+   "y": 1452,
+   "w": 271,
+   "h": 15
+  },
+  {
+   "x": 1525,
+   "y": 1473,
+   "w": 328,
+   "h": 15
+  },
+  {
+   "x": 1525,
+   "y": 1494,
+   "w": 313,
+   "h": 15
+  },
+  {
+   "x": 1747,
+   "y": 1529,
+   "w": 77,
+   "h": 13
+  },
+  {
+   "x": 1208,
+   "y": 1635,
+   "w": 158,
+   "h": 17
+  },
+  {
+   "x": 2259,
+   "y": 1826,
+   "w": 43,
+   "h": 10
+  },
+  {
+   "x": 2260,
+   "y": 1839,
+   "w": 41,
+   "h": 38
+  },
+  {
+   "x": 644,
+   "y": 1931,
+   "w": 87,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 1979,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 2027,
+   "w": 40,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 2075,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 2123,
+   "w": 38,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 2171,
+   "w": 46,
+   "h": 17
+  },
+  {
+   "x": 644,
+   "y": 2219,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 1931,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 1979,
+   "w": 47,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 2027,
+   "w": 55,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 2075,
+   "w": 59,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 2123,
+   "w": 121,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 2171,
+   "w": 109,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 1931,
+   "w": 75,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 1979,
+   "w": 159,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 2027,
+   "w": 146,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 2075,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 2123,
+   "w": 140,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 2171,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 2219,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 1293,
+   "y": 2267,
+   "w": 89,
+   "h": 17
+  },
+  {
+   "x": 1673,
+   "y": 1931,
+   "w": 145,
+   "h": 17
+  },
+  {
+   "x": 1673,
+   "y": 1971,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 1673,
+   "y": 2011,
+   "w": 237,
+   "h": 21
+  },
+  {
+   "x": 1673,
+   "y": 2079,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 608,
+   "y": 2367,
+   "w": 390,
+   "h": 15
+  },
+  {
+   "x": 1546,
+   "y": 2367,
+   "w": 79,
+   "h": 15
+  },
+  {
+   "x": 1649,
+   "y": 2367,
+   "w": 92,
+   "h": 15
+  },
+  {
+   "x": 1765,
+   "y": 2367,
+   "w": 88,
+   "h": 15
+  },
+  {
+   "x": 1877,
+   "y": 2367,
+   "w": 91,
+   "h": 15
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 7,
+   "clipper": "p",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+   "text": "two indulgences. one delicious bite: britannia treat croissa",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#britannia-treat-croissant--havmor-blockbuster-team-up-for-ice-cream-sandwich",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-treat-croissant--havmor-blockbuster-team-up-for-ice-cream-sandwich",
+   "text": "britannia treat croissant & havmor blockbuster team up for i",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#from-the-planner-to-the-foodie-7-road-trip-personalities--their-snack-matches",
+   "text": "from the planner to the foodie, 7 road trip personalities & ",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#britannia-bourbon--bombay-sweet-shop-bring-back-bourbon-chocolate-modak",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-bourbon--bombay-sweet-shop-bring-back-bourbon-chocolate-modak",
+   "text": "britannia bourbon & bombay sweet shop bring back bourbon cho",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#britannia-milk-bikis-and-talented-set-out-to-solve-tamil-nadus-biggest-biscuit-mystery",
+   "text": "britannia milk bikis and talented set out to solve tamil nad",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "tier": "chrome"
+}

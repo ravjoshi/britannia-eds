@@ -1,0 +1,873 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-27T08:49:02.293Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+      "http://localhost:8791/blogs-is-cheese-gluten-free-proposed.html"
+    ],
+    "probeWidth": 2575,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.britannia.co.in/blogs/is-cheese-gluten-free",
+    "http://localhost:8791/blogs-is-cheese-gluten-free-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body > div > div.main-wrapper",
+      "isBody": false,
+      "leaves": 56,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 840,
+        "via": "max-width",
+        "selector": "div > div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto",
+        "tier": 2,
+        "share": 0.52,
+        "section": 1,
+        "w1": 840,
+        "maxWidth": "840px"
+      },
+      {
+        "kind": "module",
+        "px": 779,
+        "via": "fixed",
+        "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 779,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 836,
+        "via": "fixed",
+        "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 836,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 781,
+        "via": "fixed",
+        "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 781,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 782,
+        "via": "fixed",
+        "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 782,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 798,
+        "via": "fixed",
+        "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 798,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "tbody > tr > td > strong",
+        "tier": 11,
+        "share": 0.02,
+        "section": 1,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 246,
+        "via": "fixed",
+        "selector": "tbody > tr > td > strong",
+        "tier": 11,
+        "share": 0.02,
+        "section": 1,
+        "w1": 246,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 10,
+        "share": 0.02,
+        "section": 1,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 806,
+        "via": "fixed",
+        "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 806,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "fixed",
+        "selector": "div.flex.gap-8 > div.flex-1 > p > span",
+        "tier": 7,
+        "share": 0.02,
+        "section": 1,
+        "w1": 812,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 850,
+        "via": "max-width",
+        "selector": "div > div.main-wrapper > div.py-10 > div.w-full.h-auto",
+        "tier": 2,
+        "share": 0.43,
+        "section": 2,
+        "w1": 850,
+        "maxWidth": "850px"
+      },
+      {
+        "kind": "module",
+        "px": 425,
+        "via": "fixed",
+        "selector": "div.py-10 > div.w-full.h-auto > div.w-full.h-auto > div.w-full.flex",
+        "tier": 4,
+        "share": 0.21,
+        "section": 2,
+        "w1": 425,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.w-full.flex > div.bg-white.p-2 > div.flex.gap-3 > div.flex.flex-col",
+        "tier": 9,
+        "share": 0.09,
+        "section": 2,
+        "w1": 259,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.w-full.flex > div.bg-white.p-2 > div.flex.gap-3 > div.flex.flex-col",
+        "tier": 9,
+        "share": 0.09,
+        "section": 2,
+        "w1": 259,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 356,
+        "via": "fixed",
+        "selector": "div.w-full.h-auto > div.w-full.h-auto > div.w-full.flex > a.font-WorkSansSemiBold.font-semibold",
+        "tier": 5,
+        "share": 0.02,
+        "section": 2,
+        "w1": 356,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 369,
+        "via": "fixed",
+        "selector": "div.py-10 > div.w-full.h-auto > div.w-full.h-auto > div.w-full.h-auto",
+        "tier": 4,
+        "share": 0.21,
+        "section": 2,
+        "w1": 369,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2 > h3.cursor-pointer.font-WorkSansMedium",
+        "tier": 8,
+        "share": 0.02,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2 > h3.cursor-pointer.font-WorkSansMedium",
+        "tier": 8,
+        "share": 0.02,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2 > h3.cursor-pointer.font-WorkSansMedium",
+        "tier": 8,
+        "share": 0.02,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2 > h3.cursor-pointer.font-WorkSansMedium",
+        "tier": 8,
+        "share": 0.02,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2 > h3.cursor-pointer.font-WorkSansMedium",
+        "tier": 8,
+        "share": 0.02,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div > div.Footer_footer-wrapper__vPZ0E > div",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.Footer_footer-wrapper__vPZ0E > div.Footer_footer__lD_N4.flex > div.text-center > div",
+        "tier": 7,
+        "share": 0,
+        "section": -1,
+        "w1": 259,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > div > div.main-wrapper > section.w-full.flex",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div > div.main-wrapper > section.w-full.bg-white",
+        "px": 840,
+        "capSelector": "div > div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto"
+      },
+      {
+        "index": 2,
+        "selector": "body > div > div.main-wrapper > div.py-10",
+        "px": 850,
+        "capSelector": "div > div.main-wrapper > div.py-10 > div.w-full.h-auto"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 850,
+    "contentFrom": "module",
+    "maxCap": 850,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 124
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2575,
+    "root": {
+      "selector": "body",
+      "isBody": true,
+      "leaves": 102,
+      "w2": 2575
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 840,
+        "via": "max-width",
+        "selector": "body > div.main-wrapper > section.blog-body > div.blog-body__in",
+        "tier": 3,
+        "share": 0.28,
+        "section": 2,
+        "w1": 840,
+        "maxWidth": "840px"
+      },
+      {
+        "kind": "module",
+        "px": 779,
+        "via": "fixed",
+        "selector": "div.blog-art__row > div.blog-content > p > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 779,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 836,
+        "via": "fixed",
+        "selector": "div.blog-art__row > div.blog-content > p > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 836,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 781,
+        "via": "fixed",
+        "selector": "div.blog-art__row > div.blog-content > p > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 781,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 782,
+        "via": "fixed",
+        "selector": "div.blog-art__row > div.blog-content > p > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 782,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 798,
+        "via": "fixed",
+        "selector": "div.blog-art__row > div.blog-content > p > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 798,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "tbody > tr > td > strong",
+        "tier": 12,
+        "share": 0.01,
+        "section": 2,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 246,
+        "via": "fixed",
+        "selector": "tbody > tr > td > strong",
+        "tier": 12,
+        "share": 0.01,
+        "section": 2,
+        "w1": 246,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 419,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 11,
+        "share": 0.01,
+        "section": 2,
+        "w1": 419,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 806,
+        "via": "fixed",
+        "selector": "div.blog-art__row > div.blog-content > p > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 806,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "fixed",
+        "selector": "div.blog-art__row > div.blog-content > p > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 2,
+        "w1": 812,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 850,
+        "via": "max-width",
+        "selector": "body > div.main-wrapper > div.blog-more > div.blog-more__in",
+        "tier": 3,
+        "share": 0.24,
+        "section": 2,
+        "w1": 850,
+        "maxWidth": "850px"
+      },
+      {
+        "kind": "module",
+        "px": 425,
+        "via": "fixed",
+        "selector": "div.blog-more > div.blog-more__in > div.blog-more__row > div.blog-picks",
+        "tier": 5,
+        "share": 0.12,
+        "section": 2,
+        "w1": 425,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.blog-picks__list > div.pick-card > div.pick-card__row > div.pick-card__body",
+        "tier": 10,
+        "share": 0.05,
+        "section": 2,
+        "w1": 259,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 259,
+        "via": "fixed",
+        "selector": "div.blog-picks__list > div.pick-card > div.pick-card__row > div.pick-card__body",
+        "tier": 10,
+        "share": 0.05,
+        "section": 2,
+        "w1": 259,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 356,
+        "via": "fixed",
+        "selector": "div.blog-more__in > div.blog-more__row > div.blog-picks > a.blog-cta",
+        "tier": 6,
+        "share": 0.01,
+        "section": 2,
+        "w1": 356,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 369,
+        "via": "fixed",
+        "selector": "div.blog-more > div.blog-more__in > div.blog-more__row > div.blog-munch",
+        "tier": 5,
+        "share": 0.12,
+        "section": 2,
+        "w1": 369,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.blog-munch__top > div.blog-munch__list > div.munch-item > h3.munch-item__link",
+        "tier": 9,
+        "share": 0.01,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.blog-munch__top > div.blog-munch__list > div.munch-item > h3.munch-item__link",
+        "tier": 9,
+        "share": 0.01,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.blog-munch__top > div.blog-munch__list > div.munch-item > h3.munch-item__link",
+        "tier": 9,
+        "share": 0.01,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.blog-munch__top > div.blog-munch__list > div.munch-item > h3.munch-item__link",
+        "tier": 9,
+        "share": 0.01,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.blog-munch__top > div.blog-munch__list > div.munch-item > h3.munch-item__link",
+        "tier": 9,
+        "share": 0.01,
+        "section": 2,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 260,
+        "via": "fixed",
+        "selector": "body > div.site-footer > div.ftr-illus",
+        "tier": 2,
+        "share": 0,
+        "section": 3,
+        "w1": 260,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 258,
+        "via": "fixed",
+        "selector": "div.site-footer > div.ftr-main > div.ftr-cols > div.ftr-contact",
+        "tier": 4,
+        "share": 0.04,
+        "section": 3,
+        "w1": 258,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > header.site-header",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body > div.blog-subnav",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "body > div.main-wrapper",
+        "px": 850,
+        "capSelector": "body > div.main-wrapper > div.blog-more > div.blog-more__in"
+      },
+      {
+        "index": 3,
+        "selector": "body > div.site-footer",
+        "px": 260,
+        "capSelector": "body > div.site-footer > div.ftr-illus"
+      },
+      {
+        "index": 4,
+        "selector": "body > div.site-copyright",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 850,
+    "contentFrom": "module",
+    "maxCap": 850,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 120
+  },
+  "compare": {
+    "probeWidth": 2575,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 850px = build 850px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 3 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "live 840px (div > div.main-wrapper > section.w-full.bg-white > div.w-full.h-auto) → build full-bleed (body > div.blog-subnav)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "850px = 850px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/blogs-is-cheese-gluten-free-2575/cap-iter.json"
+}

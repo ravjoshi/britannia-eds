@@ -1,0 +1,158 @@
+{
+  "a": "stardust/replica/gates/wide-2575/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/origin.png",
+  "b": "stardust/replica/gates/wide-2575/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/eds.png",
+  "compared": {
+    "width": 2575,
+    "height": 4134,
+    "mode": "overlap"
+  },
+  "heightDelta": 68,
+  "differingPixels": 691023,
+  "pct": 6.49,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2575/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 16.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4134,
+      "pct": 45.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.59,
+    "differingPixels": 279850,
+    "compared": {
+      "width": 2575,
+      "height": 4202,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1864,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 2730,
+        "shift": -62,
+        "cumulative": -68
+      }
+    ],
+    "maxOffset": 68,
+    "totalShift": 68,
+    "insertedRows": 0,
+    "deletedRows": 68,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.6,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 14.6,
+        "unaligned": 3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4202,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2575/blogs-are-50-50-biscuits-a-good-snack-here-s-what-makes-them-so-popular/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 42,
+    "totalShift": 68,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 68px total — −6px at y=1864, −62px at y=2730 (bound 42px)"
+}

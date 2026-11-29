@@ -1,0 +1,2867 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-27T18:19:37.237Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/wisebite",
+  "at": "2026-11-27T18:19:37.154Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2502,
+  "root": "div.main-wrapper",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia.menu > button",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button > span > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "humburger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Britannia./ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.items-center > li.Search.# > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 44,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.top-[88px].h-[60px] > div.bg-[#fff].z-[4] > span.hover:text-red-500.duration-300",
+    "x": 142,
+    "y": 106,
+    "w": 54,
+    "h": 24,
+    "text": "About"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bg-[#93B54A].h-full > span > img.w-full.h-full",
+    "x": 0,
+    "y": 143,
+    "w": 360,
+    "h": 202,
+    "text": "header banner",
+    "file": "image"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bg-black.p-0 > div.px-mTobo.py-mTobo > p",
+    "x": 35,
+    "y": 380,
+    "w": 290,
+    "h": 302,
+    "text": "Not all delightful things are bad for you - take snacking, for example! It gets "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > sup > a",
+    "x": 288,
+    "y": 439,
+    "w": 4,
+    "h": 11,
+    "text": "1",
+    "href": "/doi/full/10.1080/09637486.2019.1595543"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > sup > a",
+    "x": 295,
+    "y": 439,
+    "w": 6,
+    "h": 11,
+    "text": "2",
+    "href": "/article/10.1007/s00394-023-03241-6"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > sup > a",
+    "x": 118,
+    "y": 539,
+    "w": 4,
+    "h": 11,
+    "text": "1",
+    "href": "/doi/full/10.1080/09637486.2019.1595543"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > sup > a",
+    "x": 125,
+    "y": 539,
+    "w": 6,
+    "h": 11,
+    "text": "2",
+    "href": "/article/10.1007/s00394-023-03241-6"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > sup > a",
+    "x": 95,
+    "y": 661,
+    "w": 4,
+    "h": 11,
+    "text": "1",
+    "href": "/doi/full/10.1080/09637486.2019.1595543"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > sup > a",
+    "x": 102,
+    "y": 661,
+    "w": 6,
+    "h": 11,
+    "text": "2",
+    "href": "/article/10.1007/s00394-023-03241-6"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative > div.h-[371.33px].w-[266.05px] > img.h-full.w-full",
+    "x": 51,
+    "y": 817,
+    "w": 266,
+    "h": 371,
+    "text": "card img",
+    "file": "box-shadow"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.relative > div.h-[352.11px].w-[263.7px] > img.h-full.w-full",
+    "x": 42,
+    "y": 817,
+    "w": 264,
+    "h": 352,
+    "text": "box img",
+    "file": "img-box-1"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.h-[475px].w-[275px] > div.h-[160px].w-[183.59px] > img.object-cover",
+    "x": 99,
+    "y": 1108,
+    "w": 184,
+    "h": 159,
+    "text": "",
+    "file": "read-more-button"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_footer-wrapper__vPZ0E > div.Footer_background-shape__Mlnxs > button.Footer_back-to-top__xOTsX",
+    "x": 143,
+    "y": 1331,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 143,
+    "y": 1331,
+    "w": 74,
+    "h": 70,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.Footer_back-to-top__xOTsX > span > img",
+    "x": 143,
+    "y": 1331,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 1476,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Biscuits./#Biscuits > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1524,
+    "w": 61,
+    "h": 24,
+    "text": "biscuits"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Dairy./#Dairy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1572,
+    "w": 40,
+    "h": 24,
+    "text": "dairy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Breads./#Breads > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1620,
+    "w": 53,
+    "h": 24,
+    "text": "breads"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Rusk.#Rusk > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1668,
+    "w": 38,
+    "h": 24,
+    "text": "rusk"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Cakes./#Cakes > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1716,
+    "w": 46,
+    "h": 24,
+    "text": "cakes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Snacking./#Snacking > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1764,
+    "w": 70,
+    "h": 24,
+    "text": "snacking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 180,
+    "y": 1476,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.About./about-us > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 1524,
+    "w": 47,
+    "h": 24,
+    "text": "about"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Impact./impact > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 1572,
+    "w": 55,
+    "h": 24,
+    "text": "impact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Careers./careers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 1620,
+    "w": 59,
+    "h": 24,
+    "text": "careers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Investor.Center > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 1668,
+    "w": 121,
+    "h": 24,
+    "text": "investor center"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.News.& > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 180,
+    "y": 1716,
+    "w": 109,
+    "h": 24,
+    "text": "news & media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.mb-4.mr-0 > div > p.font-WorkSansSemiBold.uppercase",
+    "x": 30,
+    "y": 1824,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Consumer.Feedback > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1872,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 1872,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Link.to > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1944,
+    "w": 141,
+    "h": 24,
+    "text": "link to scores 2.0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Complaints.Policy > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 1944,
+    "w": 140,
+    "h": 24,
+    "text": "complaints policy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Suppliers./suppliers > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 1992,
+    "w": 73,
+    "h": 24,
+    "text": "suppliers"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Distributors./distributor > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 186,
+    "y": 1992,
+    "w": 92,
+    "h": 24,
+    "text": "distributors"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.Our.Offices > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2040,
+    "w": 89,
+    "h": 24,
+    "text": "our offices"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 2080,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansBold.md:text-2xl",
+    "x": 30,
+    "y": 2120,
+    "w": 259,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.text-center.sm:text-left > div > a.font-WorkSansRegular.text-xl",
+    "x": 30,
+    "y": 2163,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div.mt-10 > p.uppercase.font-bold",
+    "x": 30,
+    "y": 2228,
+    "w": 259,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.LinkedIn.https://www.linkedin.com/company/britannia-industries-limited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 30,
+    "y": 2276,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 30,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 30,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin_1fdbd0007b_a668639b24"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Facebook.https://www.facebook.com/BritanniaIndustriesLimited/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 85,
+    "y": 2276,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 85,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 85,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook_1630e87315_9f3e152171"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Twitter.https://twitter.com/britanniaindltd > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 139,
+    "y": 2276,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 139,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 139,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter_46a38eab55_c0d17d8d5c"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Instagram.https://www.instagram.com/britanniasnackinc/ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 194,
+    "y": 2276,
+    "w": 41,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 194,
+    "y": 2276,
+    "w": 41,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 194,
+    "y": 2276,
+    "w": 41,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram_f62a8e8548_9b002b98a0"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.flex.flex-row > li.Youtube.https://www.youtube.com/channel/UC1Qp6V_rPNEqTsD9oc-5szQ > button.text-left.Header_headerNavSubLinks__EpmyB",
+    "x": 249,
+    "y": 2276,
+    "w": 40,
+    "h": 48,
+    "text": ""
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "span > span > img",
+    "x": 249,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "button.text-left.Header_headerNavSubLinks__EpmyB > span > img",
+    "x": 249,
+    "y": 2276,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube_c3f02620c9_1abf92b884"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.Footer_copyright__nZB6a > div.Footer_container__8oYoF.flex > p.text-center.md:text-left",
+    "x": 14,
+    "y": 2384,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 2445,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 2445,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 2445,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 2445,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 52,
+    "controls": 40,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/wisebite",
+  "at": "2026-11-27T18:19:36.810Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2510,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "text": "britannia menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li > button.hdr-m-toggle",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 44,
+    "label": "trigger",
+    "value": "britannia menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > button.hdr-m-toggle > img",
+    "x": 20,
+    "y": 24,
+    "w": 36,
+    "h": 36,
+    "text": "britannia menu",
+    "file": "hamburger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-logo > a",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 91,
+    "text": "britannia",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 104,
+    "y": 0,
+    "w": 150,
+    "h": 83,
+    "text": "britannia",
+    "file": "media_1885c6530d63572958480647693938536d"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.hdr-m-row > li.hdr-m-search > button.js-search-toggle",
+    "x": 310,
+    "y": 42,
+    "w": 22,
+    "h": 14,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.hdr-m-search > button.js-search-toggle > img",
+    "x": 310,
+    "y": 27,
+    "w": 22,
+    "h": 36,
+    "text": "search",
+    "file": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-bar.wb-bar-mob > div.wb-mcur > span.wb-label",
+    "x": 142,
+    "y": 106,
+    "w": 54,
+    "h": 24,
+    "label": "current",
+    "value": "about",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-bar.wb-bar-mob > div.wb-mcur > span.wb-label",
+    "x": 142,
+    "y": 106,
+    "w": 54,
+    "h": 24,
+    "text": "About"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-bar.wb-bar-mob > div.wb-mcur > button.wb-toggle.wb-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "text": "wisebite sections"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-bar.wb-bar-mob > div.wb-mcur > button.wb-toggle.wb-mob-toggle",
+    "x": 204,
+    "y": 114,
+    "w": 13,
+    "h": 8,
+    "label": "wisebite sections",
+    "value": "wisebite sections",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.wb-banner-frame > span.wb-banner-sizer > img",
+    "x": 0,
+    "y": 143,
+    "w": 360,
+    "h": 202,
+    "text": "",
+    "file": "%3e"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.wb-banner-frame > picture > img",
+    "x": 0,
+    "y": 143,
+    "w": 360,
+    "h": 202,
+    "text": "header banner",
+    "file": "media_1a2073ff77d1f2b7d53c4a1b9bbcc1c0bd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wisebite-banner.yellow > div.wb-intro > h1#not-all-delightful-things-are-bad-for-you---take-snacking-for-example-it-gets-a-bad-rap-but-the-truth-is-smart-snacking-can-help-you-achieve-your-wellness-goal12",
+    "x": 35,
+    "y": 388,
+    "w": 290,
+    "h": 80,
+    "level": 1,
+    "text": "not all delightful things are bad for you - take snacking, for example! it gets a bad rap, but the truth is, smart snack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-intro > h1#not-all-delightful-things-are-bad-for-you---take-snacking-for-example-it-gets-a-bad-rap-but-the-truth-is-smart-snacking-can-help-you-achieve-your-wellness-goal12 > sup",
+    "x": 284,
+    "y": 447,
+    "w": 20,
+    "h": 11,
+    "text": "[ , ]"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h1#not-all-delightful-things-are-bad-for-you---take-snacking-for-example-it-gets-a-bad-rap-but-the-truth-is-smart-snacking-can-help-you-achieve-your-wellness-goal12 > sup > a",
+    "x": 288,
+    "y": 447,
+    "w": 4,
+    "h": 11,
+    "text": "1",
+    "href": "/doi/full/10.1080/09637486.2019.1595543"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h1#not-all-delightful-things-are-bad-for-you---take-snacking-for-example-it-gets-a-bad-rap-but-the-truth-is-smart-snacking-can-help-you-achieve-your-wellness-goal12 > sup > a",
+    "x": 295,
+    "y": 447,
+    "w": 6,
+    "h": 11,
+    "text": "2",
+    "href": "/article/10.1007/s00394-023-03241-6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wisebite-banner.yellow > div.wb-intro > p",
+    "x": 35,
+    "y": 488,
+    "w": 290,
+    "h": 80,
+    "text": "Research shows eating 4-5 smaller meals a day is better for your metabolism. So,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > sup > a",
+    "x": 118,
+    "y": 547,
+    "w": 4,
+    "h": 11,
+    "text": "1",
+    "href": "/doi/full/10.1080/09637486.2019.1595543"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > sup > a",
+    "x": 125,
+    "y": 547,
+    "w": 6,
+    "h": 11,
+    "text": "2",
+    "href": "/article/10.1007/s00394-023-03241-6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wisebite-banner.yellow > div.wb-intro > p",
+    "x": 35,
+    "y": 588,
+    "w": 290,
+    "h": 40,
+    "text": "The key is to pick nutrients packed snacks, and not just empty calories."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wisebite-banner.yellow > div.wb-intro > h2#so-dont-just-snack-happy---snack-smart-instead12",
+    "x": 35,
+    "y": 648,
+    "w": 290,
+    "h": 40,
+    "level": 2,
+    "text": "so don't just snack happy - snack smart instead! [ 1 , 2 ]"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-intro > h2#so-dont-just-snack-happy---snack-smart-instead12 > sup",
+    "x": 90,
+    "y": 667,
+    "w": 20,
+    "h": 11,
+    "text": "[ , ]"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h2#so-dont-just-snack-happy---snack-smart-instead12 > sup > a",
+    "x": 94,
+    "y": 667,
+    "w": 4,
+    "h": 11,
+    "text": "1",
+    "href": "/doi/full/10.1080/09637486.2019.1595543"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h2#so-dont-just-snack-happy---snack-smart-instead12 > sup > a",
+    "x": 101,
+    "y": 667,
+    "w": 6,
+    "h": 11,
+    "text": "2",
+    "href": "/article/10.1007/s00394-023-03241-6"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-track > div.wb-slide.is-active > a.wb-card",
+    "x": 43,
+    "y": 801,
+    "w": 275,
+    "h": 475,
+    "text": "",
+    "href": "/india-love-snacking"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-card-rel > div.wb-card-shadow > img",
+    "x": 51,
+    "y": 825,
+    "w": 266,
+    "h": 371,
+    "text": "",
+    "file": "wb-box-shadow"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wb-card-box > picture > img",
+    "x": 42,
+    "y": 825,
+    "w": 264,
+    "h": 352,
+    "text": "box img",
+    "file": "media_10c7cd7f525d5f83f2aea55c9274448e3c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.wb-card > div.wb-card-btn > img",
+    "x": 99,
+    "y": 1116,
+    "w": 184,
+    "h": 159,
+    "text": "",
+    "file": "wb-read-more"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer > div.ftr-shape > button.ftr-top",
+    "x": 143,
+    "y": 1339,
+    "w": 74,
+    "h": 70,
+    "text": "back to top"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-shape > button.ftr-top > img",
+    "x": 143,
+    "y": 1339,
+    "w": 74,
+    "h": 70,
+    "text": "back to top",
+    "file": "back-to-top-bg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 30,
+    "y": 1484,
+    "w": 150,
+    "h": 24,
+    "text": "Products"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1532,
+    "w": 150,
+    "h": 24,
+    "text": "biscuits",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1580,
+    "w": 150,
+    "h": 24,
+    "text": "dairy",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1628,
+    "w": 150,
+    "h": 24,
+    "text": "breads",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1676,
+    "w": 150,
+    "h": 24,
+    "text": "rusk",
+    "href": "/wisebite"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1724,
+    "w": 150,
+    "h": 24,
+    "text": "cakes",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1772,
+    "w": 150,
+    "h": 24,
+    "text": "snacking",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-half > p",
+    "x": 180,
+    "y": 1484,
+    "w": 150,
+    "h": 24,
+    "text": "Explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 1532,
+    "w": 150,
+    "h": 24,
+    "text": "about",
+    "href": "/about-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 1580,
+    "w": 150,
+    "h": 24,
+    "text": "impact",
+    "href": "/impact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 1628,
+    "w": 150,
+    "h": 24,
+    "text": "careers",
+    "href": "/careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 1676,
+    "w": 150,
+    "h": 24,
+    "text": "investor center",
+    "href": "/investors/financial-performance/financial-results"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 180,
+    "y": 1724,
+    "w": 150,
+    "h": 24,
+    "text": "news & media",
+    "href": "/news-and-media"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-cols > div.ftr-col.ftr-col-set > p",
+    "x": 30,
+    "y": 1832,
+    "w": 300,
+    "h": 24,
+    "text": "Contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1880,
+    "w": 144,
+    "h": 48,
+    "text": "consumer feedback",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 1880,
+    "w": 144,
+    "h": 48,
+    "text": "link to smart odr",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 1952,
+    "w": 144,
+    "h": 24,
+    "text": "link to scores 2.0",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 1952,
+    "w": 144,
+    "h": 24,
+    "text": "complaints policy",
+    "href": "/Consumer_complaint_policy_7267113f57.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2000,
+    "w": 144,
+    "h": 24,
+    "text": "suppliers",
+    "href": "/suppliers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 186,
+    "y": 2000,
+    "w": 144,
+    "h": 24,
+    "text": "distributors",
+    "href": "/distributor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 30,
+    "y": 2048,
+    "w": 144,
+    "h": 24,
+    "text": "our offices",
+    "href": "/contact"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 2088,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-4254449",
+    "href": "1-800-4254449"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 2128,
+    "w": 258,
+    "h": 24,
+    "text": "1-800-30004530",
+    "href": "1-800-30004530"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > p > a",
+    "x": 30,
+    "y": 2171,
+    "w": 237,
+    "h": 21,
+    "text": "feedback@britindia.com",
+    "href": "feedback@britindia.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ftr-contact > div.ftr-connect > p",
+    "x": 30,
+    "y": 2236,
+    "w": 258,
+    "h": 24,
+    "text": "Connect with us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 30,
+    "y": 2284,
+    "w": 40,
+    "h": 48,
+    "text": "linkedin",
+    "href": "/company/britannia-industries-limited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-linkedin > img",
+    "x": 30,
+    "y": 2284,
+    "w": 40,
+    "h": 40,
+    "text": "linkedin",
+    "file": "linkedin"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 85,
+    "y": 2284,
+    "w": 40,
+    "h": 48,
+    "text": "facebook",
+    "href": "/BritanniaIndustriesLimited/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-facebook > img",
+    "x": 85,
+    "y": 2284,
+    "w": 40,
+    "h": 40,
+    "text": "facebook",
+    "file": "facebook"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 139,
+    "y": 2284,
+    "w": 40,
+    "h": 48,
+    "text": "twitter",
+    "href": "/britanniaindltd"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-twitter > img",
+    "x": 139,
+    "y": 2284,
+    "w": 40,
+    "h": 40,
+    "text": "twitter",
+    "file": "twitter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 194,
+    "y": 2284,
+    "w": 40,
+    "h": 48,
+    "text": "instagram",
+    "href": "/britanniasnackinc/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-instagram > img",
+    "x": 194,
+    "y": 2284,
+    "w": 40,
+    "h": 40,
+    "text": "instagram",
+    "file": "instagram"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ftr-social > li > a",
+    "x": 248,
+    "y": 2284,
+    "w": 40,
+    "h": 48,
+    "text": "youtube",
+    "href": "/channel/UC1Qp6V_rPNEqTsD9oc-5szQ"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-youtube > img",
+    "x": 248,
+    "y": 2284,
+    "w": 40,
+    "h": 40,
+    "text": "youtube",
+    "file": "youtube"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-copyright-in > div.site-copyright-text > p",
+    "x": 14,
+    "y": 2392,
+    "w": 332,
+    "h": 39,
+    "text": "©Copyright 2026 Britannia Industries, All rights reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 14,
+    "y": 2453,
+    "w": 73,
+    "h": 14,
+    "text": "disclaimers",
+    "href": "/disclaimer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 111,
+    "y": 2453,
+    "w": 44,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 199,
+    "y": 2453,
+    "w": 56,
+    "h": 34,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 284,
+    "y": 2453,
+    "w": 43,
+    "h": 34,
+    "text": "cookie policy",
+    "href": "/privacy-policy"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 4,
+    "textNodes": 55,
+    "controls": 46,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 6,
+    "button": 0,
+    "text": 1,
+    "image": 4
+   },
+   "eds": {
+    "link": 7,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 5,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"not all delightful things are bad for you - take snacking, for example! it gets a bad rap, but the truth is, smart snack\" (y 388) has no origin heading",
+   "text": "not all delightful things are bad for you - take snacking, for example! it gets a bad rap, but the truth is, smart snack"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"so don't just snack happy - snack smart instead! [ 1 , 2 ]\" (y 648) has no origin heading",
+   "text": "so don't just snack happy - snack smart instead! [ 1 , 2 ]"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"wisebite sections\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "wisebite sections"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 1 origin → 5 served visible",
+   "band": 0,
+   "origin": 1,
+   "eds": 5,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 2,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 4,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 142,
+    "y": 109,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 35,
+    "y": 382,
+    "w": 281,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 402,
+    "w": 278,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 422,
+    "w": 278,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 442,
+    "w": 249,
+    "h": 15
+   },
+   {
+    "x": 284,
+    "y": 439,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 288,
+    "y": 439,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 292,
+    "y": 439,
+    "w": 3,
+    "h": 11
+   },
+   {
+    "x": 295,
+    "y": 439,
+    "w": 6,
+    "h": 11
+   },
+   {
+    "x": 301,
+    "y": 439,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 35,
+    "y": 482,
+    "w": 287,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 502,
+    "w": 270,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 522,
+    "w": 285,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 542,
+    "w": 79,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 539,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 118,
+    "y": 539,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 122,
+    "y": 539,
+    "w": 3,
+    "h": 11
+   },
+   {
+    "x": 125,
+    "y": 539,
+    "w": 6,
+    "h": 11
+   },
+   {
+    "x": 131,
+    "y": 539,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 35,
+    "y": 582,
+    "w": 241,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 602,
+    "w": 248,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 642,
+    "w": 281,
+    "h": 16
+   },
+   {
+    "x": 35,
+    "y": 663,
+    "w": 56,
+    "h": 16
+   },
+   {
+    "x": 91,
+    "y": 661,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 95,
+    "y": 661,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 99,
+    "y": 661,
+    "w": 3,
+    "h": 11
+   },
+   {
+    "x": 102,
+    "y": 661,
+    "w": 6,
+    "h": 11
+   },
+   {
+    "x": 108,
+    "y": 661,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 159,
+    "y": 1339,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 1352,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 1479,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1527,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1575,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1623,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1671,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1719,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1767,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1479,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1527,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1575,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1623,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1671,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1719,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1827,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1875,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1899,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 1875,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 1899,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1947,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 1947,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1995,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 1995,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2043,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2083,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2123,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2163,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 2231,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2386,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 2405,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 2445,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 2445,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 2464,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 2445,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 2464,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 2445,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 2464,
+    "w": 37,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 142,
+    "y": 109,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 35,
+    "y": 390,
+    "w": 281,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 410,
+    "w": 278,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 430,
+    "w": 278,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 450,
+    "w": 249,
+    "h": 15
+   },
+   {
+    "x": 284,
+    "y": 447,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 288,
+    "y": 447,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 292,
+    "y": 447,
+    "w": 3,
+    "h": 11
+   },
+   {
+    "x": 295,
+    "y": 447,
+    "w": 6,
+    "h": 11
+   },
+   {
+    "x": 301,
+    "y": 447,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 35,
+    "y": 490,
+    "w": 287,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 510,
+    "w": 270,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 530,
+    "w": 285,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 550,
+    "w": 79,
+    "h": 15
+   },
+   {
+    "x": 114,
+    "y": 547,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 118,
+    "y": 547,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 122,
+    "y": 547,
+    "w": 3,
+    "h": 11
+   },
+   {
+    "x": 125,
+    "y": 547,
+    "w": 6,
+    "h": 11
+   },
+   {
+    "x": 131,
+    "y": 547,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 35,
+    "y": 590,
+    "w": 241,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 610,
+    "w": 248,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 650,
+    "w": 278,
+    "h": 15
+   },
+   {
+    "x": 35,
+    "y": 670,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 90,
+    "y": 667,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 94,
+    "y": 667,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 98,
+    "y": 667,
+    "w": 3,
+    "h": 11
+   },
+   {
+    "x": 101,
+    "y": 667,
+    "w": 6,
+    "h": 11
+   },
+   {
+    "x": 107,
+    "y": 667,
+    "w": 4,
+    "h": 11
+   },
+   {
+    "x": 159,
+    "y": 1347,
+    "w": 43,
+    "h": 10
+   },
+   {
+    "x": 160,
+    "y": 1360,
+    "w": 41,
+    "h": 38
+   },
+   {
+    "x": 30,
+    "y": 1487,
+    "w": 87,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1535,
+    "w": 61,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1583,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1631,
+    "w": 53,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1679,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1727,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1775,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1487,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1535,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1583,
+    "w": 55,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1631,
+    "w": 59,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1679,
+    "w": 121,
+    "h": 17
+   },
+   {
+    "x": 180,
+    "y": 1727,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1835,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1883,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1907,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 1883,
+    "w": 107,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 1907,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 1955,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 1955,
+    "w": 140,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2003,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 2003,
+    "w": 92,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2051,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2091,
+    "w": 145,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2131,
+    "w": 156,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2171,
+    "w": 237,
+    "h": 21
+   },
+   {
+    "x": 30,
+    "y": 2239,
+    "w": 150,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2394,
+    "w": 299,
+    "h": 14
+   },
+   {
+    "x": 151,
+    "y": 2413,
+    "w": 58,
+    "h": 14
+   },
+   {
+    "x": 14,
+    "y": 2453,
+    "w": 73,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 2453,
+    "w": 44,
+    "h": 14
+   },
+   {
+    "x": 111,
+    "y": 2472,
+    "w": 37,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 2453,
+    "w": 56,
+    "h": 14
+   },
+   {
+    "x": 199,
+    "y": 2472,
+    "w": 22,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 2453,
+    "w": 43,
+    "h": 14
+   },
+   {
+    "x": 284,
+    "y": 2472,
+    "w": 37,
+    "h": 14
+   }
+  ]
+ }
+}

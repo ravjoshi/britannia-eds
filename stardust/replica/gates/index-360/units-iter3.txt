@@ -1,0 +1,67 @@
+[live-session] waiting to pace live navigations to www.britannia.co.in (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 360px, tol 4px — https://www.britannia.co.in/ vs http://localhost:8791/index-proposed.html
+unit 1 of home-campaign-card (required) .Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card: origin -285,1423 308×470 vs served 10,1423 307×470 → Δx +295 Δy 0 Δw -1 Δh 0; 6 elements: 2 within 4px, 2 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 308×189 | 0,0 307×189 | 0 | 0 | -1 | 0 | ✓ |
+| image "image:img.object-cover#1" | 0,0 308×189 | 235,402 40×40 | +235 | +402 | -268 | -149 | ✗ |
+| heading "britannia snackinc" ≈ "bourbonit season 2" (by position) | 20,209 268×36 | 20,209 267×36 | 0 | 0 | -1 | 0 | ✓ |
+| text "party-starter alert! we love helping" ≈ "it’s baking time! ju" (by position) | 20,245 268×96 | 20,245 267×77 | 0 | 0 | -1 | -19 | ✗ |
+| image "image:img#2" | 236,402 40×40 | — | | | | | ✗ missing |
+| image "back to top" | 236,402 40×40 | — | | | | | ✗ missing |
+unit 2 of home-campaign-card (required) .Intiavtes_brands-carousel__lFNHE .CampaignCard_brands-card__0tuU9=.initiatives__carousel .campaign-card: origin 43,1423 308×470 vs served 337,1423 307×470 → Δx +294 Δy 0 Δw -1 Δh 0; 6 elements: 0 within 4px, 2 off, 4 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 308×189 | 0,0 307×189 | 0 | 0 | -1 | 0 | ✗ hidden (clipped) |
+| image "image:img.object-cover#1" | 0,0 308×189 | 235,402 40×40 | +235 | +402 | -268 | -149 | ✗ hidden (clipped) |
+| heading "cheese it up!" ≈ "wisebite" (by position) | 20,209 268×36 | 20,209 267×36 | 0 | 0 | -1 | 0 | ✗ hidden (clipped) |
+| text "it’s not easy being really cheesy. b" ≈ "not all delightful t" (by position) | 20,245 268×96 | 20,245 267×58 | 0 | 0 | -1 | -38 | ✗ hidden (clipped) |
+| image "image:img#2" | 236,402 40×40 | — | | | | | ✗ missing |
+| image "back to top" | 236,402 40×40 | — | | | | | ✗ missing |
+unit 1 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 20,2520 320×320 vs served 20,2520 320×320 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 320×422 | 0,0 320×320 | 0 | 0 | 0 | -102 | ✗ |
+| heading "invi ting" | 24,272 46×24 | 24,272 46×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 46,274 25×19 | 46,274 25×19 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 320×320 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 320×320 | — | | | | | ✗ missing |
+unit 2 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 20,2850 320×320 vs served 20,2850 320×320 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 320×422 | 0,0 320×320 | 0 | 0 | 0 | -102 | ✗ |
+| heading "igni ting" | 24,272 47×24 | 24,272 47×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 46,274 25×19 | 46,274 25×19 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 320×320 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 320×320 | — | | | | | ✗ missing |
+unit 3 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 20,3180 320×320 vs served 20,3180 320×320 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 320×422 | 0,0 320×320 | 0 | 0 | 0 | -102 | ✗ |
+| heading "crea ting" | 24,272 52×24 | 24,272 52×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 51,274 25×19 | 51,274 25×19 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 320×320 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 320×320 | — | | | | | ✗ missing |
+unit 4 of home-culture-pillar (required) .CulturePillars_card-wrapper__omzf2 > div=.pillars__grid > .pillar: origin 20,3510 320×320 vs served 20,3510 320×320 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 2 within 4px, 1 off, 0 hidden, 2 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:img#1" | 0,0 320×422 | 0,0 320×320 | 0 | 0 | 0 | -102 | ✗ |
+| heading "respec ting" | 24,272 65×24 | 24,272 65×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "ting" | 65,274 25×19 | 65,274 25×19 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.Card_card__CPZd3#1" | 0,0 320×320 | — | | | | | ✗ missing |
+| image "image:img.object-cover#1" | 0,0 320×320 | — | | | | | ✗ missing |
+unit 1 of home-news-card (required) .NewsAndMedia_news-carousel__LObbI .slick-slide:not(.slick-cloned) .NewsCard_news-card__CteZF=.news__carousel .news-card: origin 40,4092 280×319 vs served 40,4092 280×319 → Δx 0 Δy 0 Δw 0 Δh 0; 9 elements: 8 within 4px, 0 off, 0 hidden, 1 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.NewsCard_link-overlay__LKmOf#" | 0,0 280×319 | 0,0 280×319 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:img.object-cover.rounded-[25px" | 0,0 280×142 | 0,0 280×142 | 0 | 0 | 0 | 0 | ✓ |
+| heading "britannia milk bikis explores tamil " | 15,151 250×50 | 15,151 250×50 | 0 | 0 | 0 | 0 | ✓ |
+| text "the ritual has led consumers to call" ≈ "after winning over c" (by position) | 15,207 250×63 | 15,207 250×63 | 0 | 0 | 0 | 0 | ✓ |
+| link "link:a.NewsCard_link__3E7xi#1" | 15,278 32×26 | 15,278 32×26 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.RightArrowIcon_icon-wrapper" | 15,278 26×26 | 15,278 26×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "09-sep-2026" ≈ "14-sep-2026" (by position) | 195,284 58×14 | 197,284 56×14 | +2 | 0 | -2 | 0 | ✓ |
+| image "image:img#1" | 22,286 12×10 | 22,286 12×10 | 0 | 0 | 0 | 0 | ✓ |
+| image "read more about britannia milk bikis" | 22,286 12×10 | — | | | | | ✗ missing |
+.OurBrands_brands-carousel__n2Q4r .BrandsCard_brands-card__VTtEV=.brands__carousel .brand-card: no visible unit on the served side (13 / 13 DOM matches)
+Units: 7 compared; elements within 18, off 8, hidden 4, missing 13; 1 selector error(s) → FAIL
+json → stardust/replica/gates/index-360/units-iter3.json

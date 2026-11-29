@@ -1,0 +1,170 @@
+/* pledge-hero — live EarthDay container1 (7b9e3da554f0e015.css), lifted from
+   stardust/prototypes/do-not-litter.css § hero; class names kebab-cased under .pledge-hero.
+   Mobile-first: the live (max-width: 768px) layout is the base, the desktop layout from 769px;
+   the web/mobile art swap at 768px as on live. Faces: Raleway / Raleway-Bold (styles/fonts.css). */
+
+.pledge-hero .pledge-web {
+  display: none;
+}
+
+.pledge-hero .pledge-mobile {
+  display: block;
+}
+
+@media (width >= 768px) {
+  .pledge-hero .pledge-web {
+    display: block;
+  }
+
+  .pledge-hero .pledge-mobile {
+    display: none;
+  }
+}
+
+.pledge-hero.block {
+  display: flex;
+  flex-direction: column-reverse;
+  height: 100vh;
+  background-image: url("hero-banner.svg");
+}
+
+.pledge-hero .pledge-hero-left {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.pledge-hero .pledge-hero-left .pledge-hero-pocket {
+  width: 293px;
+  height: 308px;
+}
+
+.pledge-hero .pledge-hero-right {
+  width: 100%;
+  height: 60%;
+}
+
+.pledge-hero .pledge-hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 25px;
+}
+
+.pledge-hero .pledge-hero-logo {
+  width: 100px;
+  height: 50px;
+}
+
+/* the support line: one authored paragraph — <em> = line 1, <strong> = line 2 */
+.pledge-hero .pledge-hero-support {
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.pledge-hero .pledge-hero-support em {
+  color: #fff7d8;
+  font-family: Raleway, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.pledge-hero .pledge-hero-support strong {
+  color: #fff7d8;
+  font-family: Raleway-Bold, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+
+.pledge-hero .pledge-hero-anim {
+  margin-top: -6%;
+}
+
+.pledge-hero .pledge-lottie {
+  overflow: hidden;
+  margin: 0 auto;
+  outline: none;
+}
+
+.pledge-hero .pledge-hero-btnwrap {
+  position: relative;
+}
+
+.pledge-hero .pledge-anim-btn {
+  display: inline-block;
+  position: relative;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.pledge-hero .pledge-hero-btnimg {
+  width: 140px;
+  height: 50px;
+}
+
+.pledge-hero .pledge-hero-btntext {
+  position: absolute;
+  top: 20%;
+  left: 13%;
+  color: #117a42;
+  font-family: Raleway, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%;
+  white-space: nowrap;
+}
+
+@media (width >= 769px) {
+  .pledge-hero.block {
+    flex-direction: row;
+    height: calc(100vh - 100px);
+  }
+
+  .pledge-hero .pledge-hero-left {
+    display: block;
+    width: 50%;
+  }
+
+  .pledge-hero .pledge-hero-left .pledge-hero-pocket {
+    width: auto;
+    height: auto;
+  }
+
+  .pledge-hero .pledge-hero-right {
+    width: 50%;
+    height: auto;
+  }
+
+  .pledge-hero .pledge-hero-logo {
+    width: auto;
+    height: auto;
+  }
+
+  .pledge-hero .pledge-hero-support {
+    padding-bottom: 40px;
+  }
+
+  .pledge-hero .pledge-hero-support em {
+    font-size: 18px;
+  }
+
+  .pledge-hero .pledge-hero-support strong {
+    font-size: 24px;
+  }
+
+  .pledge-hero .pledge-hero-btnimg {
+    width: auto;
+    height: auto;
+  }
+
+  .pledge-hero .pledge-hero-btntext {
+    font-size: 18px;
+    white-space: normal;
+  }
+}

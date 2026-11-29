@@ -1,0 +1,67 @@
+{
+ "url": "https://main--ca56cd07--aemcoder.aem.page/news-and-media",
+ "at": "2026-11-27T18:06:20.298Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 8,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 2,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 0,
+  "textNodes": 58,
+  "controls": 52,
+  "total": 8
+ },
+ "groups": [
+  {
+   "kind": "TEXT HIDDEN",
+   "advisory": false,
+   "n": 8,
+   "clipper": "p",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-copy > p",
+   "text": "the limited-period collaboration brings the croissant blockb",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#two-indulgences-one-delicious-bite-britannia-treat-croissant-and-havmor-blockbuster-come-together-for-a-deliciously-trending-croissant-and-ice-cream-pairing",
+   "text": "two indulgences. one delicious bite: britannia treat croissa",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "path": "article.nm-card > div.nm-card-content > div.nm-card-title > h3#ganeshotsav-2026-chocolate-lovers-can-indulge-in-this-unique-version-of-the-classic-modak",
+   "text": "ganeshotsav 2026: chocolate lovers can indulge in this uniqu",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 8,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 2,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 58,
+   "controls": 52,
+   "total": 8
+  }
+ }
+}

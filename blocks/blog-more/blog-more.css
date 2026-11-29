@@ -1,0 +1,381 @@
+/* blog-more — Britannia Picks + More to Munch On (prototype div.blog-more; live: the
+   BlogContentSection module's picks / related-posts band) */
+.blog-more {
+  padding: 40px 0;
+  background: #f8f1c9;
+}
+
+.blog-more .bm-in {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.blog-more .bm-row {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 40px;
+  width: 100%;
+}
+
+.blog-more .bm-title {
+  width: 100%;
+  color: #000;
+  font-family: var(--f-semibold);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.48px;
+  text-align: center;
+}
+
+.blog-more .bm-title :is(h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+/* ---------- Britannia Picks ---------- */
+.blog-more .bm-picks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+}
+
+.blog-more .bm-picks-top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.blog-more .bm-picks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.blog-more .pick-card {
+  width: 100%;
+  padding: 8px;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.blog-more .pc-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+}
+
+.blog-more .pc-media {
+  flex-shrink: 0;
+  width: 110px;
+  height: 110px;
+}
+
+.blog-more .pc-media :is(p, picture) {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.blog-more .pc-media img {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.blog-more .pc-body {
+  display: flex;
+  flex: 1 1 0%;
+  flex-direction: column;
+  align-self: stretch;
+  gap: 8px;
+}
+
+.blog-more .pc-info {
+  display: flex;
+  flex: 1 1 0%;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.blog-more .pc-name {
+  color: #000;
+  font-family: var(--f-medium);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.blog-more .pc-name :is(h3, h4) {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  color: inherit;
+  font: inherit;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.blog-more .pc-chip p {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  color: #6b6b6b;
+  font-family: var(--f-medium);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 15px;
+}
+
+.blog-more .pc-chip :is(picture, img, .pc-blank) {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+}
+
+.blog-more .pc-chip img {
+  object-fit: cover;
+}
+
+.blog-more .pc-shop p {
+  margin: 0;
+}
+
+.blog-more .pc-shop a:any-link {
+  display: flex; /* live: a flex item of the card body column — stretched to its width */
+  align-items: center;
+  gap: 2px;
+  color: #e12726;
+  font-family: var(--f-medium);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  text-decoration: underline;
+  transition: gap 0.2s ease;
+}
+
+.blog-more .pc-shop a::after {
+  content: "→";
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.blog-more .pc-shop a:hover {
+  gap: 5px;
+}
+
+.blog-more .pc-shop a:hover::after {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ---------- CTA pill (the authored primary button) ---------- */
+.blog-more .bm-cta p {
+  margin: 0;
+}
+
+.blog-more .bm-cta a:any-link {
+  display: block;
+  padding: 13px 60px;
+  border-radius: 150px;
+  background-color: #e1141e;
+  color: #fff;
+  font-family: var(--f-semibold);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.blog-more .bm-cta a:hover {
+  opacity: 1;
+  background-color: #c8111a;
+  box-shadow: 0 4px 12px rgb(225 20 30 / 25%);
+  transform: translateY(-1px);
+}
+
+.blog-more .bm-cta a:active {
+  background-color: #b80f0f;
+  box-shadow: none;
+  transform: translateY(0);
+}
+
+/* ---------- More to Munch On ---------- */
+.blog-more .bm-munch {
+  display: flex;
+  flex: 1 1 0%;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+}
+
+.blog-more .bm-munch-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.blog-more .bm-munch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.blog-more .munch-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.blog-more .mi-num {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding-top: 4px;
+}
+
+.blog-more .mi-num span {
+  width: 30px;
+  color: #000;
+  font-family: var(--f-body);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.blog-more .mi-link {
+  flex: 1 1 0%;
+  color: #000;
+  font-family: var(--f-medium);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration-line: underline;
+  transition: opacity 0.2s ease;
+}
+
+.blog-more .mi-link :is(h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.blog-more a.munch-item:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.blog-more .munch-item:hover .mi-link {
+  opacity: 0.7;
+}
+
+.blog-more .munch-item:active .mi-link {
+  opacity: 0.5;
+}
+
+@media (width >= 1024px) {
+  .blog-more {
+    padding: 51px 0;
+  }
+
+  .blog-more .bm-in {
+    padding: 0;
+  }
+
+  .blog-more .bm-row {
+    flex-direction: row;
+    gap: 56px;
+  }
+
+  .blog-more .bm-picks {
+    width: 50%;
+    gap: 32px;
+  }
+
+  .blog-more .bm-picks-top {
+    gap: 24px;
+  }
+
+  .blog-more .pick-card {
+    padding: 10px;
+    border-radius: 19px;
+  }
+
+  .blog-more .pc-row {
+    gap: 14px;
+  }
+
+  .blog-more .pc-media {
+    width: 132px;
+    height: 132px;
+  }
+
+  .blog-more .pc-media img {
+    border-radius: 19px;
+  }
+
+  .blog-more .pc-body {
+    gap: 10px;
+  }
+
+  .blog-more .pc-info {
+    gap: 5px;
+  }
+
+  .blog-more .pc-name {
+    font-size: 20px;
+    line-height: 26.4px;
+  }
+
+  .blog-more .pc-chip p {
+    gap: 5px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .blog-more .pc-chip :is(picture, img, .pc-blank) {
+    width: 17px;
+    height: 17px;
+  }
+
+  .blog-more .pc-shop a:any-link {
+    font-size: 16px;
+    line-height: 26.4px;
+  }
+
+  .blog-more .bm-munch {
+    width: 50%;
+    gap: 32px;
+  }
+
+  .blog-more .bm-munch-top {
+    gap: 32px;
+  }
+
+  .blog-more .bm-munch-list {
+    gap: 20px;
+  }
+}

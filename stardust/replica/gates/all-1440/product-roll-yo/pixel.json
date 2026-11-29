@@ -1,0 +1,216 @@
+{
+  "a": "stardust/replica/gates/all-1440/product-roll-yo/origin.png",
+  "b": "stardust/replica/gates/all-1440/product-roll-yo/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2724,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 313323,
+  "pct": 7.99,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/product-roll-yo/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.44,
+  "textBoxes": 72,
+  "textPixels": 239674,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 13.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.9
+    },
+    {
+      "y0": 2500,
+      "y1": 2724,
+      "pct": 5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.25,
+    "differingPixels": 127793,
+    "compared": {
+      "width": 1440,
+      "height": 2732,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 479,
+        "shift": -8,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 8,
+    "insertedRows": 0,
+    "deletedRows": 8,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 14.2,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.2,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.1,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 2500,
+        "y1": 2732,
+        "pct": 0.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/product-roll-yo/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 27,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/product/roll-yo",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/product/roll-yo",
+      "source": "https://www.britannia.co.in/product/roll-yo",
+      "masks": "74234e98afe7498f",
+      "presence": "b0c881736fbb689c",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "455b4da96575ab43",
+      "options": "8a9d0203c520c6bb",
+      "reference": "546a59b80756e9cb",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0c2d5f6d4d7743f9",
+      "instruments": "19645e9845285b49",
+      "page content": "38c1c16125d19bd1",
+      "shared code": "e320954b41e01340",
+      "block pdp-banner": "5dde8d98e541a92a",
+      "block pdp-range": "7f7136dc83df0fa1",
+      "block pdp-related": "9aafc1f0c1713ddb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 4,
+          "missingButtons": 3,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 3,
+          "findings": 9,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 64,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 64,
+          "controls": 51,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 6,
+          "off": 3,
+          "hidden": 0,
+          "missing": 3,
+          "errors": 1,
+          "requiredOff": 6
+        },
+        "required": false,
+        "errors": [
+          ".BrandCampaigns_card-item__7cXVj=.pdp-tale — no visible unit on the origin side (0 / 0 DOM matches)"
+        ]
+      }
+    },
+    "at": "2026-11-27T18:11:51.008Z"
+  }
+}

@@ -1,0 +1,15 @@
+cap-probe  base 1440 → probe 2575 (from DESIGN.json)
+live   https://www.britannia.co.in/india-love-snacking
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 260px body > div > div.Footer_footer-wrapper__vPZ0E > div
+  modules  3 sections: capped 275 ×1 · full-bleed ×2
+  contentMaxWidth 275px (module) · shellMaxWidth fluid · root body > div > div.main-wrapper
+build  http://localhost:8791/india-love-snacking-proposed.html
+  modules  5 sections: capped 275 ×2 · full-bleed ×3
+  contentMaxWidth 275px (module) · shellMaxWidth fluid · root body
+rows
+  ✓ content cap: live 275px = build 275px (±20, shared module cap)
+  ⚠ sections: live 3 vs build 5 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: full-bleed on both
+  ✓ module 3/3: 275px = 275px
+cap-probe: PASS at 2575 — 0 of 5 rows failed (evidence stardust/replica/gates/india-love-snacking-2575/cap-iter.json)

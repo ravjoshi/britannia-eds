@@ -1,0 +1,1037 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T18:02:57.840Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/careers",
+  "at": "2026-11-27T10:06:11.421Z",
+  "docH": 4752
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/careers",
+  "at": "2026-11-27T18:02:57.657Z",
+  "docH": 4752
+ },
+ "results": [
+  {
+   "sel": "#panel-inviting .Card_card-inner__fzCiP=.careers-culture .cr-item:first-child .cr-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div > div.undefined.Card_card-inner__fzCiP"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide.cr-rail-slide > div.cr-card"
+     },
+     "rows": [
+      {
+       "key": "box:a.flex.flex-col#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 284
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 284,
+        "sel": "a.cr-card-link",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img-20190607-wa0052.jpg",
+       "role": "image",
+       "text": "img-20190607-wa0052.jpg",
+       "edsText": "img-20190607-wa0052.jpg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:ownership and accountability",
+       "role": "text",
+       "text": "ownership and accountability",
+       "edsText": "ownership and accountability",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 300,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 300,
+        "h": 75,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "box:a.Card_card-launch__3dJZ_#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 257,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 286,
+        "y": 257,
+        "w": 30,
+        "h": 30,
+        "sel": "a.cr-card-launch",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 1336,
+       "w": 300,
+       "h": 284
+      },
+      "eds": {
+       "x": 30,
+       "y": 1336,
+       "w": 300,
+       "h": 284
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div > div.undefined.Card_card-inner__fzCiP"
+     },
+     "eds": {
+      "path": "div.carousel-track > div.carousel-slide.cr-rail-slide > div.cr-card"
+     },
+     "rows": [
+      {
+       "key": "box:a.flex.flex-col#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 284
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 284,
+        "sel": "a.cr-card-link",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img_20190605_wa_0020_b1dcbb4e53 (1).jpeg",
+       "role": "image",
+       "text": "img_20190605_wa_0020_b1dcbb4e53 (1).jpeg",
+       "edsText": "img_20190605_wa_0020_b1dcbb4e53 (1).jpeg",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 201,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:diversity & inclusion",
+       "role": "text",
+       "text": "diversity & inclusion",
+       "edsText": "diversity & inclusion",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 300,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 300,
+        "h": 75,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "20/30/400",
+        "eds": "20/30/400"
+       }
+      },
+      {
+       "key": "box:a.Card_card-launch__3dJZ_#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 286,
+        "y": 257,
+        "w": 30,
+        "h": 30
+       },
+       "eds": {
+        "x": 286,
+        "y": 257,
+        "w": 30,
+        "h": 30,
+        "sel": "a.cr-card-launch",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 350,
+       "y": 1336,
+       "w": 300,
+       "h": 284
+      },
+      "eds": {
+       "x": 350,
+       "y": 1336,
+       "w": 300,
+       "h": 284
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".Policies_policies-card-wrapper__qFhrl > .ColorfulCard_colorful-card__Yudwz=.careers-policies-grid > .cc-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.flex.flex-col > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.careers-policies.block > div.careers-policies-grid > div.cc-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 592
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 592,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 280
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 280,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.ColorfulCard_card-content__5y_av#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 280,
+        "w": 288,
+        "h": 130
+       },
+       "eds": {
+        "x": 0,
+        "y": 280,
+        "w": 288,
+        "h": 130,
+        "sel": "div.cc-card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:addressing malnutrition in our communiti",
+       "role": "heading",
+       "text": "addressing malnutrition in our communities",
+       "edsText": "addressing malnutrition in our communities",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 294,
+        "w": 252,
+        "h": 40
+       },
+       "eds": {
+        "x": 16,
+        "y": 294,
+        "w": 252,
+        "h": 40,
+        "sel": "h4#addressing-malnutrition-in-our-communities",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/20/400",
+        "eds": "20/20/400"
+       }
+      },
+      {
+       "key": "text:our britannia nutrition foundation (bnf)",
+       "role": "text",
+       "text": "our britannia nutrition foundation (bnf) holistically addres",
+       "edsText": "our britannia nutrition foundation (bnf) holistically addres",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 340,
+        "w": 252,
+        "h": 54
+       },
+       "eds": {
+        "x": 16,
+        "y": 340,
+        "w": 252,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 2233,
+       "w": 288,
+       "h": 410
+      },
+      "eds": {
+       "x": 36,
+       "y": 2233,
+       "w": 288,
+       "h": 410
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.flex.flex-col > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.careers-policies.block > div.careers-policies-grid > div.cc-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 592
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 592,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 280
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 280,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.ColorfulCard_card-content__5y_av#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 280,
+        "w": 288,
+        "h": 92
+       },
+       "eds": {
+        "x": 0,
+        "y": 280,
+        "w": 288,
+        "h": 92,
+        "sel": "div.cc-card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:human capital development",
+       "role": "heading",
+       "text": "human capital development",
+       "edsText": "human capital development",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 294,
+        "w": 252,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 294,
+        "w": 252,
+        "h": 20,
+        "sel": "h4#human-capital-development",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/20/400",
+        "eds": "20/20/400"
+       }
+      },
+      {
+       "key": "text:we focus on protecting, respecting, and ",
+       "role": "text",
+       "text": "we focus on protecting, respecting, and remediating human ri",
+       "edsText": "we focus on protecting, respecting, and remediating human ri",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 320,
+        "w": 252,
+        "h": 36
+       },
+       "eds": {
+        "x": 16,
+        "y": 320,
+        "w": 252,
+        "h": 36,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 2663,
+       "w": 288,
+       "h": 372
+      },
+      "eds": {
+       "x": 36,
+       "y": 2663,
+       "w": 288,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.flex.flex-col > div.flex.flex-wrap > div.flex.flex-col"
+     },
+     "eds": {
+      "path": "div.careers-policies.block > div.careers-policies-grid > div.cc-card"
+     },
+     "rows": [
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 592
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 592,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img.object-cover#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 280
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 288,
+        "h": 280,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.ColorfulCard_card-content__5y_av#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 280,
+        "w": 288,
+        "h": 110
+       },
+       "eds": {
+        "x": 0,
+        "y": 280,
+        "w": 288,
+        "h": 110,
+        "sel": "div.cc-card-content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:occupational health safety",
+       "role": "heading",
+       "text": "occupational health safety",
+       "edsText": "occupational health safety",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 294,
+        "w": 252,
+        "h": 20
+       },
+       "eds": {
+        "x": 16,
+        "y": 294,
+        "w": 252,
+        "h": 20,
+        "sel": "h4#occupational-health-safety",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/20/400",
+        "eds": "20/20/400"
+       }
+      },
+      {
+       "key": "text:we are committed to creating a safe & he",
+       "role": "text",
+       "text": "we are committed to creating a safe & healthy working enviro",
+       "edsText": "we are committed to creating a safe & healthy working enviro",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 320,
+        "w": 252,
+        "h": 54
+       },
+       "eds": {
+        "x": 16,
+        "y": 320,
+        "w": 252,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 36,
+       "y": 3055,
+       "w": 288,
+       "h": 390
+      },
+      "eds": {
+       "x": 36,
+       "y": 3055,
+       "w": 288,
+       "h": 390
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 5,
+  "within": 25,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

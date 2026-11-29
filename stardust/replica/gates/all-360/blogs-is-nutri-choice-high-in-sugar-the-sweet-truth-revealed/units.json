@@ -1,0 +1,1355 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-27T17:57:40.355Z",
+  "tol": 4,
+  "n": 5,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.britannia.co.in/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+  "at": "2026-11-27T16:33:26.770Z",
+  "docH": 5168
+ },
+ "eds": {
+  "url": "https://main--ca56cd07--aemcoder.aem.page/blogs/is-nutri-choice-high-in-sugar-the-sweet-truth-revealed",
+  "at": "2026-11-27T17:57:40.273Z",
+  "docH": 5142
+ },
+ "results": [
+  {
+   "sel": "div.bg-white:has(a[class*=\"shopNowLink\"])=.blog-picks__list > .pick-card:has(.pick-card__shop), .bm-picks-list > .pick-card:has(.pc-shop a)",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:nutrichoice millets",
+       "role": "image",
+       "text": "nutrichoice millets",
+       "edsText": "nutrichoice millets",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:nutrichoice millets",
+       "role": "heading",
+       "text": "nutrichoice millets",
+       "edsText": "nutrichoice millets",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 22,
+        "sel": "h3#nutrichoice-millets",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/500",
+        "eds": "16/22/500"
+       }
+      },
+      {
+       "key": "image:vegetarian",
+       "role": "image",
+       "text": "vegetarian",
+       "edsText": "vegetarian",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 35,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:no palm oil",
+       "role": "image",
+       "text": "no palm oil",
+       "edsText": "no palm oil",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 54,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 54,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:no maida",
+       "role": "image",
+       "text": "no maida",
+       "edsText": "no maida",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 73,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 73,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "text:no added sugars",
+       "role": "text",
+       "text": "no added sugars",
+       "edsText": "no added sugars",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 91,
+        "w": 106,
+        "h": 15
+       },
+       "eds": {
+        "x": 148,
+        "y": 91,
+        "w": 106,
+        "h": 15,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/500",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:mm_diabeticfriendly.png",
+       "role": "image",
+       "text": "mm_diabeticfriendly.png",
+       "edsText": "mm_diabeticfriendly.png",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 92,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 92,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 114,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 114,
+        "w": 182,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/500",
+        "eds": "14/22/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 8,
+       "y": 8,
+       "w": 110,
+       "h": 110,
+       "absY": 2955,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 35,
+       "w": 14,
+       "h": 14,
+       "absY": 2982,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 54,
+       "w": 14,
+       "h": 14,
+       "absY": 3001,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 73,
+       "w": 14,
+       "h": 14,
+       "absY": 3020,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 92,
+       "w": 14,
+       "h": 14,
+       "absY": 3039,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#5"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 2973,
+       "w": 320,
+       "h": 144
+      },
+      "eds": {
+       "x": 20,
+       "y": 2947,
+       "w": 320,
+       "h": 144
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 5,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.w-full.h-auto > div.w-full.flex > div.bg-white.rounded-[16px]"
+     },
+     "eds": {
+      "path": "div.bm-picks-top > div.bm-picks-list > div.pick-card"
+     },
+     "rows": [
+      {
+       "key": "image:britannia nutrichoice ragi cookies",
+       "role": "image",
+       "text": "britannia nutrichoice ragi cookies",
+       "edsText": "britannia nutrichoice ragi cookies",
+       "byPosition": false,
+       "origin": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110
+       },
+       "eds": {
+        "x": 8,
+        "y": 8,
+        "w": 110,
+        "h": 110,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:nutrichoice essentials ragi cookies",
+       "role": "heading",
+       "text": "nutrichoice essentials ragi cookies",
+       "edsText": "nutrichoice essentials ragi cookies",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 44
+       },
+       "eds": {
+        "x": 130,
+        "y": 8,
+        "w": 182,
+        "h": 44,
+        "sel": "h3#nutrichoice-essentials-ragi-cookies",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/22/500",
+        "eds": "16/22/500"
+       }
+      },
+      {
+       "key": "text:vegetarian",
+       "role": "text",
+       "text": "vegetarian",
+       "edsText": "vegetarian",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 56,
+        "w": 68,
+        "h": 15
+       },
+       "eds": {
+        "x": 148,
+        "y": 56,
+        "w": 68,
+        "h": 15,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/500",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:veg.png",
+       "role": "image",
+       "text": "veg.png",
+       "edsText": "veg.png",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 57,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 57,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "text:no added sugar",
+       "role": "text",
+       "text": "no added sugar",
+       "edsText": "no added sugar",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 75,
+        "w": 99,
+        "h": 15
+       },
+       "eds": {
+        "x": 148,
+        "y": 75,
+        "w": 99,
+        "h": 15,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/500",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:mm_diabeticfriendly.png",
+       "role": "image",
+       "text": "mm_diabeticfriendly.png",
+       "edsText": "mm_diabeticfriendly.png",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 76,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 76,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "text:goodness of oats",
+       "role": "text",
+       "text": "goodness of oats",
+       "edsText": "goodness of oats",
+       "byPosition": false,
+       "origin": {
+        "x": 148,
+        "y": 94,
+        "w": 111,
+        "h": 15
+       },
+       "eds": {
+        "x": 148,
+        "y": 94,
+        "w": 111,
+        "h": 15,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "11/15/500",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "image:mm.png",
+       "role": "image",
+       "text": "mm.png",
+       "edsText": "mm.png",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 95,
+        "w": 14,
+        "h": 14
+       },
+       "eds": {
+        "x": 130,
+        "y": 95,
+        "w": 14,
+        "h": 14,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "11/15/500"
+       }
+      },
+      {
+       "key": "link:shop now",
+       "role": "link",
+       "text": "shop now",
+       "edsText": "shop now",
+       "byPosition": false,
+       "origin": {
+        "x": 130,
+        "y": 117,
+        "w": 182,
+        "h": 22
+       },
+       "eds": {
+        "x": 130,
+        "y": 117,
+        "w": 182,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/500",
+        "eds": "14/22/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 8,
+       "y": 8,
+       "w": 110,
+       "h": 110,
+       "absY": 3115,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 57,
+       "w": 14,
+       "h": 14,
+       "absY": 3164,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 76,
+       "w": 14,
+       "h": 14,
+       "absY": 3183,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 130,
+       "y": 95,
+       "w": 14,
+       "h": 14,
+       "absY": 3202,
+       "hidden": false,
+       "fs": 11,
+       "lh": 15,
+       "fw": "500",
+       "color": "rgb(107, 107, 107)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#4"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3133,
+       "w": 320,
+       "h": 147
+      },
+      "eds": {
+       "x": 20,
+       "y": 3107,
+       "w": 320,
+       "h": 147
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 9,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 4,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div:has(> h3[class*=\"blogLink\"])=.blog-munch__list > .munch-item, .bm-munch-list > .munch-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:does nutrichoice contain salt? here’s wh",
+       "role": "heading",
+       "text": "does nutrichoice contain salt? here’s what you should know b",
+       "edsText": "does nutrichoice contain salt? here’s what you should know b",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#does-nutrichoice-contain-salt-heres-what-you-should-know-before-your-next-bite",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:01",
+       "role": "text",
+       "text": "01",
+       "edsText": "01",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3466,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 3440,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:can britannia nutrichoice oat biscuits b",
+       "role": "heading",
+       "text": "can britannia nutrichoice oat biscuits be included in a diet",
+       "edsText": "can britannia nutrichoice oat biscuits be included in a diet",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48,
+        "sel": "h3#can-britannia-nutrichoice-oat-biscuits-be-included-in-a-diet",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:02",
+       "role": "text",
+       "text": "02",
+       "edsText": "02",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3562,
+       "w": 320,
+       "h": 48
+      },
+      "eds": {
+       "x": 20,
+       "y": 3536,
+       "w": 320,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:smart kids lunch ideas for school: brigh",
+       "role": "heading",
+       "text": "smart kids lunch ideas for school: bright, balanced & lunch-",
+       "edsText": "smart kids lunch ideas for school: bright, balanced & lunch-",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#smart-kids-lunch-ideas-for-school-bright-balanced--lunch-box-friendly",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:03",
+       "role": "text",
+       "text": "03",
+       "edsText": "03",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3634,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 3608,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:which cheese is best for a sandwich? you",
+       "role": "heading",
+       "text": "which cheese is best for a sandwich? your guide to the perfe",
+       "edsText": "which cheese is best for a sandwich? your guide to the perfe",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 72,
+        "sel": "h3#which-cheese-is-best-for-a-sandwich-your-guide-to-the-perfect-bite",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:04",
+       "role": "text",
+       "text": "04",
+       "edsText": "04",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3730,
+       "w": 320,
+       "h": 72
+      },
+      "eds": {
+       "x": 20,
+       "y": 3704,
+       "w": 320,
+       "h": 72
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.flex.flex-col > div.w-full.flex > div.flex.gap-2"
+     },
+     "eds": {
+      "path": "div.bm-munch-top > div.bm-munch-list > a.munch-item"
+     },
+     "rows": [
+      {
+       "key": "heading:5 smart indian lunch box ideas for schoo",
+       "role": "heading",
+       "text": "5 smart indian lunch box ideas for school kids",
+       "edsText": "5 smart indian lunch box ideas for school kids",
+       "byPosition": false,
+       "origin": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48
+       },
+       "eds": {
+        "x": 38,
+        "y": 0,
+        "w": 282,
+        "h": 48,
+        "sel": "h3#smart-indian-lunch-box-ideas-for-school-kids",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/500",
+        "eds": "16/24/500"
+       }
+      },
+      {
+       "key": "text:05",
+       "role": "text",
+       "text": "05",
+       "edsText": "05",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 30,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/22/400",
+        "eds": "24/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 20,
+       "y": 3826,
+       "w": 320,
+       "h": 48
+      },
+      "eds": {
+       "x": 20,
+       "y": 3800,
+       "w": 320,
+       "h": 48
+      },
+      "dx": 0,
+      "dy": -26,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 7,
+  "within": 27,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

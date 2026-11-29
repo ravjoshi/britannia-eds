@@ -1,0 +1,28 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.britannia.co.in/contact",
+  "width": 1440,
+  "vh": 900,
+  "height": 1934,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 6,
+    "intervals": 2,
+    "chains": 4,
+    "delays": [
+      3800,
+      86400000
+    ]
+  },
+  "at": "2026-11-27T09:46:37.220Z"
+}

@@ -1,0 +1,38 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-11-27T20:28:58.609Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 68,
+   "controls": 59,
+   "total": 0
+  },
+  "groups": [],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 1,
+   "requiredOff": 0
+  },
+  "required": false,
+  "errors": [
+   ".main-wrapper div.pt-tobo > div=.wb-cards--desk > .wb-card — no visible unit on the served side (3 / 0 DOM matches)"
+  ]
+ }
+}

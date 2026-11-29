@@ -1,0 +1,321 @@
+{
+  "a": "stardust/replica/gates/all-360/blogs-what-are-smart-snacks-and-why-your-choice-matters/origin.png",
+  "b": "stardust/replica/gates/all-360/blogs-what-are-smart-snacks-and-why-your-choice-matters/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6165,
+    "mode": "overlap"
+  },
+  "heightDelta": 87,
+  "differingPixels": 512613,
+  "pct": 23.1,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/blogs-what-are-smart-snacks-and-why-your-choice-matters/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.85,
+  "textBoxes": 144,
+  "textPixels": 422509,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 40.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 72.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 30.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 36.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 20.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 23.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 7.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6165,
+      "pct": 51.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.96,
+    "differingPixels": 44239,
+    "compared": {
+      "width": 360,
+      "height": 6254,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1326,
+        "shift": -14,
+        "cumulative": -14
+      },
+      {
+        "y": 1921,
+        "shift": -1,
+        "cumulative": -15
+      },
+      {
+        "y": 2274,
+        "shift": -40,
+        "cumulative": -55
+      },
+      {
+        "y": 2455,
+        "shift": -1,
+        "cumulative": -56
+      },
+      {
+        "y": 2799,
+        "shift": -25,
+        "cumulative": -81
+      },
+      {
+        "y": 3171,
+        "shift": -8,
+        "cumulative": -89
+      },
+      {
+        "y": 4006,
+        "shift": 2,
+        "cumulative": -87
+      }
+    ],
+    "maxOffset": 89,
+    "totalShift": 91,
+    "insertedRows": 2,
+    "deletedRows": 89,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.8,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 17.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 9.7,
+        "unaligned": 40.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.7,
+        "unaligned": 72.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.7,
+        "unaligned": 30.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.5,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.5,
+        "unaligned": 36.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 20.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 23.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6252,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/blogs-what-are-smart-snacks-and-why-your-choice-matters/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 63,
+    "totalShift": 91,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 91px total — −14px at y=1326, −1px at y=1921, −40px at y=2274, −1px at y=2455, −25px at y=2799, −8px at y=3171, … 1 more (bound 63px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+    "key": {
+      "v": 3,
+      "build": "https://main--ca56cd07--aemcoder.aem.page/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "source": "https://www.britannia.co.in/blogs/what-are-smart-snacks-and-why-your-choice-matters",
+      "masks": "74234e98afe7498f",
+      "presence": "267987e6e1e34957",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "17f3c4b7c7f77135",
+      "options": "bf5047b0a5c65691",
+      "reference": "8e6272e6e39783d6",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "aca73db10f4a7068",
+      "instruments": "19645e9845285b49",
+      "page content": "e17d2696eca8cc23",
+      "shared code": "e320954b41e01340",
+      "block blog-more": "e2f9a0bad8a7300e",
+      "block blog-post-hero": "dc899a1a9a1f547f",
+      "block blog-progress": "7ddf4551c99645f3"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 6,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": "origin has no <main>/landmarks (Next.js divs; contentRoot .main-wrapper per replica progress.json): without a symmetric root the served header/footer landmarks drop out of scope while the origin chrome stays in — chrome is judged by the crop gate. The Wisebite subnav (outside .main-wrapper on the origin) is inside the blog-progress block on the build (blog-post sibling, same template)",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 89,
+          "controls": 49,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 89,
+          "controls": 43,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 25,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-11-27T17:59:43.134Z"
+  }
+}

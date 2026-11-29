@@ -1,0 +1,517 @@
+{
+ "source": "file:///workspace/ca56cd07/stardust/.work/deploy/about/proto-schema.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "about-hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Previous"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Next"
+    }
+   ],
+   "imgCount": 32,
+   "editableTexts": 0,
+   "repeats": [
+    {
+     "unitSelector": "DIV.hero-slide",
+     "count": 16,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 0
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "about-whoweare",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "WE ARE A RESPONSIBLE GLOBAL TOTAL FOODS COMPANY"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We demand the best of ingredients and package their natural goodness in our products, without compromise."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "milestones",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "ABOUT US"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Established in Kolkata in 1892, Britannia is a household name in India, and one of the country’s leading food products companies. Our key businesses are in bakery, dairy, and adjacent snacking categories and our operations span over 80 countries in the world."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Read More",
+     "href": "/about-us#!"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Britannia was established in Kolkata with an investment of Rs 295."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "1892"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Company Milestones"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "130+ Years"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "START",
+     "href": "/about-us/milestones"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Winkin' Cow crosses 100 Cr"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "2021"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ms-cards-item",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "leadership",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Leadership"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Board of Directors",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Executive Leadership",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Management Committee",
+     "href": "#"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Board of Directors"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Executive Leadership"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Management Committee"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Mr. Nusli N. Wadia"
+    },
+    {
+     "role": "eyebrow",
+     "order": 8,
+     "text": "CHAIRMAN"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Mr. Rakshit Hargave"
+    },
+    {
+     "role": "eyebrow",
+     "order": 10,
+     "text": "Chief Executive Officer & Managing Director"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Mr. N. Venkataraman"
+    },
+    {
+     "role": "eyebrow",
+     "order": 12,
+     "text": "Deputy Managing Director"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Mr. Ness N. Wadia"
+    },
+    {
+     "role": "eyebrow",
+     "order": 14,
+     "text": "Non—Executive Non—Independent Director"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Mr. Jehangir N. Wadia"
+    },
+    {
+     "role": "eyebrow",
+     "order": 16,
+     "text": "Non—Executive Non—Independent Director"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "DR. AJAY SHAH"
+    },
+    {
+     "role": "eyebrow",
+     "order": 18,
+     "text": "NON— EXECUTIVE INDEPENDENT DIRECTOR"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Dr. Y.S.P. Thorat"
+    },
+    {
+     "role": "eyebrow",
+     "order": 20,
+     "text": "NON— EXECUTIVE INDEPENDENT DIRECTOR"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Ms. Tanya Dubash"
+    },
+    {
+     "role": "eyebrow",
+     "order": 22,
+     "text": "NON— EXECUTIVE INDEPENDENT DIRECTOR"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Mr. Pradip Kanakia"
+    },
+    {
+     "role": "eyebrow",
+     "order": 24,
+     "text": "Non—Executive Independent Director"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Mr. Sunil S. Lalbhai"
+    },
+    {
+     "role": "eyebrow",
+     "order": 26,
+     "text": "Non-Executive- Independent Director"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Mr. Rajesh Kumar Batra"
+    },
+    {
+     "role": "eyebrow",
+     "order": 28,
+     "text": "Non—Executive Independent Director"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Mr. Sonny Iqbal"
+    },
+    {
+     "role": "eyebrow",
+     "order": 30,
+     "text": "Non—Executive Independent Director"
+    }
+   ],
+   "imgCount": 24,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "A.tabs-tab-nav-item",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.lc-leader-card",
+     "count": 12,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "about-pillars",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "INITIATIVES"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "SUSTAINABILITY"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Read More",
+     "href": "/impact"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "RESEARCH & DEVELOPMENT"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Read More",
+     "href": "/article/research-and-development"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "BRITANNIA NUTRITION FOUNDATION"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Read More",
+     "href": "/article/britannia-nutrition-foundation"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.xp-pillars-item",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "wadia-group",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "THE WADIA GROUP"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Wadia Group is one of the oldest conglomerates in India with presence in several diversified industries, including FMCG, real estate, textiles, chemicals and food processing. Four companies in the Wadia Group, which form part of our Group Companies, are listed on Indian Stock Exchanges."
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "awards",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "AWARDS & RECOGNITION"
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "Year"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "2026"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "2025"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "2024"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "2023"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "2022"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "2021"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "2020"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "2018"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Honoured with the Water Sustainability Award 2025–26, presented by TERI, in recognition of our commitment to water conservation and sustainability."
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "2026"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "joint-venture",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Joint Venture(s)"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "BRITCHIP FOODS LIMITED"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Britannia forms joint venture with Chipita of Greece"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Read More",
+     "href": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/britannia-forms-joint-venture-with-chipita-of-greece/articleshow/57873174.cms"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Britannia Bel Foods Private Limited"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Britannia enters JV with Bel SA to manufacture and sell cheese products in India and some other markets."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Read More",
+     "href": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/britannia-enters-jv-with-bel-sa-to-sell-49-stake-in-britannia-diary/articleshow/95859979.cms?from=mdr)"
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "DIV.jv-joint-venture-box",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 4,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}
